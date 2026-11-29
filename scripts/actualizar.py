@@ -37,7 +37,7 @@ def tarea(nombre):
 PRECIOS = {  # clave: (Eastmoney, CNBC)
     "SPX": ("100.SPX", ".SPX"), "EZU": ("107.EZU", "EZU"), "MCHI": ("105.MCHI", "MCHI"),
     "EEM": ("107.EEM", "EEM"), "DXY": ("100.UDI", ".DXY"), "ACWI": ("105.ACWI", "ACWI"),
-    "SX5E": ("100.SX5E", ".STOXX50E"), "COLCAP": (None, ".COLCAP"),
+    "SX5E": ("100.SX5E", ".STOXX50E"), "COLCAP": (None, ".COLCAP"), "EMXC": ("105.EMXC", "EMXC"),
 }
 
 
@@ -69,7 +69,7 @@ def precios():
 
 # ================================================================== bonos
 EM_BONOS = {"CN": "CN10Y-CN", "IN": "IN10Y-IN", "KR": "KR10Y-KR", "BR": "BR10Y-BR", "ZA": "ZA10Y-ZA",
-            "MX": "MX10Y-MX", "ID": "ID10Y-ID"}
+            "MX": "MX10Y-MX", "ID": "ID10Y-ID", "TW": "TW10Y-TW"}
 
 
 @tarea("bonos")
@@ -91,6 +91,16 @@ def bonos():
                 bon["em_" + c] = fusionar(bon.get("em_" + c), s)
         except Exception as e:  # noqa
             log("bono EM", c, e)
+    # India (y Taiwán si aparece) no tienen historia pública diaria: se guarda la cotización de cada día
+    try:
+        q = F.cnbc_ultimo([EM_BONOS[c] for c in ("IN", "TW")])
+        for c in ("IN", "TW"):
+            if EM_BONOS[c] in q:
+                d, v = q[EM_BONOS[c]]
+                if d:
+                    bon["em_" + c] = fusionar(bon.get("em_" + c), {d: v})
+    except Exception as e:  # noqa
+        log("cotización bonos", e)
     guardar("bonos.json", bon)
     return {k: max(v) if v else None for k, v in bon.items() if isinstance(v, dict)}
 
@@ -122,13 +132,19 @@ def monedas():
     for m, s in nuevo.items():
         fx["ecb"][m] = fusionar(fx["ecb"].get(m), s)
     fx["trm"] = fusionar(fx.get("trm"), F.trm(INICIO if (HISTORIA or not fx.get("trm")) else ini))
+    try:
+        twd = F.cnbc_bars("TWD=")              # dólar taiwanés por USD (no está en el BCE)
+        if len(twd) > 100:
+            fx["twd"] = fusionar(fx.get("twd"), twd)
+    except Exception as e:  # noqa
+        log("TWD", e)
     guardar("monedas.json", fx)
     return {"USD": max(fx["ecb"]["USD"]), "trm": max(fx["trm"])}
 
 
 @tarea("ipc")
 def ipc():
-    areas = "US+XM+CN+CO+JP+GB+CA+SE+CH+IN+KR+BR+ZA+MX+ID"
+    areas = "US+XM+CN+CO+JP+GB+CA+SE+CH+IN+KR+BR+ZA+MX+ID+TW+SA"
     s = F.bis("WS_LONG_CPI", f"M.{areas}.628", "2014-01")
     if len(s) >= 10:
         guardar("ipc.json", s)
@@ -212,6 +228,7 @@ MSCI_ACTUAL = {
     "em": ["c0db0a48-01f2-4ba9-ad01-226fd5678111", "255599/msci-emerging-markets-index-usd-net.pdf"],
     "co": ["6386f1c9-ab47-4185-8196-4f0d0ab3d3cc"],
     "acwi": ["255599/msci-acwi-net.pdf", "a71b65b5-d0ea-4b5c-a709-24b1213bc3c5"],
+    "emx": ["b2a52d3e-fda2-a11a-4be6-c92fbf1f74c0", "255599/msci-emerging-markets-ex-china-index-usd-net.pdf"],
 }
 ALIAS = {
     "ez": {"MSCI EMU", "MSCI EMU (USD)", "MSCI EMU (Local)", "MSCI EMU (EUR)"},
@@ -219,6 +236,7 @@ ALIAS = {
     "em": {"MSCI Emerging Markets", "MSCI EM"},
     "co": {"MSCI Colombia"},
     "acwi": {"MSCI ACWI"},
+    "emx": {"MSCI Emerging Markets ex China", "MSCI Emerging Markets Ex China", "MSCI EM ex China"},
 }
 from fuentes_msci import MSCI_ARCHIVO  # noqa: E402  (UUID de fichas que traen cada índice)
 
@@ -249,6 +267,10 @@ def msci():
                 p = F.msci_parse(pdf_text(rr.content, 2))
                 if p:
                     nuevos += registrar(ms, p, doc[:8])
+                    if p.get("titulo") in ALIAS[r] or (p.get("nombres") and p["nombres"][0] in ALIAS[r]):
+                        meta = ms.setdefault("_meta", {})
+                        if not meta.get(r) or meta[r]["fecha"] <= p["fecha"]:
+                            meta[r] = {"fecha": p["fecha"], "mcap": p.get("mcap"), "paises": p.get("paises")}
                     break
             except Exception as e:  # noqa
                 log("MSCI", doc, e)
@@ -256,7 +278,7 @@ def msci():
         nuevos += msci_archivo(ms)
     ms["_conflictos"] = ms.get("_conflictos", [])[-200:]
     guardar("pe_msci.json", ms)
-    return {r: (max(ms[r]), len(ms[r])) for r in ALIAS if ms.get(r)} | {"nuevos": nuevos}
+    return {r: (max(ms[r]), len(ms[r])) for r in ALIAS if ms.get(r)} | {"nuevos": nuevos, "meta": ms.get("_meta")}
 
 
 def msci_archivo(ms):
@@ -304,9 +326,42 @@ def msci_archivo(ms):
     return nuevos
 
 
+@tarea("colcap")
+def colcap():
+    pc = leer("pe_colcap.json", {})
+    pre = leer("precios.json", {})
+    trm = leer("monedas.json", {}).get("trm", {})
+    x = F.colcap_estimados(trm[max(trm)] if trm else None)
+    if not x:
+        raise RuntimeError("sin estimados")
+    d = max(pre.get("COLCAP", {hoy(): 0}))             # fecha del último cierre del COLCAP
+    filas = x.pop("filas")
+    pc[d] = x
+    pc["_ultimo"] = {"fecha": d, "filas": filas}
+    guardar("pe_colcap.json", dict(sorted(pc.items())))
+    return {"fecha": d, **x}
+
+
+@tarea("sen")
+def sen():
+    import zoneinfo
+    ahora = dt.datetime.now(zoneinfo.ZoneInfo("America/Bogota"))
+    if ahora.weekday() >= 5 or ahora.hour < 13:
+        return {"omitido": "solo días hábiles después de las 13:00"}
+    x = F.sen_conh()
+    s = leer("sen.json", {})
+    if x["fecha"] and x["filas"]:
+        s[x["fecha"]] = x["filas"]
+        guardar("sen.json", dict(sorted(s.items())[-400:]))
+    elif x.get("html"):
+        with open(os.path.join(RAIZ, "datos", "crudos", "sen_muestra.html"), "w") as fh:
+            fh.write(x["html"])
+    return {"fecha": x["fecha"], "filas": len(x["filas"])}
+
+
 def main():
     log("Inicio", "historia" if HISTORIA else "diario")
-    for fn in (precios, bonos, tes, monedas, ipc, factset, msci):
+    for fn in (precios, bonos, tes, monedas, ipc, factset, msci, colcap, sen):
         fn()
     try:
         construir.construir()

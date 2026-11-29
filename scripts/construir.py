@@ -2,13 +2,16 @@
 import json, math, os, bisect, datetime as dt
 from comun import leer, RAIZ, log, fecha, INICIO
 
-# Pesos aproximados por país en MSCI EM (los que tienen bono 10A y moneda con datos públicos diarios)
-PESOS_EM = {"CN": 0.30, "IN": 0.20, "KR": 0.12, "BR": 0.06, "ZA": 0.04, "MX": 0.03, "ID": 0.02}
-EM_MONEDA = {"CN": "CNY", "IN": "INR", "KR": "KRW", "BR": "BRL", "ZA": "ZAR", "MX": "MXN", "ID": "IDR"}
+# Emergentes = MSCI EM sin China. Pesos por país: los cinco mayores de la ficha mensual de MSCI EM ex China
+# (se leen solos cada mes); estos son solo el respaldo si la ficha no se pudo leer.
+PESOS_EMX_DEF = {"TW": 36.1, "KR": 24.57, "IN": 14.66, "BR": 4.88, "ZA": 3.81}
+PAIS_COD = {"Taiwan": "TW", "South Korea": "KR", "Korea": "KR", "India": "IN", "Brazil": "BR", "South Africa": "ZA",
+            "Saudi Arabia": "SA", "Mexico": "MX", "Indonesia": "ID", "Malaysia": "MY", "Thailand": "TH"}
+EM_MONEDA = {"KR": "KRW", "IN": "INR", "BR": "BRL", "ZA": "ZAR", "MX": "MXN", "ID": "IDR", "CN": "CNY"}
 # Fórmula oficial del DXY (ICE): exponentes por moneda y área de IPC
 DXY = {"EUR": (-0.576, "XM"), "JPY": (0.136, "JP"), "GBP": (-0.119, "GB"), "CAD": (0.091, "CA"),
        "SEK": (0.042, "SE"), "CHF": (0.036, "CH")}
-PESOS_GLOBAL = {"us": 0.45, "ez": 0.20, "cn": 0.15, "em": 0.20}   # propuesta; Colombia no entra en Global
+PESOS_GLOBAL_DEF = {"us": 0.78, "ez": 0.085, "cn": 0.035, "em": 0.10, "co": 0.0003}   # respaldo; se recalcula con capitalizaciones MSCI
 
 
 def ordenar(s):
@@ -123,32 +126,42 @@ def construir():
     ecb = fx.get("ecb", {})
     usd = ecb.get("USD", {})
 
+    meta = ms.get("_meta", {})
+    # --- pesos de Emergentes (sin China) según MSCI
+    pa = (meta.get("emx") or {}).get("paises") or {}
+    pesos_emx = {PAIS_COD[k]: v for k, v in pa.items() if k in PAIS_COD} or dict(PESOS_EMX_DEF)
     # --- precios en moneda local para escalar el P/U
     eurusd = usd
     eur_f = asof_factory(eurusd, 5)
     ezu_local = {d: v / eur_f(d) for d, v in pre.get("EZU", {}).items() if eur_f(d)}
-    # índice de monedas emergentes: valor en USD de cada moneda (base 100)
-    emfx = {}
-    base = None
-    for d in sorted(usd):
-        vals = {}
-        for c, ccy in EM_MONEDA.items():
-            x = ecb.get(ccy, {}).get(d)
-            if x:
-                vals[c] = usd[d] / x
-        if len(vals) < len(EM_MONEDA):
+    twd = fx.get("twd", {})
+    def usd_por(c, d):
+        if c == "TW":
+            x = twd.get(d)
+            return 1 / x if x else None
+        if c == "SA":
+            return 1 / 3.75                      # riyal atado al dólar
+        x = ecb.get(EM_MONEDA.get(c, ""), {}).get(d)
+        return usd[d] / x if x and d in usd else None
+    emfx, base = {}, None
+    for d in sorted(set(usd) | set(twd)):
+        vals = {c: usd_por(c, d) for c in pesos_emx}
+        vals = {c: v for c, v in vals.items() if v}
+        if len(vals) < len(pesos_emx):
             continue
         if base is None:
             base = vals
-        emfx[d] = 100 * math.exp(sum(PESOS_EM[c] * math.log(vals[c] / base[c]) for c in vals) / sum(PESOS_EM.values()))
+        emfx[d] = 100 * math.exp(sum(pesos_emx[c] * math.log(vals[c] / base[c]) for c in vals) / sum(pesos_emx.values()))
     emfx_f = asof_factory(emfx, 5)
-    eem_local = {}
-    for d, v in pre.get("EEM", {}).items():
+    emxc_local = {}
+    for d, v in pre.get("EMXC", {}).items():
         k = emfx_f(d)
         if k:
-            eem_local[d] = v / k * 100
+            emxc_local[d] = v / k * 100
 
     # --- P/U adelantado
+    pc = leer("pe_colcap.json", {})
+    pe_colcap = {d: x["pe"] for d, x in pc.items() if not d.startswith("_") and x.get("pe")}
     obs_us = {}
     for rep, x in fs.items():
         if x.get("pe"):
@@ -164,26 +177,34 @@ def construir():
         "cn": (pe_diario({d: x["pef"] for d, x in ms.get("cn", {}).items()}, pre.get("MCHI", {})),
                {d: x["pef"] for d, x in ms.get("cn", {}).items()}, "MSCI China",
                "Ficha mensual MSCI China y precio diario de MCHI"),
-        "em": (pe_diario({d: x["pef"] for d, x in ms.get("em", {}).items()}, eem_local),
-               {d: x["pef"] for d, x in ms.get("em", {}).items()}, "MSCI Emerging Markets",
-               "Ficha mensual MSCI EM y precio diario de EEM en monedas locales"),
-        "co": (pe_diario({d: x["pef"] for d, x in ms.get("co", {}).items()}, pre.get("COLCAP", {})),
-               {d: x["pef"] for d, x in ms.get("co", {}).items()}, "COLCAP",
-               "Ficha mensual MSCI Colombia y precio diario del MSCI COLCAP"),
+        "em": (pe_diario({d: x["pef"] for d, x in ms.get("emx", {}).items()}, emxc_local),
+               {d: x["pef"] for d, x in ms.get("emx", {}).items()}, "MSCI EM sin China",
+               "Ficha mensual MSCI Emerging Markets ex China y precio diario de EMXC en monedas locales"),
+        "co": (pe_colcap, pe_colcap, "COLCAP",
+               "Estimados de analistas por empresa (TradingView), ponderados por capitalización flotante; historia desde 30-nov-2026"),
     }
 
-    # --- bonos de emergentes: promedio ponderado de los 10A locales disponibles
-    fs_em = {c: asof_factory(bon.get("em_" + c, {}), 5) for c in PESOS_EM}
-    em10 = {}
-    fechas = sorted(set().union(*[set(bon.get("em_" + c, {})) for c in PESOS_EM]))
+    # --- bono de Emergentes sin China: índice encadenado de los 10A locales con pesos MSCI (cada país entra
+    #     cuando tiene dato, sin saltos de nivel; Taiwán no tiene fuente pública diaria)
+    series_em = {c: dict(ordenar(bon.get("em_" + c, {}))) for c in pesos_emx if bon.get("em_" + c)}
+    fechas = sorted(set().union(*[set(v) for v in series_em.values()])) if series_em else []
+    em10, prev = {}, {}
+    nivel = None
     for d in fechas:
-        num = den = 0.0
-        for c, w in PESOS_EM.items():
-            y = fs_em[c](d)
-            if y is not None:
-                num += w * y; den += w
-        if den >= 0.55 * sum(PESOS_EM.values()):
-            em10[d] = num / den
+        hoy_ = {c: s_[d] for c, s_ in series_em.items() if d in s_}
+        if nivel is None:
+            if hoy_:
+                w = sum(pesos_emx[c] for c in hoy_)
+                nivel = sum(pesos_emx[c] * y for c, y in hoy_.items()) / w
+        else:
+            com = [c for c in hoy_ if c in prev]
+            if com:
+                w = sum(pesos_emx[c] for c in com)
+                nivel += sum(pesos_emx[c] * (hoy_[c] - prev[c]) for c in com) / w
+        prev.update(hoy_)
+        if nivel is not None:
+            em10[d] = round(nivel, 4)
+    cobertura_em = {c: (min(v), len(v)) for c, v in series_em.items()}
 
     # --- monedas nominales y reales
     cpi = {a: cpi_diario(s) for a, s in ipc.items()}
@@ -209,7 +230,7 @@ def construir():
         return math.exp(tot)
     def emfx_factor(d):
         tot = den = 0.0
-        for c, w in PESOS_EM.items():
+        for c, w in pesos_emx.items():
             a, b = cpi.get(c), cpi.get("US")
             if not a or not b or a(d) is None or b(d) is None:
                 continue
@@ -220,19 +241,36 @@ def construir():
         "us": ("DXY", dxy, +1, dxy_factor, "ICE (vía Eastmoney)"),
         "ez": ("EUR/USD", eurusd, +1, rel("XM", 1), "BCE"),
         "cn": ("USD/CNY", usdcny, -1, rel("CN", -1), "BCE"),
-        "em": ("Monedas EM vs USD (índice)", emfx, +1, emfx_factor, "BCE (canasta ponderada MSCI EM)"),
+        "em": ("Monedas EM sin China vs USD (índice)", emfx, +1, emfx_factor, "BCE y CNBC (canasta con pesos MSCI EM ex China)"),
         "co": ("USD/COP (TRM)", trm, -1, rel("CO", -1), "Superfinanciera (datos.gov.co)"),
     }
     bonos = {
         "us": ("Tesoro EE.UU. 10 años", bon.get("us", {}), "Departamento del Tesoro de EE.UU."),
         "ez": ("Bund alemán 10 años", bon.get("de", {}), "Bundesbank"),
         "cn": ("Bono de China 10 años", bon.get("cn", {}), "ChinaBond (vía Eastmoney)"),
-        "em": ("Bonos 10 años emergentes (promedio)", em10, "CNBC (China, Corea, Brasil, Sudáfrica, México, Indonesia; India sin historia pública)"),
+        "em": ("Bonos 10 años EM sin China (índice encadenado)", em10, "CNBC; pesos MSCI EM ex China: " +
+               ", ".join(f"{c} {pesos_emx[c]:.1f}%" + ("" if c in series_em else " (sin datos)") for c in pesos_emx)),
         "co": ("TES 10 años (cero cupón)", bon.get("co", {}), "Banco de la República"),
     }
-    nombres = {"us": "EE.UU.", "ez": "Zona euro", "cn": "China", "em": "Emergentes", "co": "Colombia"}
-    out = {"v": 1, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
-           "pesos_global": PESOS_GLOBAL, "regiones": {}}
+    nombres = {"us": "EE.UU.", "ez": "Zona euro", "cn": "China", "em": "Emergentes (sin China)", "co": "Colombia"}
+    mc = {}
+    try:
+        ac = meta["acwi"]
+        mc["us"] = ac["mcap"] * ac["paises"]["United States"] / 100
+    except Exception:
+        pass
+    for r, k in (("ez", "ez"), ("cn", "cn"), ("em", "emx"), ("co", "co")):
+        if (meta.get(k) or {}).get("mcap"):
+            mc[r] = meta[k]["mcap"]
+    if len(mc) == 5:
+        tot = sum(mc.values())
+        pesos_global = {r: round(v / tot, 4) for r, v in mc.items()}
+        nota_pesos = "Capitalización en USD de las fichas MSCI (EE.UU. = ACWI × peso de EE.UU.)"
+    else:
+        pesos_global, nota_pesos = PESOS_GLOBAL_DEF, "Pesos de respaldo (no se pudieron leer todas las capitalizaciones)"
+    out = {"v": 2, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
+           "pesos_global": pesos_global, "pesos_global_nota": nota_pesos, "mcap_usd_mill": mc,
+           "pesos_emx": pesos_emx, "cobertura_bono_em": cobertura_em, "regiones": {}}
     for r in nombres:
         serie, obs, idx, fuente = pe[r]
         nm_fx, nom, sg, fac, fu_fx = monedas[r]
@@ -240,8 +278,9 @@ def construir():
         nb, sb, fb = bonos[r]
         out["regiones"][r] = {
             "nombre": nombres[r],
-            "rv": comp(idx + " · P/U adelantado 12m", serie, +1, "x", fuente, dec=2,
-                       extra={"obs": [[d, v] for d, v in sorted(obs.items())][-160:], "n_obs": len(obs)}),
+            "rv": comp(idx + (" · P/U estimado del año fiscal" if r == "co" else " · P/U adelantado 12m"), serie, +1, "x", fuente, dec=2,
+                       extra={"obs": [[d, v] for d, v in sorted(obs.items())][-160:], "n_obs": len(obs),
+                              **({"en_construccion": True, "detalle": pc.get("_ultimo")} if r == "co" else {})}),
             "bono": comp(nb, sb, -1, "%", fb, dec=3),
             "fx": {"nominal": comp(nm_fx, nom, sg, "", fu_fx, dec=5),
                    "real": comp(nm_fx + " real", real, sg, "", fu_fx + " e IPC del BIS",

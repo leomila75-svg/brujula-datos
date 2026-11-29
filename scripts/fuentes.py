@@ -169,7 +169,15 @@ def msci_parse(text):
     rows = re.findall(rf"^\s*{NUM}\s+{NUM}\s+{NUM}\s+{NUM}\s*$", seg, re.M)
     # nombres en el orden de las tablas de rentabilidad (mismo orden que los fundamentales)
     names = []
-    for ln in text[:i].splitlines():
+    lines = [x.strip() for x in text[:i].splitlines()]
+    joined = []
+    for k, ln in enumerate(lines):          # «MSCI Emerging Markets ex» + «China 1.0 2.0 ...»
+        if joined and joined[-1].startswith("MSCI ") and not re.search(r"\d+\.\d+", joined[-1]) \
+                and re.match(r"^[A-Za-z][A-Za-z ()/&%-]*\s+(-?\d+\.\d+\s+){5,}", ln):
+            joined[-1] = joined[-1] + " " + ln
+        else:
+            joined.append(ln)
+    for ln in joined:
         mm = re.match(r"^(MSCI [^\d\-].*?)\s+(-?\d+\.\d+\s+){5,}-?\d+\.\d+\s*$", ln.strip())
         if mm:
             nm = mm.group(1).strip()
@@ -185,7 +193,14 @@ def msci_parse(text):
     titulo = tit.group(1).strip() if tit else None
     if titulo and titulo not in names and len(names) == len(filas) - 1:
         names = [titulo] + names          # el nombre propio se partió en dos líneas
-    return {"fecha": fecha, "titulo": titulo, "nombres": names, "filas": filas}
+    mc = re.search(r"Mkt Cap\s*\(\s*([A-Z]{3})\s+Millions\)\s*Index\s+([\d,]+\.\d+)", text)
+    cw = re.search(r"COUNTRY WEIGHTS\s*\n(.+?\n.+?)\n", text)
+    paises = {}
+    if cw:
+        for nm, pc in re.findall(r"([A-Z][A-Za-z .]+?)\s+(\d+(?:\.\d+)?)%", cw.group(1)):
+            paises[nm.strip()] = float(pc)
+    return {"fecha": fecha, "titulo": titulo, "nombres": names, "filas": filas,
+            "mcap": float(mc.group(2).replace(",", "")) if mc and mc.group(1) == "USD" else None, "paises": paises}
 
 
 def msci_valor(parsed, alias):
@@ -280,3 +295,73 @@ def tes_10y(historia=False, id_guardado=None):
         if len(s) > 100:
             return {k: v for k, v in s.items() if k >= INICIO}, i
     return {}, None
+
+
+
+# ================================================================== COLCAP de abajo hacia arriba (TradingView)
+TV_COLS = ["name", "description", "close", "currency", "market_cap_basic", "float_shares_outstanding",
+           "total_shares_outstanding_fundamental", "earnings_per_share_forecast_next_fy", "earnings_per_share_fy",
+           "fiscal_period_end_fy", "fundamental_currency_code"]
+
+
+def colcap_estimados(trm=None):
+    """Componentes del COLCAP con el estimado de analistas de la utilidad por acción del año fiscal en curso.
+    P/U del índice = 1 / promedio ponderado (capitalización flotante) de la rentabilidad por utilidad E/P."""
+    body = {"columns": TV_COLS, "symbols": {"symbolset": ["SYML:BVC;ICAP"]}, "range": [0, 80],
+            "sort": {"sortBy": "market_cap_basic", "sortOrder": "desc"}}
+    h = {"Content-Type": "application/json", "Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/"}
+    r = _S_post("https://scanner.tradingview.com/colombia/scan", body, h)
+    filas, num, den, den_total = [], 0.0, 0.0, 0.0
+    for x in r.get("data", []):
+        d = dict(zip(TV_COLS, x["d"]))
+        px, eps, fl = d["close"], d["earnings_per_share_forecast_next_fy"], d["float_shares_outstanding"]
+        if not px or not fl:
+            continue
+        if eps is not None and d.get("fundamental_currency_code") == "USD" and d.get("currency") == "COP" and trm:
+            eps = eps * trm                      # empresa que reporta en dólares
+        w = px * fl                             # capitalización flotante de la línea (COP)
+        den_total += w
+        pe = px / eps if eps else None
+        fila = {"s": x["s"].split(":")[-1], "px": px, "eps": eps, "pe": round(pe, 2) if pe else None,
+                "w": w, "fy": dt.datetime.utcfromtimestamp(d["fiscal_period_end_fy"]).year + 1 if d.get("fiscal_period_end_fy") else None}
+        filas.append(fila)
+        if eps is not None and pe and -200 < pe < 200:
+            num += w * eps / px; den += w
+    tot = sum(f["w"] for f in filas) or 1
+    for f in filas:
+        f["peso"] = round(100 * f["w"] / tot, 2); del f["w"]
+    if not den or num <= 0:
+        return None
+    return {"pe": round(den / num, 3), "cobertura": round(100 * den / den_total, 1), "n": len(filas), "filas": filas}
+
+
+def _S_post(url, body, headers):
+    import requests as _rq
+    h = dict(UA); h.update(headers)
+    for k in range(3):
+        try:
+            r = _rq.post(url, json=body, headers=h, timeout=(10, 45))
+            if r.status_code == 200:
+                return r.json()
+        except Exception:
+            pass
+        import time as _t; _t.sleep(3 * (k + 1))
+    raise RuntimeError("TradingView no respondió")
+
+
+# ================================================================== TES negociados hoy en el SEN (BanRep)
+def sen_conh():
+    """Cierres de compraventas t+0 del SEN (primer escalón, rueda CONH). Se lee una vez al día, después del cierre."""
+    r = get("https://quimbaya.banrep.gov.co/sistema-financiero/cierres-sen/CONH.htm", verify=False, timeout=(10, 40))
+    html = r.content.decode("latin1", "replace")
+    m = re.search(r"Cierres:\s*\w+\s+(\d{1,2})\s+de\s+(\w+)\s+de\s+(\d{4})", re.sub(r"\s+", " ", html))
+    MES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
+           "septiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
+    fecha = dt.date(int(m.group(3)), MES.get(m.group(2).lower(), 1), int(m.group(1))).isoformat() if m else None
+    filas = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
+        celdas = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).strip()
+                  for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)]
+        if any(re.match(r"^(TF|TU|TC)[A-Z0-9]{6,}", c) for c in celdas):
+            filas.append(celdas)
+    return {"fecha": fecha, "filas": filas, "html": html if not filas else None}

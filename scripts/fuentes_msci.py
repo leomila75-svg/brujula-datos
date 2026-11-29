@@ -22,5 +22,10 @@ MSCI_ARCHIVO = {
     "EM_ACWI": ["c0db0a48-01f2-4ba9-ad01-226fd5678111", "a71b65b5-d0ea-4b5c-a709-24b1213bc3c5",
                 "aad764ed-657c-4399-8be0-89320ad12547", "8d97d244-4685-4200-a24c-3e2942e3adeb",
                 "6b27a137-519a-4bfe-a0bf-43be067b7462"],
+    "EMXC": ["b2a52d3e-fda2-a11a-4be6-c92fbf1f74c0", "68ba6e15-672b-4b05-8140-6df3412ac472",
+             "27b76ece-e71d-c4ca-edb4-dac5805a2533", "bbe37f1b-0af1-2bd0-91c7-491a4dd591de",
+             "6de4c658-d35e-0161-2791-bdea66d65b18", "d7a56a00-be85-ae7c-b4a8-0e904281b48a",
+             "34f89baa-1359-8410-9404-6d58980c16b5", "c60781d4-da4c-81c9-d38b-b63c0f8b1f95",
+             "fd96ca76-d1c9-5248-a672-08894129e927", "ac4f75e7-2e57-6057-9e79-15d69eb57d8d"],
     "Colombia": ["6386f1c9-ab47-4185-8196-4f0d0ab3d3cc", "3be2c686-0fc9-445e-bd6a-ca2f1fa581a0"],
 }
