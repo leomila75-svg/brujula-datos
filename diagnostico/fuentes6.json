@@ -1,0 +1,88 @@
+{
+ "generado": "2026-11-29T22:26:54Z",
+ "contextos": {
+  "/descarga-multiple-de-datos/consultaListadoSeries": [
+   "cadorSeries+\"/consultaDatosSeries\";urlBusquedaPalabraClave=this.urlServiceBuscadorSeries+\"/busquedaPalabraClave\";urlJsonConsultaPropiedad=this.urlServiceBuscadorSeries+\"/consultaPropiedad\";urlJsonConsultaListadoSeries=this.urlServiceBuscadorSeries+\"/consultaListadoSeries\";urlJsonConsultaMegaMenu=this.urlServiceBuscadorSeries+\"/consultaMegaMenu\";urlJsonRegistroAcceso=this.urlServiceBuscadorSeries+\"/registroAccesoInformacion\";urlTestJson=this.urlServiceBuscadorSeries+\"/testJson\";get(a){let e=this.urlConsulta+\"?idSerie=\"+a;return this.http.get(e).pipe(bo(1),Tn(this.handleError))}listarSeriesXCategoria(){let a=this.ur",
+   ".urlBusquedaPalabraClave+\"?palabraClave=\"+a;return this.http.get(e).pipe(bo(1),Tn(this.handleError))}consultaParametro(a){let e=this.urlJsonConsultaPropiedad+\"?llave=\"+a;return this.http.get(e,{headers:this.headers}).pipe(bo(1),Tn(this.handleError))}consultaListadoSeries(a){let e=this.urlJsonConsultaListadoSeries+\"?series=\"+a;return this.http.get(e,{headers:this.headers}).pipe(Tn(this.handleError))}getMegaMenu(){let a=this.urlJsonConsultaMegaMenu;return this.http.get(a,{responseType:\"text\"})}registroAcceso(a){let e=this.urlJsonRegistroAcceso+\"?descripcion=\"+a;return this.http.get(e,{headers:this.headers}).pipe(Tn(",
+   ";this.router.navigate([\"consolidado\"],n)}regresarListarCategorias(){let a={state:{objetos:this.listaSeriesSeleccionadas,origin:\"configuration\"}};this.router.navigate([\"listado\"],a)}getListaSeries(a){return ii(this,null,function*(){yield this.service.consultaListadoSeries(a).subscribe({next:e=>{this.listaSeriesSeleccionadas=e,this.prepararDatosConfiguracion()}})})}static \\u0275fac=function(e){return new(e||t)(je(rn),je(Io),je(Ss),je(yn))};static \\u0275cmp=Ie({type:t,selectors:[[\"app-panel-configuracion-series\"]],decls:26,vars:7,consts:[[1,\"div-body\"],[1,\"titulo-config\"],[1,\"row2\"],[1,\"column\"],[1,\"calendar-edit\",3,"
+  ],
+  "/descarga-multiple-de-datos/listarSeriesXCategoria": [
+   "isticaEconomicaRestService\";urlInformacionSerieXTipoDato=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDato\";urlConsulta=this.urlServiceBuscadorSeries+\"/consultaSerieParaGrafica\";urlListarSeriesXCategoria=this.urlServiceBuscadorSeries+\"/listarSeriesXCategoria\";urlConsultarDatosSeries=this.urlServiceBuscadorSeries+\"/consultaDatosSeries\";urlBusquedaPalabraClave=this.urlServiceBuscadorSeries+\"/busquedaPalabraClave\";urlJsonConsultaPropiedad=this.urlServiceBuscadorSeries+\"/consultaPropiedad\";urlJsonConsultaListadoSeries=this.urlServiceBuscadorSeries+\"/consultaListadoSeries\";urlJsonConsultaMegaMenu=this.urlS",
+   "ultaMegaMenu\";urlJsonRegistroAcceso=this.urlServiceBuscadorSeries+\"/registroAccesoInformacion\";urlTestJson=this.urlServiceBuscadorSeries+\"/testJson\";get(a){let e=this.urlConsulta+\"?idSerie=\"+a;return this.http.get(e).pipe(bo(1),Tn(this.handleError))}listarSeriesXCategoria(){let a=this.urlListarSeriesXCategoria;return this.http.get(a).pipe(bo(1),Tn(this.handleError))}testJsonParameter(a){let e=this.urlTestJson;return this.http.post(e,{request:a},{headers:this.headers})}consultarDatosSeries(a){let e=this.urlConsultarDatosSeries,i=new cr({\"Content-type\":\"application/json\"});return this.http.post(e,a,{headers:i}).pipe(",
+   "eccionadasvisible=!1;buscarPorPalabraClave(a){var e=a.toLowerCase();this.service.busquedaPalabraClave(e).subscribe({next:i=>{this.listaSerieBusqueda=i},error:i=>{console.log(\"Error inesperado en getMenuXOpcion\",i)}})}verListaSerieSeleccionada(){this.listarSeriesXCategoriaSeleccionadas(),this.seriesSeleccionadasvisible=!0}listarSeriesXCategoriaSeleccionadas(){this.listaSeriesXCategoriaSelected=new Array,this.listaSeriesSeleccionadas.forEach(a=>{let e=a.categoria,i=new $u;if(this.listaSeriesXCategoriaSelected.length>0){let n=this.listaSeriesXCategoriaSelected.find(r=>r.categoria===e);n?n.listaSeries.push(a):(i.catego"
+  ],
+  "/descarga-multiple-de-datos/consultaMegaMenu": [
+   "dorSeries+\"/busquedaPalabraClave\";urlJsonConsultaPropiedad=this.urlServiceBuscadorSeries+\"/consultaPropiedad\";urlJsonConsultaListadoSeries=this.urlServiceBuscadorSeries+\"/consultaListadoSeries\";urlJsonConsultaMegaMenu=this.urlServiceBuscadorSeries+\"/consultaMegaMenu\";urlJsonRegistroAcceso=this.urlServiceBuscadorSeries+\"/registroAccesoInformacion\";urlTestJson=this.urlServiceBuscadorSeries+\"/testJson\";get(a){let e=this.urlConsulta+\"?idSerie=\"+a;return this.http.get(e).pipe(bo(1),Tn(this.handleError))}listarSeriesXCategoria(){let a=this.urlListarSeriesXCategoria;return this.http.get(a).pipe(bo(1),Tn(this.handleE"
+  ],
+  "/descarga-multiple-de-datos/consultaDatosSeries": [
+   "icas+\"/consultaInformacionSerieXTipoDato\";urlConsulta=this.urlServiceBuscadorSeries+\"/consultaSerieParaGrafica\";urlListarSeriesXCategoria=this.urlServiceBuscadorSeries+\"/listarSeriesXCategoria\";urlConsultarDatosSeries=this.urlServiceBuscadorSeries+\"/consultaDatosSeries\";urlBusquedaPalabraClave=this.urlServiceBuscadorSeries+\"/busquedaPalabraClave\";urlJsonConsultaPropiedad=this.urlServiceBuscadorSeries+\"/consultaPropiedad\";urlJsonConsultaListadoSeries=this.urlServiceBuscadorSeries+\"/consultaListadoSeries\";urlJsonConsultaMegaMenu=this.urlServiceBuscadorSeries+\"/consultaMegaMenu\";urlJsonRegistroAcceso=this.urlServic"
+  ],
+  "/descarga-multiple-de-datos/consultaInformacionSerieXTipoDato": [
+   "rviceBuscadorSeries=this.urlBase+\"/buscador-de-series/rest/buscadorSeriesRestService\";urlServiceEstadisticas=this.urlBase+\"/estadisticas-economicas-back/rest/estadisticaEconomicaRestService\";urlInformacionSerieXTipoDato=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDato\";urlConsulta=this.urlServiceBuscadorSeries+\"/consultaSerieParaGrafica\";urlListarSeriesXCategoria=this.urlServiceBuscadorSeries+\"/listarSeriesXCategoria\";urlConsultarDatosSeries=this.urlServiceBuscadorSeries+\"/consultaDatosSeries\";urlBusquedaPalabraClave=this.urlServiceBuscadorSeries+\"/busquedaPalabraClave\";urlJsonConsultaPropiedad=this.urlServiceB"
+  ],
+  "/descarga-multiple-de-datos/buscadorSeriesRestService": [
+   ":\"59/tasas_interes_politica_monetaria\"};var rn=class t{constructor(a,e){this.http=a;this.platformId=e}urlBase=nn.API_REST_SERVICE_URL;headers=new cr({\"Content-type\":\"application/json\"});urlServiceBuscadorSeries=this.urlBase+\"/buscador-de-series/rest/buscadorSeriesRestService\";urlServiceEstadisticas=this.urlBase+\"/estadisticas-economicas-back/rest/estadisticaEconomicaRestService\";urlInformacionSerieXTipoDato=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDato\";urlConsulta=this.urlServiceBuscadorSeries+\"/consultaSerieParaGrafica\";urlListarSeriesXCategoria=this.urlServiceBuscadorSeries+\"/listarSeriesXCategori"
+  ],
+  "/descarga-multiple-de-datos/consultaSerieParaGrafica": [
+   "rvice\";urlServiceEstadisticas=this.urlBase+\"/estadisticas-economicas-back/rest/estadisticaEconomicaRestService\";urlInformacionSerieXTipoDato=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDato\";urlConsulta=this.urlServiceBuscadorSeries+\"/consultaSerieParaGrafica\";urlListarSeriesXCategoria=this.urlServiceBuscadorSeries+\"/listarSeriesXCategoria\";urlConsultarDatosSeries=this.urlServiceBuscadorSeries+\"/consultaDatosSeries\";urlBusquedaPalabraClave=this.urlServiceBuscadorSeries+\"/busquedaPalabraClave\";urlJsonConsultaPropiedad=this.urlServiceBuscadorSeries+\"/consultaPropiedad\";urlJsonConsultaListadoSeries=this.u"
+  ],
+  "/descarga-multiple-de-datos/estadisticaEconomicaRestService": [
+   "=e}urlBase=nn.API_REST_SERVICE_URL;headers=new cr({\"Content-type\":\"application/json\"});urlServiceBuscadorSeries=this.urlBase+\"/buscador-de-series/rest/buscadorSeriesRestService\";urlServiceEstadisticas=this.urlBase+\"/estadisticas-economicas-back/rest/estadisticaEconomicaRestService\";urlInformacionSerieXTipoDato=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDato\";urlConsulta=this.urlServiceBuscadorSeries+\"/consultaSerieParaGrafica\";urlListarSeriesXCategoria=this.urlServiceBuscadorSeries+\"/listarSeriesXCategoria\";urlConsultarDatosSeries=this.urlServiceBuscadorSeries+\"/consultaDatosSeries\";urlBusquedaPalabraClave=t"
+  ],
+  "/estadisticas-economicas/listarSeriesXCategoria": [
+   "viceEstadisticas+\"/consultaInformacionSerieXTipoDatoXFechaDesde\";urlFestivos=this.urlServiceEstadisticas+\"/buscarFestivosXAnnio\";urlCompromisos=this.urlServiceEstadisticas+\"/buscarCompromisosXFecha\";urlCompromisosSeries=this.urlServiceEstadisticas+\"/listarSeriesXCategoria\";urlCompromisosXCategoriaXYearMonth=this.urlServiceEstadisticas+\"/listarCompromisosXCategoriaYearMonth\";urlConsultaMenuXId=this.urlServiceEstadisticas+\"/consultaMenuXId\";urlConsultaParticipantesIbr=this.urlServiceEstadisticas+\"/consultaParticipantesIbr\";urlJsonConsultaPropiedad=this.urlServiceEstadisticas+\"/consultaPropiedad\";urlJsonConsultaFeErra"
+  ],
+  "/estadisticas-economicas/consultaMegaMenu": [
+   "iceEstadisticas+\"/consultaBoletines\";urlJsonInfoNotasFeErratas=this.urlServiceEstadisticas+\"/consultaMetadataSerie\";urlJsonConsultaSerieArchivo=this.urlServiceEstadisticas+\"/consultaSerieArchivo\";urlJsonConsultaMegaMenu=this.urlServiceEstadisticas+\"/consultaMegaMenu\";urlJsonConsultaSerieTematicaDsiponible=this.urlServiceEstadisticas+\"/consultaSeriesTematicasDisponibles\";urlCompartirOpinion=this.urlServiceEstadisticas+\"/compartirOpinion\";urlJsonRegistroAcceso=this.urlServiceEstadisticas+\"/registroAccesoInformacion\";megaMenu=null;constructor(e,n,i,o){this.http=e,this.title=n,this.meta=i,this.platformId=o}getInf",
+   "ervice=e,this.sanitizer=n,this.renderer=i,this.el=o,this.platformId=a}ngOnInit(){this.service.getMegaMenu().subscribe({next:e=>{this.htmlMegaMenu=this.sanitizer.bypassSecurityTrustHtml(e),this.htmlReady=!0},error:e=>{console.log(\"Error inesperado en consultaMegaMenu\",e)}})}ngAfterViewChecked(){this.htmlReady&&this.runScripts()}runScripts(){fi(this.platformId)&&(this.el.nativeElement.querySelectorAll(\"script\").forEach(n=>{let i=this.renderer.createElement(\"script\");i.type=\"text/javascript\",i.text=n.textContent||\"\",this.renderer.appendChild(this.el.nativeElement,i)}),this.htmlReady=!1)}static \\u0275fac=function"
+  ],
+  "/estadisticas-economicas/consultaInformacionSerieXTipoDato": [
+   "ltaArchivo\";urlJsonEncuestaSatisfaccion=this.urlServiceEstadisticas+\"/generarEncuestaSatisfaccion\";urlDataInformacionBasicaSerie=this.urlServiceEstadisticas+\"/consultaInformacionBasicaSerie\";urlInformacionSerieXTipoDato=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDato\";urlInformacionSerieXTipoDatoXFechaDesde=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDatoXFechaDesde\";urlFestivos=this.urlServiceEstadisticas+\"/buscarFestivosXAnnio\";urlCompromisos=this.urlServiceEstadisticas+\"/buscarCompromisosXFecha\";urlCompromisosSeries=this.urlServiceEstadisticas+\"/listarSeriesXCategoria\";urlCompromisosXCategori",
+   "aInformacionBasicaSerie=this.urlServiceEstadisticas+\"/consultaInformacionBasicaSerie\";urlInformacionSerieXTipoDato=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDato\";urlInformacionSerieXTipoDatoXFechaDesde=this.urlServiceEstadisticas+\"/consultaInformacionSerieXTipoDatoXFechaDesde\";urlFestivos=this.urlServiceEstadisticas+\"/buscarFestivosXAnnio\";urlCompromisos=this.urlServiceEstadisticas+\"/buscarCompromisosXFecha\";urlCompromisosSeries=this.urlServiceEstadisticas+\"/listarSeriesXCategoria\";urlCompromisosXCategoriaXYearMonth=this.urlServiceEstadisticas+\"/listarCompromisosXCategoriaYearMonth\";urlConsultaMenuXId=this.u"
+  ],
+  "/estadisticas-economicas/consultaMenuXId": [
+   "scarCompromisosXFecha\";urlCompromisosSeries=this.urlServiceEstadisticas+\"/listarSeriesXCategoria\";urlCompromisosXCategoriaXYearMonth=this.urlServiceEstadisticas+\"/listarCompromisosXCategoriaYearMonth\";urlConsultaMenuXId=this.urlServiceEstadisticas+\"/consultaMenuXId\";urlConsultaParticipantesIbr=this.urlServiceEstadisticas+\"/consultaParticipantesIbr\";urlJsonConsultaPropiedad=this.urlServiceEstadisticas+\"/consultaPropiedad\";urlJsonConsultaFeErrata=this.urlServiceEstadisticas+\"/consultaNotasFeErrata\";urlJsonConsultaSerieActiva=this.urlServiceEstadisticas+\"/consultaSerieActiva\";urlJsonConsultaMenuDashboardXId=thi"
+  ],
+  "/estadisticas-economicas/estadisticaEconomicaRestService": [
+   "meca.banrep.gov.co/despru-oac-token/despru-oac-authtoken\",URL_ORACLE_JAVASCRIPT:\"https://suameca.banrep.gov.co/public/dv/v1/embedding/standalone/embedding.js\",URL_DASHBOARD_EXPORT_FILE:\"https://suameca.banrep.gov.co/estadisticas-economicas-back/rest/estadisticaEconomicaRestService/exportarReporteExcel?reportPath=\",URL_EXPRES_INFLACION_ANUAL:\"100001/inflacion_y_meta\",URL_EXPRES_IBR:\"241/tasas_interes_indicador_bancario_referencia_ibr\",URL_EXPRES_TRM:\"1/tasa_cambio_peso_colombiano_trm_dolar_usd\",URL_EXPRES_TPM:\"59/tasas_interes_politica_monetaria\",apiBase:\"/rest/estadisticaEconomicaRestService\",enableLocalStorageCache:!0,ALLO",
+   "RL_EXPRES_INFLACION_ANUAL:\"100001/inflacion_y_meta\",URL_EXPRES_IBR:\"241/tasas_interes_indicador_bancario_referencia_ibr\",URL_EXPRES_TRM:\"1/tasa_cambio_peso_colombiano_trm_dolar_usd\",URL_EXPRES_TPM:\"59/tasas_interes_politica_monetaria\",apiBase:\"/rest/estadisticaEconomicaRestService\",enableLocalStorageCache:!0,ALLOWED_HOST:\"wdeppc1d\",PORT:4e3,BASE_URL:\"https://totoro.banrep.gov.co/sdmx/rest/data/\",AGENCY:\"BANREP.CIE\",SUBJECTS:{TRM:{value:\"DF_TRM\",description:\"Tasa de cambio Representativa del Mercado (TRM)\"},IBR:{value:\"DF_IBR\",description:\"Indicador Bancario de Referencia\"},TPM:{value:\"DF_TPM\",description:\"Tasa de Pol\\xEDtic",
+   "0601,2010122,203011,40101011]};var jt=(()=>{class t{http;title;meta;platformId;urlBase=Yn.API_REST_SERVICE_URL;headers=new xa({\"Content-type\":\"application/json; charset=utf-8\"});urlServiceEstadisticas=this.urlBase+\"/estadisticas-economicas-back/rest/estadisticaEconomicaRestService\";urlDataInformacionSerie=this.urlServiceEstadisticas+\"/consultaInformacionSerie\";urlConsultaMenuXopcion=this.urlServiceEstadisticas+\"/consultaMenuXopcion\";urlJsonConsultaArchivo=this.urlServiceEstadisticas+\"/consultaArchivo\";urlJsonEncuestaSatisfaccion=this.urlServiceEstadisticas+\"/generarEncuestaSatisfaccion\";urlDataInformacionBasicaSerie=this.ur"
+  ]
+ },
+ "consultaListadoSeries": {
+  "status": 404,
+  "bytes": 366,
+  "head": "<!doctype html>\r\n<html lang=\"en\" data-critters-container>\r\n\r\n<head>\r\n<meta charset=\"utf-8\" name=\"estadisticas-banrep\"\r\n\tcontent=\"width=device-width, initial-scale=1.0\">\r\n<title>Estadisticas economicas</title>\r\n</head>\r\n\r\n<body>\r\n\t<h3>Error al cargar la pÃ¡gina, por favor intente mÃ¡s tarde</h3>\r\n\t<a href=\"/estadisticas-economicas/\" >Volver</a>\r\n</body>\r\n\t\r\n</html>",
+  "tes": []
+ },
+ "consultaMegaMenu": {
+  "status": 200,
+  "bytes": 52457,
+  "head": "<script src=\"https://code.jquery.com/jquery-3.7.1.min.js\"></script>\n  <script>\n      (function($) {\n        \"use strict\";\n        $.fn.mobileMenu = function(options) {\n              var settings = $.extend({\n                  targetWrapper: \".navbar-we-mega-menu\",\n                  accordionMenu: \"true\",\n                  toggledClass: \"toggled\",\n                  pageSelector: \"body\"\n              }, options);\n              \n              if ($(window).width() <= 991) $(settings.targetWrapper).addClass(\"mobile-main-menu\");\n              var toggleButton = this;\n              $(window).resize(",
+  "tes": []
+ },
+ "listarSeriesXCategoria": {
+  "status": 200,
+  "bytes": 2,
+  "head": "[]",
+  "tes": []
+ },
+ "consultaMenuXId?idMenu=1": {
+  "status": 200,
+  "bytes": 0,
+  "head": "",
+  "tes": []
+ },
+ "consultaMenuXId?idMenu=2": {
+  "status": 200,
+  "bytes": 0,
+  "head": "",
+  "tes": []
+ },
+ "consultaSeriesTematicasDisponibles": {
+  "status": 200,
+  "bytes": 0,
+  "head": "",
+  "tes": []
+ }
+}
