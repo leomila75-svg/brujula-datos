@@ -1,0 +1,503 @@
+{
+ "bundesbank_bund10": {
+  "ok": true,
+  "status": 200,
+  "bytes": 200276,
+  "head": [
+   "﻿\"\",BBSSY.D.REN.EUR.A630.000000WT1010.A,BBSSY.D.REN.EUR.A630.000000WT1010.A_FLAGS",
+   "\"\",Daily yield of the current 10 year federal bond,",
+   "Comment (in english),,",
+   "Decimals,2,",
+   "Time format code,P1D,",
+   "category,ZRWR,"
+  ],
+  "first": [
+   "2001-10-01,4.78,",
+   "2001-10-02,4.75,"
+  ],
+  "last": [
+   "2026-11-25,3.22,",
+   "2026-11-26,3.25,",
+   "2026-11-27,3.29,"
+  ],
+  "n": 9189
+ },
+ "banrep_tes": {
+  "ok": true,
+  "intentos": [
+   {
+    "url": "Tasas%20TES%252F1.1%20Tasa%20cero%20cup%25C3%25B3n%252F1.1.2%20Tasa%20cero%20cupon%20pesos",
+    "status": 200,
+    "ct": "",
+    "bytes": 8108,
+    "start": "<html>\n<head>\n<title>Sitio en Mantenimiento</title>\n<meta http-equiv=Content-Type content=text/html; charset=utf-8>\n<META HTTP-EQUIV=PRAGMA CONTENT=NO-CACHE>\n<meta name=viewport content=initial-scale=1.0>\n<style>\n  #content {\n    border:3px solid#aaa;\n    background-color:#fff;\n    margin:1.5em;\n   ",
+    "shape": [
+     2,
+     2
+    ],
+    "rows_head": [
+     [
+      NaN,
+      "Sitio Temporalmente fuera de servicio  El acceso a la aplicación que está tratando de usar se encuentra en mantenimiento."
+     ],
+     [
+      NaN,
+      NaN
+     ]
+    ],
+    "rows_tail": [
+     [
+      NaN,
+      "Sitio Temporalmente fuera de servicio  El acceso a la aplicación que está tratando de usar se encuentra en mantenimiento."
+     ],
+     [
+      NaN,
+      NaN
+     ]
+    ]
+   },
+   {
+    "url": "20Tasa%20cero%20cup%25C3%25B3n%252F1.1.2%20Tasa%20cero%20cupon%20pesos_IQY&SyncOperation=1",
+    "status": 200,
+    "ct": "",
+    "bytes": 8108,
+    "start": "<html>\n<head>\n<title>Sitio en Mantenimiento</title>\n<meta http-equiv=Content-Type content=text/html; charset=utf-8>\n<META HTTP-EQUIV=PRAGMA CONTENT=NO-CACHE>\n<meta name=viewport content=initial-scale=1.0>\n<style>\n  #content {\n    border:3px solid#aaa;\n    background-color:#fff;\n    margin:1.5em;\n   ",
+    "shape": [
+     2,
+     2
+    ],
+    "rows_head": [
+     [
+      NaN,
+      "Sitio Temporalmente fuera de servicio  El acceso a la aplicación que está tratando de usar se encuentra en mantenimiento."
+     ],
+     [
+      NaN,
+      NaN
+     ]
+    ],
+    "rows_tail": [
+     [
+      NaN,
+      "Sitio Temporalmente fuera de servicio  El acceso a la aplicación que está tratando de usar se encuentra en mantenimiento."
+     ],
+     [
+      NaN,
+      NaN
+     ]
+    ]
+   },
+   {
+    "url": "Tasas%20TES%252F1.1%20Tasa%20cero%20cup%25C3%25B3n%252F1.1.2%20Tasa%20cero%20cupon%20pesos",
+    "status": 200,
+    "ct": "",
+    "bytes": 8108,
+    "start": "<html>\n<head>\n<title>Sitio en Mantenimiento</title>\n<meta http-equiv=Content-Type content=text/html; charset=utf-8>\n<META HTTP-EQUIV=PRAGMA CONTENT=NO-CACHE>\n<meta name=viewport content=initial-scale=1.0>\n<style>\n  #content {\n    border:3px solid#aaa;\n    background-color:#fff;\n    margin:1.5em;\n   ",
+    "shape": [
+     2,
+     2
+    ],
+    "rows_head": [
+     [
+      NaN,
+      "Sitio Temporalmente fuera de servicio  El acceso a la aplicación que está tratando de usar se encuentra en mantenimiento."
+     ],
+     [
+      NaN,
+      NaN
+     ]
+    ],
+    "rows_tail": [
+     [
+      NaN,
+      "Sitio Temporalmente fuera de servicio  El acceso a la aplicación que está tratando de usar se encuentra en mantenimiento."
+     ],
+     [
+      NaN,
+      NaN
+     ]
+    ]
+   }
+  ]
+ },
+ "eastmoney_china10": {
+  "ok": true,
+  "status": 200,
+  "pages": 1880,
+  "count": 9398,
+  "sample": [
+   {
+    "SOLAR_DATE": "2026-11-27 00:00:00",
+    "EMM00588704": 1.2094,
+    "EMM00166462": 1.3322,
+    "EMM00166466": 1.5972,
+    "EMM00166469": 2.0732,
+    "EMM01276014": 0.3878,
+    "EMM00000024": null,
+    "EMG00001306": 4.69,
+    "EMG00001308": 4.74,
+    "EMG00001310": 4.94,
+    "EMG00001312": 5.33,
+    "EMG01339436": 0.25,
+    "EMG00159635": null
+   },
+   {
+    "SOLAR_DATE": "2026-11-26 00:00:00",
+    "EMM00588704": 1.214,
+    "EMM00166462": 1.3321,
+    "EMM00166466": 1.5912,
+    "EMM00166469": 2.0662,
+    "EMM01276014": 0.3772,
+    "EMM00000024": null,
+    "EMG00001306": null,
+    "EMG00001308": null,
+    "EMG00001310": null,
+    "EMG00001312": null,
+    "EMG01339436": null,
+    "EMG00159635": null
+   }
+  ]
+ },
+ "factset_reciente": {
+  "ok": true,
+  "fecha": "2026-11-20",
+  "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf",
+  "bytes": 1002930,
+  "pe_fwd": 17.1,
+  "avg10": 19.1,
+  "avg5": 19.8
+ },
+ "factset_historico": {
+  "ok": true,
+  "muestras": [
+   {
+    "anios": 1,
+    "fecha": "2025-11-21",
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112125.pdf",
+    "pe_fwd": 21.5,
+    "avg10": 18.7,
+    "avg5": 20.0
+   },
+   {
+    "anios": 3,
+    "fecha": "2023-11-17",
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111723.pdf",
+    "pe_fwd": 18.6,
+    "avg10": 17.6,
+    "avg5": 18.8
+   },
+   {
+    "anios": 5,
+    "fecha": "2021-11-19",
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111921.pdf",
+    "pe_fwd": 21.4,
+    "avg10": 16.5,
+    "avg5": 18.4
+   },
+   {
+    "anios": 8,
+    "fecha": "2018-11-23",
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112318.pdf",
+    "pe_fwd": 15.1,
+    "avg10": 14.5,
+    "avg5": 16.4
+   },
+   {
+    "anios": 10,
+    "found": false
+   }
+  ]
+ },
+ "msci_fichas": {
+  "ok": true,
+  "china_usd": {
+   "status": 200,
+   "pdf": true,
+   "bytes": 179283,
+   "title": "MSCI China Index (USD)",
+   "fecha": "OCT 30, 2026",
+   "filas_divyld_pe_pefwd_pbv": [
+    [
+     "2.63",
+     "11.96",
+     "9.32",
+     "1.29"
+    ],
+    [
+     "1.61",
+     "20.82",
+     "15.64",
+     "3.71"
+    ]
+   ]
+  },
+  "colombia_usd": {
+   "status": 200,
+   "pdf": true,
+   "bytes": 172680,
+   "title": "MSCI Colombia Index (USD)",
+   "fecha": "OCT 30, 2026",
+   "filas_divyld_pe_pefwd_pbv": [
+    [
+     "4.52",
+     "10.39",
+     "9.21",
+     "1.92"
+    ],
+    [
+     "1.61",
+     "20.82",
+     "15.64",
+     "3.71"
+    ]
+   ]
+  },
+  "em_usd": {
+   "status": 200,
+   "pdf": true,
+   "bytes": 183288,
+   "title": "MSCI Emerging Markets Index (USD)",
+   "fecha": "OCT 30, 2026",
+   "filas_divyld_pe_pefwd_pbv": [
+    [
+     "2.19",
+     "13.68",
+     "8.70",
+     "2.20"
+    ],
+    [
+     "1.54",
+     "22.29",
+     "17.38",
+     "4.06"
+    ]
+   ]
+  }
+ },
+ "msci_paginas": {
+  "ok": true,
+  "china": {
+   "status": 200,
+   "bytes": 1894,
+   "title": "Challenge Validation",
+   "pe_fwd": null,
+   "asof": null
+  },
+  "colombia": {
+   "status": 200,
+   "bytes": 1894,
+   "title": "Challenge Validation",
+   "pe_fwd": null,
+   "asof": null
+  },
+  "em": {
+   "status": 200,
+   "bytes": 1894,
+   "title": "Challenge Validation",
+   "pe_fwd": null,
+   "asof": null
+  },
+  "acwi": {
+   "status": 200,
+   "bytes": 1894,
+   "title": "Challenge Validation",
+   "pe_fwd": null,
+   "asof": null
+  },
+  "usa": {
+   "status": 200,
+   "bytes": 1894,
+   "title": "Challenge Validation",
+   "pe_fwd": null,
+   "asof": null
+  },
+  "emu": {
+   "status": 200,
+   "bytes": 1894,
+   "title": "Challenge Validation",
+   "pe_fwd": null,
+   "asof": null
+  },
+  "world": {
+   "status": 200,
+   "bytes": 1894,
+   "title": "Challenge Validation",
+   "pe_fwd": null,
+   "asof": null
+  }
+ },
+ "wayback_msci": {
+  "ok": true,
+  "china_usd": {
+   "status": 200,
+   "n_meses": 23,
+   "primero": "20181012164218",
+   "ultimo": "20260902143034"
+  },
+  "colombia_usd": {
+   "status": 200,
+   "n_meses": 9,
+   "primero": "20200818201609",
+   "ultimo": "20260623154438"
+  },
+  "em_usd": {
+   "status": 200,
+   "n_meses": 93,
+   "primero": "20150815154404",
+   "ultimo": "20261115020130"
+  },
+  "muestra_china": {
+   "ts": "20211006110454",
+   "pdf": true,
+   "title": "MSCI China Index (USD)",
+   "fecha": "SEP 30, 2021",
+   "filas_divyld_pe_pefwd_pbv": [
+    [
+     "1.68",
+     "14.47",
+     "12.92",
+     "1.78"
+    ],
+    [
+     "1.79",
+     "21.52",
+     "17.65",
+     "2.96"
+    ]
+   ]
+  }
+ },
+ "stoxx": {
+  "ok": true,
+  "actual": {
+   "status": 200,
+   "pdf": true,
+   "bytes": 267065,
+   "frag": "Trailing Projected Trailing Projected Trailing Trailing Trailing Trailing Dividend yield (%) 3 13.4 14.7 11.8 12.1 12.5 12.7 11.6 11.7 1.8 1.6 3.1 2.9 1.2 1.0 17.2 4.3 EURO STOXX 50 EURO STOXX Methodology From each of the 20 EURO STOXX Supersector indices the ",
+   "asof": "Aug. 31, 2023"
+  },
+  "2016-November": {
+   "status": 403,
+   "pdf": false,
+   "bytes": 4542
+  },
+  "2019-June": {
+   "status": 403,
+   "pdf": false,
+   "bytes": 4542
+  },
+  "2023-May": {
+   "status": 403,
+   "pdf": false,
+   "bytes": 4542
+  },
+  "2025-October": {
+   "status": 403,
+   "pdf": false,
+   "bytes": 4542
+  }
+ },
+ "fred_sin_clave": {
+  "ok": true,
+  "DGS10": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "CPIAUCSL": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "CP0000EZ19M086NEST": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "COLCPIALLMINMEI": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "CHNCPIALLMINMEI": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "RTWEXEMEGS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "RTWEXAFEGS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "RTWEXBGS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "DEXUSEU": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "DEXCHUS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "DTWEXEMEGS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "COLIRLTLT01STM": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "IRLTLT01DEM156N": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "RBCOBIS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "RBXMBIS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "RBCNBIS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "RBUSBIS": {
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  }
+ },
+ "yahoo": {
+  "ok": true,
+  "DX-Y.NYB": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "EMB": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "^STOXX50E": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "^GSPC": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "ACWI": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "EEM": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "MCHI": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "COLO": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  },
+  "^HSI": {
+   "status": 429,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "body": "Too Many Requests\r\n"
+  }
+ },
+ "_generado": "2026-11-29T21:02:14.962518Z"
+}
