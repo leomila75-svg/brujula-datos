@@ -288,8 +288,10 @@ def msci_archivo(ms):
             if res and res[0]:
                 nuevos += registrar(ms, res[0], "wb:" + res[1][:8])
                 hechos.add(res[1][:8] + ":" + res[2][:6])
-            if i % 50 == 0:
+            if i % 40 == 0:
                 log(f"  {i}/{len(tareas)} capturas, {nuevos} datos nuevos")
+                ms["_capturas"] = sorted(hechos)
+                guardar("pe_msci.json", ms)          # avance parcial por si el proceso se corta
     ms["_capturas"] = sorted(hechos)
     return nuevos
 
