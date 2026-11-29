@@ -1,0 +1,234 @@
+{
+ "tradingview": {
+  "sym_earnings_per_share_forecast_fy_h": [
+   200,
+   "{\"earnings_per_share_forecast_fy_h\":null}"
+  ],
+  "scan_earnings_per_share_forecast_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_per_share_fy_h": [
+   200,
+   "{\"earnings_per_share_fy_h\":null}"
+  ],
+  "scan_earnings_per_share_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_per_share_estimate_fy_h": [
+   200,
+   "{\"earnings_per_share_estimate_fy_h\":null}"
+  ],
+  "scan_earnings_per_share_estimate_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_fy_h": [
+   200,
+   "{\"earnings_fy_h\":null}"
+  ],
+  "scan_earnings_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_estimate_fy_h": [
+   200,
+   "{\"earnings_estimate_fy_h\":null}"
+  ],
+  "scan_earnings_estimate_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_fiscal_period_fy_h": [
+   200,
+   "{\"fiscal_period_fy_h\":[2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2007]}"
+  ],
+  "scan_fiscal_period_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",[2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2007]]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",[2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2007]]}]}"
+  ],
+  "sym_earnings_per_share_forecast_fq_h": [
+   200,
+   "{\"earnings_per_share_forecast_fq_h\":null}"
+  ],
+  "scan_earnings_per_share_forecast_fq_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_per_share_fq_h": [
+   200,
+   "{\"earnings_per_share_fq_h\":null}"
+  ],
+  "scan_earnings_per_share_fq_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_fiscal_period_fq_h": [
+   200,
+   "{\"fiscal_period_fq_h\":null}"
+  ],
+  "scan_fiscal_period_fq_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_per_share_forecast_next_fy_h": [
+   200,
+   "{\"earnings_per_share_forecast_next_fy_h\":null}"
+  ],
+  "scan_earnings_per_share_forecast_next_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_revenue_forecast_fy_h": [
+   200,
+   "{\"revenue_forecast_fy_h\":null}"
+  ],
+  "scan_revenue_forecast_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_release_date_fy_h": [
+   200,
+   "{\"earnings_release_date_fy_h\":null}"
+  ],
+  "scan_earnings_release_date_fy_h": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_per_share_forecast_next_fh": [
+   200,
+   "{\"earnings_per_share_forecast_next_fh\":0.07042057572299999}"
+  ],
+  "scan_earnings_per_share_forecast_next_fh": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",0.07042057572299999]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",5.044905999999999]}]}"
+  ],
+  "sym_price_earnings_forward_12m": [
+   200,
+   "{\"price_earnings_forward_12m\":null}"
+  ],
+  "scan_price_earnings_forward_12m": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_earnings_per_share_forecast_12m": [
+   200,
+   "{\"earnings_per_share_forecast_12m\":null}"
+  ],
+  "scan_earnings_per_share_forecast_12m": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",null]}]}"
+  ],
+  "sym_non_gaap_price_to_earnings_per_share_forecast_next_fy": [
+   200,
+   "{\"non_gaap_price_to_earnings_per_share_forecast_next_fy\":5.44992098003043}"
+  ],
+  "scan_non_gaap_price_to_earnings_per_share_forecast_next_fy": [
+   200,
+   "{\"totalCount\":2,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",5.44992098003043]},{\"s\":\"NASDAQ:AAPL\",\"d\":[\"AAPL\",37.98307277486401]}]}"
+  ]
+ },
+ "bonos": {
+  "IN10Y-IN_5Y": [
+   200,
+   0,
+   null,
+   null
+  ],
+  "IN10Y-IN_10Y": [
+   200,
+   0,
+   null,
+   null
+  ],
+  "IN10Y-IN_ALL": [
+   200,
+   0,
+   null,
+   null
+  ],
+  "TW10Y-TW_5Y": [
+   200,
+   0,
+   null,
+   null
+  ],
+  "TW10Y-TW_10Y": [
+   200,
+   0,
+   null,
+   null
+  ],
+  "TW10Y-TW_ALL": [
+   200,
+   0,
+   null,
+   null
+  ],
+  "KR10Y-KR_5Y": [
+   200,
+   521,
+   "20161127000000",
+   "3.7980"
+  ],
+  "KR10Y-KR_10Y": [
+   200,
+   782,
+   "20111127000000",
+   "3.7980"
+  ],
+  "KR10Y-KR_ALL": [
+   200,
+   89,
+   "20041001000000",
+   "3.7980"
+  ],
+  "q_TW10Y": [
+   null,
+   null,
+   1
+  ],
+  "q_TWN10Y": [
+   null,
+   null,
+   1
+  ],
+  "q_TWGB10Y-TW": [
+   null,
+   null,
+   1
+  ],
+  "q_TW10YR-TW": [
+   null,
+   null,
+   1
+  ],
+  "q_IN10YT=RR": [
+   "Indian 10-Year",
+   "7.265%",
+   0
+  ],
+  "q_INDIA10Y": [
+   null,
+   null,
+   1
+  ],
+  "bars_TWD=": [
+   3508,
+   "20150101000000"
+  ],
+  "bars_EMXC": [
+   2251,
+   "20170726000000"
+  ],
+  "em_105.EMXC": [
+   2336,
+   "2017-07-21,50.740,50.740"
+  ],
+  "em_107.EMXC": [
+   0,
+   null
+  ]
+ }
+}
