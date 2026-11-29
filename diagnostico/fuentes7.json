@@ -1,0 +1,223 @@
+{
+ "generado": "2026-11-29T23:30:46Z",
+ "sen": {
+  "robots.txt": {
+   "status": 200,
+   "bytes": 131,
+   "ctype": "text/plain; charset=ISO-8859-1",
+   "texto": "# Banco de la Republica de Colombia -- http://quimbaya.banrep.gov.co# Robot Exclusion File -- robots.txt User-agent: * Disallow: / ",
+   "html": "# Banco de la Republica de Colombia -- http://quimbaya.banrep.gov.co# Robot Exclusion File -- robots.txt\nUser-agent: *\nDisallow: /\n"
+  },
+  "sistema-financiero/cierres-sen/CONH.htm": {
+   "status": 200,
+   "bytes": 3356,
+   "ctype": "text/html; charset=ISO-8859-1",
+   "texto": " | | | | Banco de la República, Sistema financiero, Sistemas de pagos, SEN | | | | | | | | | | | | | | Resumen de cierres | | | | | | | | SEN - Primer Escal&oacute;n - CONH | | | | | Cierres: Viernes 27 de noviembre de 2026 hasta : | | | | | | \"+Fecha()+\" | \"); //--> | | | | | | | | | La información se actualiza automáticamente cada 2 minutos... | | | | | | | | | | | | | | | | | | Advertencia: | | | | Esta informaci&oacute;n se publica &uacute;nicamente con caracter informativo. El Banco de la Rep&uacute;blica no asume responsabilidad por fallas t&eacute;cnicas que impidan la actualizaci&oacute;n autom&aacute;tica de esta p&aacute;gina. | | | | | | | | | | | | | | &nbsp; | | | | | | | | | | | ",
+   "html": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\n<html>\n<head>\n<title>Banco de la República, Sistema financiero, Sistemas de pagos, SEN</title>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\">\n<meta name=\"keywords\" content=\"resumen,cierres\">\n<meta name=\"description\" content=\"Resumen de cierres\">\n<META HTTP-EQUIV=\"expires\" CONTENT=\"Wed, 03 Nov 1999 12:21:14 GMT\">\n<META HTTP-EQUIV=\"Pragma\" CONTENT=\"no-cache\">\n<meta http-equiv=\"Refresh\" content=\"120\">\n<link href=\"http://quimbaya.banrep.gov.co/sistema-financiero/estilos-sen.css\" rel=\"stylesheet\" type=\"text/css\">\n\n      <br>\n      <table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n        <tr> \n          <td class=\"txt-negro\"><a name=\"1\"></a>Resumen de cierres</td>\n        </tr>\n      </table>      <br>\n       <TABLE width=\"90%\" border=0 align=\"center\" cellpadding=\"3\" cellSpacing=1 cols=1 bgColor=#ACBCC4>\n        <TBODY>\n          <TR> \n            <TD align=middle bgColor=#C6D9DD class=\"txt-negro-bold\">\n               SEN - Primer Escal&oacute;n - CONH\n\t    </TD>\n\t  </TR>\n          <tr>\n\n<TD align=middle bgColor=#D5E2E6><span class=\"txt-negro-bold\">Cierres: Viernes\n27 de \nnoviembre de \n2026\nhasta : \n</span><B><FONT \n                  color=#000099 class=\"txt-rojo\"><BLINK> \n<SCRIPT LANGUAGE=javascript>\n<!--\nfunction Fecha()\n{\n  var d = new Date();\n  var dayStr = d.toLocaleString();\n  var h  = d.getHours();\n  var m  = d.getMinutes();\n  var s  = d.getSeconds();\n  var suf = \" p. m.\""
+  },
+  "sistema-financiero/cierres-sen/CTM0.htm": {
+   "status": 200,
+   "bytes": 15093,
+   "ctype": "text/html; charset=UTF-8",
+   "texto": " | | Radware Bot Manager Captcha | | window.SSJSInternal = 56621; var __uzdbm_1 = \"3c6a5b5b-9433-4782-a111-f3f68628d11c\"; var __uzdbm_2 = \"MDNkYjY5MGMtY2Iwai00NGQ5LTkwMTctZjE3NTMyM2Q1NzM3JDIwLjgwLjE3My4xMjA=\"; (function(w, d, e, u, c, g, a, b){ w[\"SSJSConnectorObj\"] = w[\"SSJSConnectorObj\"] || {ss_cid : c, domain_info: g}; a = d.createElement(e); a.async = true; a.src = u; b = d.getElementsByTagName(e)[0]; b.parentNode.insertBefore(a, b); })(window,document,\"script\",\"https://cdn.perfdrive.com/aperture/aperture.js\",\"b8c3\",\"auto\"); | | function _0x147a(){var _0x2ec979=['ecb5e100e5a9a3e7f6d1fd97512215282','mousemove','toGMTString','0xcvd','1976572igpWBa','touches','1993290amMtaY','block','2128497rXvxFu','Udr9HvhYUw','getTime','style','parentElement','5876928iktpYv',';\\x20path=/','8QVQoCR','height','6mLcKVK','mouseup','cssl','div','className','Enyf7MTcBK','27LqzsxS','cbfcl','DOMContentLoaded','indexOf','tagName','charCodeAt','display','8tqwifW','complete','substring','hsol','ssi','1114395tUAPUj','floor','cf_input','cbfm','length','hidden','outerHTML','cbfer','mousedown','split','opacity','83604qtrwiD','interactive','00000','csil','visible','value','random','touchmove','toString','vbe','trim','cbft','blk','location','csol','iid','clientY','join','changedTouches','visibility','Bdr9HvhYUw','Unyf7MTcBK','hcaptcha',';\\x20expires=','264VNJZSS','186838SghUiN','querySelector','splice','replace','cbf','now','getElementsByTagName','href','push','mcl','keys','iframe','body','src','getResponse','cookie','hdn','getElementById','addEventListener','width'];_0x147a=function(){return _0x2ec979;};return _0x147a();}function _0x30d8(_0x247b86,_0x53de28){var _0x147a6e=_0x147a();return _0x30d8=function(_0x30d8da,_0x528936){_0x30d8da=_0x30d8da-0xa6;var _0x4e5d5c=_0x147a6e[_0x30d8da];return _0x4e5d5c;},_0x30d8(_0x247b86,_0x53de28);}var _0x1f255a=_0x30d8;(function(_0xc5d590,_0x1f38c1){var _0x494f6f=_0x30d8,_0x433ce1=_0xc5d590();while(!![]){try{var _0x572e69=parseInt(_0x494f6f(0xdc))/0x1*(-parseInt(_0x494f6f(0xb3))/0x2)+-parseInt(_0x494f6f(0xa6))/0x3*(-parseInt(_0x494f6f(0xf4))/0x4)+parseInt(_0x494f6f(0xb8))/0x5+parseInt(_0x494f6f(0xfd))/0x6+-parseInt(_0x494f6f(0xf8))/0x7*(parseInt(_0x494f6f(0xff))/0x8)+parseInt(_0x494f6f(0xac))/0x9*(-parseInt(_0x494f6f(0xf6))/0xa)+-parseInt(_0x494f6f(0xdb))/0xb*(-parseInt(_0x494f6f(0xc3))/0xc);if(_0x572e69===_0x1f38c1)break;else _0x433ce1['push'](_0x433ce1['shift']());}catch(_0x12641e){_0x433ce1['push'](_0x433ce1['shift']());}}}(_0x147a,0xacf63));var r",
+   "html": "<head><title>Radware Bot Manager Captcha</title><script type=\"text/javascript\">\n\twindow.SSJSInternal = 56621;\n\n\tvar __uzdbm_1 = \"3c6a5b5b-9433-4782-a111-f3f68628d11c\";\n\tvar __uzdbm_2 = \"MDNkYjY5MGMtY2Iwai00NGQ5LTkwMTctZjE3NTMyM2Q1NzM3JDIwLjgwLjE3My4xMjA=\";\n\t\n\t(function(w, d, e, u, c, g, a, b){\n\t\tw[\"SSJSConnectorObj\"] = w[\"SSJSConnectorObj\"] || {ss_cid : c, domain_info: g};\n\t\ta = d.createElement(e);\n\t\ta.async = true;\n\t\ta.src = u;\n\t\tb = d.getElementsByTagName(e)[0];\n\t\tb.parentNode.insertBefore(a, b);\n\t})(window,document,\"script\",\"https://cdn.perfdrive.com/aperture/aperture.js\",\"b8c3\",\"auto\");\n</script>\n\n<script type=\"text/javascript\">\nfunction _0x147a(){var _0x2ec979=['ecb5e100e5a9a3e7f6d1fd97512215282','mousemove','toGMTString','0xcvd','1976572igpWBa','touches','1993290amMtaY','block','2128497rXvxFu','Udr9HvhYUw','getTime','style','parentElement','5876928iktpYv',';\\x20path=/','8QVQoCR','height','6mLcKVK','mouseup','cssl','div','className','Enyf7MTcBK','27LqzsxS','cbfcl','DOMContentLoaded','indexOf','tagName','charCodeAt','display','8tqwifW','complete','substring','hsol','ssi','1114395tUAPUj','floor','cf_input','cbfm','length','hidden','outerHTML','cbfer','mousedown','split','opacity','83604qtrwiD','interactive','00000','csil','visible','value','random','touchmove','toString','vbe','trim','cbft','blk','location','csol','iid','clientY','join','changedTouches','visibility','Bdr9HvhYUw','Unyf7MTcBK','hcaptcha',';\\x20expires=','264VNJZSS','186838SghUiN','querySelector','splice','re"
+  }
+ },
+ "tradingview": {
+  "componentes_colcap": {
+   "status": 200,
+   "texto": "{\"totalCount\":22,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",\"Ecopetrol SA\",2385,\"COP\",98063318320312]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",\"Grupo Cibest S.A.\",87520,\"COP\",76232919540405]},{\"s\":\"BVC:PFCIBEST\",\"d\":[\"PFCIBEST\",\"Grupo Cibest S.A. Non-Cum Perp Pfd Registered Shs\",72500,\"COP\",76232919540405]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",\"Interconexion Electrica SA ESP\",25800,\"COP\",28578091845703]},{\"s\":\"BVC:GEB\",\"d\":[\"GEB\",\"GRUPO ENERGIA BOGOTA S.A. E.S.P\",2775,\"COP\",25477765502930]},{\"s\":\"BVC:PFGRUPSURA\",\"d\":[\"PFGRUPSURA\",\"Grupo de Inversiones Suramericana SA Pfd\",58940,\"COP\",23222035620117]},{\"s\":\"BVC:GRUPOSURA\",\"d\":[\"GRUPOSURA\",\"Grupo de Inversiones Suramericana S.A.\",82500,\"COP\",23222035620117]},{\"s\":\"BVC:PFDAVIGRP\",\"d\":[\"PFDAVIGRP\",\"Davivienda Group SA Pfd Registered Shs\",36360,\"COP\",19916940547505]},{\"s\":\"BVC:PFAVAL\",\"d\":[\"PFAVAL\",\"Grupo Aval Acciones y Valores SA Pfd\",642,\"COP\",15372732232422]},{\"s\":\"BVC:BOGOTA\",\"d\":[\"BOGOTA\",\"Banco de Bogota SA\",37560,\"COP\",13343230118408]},{\"s\":\"BVC:GRUPOARGOS\",\"d\":[\"GRUPOARGOS\",\"Grupo Argos S.A.\",19880,\"COP\",12294261836548]},{\"s\":\"BVC:PFGRUPOARG\",\"d\":[\"PFGRUPOARG\",\"Grupo Argos SA Pfd\",15260,\"COP\",12294261836548]},{\"s\":\"BVC:CEMARGOS\",\"d\":[\"CEMARGOS\",\"Cementos Argos SA\",10000,\"COP\",12208863525391]},{\"s\":\"BVC:PROMIGAS\",\"d\":[\"PROMIGAS\",\"Promigas SA ESP\",5720,\"COP\",6491330688477]},{\"s\":\"BVC:CORFICOLCF\",\"d\":[\"CORFICOLCF\",\"Corporacion Financiera Colombiana SA\",17620,\"COP\",6428572114716]},{\"s\":\"BVC:PFCORFICOL\",\"d\":[\"PFCORFICOL\",\"Corporacion Financiera Colombiana SA Pref\",16900,\"COP\",6428572114716]},{\"s\":\"BVC:EXITO\",\"d\":[\"EXITO\",\"Almacenes Exito SA\",4900,\"COP\",6359535461426]},{\"s\":\"BVC:GRUBOLIVAR\",\"d\":[\"GRUBOLIVAR\",\"Grupo Bolivar SA\",72780,\"COP\",5757384303131]},{\"s\":\"BVC:MINEROS\",\"d\":[\"MINEROS\",\"Mineros SA\",18400,\"COP\",5442361523438]},{\"s\":\"BVC:CELSIA\",\"d\":[\"CELSIA\",\"Celsia SA ESP\",4020,\"COP\",4186928635254]},{\"s\":\"BVC:TERPEL\",\"d\":[\"TERPEL\",\"Organizacion Terpel SA\",18900,\"COP\",3428923329163]},{\"s\":\"BVC:PEI\",\"d\":[\"PEI\",\"Patrimonio Autonomo Estrategias Immobilarias\",63920,\"COP\",2757649424000]}]}"
+  },
+  "columnas": {
+   "earnings_per_share_forecast_next_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",437.621024]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",8822.788527]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",2344.16]}]}"
+   ],
+   "earnings_per_share_forecast_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",null]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",null]}]}"
+   ],
+   "earnings_per_share_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",201.154144]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",4026]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",2270.82]}]}"
+   ],
+   "earnings_per_share_forecast_next_fq": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",135.590104]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",2412.152711]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",null]}]}"
+   ],
+   "earnings_per_share_forecast_fq": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",97.943815]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",2233.450387]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",null]}]}"
+   ],
+   "price_earnings_forward_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",null]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",null]}]}"
+   ],
+   "non_gaap_price_to_earnings_per_share_forecast_next_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",5.44992098003043]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",9.919766265752184]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",11.006074670670944]}]}"
+   ],
+   "price_earnings_ttm": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",6.436289771750545]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",34.17183568391599]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",12.097733935006472]}]}"
+   ],
+   "earnings_per_share_diluted_ttm": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",370.5551]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",2561.1735]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",2132.6308]}]}"
+   ],
+   "float_shares_outstanding": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",4731874302.8]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",274681338.0538]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",440482244.15999997]}]}"
+   ],
+   "float_shares_outstanding_current": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",4731874302.8]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",274681338.0538]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",440482244.15999997]}]}"
+   ],
+   "total_shares_outstanding_fundamental": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",41116700000]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",509704600]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",1107680000]}]}"
+   ],
+   "fundamental_currency_code": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",\"COP\"]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",\"COP\"]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",\"COP\"]}]}"
+   ],
+   "fiscal_period_end_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",1767139200]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",1767139200]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",1767139200]}]}"
+   ],
+   "earnings_release_next_date": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",1804075200]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",1803297600]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",1803297600]}]}"
+   ],
+   "number_of_employees": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",33951]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",null]}]}"
+   ],
+   "recommendation_mark": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",2.1]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",2]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",2]}]}"
+   ],
+   "price_target_average": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",2481.791521]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",85333.333333]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",28800]}]}"
+   ],
+   "revenue_forecast_next_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",129385854764517]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",31504029340501]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",16104485500000]}]}"
+   ],
+   "eps_forecast_next_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",null]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",null]}]}"
+   ],
+   "earnings_per_share_estimate_fy": [
+    200,
+    "{\"totalCount\":3,\"data\":[{\"s\":\"BVC:ECOPETROL\",\"d\":[\"ECOPETROL\",null]},{\"s\":\"BVC:CIBEST\",\"d\":[\"CIBEST\",null]},{\"s\":\"BVC:ISA\",\"d\":[\"ISA\",null]}]}"
+   ]
+  }
+ },
+ "msci_emxc": {
+  "b2a52d3e-fda2-a11a-4be6-c92fbf1f74c0": {
+   "fund": "FUNDAMENTALS  (OCT 30, 2026)\nDiv Yld (%) P/E P/E Fwd P/BV\n2.08 14.20 8.56 2.67\n2.19 13.68 8.70 2.20\n1.61 20.82 15.64 3.71\n \nINDEX RISK AND RETURN CHARACTERISTICS  (OCT 30, 2026)\nANNUALIZED STD DEV (%) 2 SHARPE RATIO  2 ,",
+   "paises": "COUNTRY WEIGHTS\nTaiwan 36.1% South Korea 24.57% India 14.66% Brazil 4.88%\nSouth Africa 3.81% Other 15.98%\n14.66%\n24.57%\n4.88%\n3.81%\n15.98%\n36.1%\n* EM countries include: Brazil, Chile, Colombia, Czech Republic, Egypt, Greece, Hungary, India, Indonesia, Korea, K",
+   "mcap": "Mkt Cap ( USD Millions)\nIndex 9,030,510.29 \nLargest 1,791,113.91 \nSmallest 868.9",
+   "titulo": "Index Factsheet\nMSCI Emerging Markets ex China Index (USD)\nMSCI Emerging Markets ex China Index (USD) | msci.com\nThe MSC"
+  },
+  "255599/msci-emerging-markets-ex-china-index-usd-net.pdf": {
+   "fund": "FUNDAMENTALS  (OCT 30, 2026)\nDiv Yld (%) P/E P/E Fwd P/BV\n2.08 14.20 8.56 2.67\n2.19 13.68 8.70 2.20\n1.61 20.82 15.64 3.71\n \nINDEX RISK AND RETURN CHARACTERISTICS  (OCT 30, 2026)\nANNUALIZED STD DEV (%) 2 SHARPE RATIO  2 ,",
+   "paises": "COUNTRY WEIGHTS\nTaiwan 36.1% South Korea 24.57% India 14.66% Brazil 4.88%\nSouth Africa 3.81% Other 15.98%\n14.66%\n24.57%\n4.88%\n3.81%\n15.98%\n36.1%\n* EM countries include: Brazil, Chile, Colombia, Czech Republic, Egypt, Greece, Hungary, India, Indonesia, Korea, K",
+   "mcap": "Mkt Cap ( USD Millions)\nIndex 9,030,510.29 \nLargest 1,791,113.91 \nSmallest 868.9",
+   "titulo": "Index Factsheet\nMSCI Emerging Markets ex China Index (USD)\nMSCI Emerging Markets ex China Index (USD) | msci.com\nThe MSC"
+  },
+  "68ba6e15-672b-4b05-8140-6df3412ac472": {
+   "fund": "FUNDAMENTALS  (OCT 30, 2026)\nDiv Yld (%) P/E P/E Fwd P/BV\n2.08 14.20 8.56 2.67\n2.19 13.68 8.70 2.20\n1.61 20.82 15.64 3.71\n \nINDEX RISK AND RETURN CHARACTERISTICS  (OCT 30, 2026)\nANNUALIZED STD DEV (%) 2 SHARPE RATIO  2 ,",
+   "paises": "COUNTRY WEIGHTS\nTaiwan 36.1% South Korea 24.57% India 14.66% Brazil 4.88%\nSouth Africa 3.81% Other 15.98%\n14.66%\n24.57%\n4.88%\n3.81%\n15.98%\n36.1%\n* EM countries include: Brazil, Chile, Colombia, Czech Republic, Egypt, Greece, Hungary, India, Indonesia, Korea, K",
+   "mcap": "Mkt Cap ( USD Millions)\nIndex 9,030,510.29 \nLargest 1,791,113.91 \nSmallest 868.9",
+   "titulo": "Index Factsheet\nMSCI Emerging Markets ex China Index (USD)\nMSCI Emerging Markets ex China Index (USD) | msci.com\nThe MSC"
+  },
+  "wb_msci.com": "requests.api.get() got multiple values for keyword argument 'timeout'",
+  "wb_support.msci.com": "requests.api.get() got multiple values for keyword argument 'timeout'"
+ },
+ "emxc": {
+  "105.EMXC": "requests.api.get() got multiple values for keyword argument 'headers'",
+  "107.EMXC": "requests.api.get() got multiple values for keyword argument 'headers'",
+  "106.EMXC": "requests.api.get() got multiple values for keyword argument 'headers'",
+  "cnbc_IN10Y-IN": [
+   0,
+   null
+  ],
+  "cnbc_IN10Y": [
+   0,
+   null
+  ],
+  "cnbc_TW10Y-TW": [
+   0,
+   null
+  ],
+  "cnbc_TW10Y": [
+   0,
+   null
+  ],
+  "cnbc_SA10Y-SA": [
+   0,
+   null
+  ],
+  "cnbc_EMXC": [
+   1735,
+   "84.8000"
+  ],
+  "cnbc_TWD=": [
+   2052,
+   "32.9840"
+  ],
+  "cnbc_USDTWD": [
+   0,
+   null
+  ],
+  "cnbc_INR=": [
+   1841,
+   "92.9900"
+  ],
+  "cnbc_SAR=": [
+   2522,
+   "3.7512"
+  ],
+  "cnbc_quotes": [
+   {
+    "symbol": "IN10Y-IN",
+    "name": "Indian 10-Year",
+    "last": "7.265%",
+    "code": 0
+   },
+   {
+    "symbol": "TW10Y-TW",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "TW10YT=RR",
+    "name": null,
+    "last": null,
+    "code": 3
+   },
+   {
+    "symbol": "TWD=",
+    "name": "US Dollar/Taiwan Dollar FX Spot Rate",
+    "last": "32.984",
+    "code": 0
+   },
+   {
+    "symbol": "SA10Y-SA",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "SAR=",
+    "name": "US Dollar/Saudi Arabian Riyal FX Spot Rate",
+    "last": "3.7513",
+    "code": 0
+   }
+  ]
+ }
+}
