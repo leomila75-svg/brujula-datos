@@ -1,0 +1,813 @@
+{
+ "generado": "2026-11-29T21:10:56Z",
+ "cnbc_cotizacion": {
+  "status": 200,
+  "quotes": [
+   {
+    "symbol": "US10Y",
+    "name": "U.S. 10 Year Treasury",
+    "last": "4.936%",
+    "last_time": "2026-11-27T14:30:00.000-0500",
+    "code": 0
+   },
+   {
+    "symbol": "DE10Y-DE",
+    "name": "German 10 Year Bond",
+    "last": "3.2663%",
+    "last_time": "2026-11-28T08:32:06.000+0100",
+    "code": 0
+   },
+   {
+    "symbol": "CN10Y-CN",
+    "name": "China 10 Year Bond",
+    "last": "1.593%",
+    "last_time": "2026-11-27T05:06:00.000-0500",
+    "code": 0
+   },
+   {
+    "symbol": "CO10Y-CO",
+    "name": null,
+    "last": null,
+    "last_time": null,
+    "code": 1
+   },
+   {
+    "symbol": "COL10Y",
+    "name": null,
+    "last": null,
+    "last_time": null,
+    "code": 1
+   },
+   {
+    "symbol": "BR10Y-BR",
+    "name": "Brazil 10 Year Bond",
+    "last": "14.36%",
+    "last_time": "2026-11-27T15:56:57.000-0500",
+    "code": 0
+   },
+   {
+    "symbol": "MX10Y-MX",
+    "name": "Mexico 10 Year Bond",
+    "last": "9.251%",
+    "last_time": "2026-11-29T09:58:12.000-0500",
+    "code": 0
+   },
+   {
+    "symbol": "IN10Y-IN",
+    "name": "Indian 10-Year",
+    "last": "7.265%",
+    "last_time": "2026-11-27T06:30:11.000-0500",
+    "code": 0
+   },
+   {
+    "symbol": "ZA10Y-ZA",
+    "name": "10Y BOND",
+    "last": "8.755%",
+    "last_time": "2026-11-27T14:50:32.000+0000",
+    "code": 0
+   },
+   {
+    "symbol": "ID10Y-ID",
+    "name": "Indonesia 10-Year",
+    "last": "7.745%",
+    "last_time": "2026-11-26T20:43:18.000-0500",
+    "code": 0
+   },
+   {
+    "symbol": ".SPX",
+    "name": "S&P 500 Index",
+    "last": "7,297.49",
+    "last_time": "2026-11-27",
+    "code": 0
+   },
+   {
+    "symbol": ".STOXX50E",
+    "name": "Euro STOXX 50 Index",
+    "last": "6,089.20",
+    "last_time": "2026-11-27",
+    "code": 0
+   },
+   {
+    "symbol": ".DXY",
+    "name": "ICE U.S. Dollar Index",
+    "last": "104.035",
+    "last_time": "2026-11-27",
+    "code": 0
+   },
+   {
+    "symbol": "COLCAP",
+    "name": null,
+    "last": null,
+    "last_time": null,
+    "code": 1
+   }
+  ]
+ },
+ "suameca": {
+  "info_853": {
+   "error": "SSLError: HTTPSConnectionPool(host='suameca.banrep.gov.co', port=443): Max retries exceeded with url: /estadisticas-economicas-back/rest/estadisticaEconomicaRestService/consultaInformacionSerie?idSerie=853 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  },
+  "info_640001": {
+   "error": "SSLError: HTTPSConnectionPool(host='suameca.banrep.gov.co', port=443): Max retries exceeded with url: /estadisticas-economicas-back/rest/estadisticaEconomicaRestService/consultaInformacionSerie?idSerie=640001 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certifica"
+  },
+  "datos_640001": {
+   "error": "SSLError: HTTPSConnectionPool(host='suameca.banrep.gov.co', port=443): Max retries exceeded with url: /estadisticas-economicas-back/rest/estadisticaEconomicaRestService/consultaDatosSerie?idSerie=640001 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver"
+  },
+  "series_640001": {
+   "error": "SSLError: HTTPSConnectionPool(host='suameca.banrep.gov.co', port=443): Max retries exceeded with url: /estadisticas-economicas-back/rest/estadisticaEconomicaRestService/consultaSeriesXIdSerie?idSerie=640001 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate"
+  },
+  "menu": {
+   "error": "SSLError: HTTPSConnectionPool(host='suameca.banrep.gov.co', port=443): Max retries exceeded with url: /estadisticas-economicas-back/rest/estadisticaEconomicaRestService/consultaMenuXId?idMenu=1 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify faile"
+  }
+ },
+ "trm": {
+  "status": 200,
+  "ctype": "application/json;charset=utf-8",
+  "bytes": 361,
+  "head": "[{\"valor\":\"3498.46\",\"unidad\":\"COP\",\"vigenciadesde\":\"2026-11-28T00:00:00.000\",\"vigenciahasta\":\"2026-11-30T00:00:00.000\"}\n,{\"valor\":\"3630.89\",\"unidad\":\"COP\",\"vigenciadesde\":\"2026-11-26T00:00:00.000\",\"vigenciahasta\":\"2026-11-27T00:00:00.000\"}\n,{\"valor\":\"3592.03\",\"unidad\":\"COP\",\"vigenciadesde\":\"2026-11-25T00:00:00.000\",\"vigenciahasta\":\"2026-11-25T00:00:00.000\"}]\n"
+ },
+ "treasury": {
+  "2026": {
+   "status": 200,
+   "n": 227,
+   "cab": "Date,\"1 Mo\",\"1.5 Month\",\"2 Mo\",\"3 Mo\",\"4 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\"",
+   "fila": "11/27/2026,4.27,4.28,4.30,4.35,4.38,4.46,4.61,4.69,4.72,4.74,4.82,4.94,5.36,5.33"
+  },
+  "2016": {
+   "status": 200,
+   "n": 250,
+   "cab": "Date,\"1 Mo\",\"3 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\"",
+   "fila": "12/30/2016,0.44,0.51,0.62,0.85,1.20,1.47,1.93,2.25,2.45,2.79,3.06"
+  }
+ },
+ "totoro_reintento": {
+  "xls": {
+   "status": 200,
+   "ctype": "",
+   "bytes": 8108,
+   "head": "<html>\n<head>\n<title>Sitio en Mantenimiento</title>\n<meta http-equiv=Content-Type content=text/html; charset=utf-8>\n<META HTTP-EQUIV=PRAGMA CONTENT=NO-CACHE>\n<meta name=viewport content=initial-scale=1.0>\n<style>\n  #content {\n    border:3px solid#aaa;\n    background-color:#fff;\n    margin:1.5em;\n    padding:1.5em;\n    font-family:Tahoma,Helvetica,Arial,sans-serif;\n    font-size:1em;\n  }\n  p.derech"
+  },
+  "xls_iqy": {
+   "status": 200,
+   "ctype": "",
+   "bytes": 8108,
+   "head": "<html>\n<head>\n<title>Sitio en Mantenimiento</title>\n<meta http-equiv=Content-Type content=text/html; charset=utf-8>\n<META HTTP-EQUIV=PRAGMA CONTENT=NO-CACHE>\n<meta name=viewport content=initial-scale=1.0>\n<style>\n  #content {\n    border:3px solid#aaa;\n    background-color:#fff;\n    margin:1.5em;\n    padding:1.5em;\n    font-family:Tahoma,Helvetica,Arial,sans-serif;\n    font-size:1em;\n  }\n  p.derech"
+  },
+  "pagina": {
+   "status": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "bytes": 16050,
+   "head": "<head><title>Radware Bot Manager Captcha</title><script type=\"text/javascript\">\n\twindow.SSJSInternal = 47785;\n\n\tvar __uzdbm_1 = \"90b4bf9f-b432-4196-9668-7425c2d81cdd\";\n\tvar __uzdbm_2 = \"YzQ4ZjNlMTEtYzQ3My00YTRlLThhOGEtMWZkNTQ3NDdhZGVkJDY0LjIzNi4xNDAuMTY2\";\n\t\n\t(function(w, d, e, u, c, g, a, b){\n\t\tw[\"SSJSConnectorObj\"] = w[\"SSJSConnectorObj\"] || {ss_cid : c, domain_info: g};\n\t\ta = d.createElement(e)"
+  }
+ },
+ "eastmoney_precios": {
+  "UDI(DXY)": {
+   "status": 200,
+   "nombre": "美元指数",
+   "n": 3107,
+   "primero": "2015-01-01,90.26,90.29",
+   "ultimo": "2026-11-27,103.78,104.04"
+  },
+  "CSI300": {
+   "status": 200,
+   "nombre": "沪深300",
+   "n": 2892,
+   "primero": "2015-01-05,3566.09,3641.54",
+   "ultimo": "2026-11-27,3909.08,4063.06"
+  },
+  "HSCEI": {
+   "status": 200,
+   "nombre": "国企指数",
+   "n": 2930,
+   "primero": "2015-01-02,12035.48,12245.35",
+   "ultimo": "2026-11-27,7501.29,7644.18"
+  },
+  "SPX": {
+   "status": 200,
+   "nombre": "标普500",
+   "n": 2995,
+   "primero": "2015-01-02,2058.90,2058.20",
+   "ultimo": "2026-11-27,7262.61,7297.49"
+  },
+  "SX5E": {
+   "status": 200,
+   "nombre": "欧洲斯托克50",
+   "n": 3051,
+   "primero": "2015-01-02,3169.75,3139.44",
+   "ultimo": "2026-11-27,6029.42,6089.20"
+  },
+  "MCHI": {
+   "status": 200,
+   "nombre": "中国ETF-iShares MSCI",
+   "n": 2722,
+   "primero": "2016-02-02,38.490,37.570",
+   "ultimo": "2026-11-27,47.870,47.985"
+  },
+  "GXG": {
+   "status": 200,
+   "nombre": null,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  },
+  "EEM": {
+   "status": 200,
+   "nombre": "新兴市场ETF-iShares",
+   "n": 2993,
+   "primero": "2015-01-02,39.190,38.770",
+   "ultimo": "2026-11-27,57.810,58.100"
+  },
+  "EZU": {
+   "status": 200,
+   "nombre": "欧元区ETF-iShares MSCI",
+   "n": 2992,
+   "primero": "2015-01-02,36.540,36.370",
+   "ultimo": "2026-11-27,63.550,63.930"
+  },
+  "EMB": {
+   "status": 200,
+   "nombre": "新兴市场美元债ETF-iShares",
+   "n": 2341,
+   "primero": "2017-08-07,115.150,115.440",
+   "ultimo": "2026-11-27,91.300,91.140"
+  },
+  "SPY": {
+   "status": 200,
+   "nombre": "标普500ETF-SPDR",
+   "n": 2993,
+   "primero": "2015-01-02,206.380,205.430",
+   "ultimo": "2026-11-27,725.860,728.320"
+  },
+  "ACWI": {
+   "status": 200,
+   "nombre": "全球ETF-iShares MSCI",
+   "n": 2994,
+   "primero": "2015-01-02,58.660,58.360",
+   "ultimo": "2026-11-27,149.850,150.580"
+  }
+ },
+ "bis_eer": {
+  "v1_real_mensual": {
+   "status": 200,
+   "n": 1079,
+   "cab": "FREQ,EER_TYPE,EER_BASKET,REF_AREA,UNIT_MEASURE,TIME_FORMAT,COLLECTION,TITLE_TS,TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,OBS_PRE_BREAK",
+   "ultima": "M,R,B,US,882,,A,United States - Real - Broad (64 economies),2026-10,108.89,A,F,"
+  },
+  "v1_nominal_diario": {
+   "status": 200,
+   "n": 221,
+   "cab": "FREQ,EER_TYPE,EER_BASKET,REF_AREA,UNIT_MEASURE,TIME_FORMAT,COLLECTION,TITLE_TS,TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,OBS_PRE_BREAK",
+   "ultima": "D,N,B,US,882,,A,United States - Nominal - Broad (64 economies),2026-11-24,105.44,A,F,"
+  },
+  "v2_real_mensual": {
+   "status": 200,
+   "n": 69,
+   "cab": "FREQ,EER_TYPE,EER_BASKET,REF_AREA,UNIT_MEASURE,TIME_FORMAT,COLLECTION,TITLE_TS,TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,OBS_PRE_BREAK",
+   "ultima": "M,R,B,US,882,,A,United States - Real - Broad (64 economies),2026-10,108.89,A,F,"
+  }
+ },
+ "cnbc_historia": {
+  "US10Y": {
+   "status": 200,
+   "n": 2850,
+   "primero": {
+    "open": "2.2900",
+    "high": "2.2900",
+    "low": "2.2000",
+    "close": "2.2500",
+    "volume": 0,
+    "tradeTime": "20160104000000",
+    "tradeTimeinMills": 1451883600000
+   },
+   "ultimo": {
+    "open": "4.8480",
+    "high": "4.8700",
+    "low": "4.8440",
+    "close": "4.8640",
+    "volume": 0,
+    "tradeTime": "20261126000000",
+    "tradeTimeinMills": 1795669200000
+   }
+  },
+  "CO10Y-CO": {
+   "status": 200,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  },
+  "BR10Y-BR": {
+   "status": 200,
+   "n": 3139,
+   "primero": {
+    "open": "16.4900",
+    "high": "16.5100",
+    "low": "16.4050",
+    "close": "16.4050",
+    "volume": 0,
+    "tradeTime": "20160104000000",
+    "tradeTimeinMills": 1451883600000
+   },
+   "ultimo": {
+    "open": "15.2800",
+    "high": "15.2800",
+    "low": "14.9350",
+    "close": "14.9350",
+    "volume": 0,
+    "tradeTime": "20261126000000",
+    "tradeTimeinMills": 1795669200000
+   }
+  },
+  "DE10Y-DE": {
+   "status": 200,
+   "n": 3401,
+   "primero": {
+    "open": "0.6345",
+    "high": "0.6345",
+    "low": "0.6288",
+    "close": "0.6288",
+    "volume": 0,
+    "tradeTime": "20160101000000",
+    "tradeTimeinMills": 1451624400000
+   },
+   "ultimo": {
+    "open": "3.2187",
+    "high": "3.2703",
+    "low": "3.2187",
+    "close": "3.2594",
+    "volume": 0,
+    "tradeTime": "20261126000000",
+    "tradeTimeinMills": 1795669200000
+   }
+  },
+  ".SPX": {
+   "status": 200,
+   "n": 2741,
+   "primero": {
+    "open": "2038.2000",
+    "high": "2038.2000",
+    "low": "1989.6800",
+    "close": "2012.6600",
+    "volume": 802072000,
+    "tradeTime": "20160104000000",
+    "tradeTimeinMills": 1451883600000
+   },
+   "ultimo": {
+    "open": "7060.3300",
+    "high": "7199.3100",
+    "low": "6970.1100",
+    "close": "7182.7800",
+    "volume": 0,
+    "tradeTime": "20261125000000",
+    "tradeTimeinMills": 1795582800000
+   }
+  }
+ },
+ "yahoo_con_cabeceras": {
+  "query1": {
+   "status": 429,
+   "ctype": "text/html",
+   "bytes": 19,
+   "head": "Too Many Requests\r\n"
+  },
+  "query2": {
+   "status": 429,
+   "ctype": "text/html",
+   "bytes": 19,
+   "head": "Too Many Requests\r\n"
+  }
+ },
+ "ecb": {
+  "sdmx": {
+   "status": 200,
+   "n": 39637,
+   "monedas": [
+    "BRL",
+    "CAD",
+    "CHF",
+    "CNY",
+    "GBP",
+    "IDR",
+    "INR",
+    "JPY",
+    "KRW",
+    "MXN",
+    "SEK",
+    "USD",
+    "ZAR"
+   ],
+   "cab": "KEY,FREQ,CURRENCY,CURRENCY_DENOM,EXR_TYPE,EXR_SUFFIX,TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,OBS_PRE_BREAK,OBS_COM,TIME_FORMAT,BREAKS,COLLECTION,COMPILING_ORG,DISS_ORG,DOM_SER_IDS,PUBL_ECB,PUBL_MU,PUBL_PUBLIC,UNIT_INDEX_BASE,COMPILATION,COVERAGE,DECIMALS,NAT_TITLE,SOURCE_AGENCY,SOURCE_PUB,TITLE,TI"
+  },
+  "frankfurter": {
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "bytes": 415,
+   "head": "{\"amount\":1.0,\"base\":\"USD\",\"start_date\":\"2015-12-31\",\"end_date\":\"2016-01-08\",\"rates\":{\"2015-12-31\":{\"BRL\":3.9604,\"CNY\":6.4855,\"EUR\":0.91853},\"2016-01-04\":{\"BRL\":4.0395,\"CNY\":6.534,\"EUR\":0.9176},\"2016-01-05\":{\"BRL\":4.0036,\"CNY\":6.5209,\"EUR\":0.93058},\"2016-01-06\":{\"BRL\":4.0338,\"CNY\":6.5526,\"EUR\":0.930"
+  }
+ },
+ "stooq": {
+  "10usy.b": {
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "bytes": 813,
+   "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>Este sitio requiere JavaScript para verificar tu navegador. Activa JavaScript y v"
+  },
+  "10dey.b": {
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "bytes": 813,
+   "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>Este sitio requiere JavaScript para verificar tu navegador. Activa JavaScript y v"
+  },
+  "10cny.b": {
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "bytes": 813,
+   "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>Este sitio requiere JavaScript para verificar tu navegador. Activa JavaScript y v"
+  },
+  "10coy.b": {
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "bytes": 813,
+   "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>Este sitio requiere JavaScript para verificar tu navegador. Activa JavaScript y v"
+  },
+  "^spx": {
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "bytes": 813,
+   "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>Este sitio requiere JavaScript para verificar tu navegador. Activa JavaScript y v"
+  },
+  "eem.us": {
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "bytes": 813,
+   "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>Este sitio requiere JavaScript para verificar tu navegador. Activa JavaScript y v"
+  }
+ },
+ "msci_estaticos": {
+  "nombres_relevantes": [
+   "MSCI-World-Minimum-Volatility-eu-pab-(eur)-Index-eur-net.pdf",
+   "msci-acwi-climate-paris-aligned-index-usd-net.pdf",
+   "msci-acwi-esg-universal-lc-sel-5-iss-cap-index-usd-net.pdf",
+   "msci-acwi-growth-target-index-usd-net.pdf",
+   "msci-acwi-health-care-index-usd-net.pdf",
+   "msci-acwi-imi--%20Immuno-oncology-index-usd-net.pdf",
+   "msci-acwi-imi-accelerating-change-index-usd-net.pdf",
+   "msci-acwi-imi-blockchain-economy-index-usd-net.pdf",
+   "msci-acwi-imi-disruptive-technology-esg-filtered-index-usd-net.pdf",
+   "msci-acwi-imi-fut-logistics-index-usd-net.pdf",
+   "msci-acwi-imi-hydrogen-future-fuels--index-usd-net.pdf",
+   "msci-acwi-imi-innovation-index-usd-net.pdf",
+   "msci-acwi-imi-net.pdf",
+   "msci-acwi-imi-net.pdf%5C",
+   "msci-acwi-imi-new-energy-filtered-index-usd-net.pdf",
+   "msci-acwi-imi-renewables-energy-efficiency-index-usd-net.pdf",
+   "msci-acwi-imi-sdg-12-Responsible-Consumption-and-Production-select-index-usd-net.pdf",
+   "msci-acwi-imi-sdg-9-Industry-Innovation-and-Infrastructure-select-index-usd-net.pdf",
+   "msci-acwi-imi-sdg-impact-select-index-usd-net.pdf",
+   "msci-acwi-imi-semic-&-semi-e-scrnd-sel-capped-index-usd-net.pdf",
+   "msci-acwi-imi-sustainable-water-transition-ext-capped-index-usd-net.pdf",
+   "msci-acwi-imi-water-esg-filtered-index-usd-net.pdf",
+   "msci-acwi-index-eur-net.pdf",
+   "msci-acwi-index-gbp-net.pdf",
+   "msci-acwi-index-jpy-net.pdf",
+   "msci-acwi-mulitple-factor-esg-target-index-usd-net.pdf",
+   "msci-acwi-net.pdf",
+   "msci-acwi-quality-esg-target-index-usd-net.pdf",
+   "msci-acwi-quality-index-usd-net.pdf",
+   "msci-acwi-sel-esg-screened-index-usd-net.pdf",
+   "msci-acwi-select-silver-miners-imi-net.pdf",
+   "msci-acwi-semiconductors-equipment-esg-filtered-index-usd-net.pdf",
+   "msci-acwi-sri-filtered-pab-index-usd-net.pdf",
+   "msci-acwi-sri-low-carbon-sel-5-issuer-capped-index-usd-net.pdf",
+   "msci-acwi-sri-select-reduced-ff-index-usd-net.pdf",
+   "msci-acwi-value-esg-target-index-usd-net.pdf",
+   "msci-china-a-inclusion-index-cny-net.pdf",
+   "msci-china-a-inclusion-sel-esg-screened-index-usd-net.pdf",
+   "msci-china-all-shares-health-care-10-40-index-usd-net.pdf",
+   "msci-china-all-shares-imi-biotech-advance-index-usd-net.pdf",
+   "msci-china-all-shares-stock-connect-sel-index-usd-net.pdf",
+   "msci-china-all-shares-tech-sel-esg-screened-index-usd-net.pdf",
+   "msci-china-climate-paris-aligned-index-usd-net.pdf",
+   "msci-china-consumer-discretionary-1050-index-usd-net.pdf",
+   "msci-china-h-index-net.pdf",
+   "msci-china-health-care-1050-index-usd-net.pdf",
+   "msci-china-imi-energy-plus-1050-index-usd-net.pdf",
+   "msci-china-imi-environment-10-40-index-usd-net.pdf",
+   "msci-china-imi-resilient-future-index-usd-net.pdf",
+   "msci-china-index-hkd-net.pdf",
+   "msci-china-index-hkd-net.pdf%5C",
+   "msci-china-index-usd-net.pdf",
+   "msci-china-index-usd-net.pdf%5C",
+   "msci-china-industrials-1050-index-usd-net.pdf",
+   "msci-china-tech-100-index-usd-net.pdf",
+   "msci-china-technology-sub-industries-esg-screened-sel-cap-index-usd-net.pdf",
+   "msci-em-eastern-europe-ex-russia-index-usd-net.pdf",
+   "msci-em-ex-china-esg-leaders-select-issuer-capped-index-usd-net.pdf",
+   "msci-emerging-markets-asia-index-net.pdf",
+   "msci-emerging-markets-climate-paris-aligned-index-usd-net.pdf",
+   "msci-emerging-markets-diversified-multi-factor-index-usd-net.pdf",
+   "msci-emerging-markets-ex-china-index-usd-net.pdf",
+   "msci-emerging-markets-ex-fossil-fuels-index-usd-net.pdf",
+   "msci-emerging-markets-ext-esg-leaders-iss-cap-index-usd-net.pdf",
+   "msci-emerging-markets-financials-index-net.pdf",
+   "msci-emerging-markets-growth-target-index-usd-net.pdf%5C",
+   "msci-emerging-markets-health-care-index-usd-net.pdf",
+   "msci-emerging-markets-index-net.pdf",
+   "msci-emerging-markets-index-usd-net.pdf",
+   "msci-emerging-markets-information-technology-index-usd-net.pdf",
+   "msci-emerging-markets-latin-america-index-net.pdf",
+   "msci-emerging-markets-latin-america-index-usd-net.pdf",
+   "msci-emerging-markets-materials-index-usd-net.pdf",
+   "msci-emerging-markets-momentum-index-usd-net.pdf",
+   "msci-emerging-markets-quality-factor-select-index-usd-net.pdf",
+   "msci-emerging-markets-select-value-factor-focus-index-usd-net.pdf",
+   "msci-emerging-markets-small-cap-index-net.pdf",
+   "msci-emerging-markets-sri-filtered-ex-fossil-fuels-index-usd-net.pdf",
+   "msci-emu-climate-paris%20aligned-benchmark-sel-index-eur-net.pdf",
+   "msci-emu-esg-filtered-min-te-index-eur-net.pdf",
+   "msci-emu-esg-universal-lc-sel-5-iss-cap-index-eur-net.pdf",
+   "msci-emu-high-div-yld-low-carb-sri-scrnd-sel-index-eur-net.pdf",
+   "msci-emu-low-carbon-sri-leaders-index-usd-net.pdf",
+   "msci-emu-mid-cap-index-eur-net.pdf",
+   "msci-emu-minimum-volatility-index-usd-net.pdf",
+   "msci-emu-prime-value-index-eur-net.pdf",
+   "msci-emu-quality-index-usd-net.pdf",
+   "msci-emu-screened-index-eur-net.pdf",
+   "msci-emu-sel-esg-screened-index-eur-net.pdf",
+   "msci-emu-select-sustainability-screened-ctb-eur-net.pdf",
+   "msci-emu-small-cap-esg-broad-ctb-select-cus-index-eur-net.pdf",
+   "msci-emu-small-cap-index-net-eur.pdf",
+   "msci-emu-sri-filtered-ex-fossil-fuels-index-eur-net.pdf",
+   "msci-europe-banks-index-eur-net.pdf",
+   "msci-europe-climate-Paris-aligned-filtered-index-eur-net.pdf",
+   "msci-europe-climate-Paris-aligned-index-eur-net.pdf",
+   "msci-europe-climate-action-index-usd-net.pdf",
+   "msci-europe-climate-change-ctb-sel-index-eur-net.pdf",
+   "msci-europe-cons-staples-esg-screened-20-35-sel-index-eur-net.pdf",
+   "msci-europe-consumer-discretionary-2035-capped-index-eur-net.pdf",
+   "msci-europe-diversified-multiple-factor-index-eur-net.pdf",
+   "msci-europe-energy-2035-capped-index-eur-net.pdf",
+   "msci-europe-energy-3520-capped-index-eur-net.pdf",
+   "msci-europe-equal-weighted-index-net.pdf",
+   "msci-europe-esg-climate-paris-aligned-benchmark-sel-index-eur-net.pdf",
+   "msci-europe-esg-index-universal-sel-bus-scrns-index-usd-net.pdf",
+   "msci-europe-esg-universal-select-index-eur-net.pdf",
+   "msci-europe-ex-switzerland-esg-leaders-select-5-issuer-capped-index-eur-net.pdf",
+   "msci-europe-financials-3520-capped-index-eur-net.pdf",
+   "msci-europe-growth-target-index-usd-net.pdf%5C",
+   "msci-europe-health-care--3520-capped-index-eur-net.pdf",
+   "msci-europe-health-care-index-net.pdf",
+   "msci-europe-high-div-yld-low-carb-sri-scrnd-sel-index-eur-net.pdf",
+   "msci-europe-index-eur-net.pdf",
+   "msci-europe-index-krw-net.pdf",
+   "msci-europe-index-net.pdf",
+   "msci-europe-industrials-index-net.pdf",
+   "msci-europe-information-technology-2035-capped-index-eur-net.pdf",
+   "msci-europe-information-technology-3520-capped-index-eur-net.pdf",
+   "msci-europe-islamic-esg-universal-screened-sel-index-eur-net.pdf"
+  ],
+  "total_nombres": 605,
+  "fichas": {
+   "msci-emu-index-net.pdf": {
+    "titulo": "MSCI EMU Index (USD)",
+    "fecha": "OCT 30, 2026",
+    "filas": [
+     [
+      "2.84",
+      "17.38",
+      "13.83",
+      "2.23"
+     ],
+     [
+      "1.54",
+      "22.29",
+      "17.38",
+      "4.06"
+     ],
+     [
+      "1.61",
+      "20.82",
+      "15.64",
+      "3.71"
+     ]
+    ],
+    "wayback_meses": 0,
+    "wayback_desde": null
+   },
+   "msci-acwi-net.pdf": {
+    "titulo": "MSCI ACWI Index (USD)",
+    "fecha": "OCT 30, 2026",
+    "filas": [
+     [
+      "1.61",
+      "20.82",
+      "15.64",
+      "3.71"
+     ],
+     [
+      "1.54",
+      "22.29",
+      "17.38",
+      "4.06"
+     ],
+     [
+      "2.19",
+      "13.68",
+      "8.70",
+      "2.20"
+     ]
+    ],
+    "wayback_meses": 6,
+    "wayback_desde": "20260203044620"
+   },
+   "msci-usa-net.pdf": {
+    "status": 404
+   },
+   "msci-china-net.pdf": {
+    "status": 404
+   },
+   "msci-colombia-net.pdf": {
+    "status": 404
+   },
+   "msci-emerging-markets-index-net.pdf": {
+    "status": 404
+   },
+   "msci-china-a-inclusion-index-cny-net.pdf": {
+    "titulo": null,
+    "fecha": "OCT 30, 2026",
+    "filas": [
+     [
+      "2.46",
+      "15.54",
+      "11.70",
+      "1.66"
+     ],
+     [
+      "2.63",
+      "11.96",
+      "9.32",
+      "1.29"
+     ],
+     [
+      "1.61",
+      "20.82",
+      "15.64",
+      "3.71"
+     ]
+    ],
+    "wayback_meses": 2,
+    "wayback_desde": "20241110011947"
+   },
+   "msci-china-a-inclusion-sel-esg-screened-index-usd-net.pdf": {
+    "status": 404
+   },
+   "msci-china-all-shares-health-care-10-40-index-usd-net.pdf": {
+    "titulo": "MSCI China All Shares Health Care 10/40 Index (USD)",
+    "fecha": "OCT 30, 2026",
+    "filas": [
+     [
+      "1.19",
+      "30.88",
+      "22.93",
+      "3.21"
+     ],
+     [
+      "2.55",
+      "13.27",
+      "10.14",
+      "1.43"
+     ]
+    ],
+    "wayback_meses": 1,
+    "wayback_desde": "20260610153903"
+   },
+   "msci-china-all-shares-imi-biotech-advance-index-usd-net.pdf": {
+    "status": 200
+   },
+   "msci-china-all-shares-stock-connect-sel-index-usd-net.pdf": {
+    "titulo": "MSCI China All Shares Stock Connect Select Index (USD)",
+    "fecha": "OCT 30, 2026",
+    "filas": [
+     [
+      "2.56",
+      "13.19",
+      "10.14",
+      "1.42"
+     ],
+     [
+      "2.55",
+      "13.27",
+      "10.14",
+      "1.43"
+     ],
+     [
+      "2.45",
+      "15.72",
+      "11.68",
+      "1.69"
+     ]
+    ],
+    "wayback_meses": 2,
+    "wayback_desde": "20241110025954"
+   },
+   "msci-china-all-shares-tech-sel-esg-screened-index-usd-net.pdf": {
+    "status": 404
+   },
+   "msci-china-climate-paris-aligned-index-usd-net.pdf": {
+    "titulo": "MSCI China Climate Paris Aligned PAB Index (USD)",
+    "fecha": "OCT 30, 2026",
+    "filas": [
+     [
+      "1.75",
+      "16.58",
+      "12.83",
+      "1.90"
+     ],
+     [
+      "2.63",
+      "11.96",
+      "9.32",
+      "1.29"
+     ]
+    ],
+    "wayback_meses": 2,
+    "wayback_desde": "20241110011756"
+   },
+   "msci-china-consumer-discretionary-1050-index-usd-net.pdf": {
+    "titulo": "MSCI China Consumer Discretionary 10/50 Index (USD)",
+    "fecha": "OCT 30, 2026",
+    "filas": [
+     [
+      "2.42",
+      "16.04",
+      "9.77",
+      "1.67"
+     ],
+     [
+      "2.63",
+      "11.96",
+      "9.32",
+      "1.29"
+     ]
+    ],
+    "wayback_meses": 3,
+    "wayback_desde": "20241110030935"
+   }
+  }
+ },
+ "fred": {
+  "api_sin_clave": {
+   "status": 400,
+   "ctype": "application/json; charset=UTF-8",
+   "bytes": 162,
+   "head": "{\"error_code\":400,\"error_message\":\"Bad Request.  Variable api_key is not set.  Read https:\\/\\/fred.stlouisfed.org\\/docs\\/api\\/api_key.html for more information.\"}"
+  },
+  "graph_corto": {
+   "error": "ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)"
+  }
+ },
+ "factset_2016": {
+  "directos_ok": [],
+  "wayback_websitefiles": {
+   "n": 400,
+   "muestra": [
+    [
+     "20160103115424",
+     "http://www.factset.com:80/websitefiles/PDFs/earningsinsight"
+    ],
+    [
+     "20160130220338",
+     "http://www.factset.com:80/websitefiles/PDFs/earningsinsight"
+    ],
+    [
+     "20160301164436",
+     "http://www.factset.com:80/websitefiles/PDFs/earningsinsight"
+    ],
+    [
+     "20160401225730",
+     "http://www.factset.com:80/websitefiles/PDFs/earningsinsight"
+    ]
+   ]
+  },
+  "wayback_hubfs_insight": {
+   "n": 31,
+   "muestra": [
+    [
+     "20170702164559",
+     "https://insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_063017.pdf"
+    ],
+    [
+     "20170714024341",
+     "https://insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_070717.pdf"
+    ],
+    [
+     "20170718115527",
+     "https://insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_071417.pdf"
+    ],
+    [
+     "20170722130801",
+     "https://insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_072117.pdf"
+    ]
+   ]
+  }
+ }
+}
