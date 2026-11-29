@@ -1,0 +1,290 @@
+{
+ "generado": "2026-11-29T21:21:18Z",
+ "suameca_rutas": {
+  "https://suameca.banrep.gov.co/descarga-multiple-de-datos/": {
+   "scripts": [
+    "https://code.jquery.com/jquery-3.7.1.min.js",
+    "/descarga-multiple-de-datos/polyfills-B6TNHZQ6.js",
+    "/descarga-multiple-de-datos/main-TTHFPV3W.js"
+   ],
+   "rutas": [
+    "https://www.banrep.gov.co/sites/default/files/css/css_1mzsMSDrj7Mh_p3bXwc4HzVsycy80B9CjoIHsh4aEN4.css?delta=0&amp;language=es&amp;theme=banrep&amp",
+    "https://www.banrep.gov.co/sites/default/files/css/css_KQ3kG5enkoUTP3fpU_ghq5N0WzVIhC2nAgxNhEeeAQg.css?delta=1&amp;language=es&amp;theme=banrep&amp"
+   ]
+  },
+  "https://suameca.banrep.gov.co/estadisticas-economicas/": {
+   "scripts": [
+    "/estadisticas-economicas/polyfills-Q763KACN.js",
+    "/estadisticas-economicas/scripts-YSM7XQPX.js",
+    "/estadisticas-economicas/main-5N726WYO.js"
+   ],
+   "rutas": [
+    "https://www.banrep.gov.co/sites/default/files/css/css_1mzsMSDrj7Mh_p3bXwc4HzVsycy80B9CjoIHsh4aEN4.css?delta=0&amp;language=es&amp;theme=banrep&amp",
+    "https://www.banrep.gov.co/sites/default/files/css/css_KQ3kG5enkoUTP3fpU_ghq5N0WzVIhC2nAgxNhEeeAQg.css?delta=1&amp;language=es&amp;theme=banrep&amp"
+   ]
+  },
+  "serieActiva_640001": {
+   "status": 200,
+   "head": "[]"
+  }
+ },
+ "cnbc_colcap": {
+  ".COLCAP": {
+   "n": 2656,
+   "desde": "20160104",
+   "hasta": "20261126",
+   "ultimo": "2372.0400"
+  },
+  "COLO": {
+   "n": 2739,
+   "desde": "20160104",
+   "hasta": "20261125",
+   "ultimo": "41.1600"
+  }
+ },
+ "bis_ipc": {
+  "status": 200,
+  "n": 509,
+  "ultimo": {
+   "CA": [
+    "2026-10",
+    "146.307956"
+   ],
+   "US": [
+    "2026-10",
+    "154.782154"
+   ],
+   "IN": [
+    "2026-09",
+    "237.074084"
+   ],
+   "GB": [
+    "2026-10",
+    "162.020127"
+   ],
+   "JP": [
+    "2026-09",
+    "120.649287"
+   ],
+   "KR": [
+    "2026-10",
+    "139.778016"
+   ],
+   "CH": [
+    "2026-10",
+    "107.006319"
+   ],
+   "CN": [
+    "2026-10",
+    "134.145329"
+   ],
+   "CO": [
+    "2026-10",
+    "221.7108"
+   ],
+   "SE": [
+    "2026-10",
+    "139.899308"
+   ],
+   "XM": [
+    "2026-10",
+    "144.87"
+   ],
+   "ZA": [
+    "2026-10",
+    "222.1316"
+   ],
+   "MX": [
+    "2026-10",
+    "200.291598"
+   ],
+   "BR": [
+    "2026-10",
+    "247.4423478778"
+   ],
+   "ID": [
+    "2026-10",
+    "183.217598"
+   ]
+  }
+ },
+ "msci_cobertura": {
+  "EMU": {
+   "meses_union": 48,
+   "desde": "201509",
+   "por_anio": {
+    "2015": 2,
+    "2016": 2,
+    "2017": 3,
+    "2018": 1,
+    "2019": 4,
+    "2020": 2,
+    "2021": 5,
+    "2022": 5,
+    "2023": 5,
+    "2024": 8,
+    "2025": 7,
+    "2026": 4
+   },
+   "por_uuid": {
+    "7395c222": 14,
+    "df026570": 4,
+    "32798bd1": 7,
+    "14d76463": 11,
+    "a4e0ecb2": 9,
+    "a8c8c545": 7,
+    "781997fd": 7,
+    "71a4ca9a": 3,
+    "48e1bfe8": 0,
+    "8508a1c3": 5,
+    "8835c87b": 0,
+    "724f080f": 0,
+    "8f81f849": 0,
+    "836d1647": 3,
+    "fe358c87": 1,
+    "589f3f16": 1,
+    "32835be6": 4,
+    "bbc20658": 3,
+    "90efe26e": 0,
+    "7a760d48": 0,
+    "aa7c2733": 0,
+    "63de652f": 1
+   }
+  },
+  "China": {
+   "meses_union": 53,
+   "desde": "201509",
+   "por_anio": {
+    "2015": 1,
+    "2016": 1,
+    "2017": 1,
+    "2018": 4,
+    "2019": 8,
+    "2020": 5,
+    "2021": 4,
+    "2022": 6,
+    "2023": 6,
+    "2024": 7,
+    "2025": 6,
+    "2026": 4
+   },
+   "por_uuid": {
+    "e67c4c7b": 23,
+    "9249c230": 0,
+    "99fc47ae": 0,
+    "75f73c6a": 3,
+    "97fad85e": 5,
+    "b39c7f2f": 3,
+    "a2f3125e": 0,
+    "be0a68cd": 4,
+    "8a960593": 3,
+    "48fade10": 1,
+    "865563d8": 3,
+    "01d7b3fe": 3,
+    "2da7d324": 16,
+    "db0bcd1c": 4
+   }
+  },
+  "EM_ACWI": {
+   "meses_union": 86,
+   "desde": "201511",
+   "por_anio": {
+    "2015": 1,
+    "2016": 3,
+    "2017": 8,
+    "2018": 5,
+    "2019": 7,
+    "2020": 9,
+    "2021": 8,
+    "2022": 7,
+    "2023": 10,
+    "2024": 10,
+    "2025": 8,
+    "2026": 10
+   },
+   "por_uuid": {
+    "c0db0a48": 0,
+    "a71b65b5": 0,
+    "aad764ed": 30,
+    "8d97d244": 70,
+    "6b27a137": 2
+   }
+  },
+  "Colombia": {
+   "meses_union": 9,
+   "desde": "202008",
+   "por_anio": {
+    "2020": 1,
+    "2022": 4,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "por_uuid": {
+    "6386f1c9": 9,
+    "3be2c686": 1
+   }
+  }
+ },
+ "factset_archivo": {
+  "websitefiles": {
+   "n": 110,
+   "primeros": [
+    "",
+    "earningsinsight_1.15.16",
+    "earningsinsight_1.16.15",
+    "earningsinsight_1.22.16",
+    "earningsinsight_1.23.15",
+    "earningsinsight_1.24.14",
+    "earningsinsight_1.29.16",
+    "earningsinsight_1.30.15"
+   ],
+   "ultimos": [
+    "earningsinsight_9.9.16",
+    "file",
+    "insight_btn.gif",
+    "insight_btn_over.gif",
+    "view"
+   ],
+   "lectura": {
+    "url": "http://www.factset.com:80/websitefiles/PDFs/earningsinsight/earningsinsight_11.11.16",
+    "pdf": true,
+    "pe": [
+     "16.6",
+     "16.6",
+     "16.6"
+    ],
+    "trozo": "00 companies have issued negative EPS guidance and 26 S&P 500 \ncompanies have issued positive EPS guidance.    \n•••• Valuation:  The forward 12-month P/E ratio for the S&P 500 is 16.6. This P/E ratio is based on Thursday’s closing \nprice (2167.48) and forward 12-month EPS estimate ($130.76). \n \n \n \nTo receive this report via e-mail, please go to:  "
+   }
+  },
+  "hubfs_insight": {
+   "n": 58,
+   "primeros": [
+    "EarningsInsight_010518.pdf",
+    "EarningsInsight_011218.pdf",
+    "EarningsInsight_011918.pdf",
+    "EarningsInsight_012518.pdf",
+    "EarningsInsight_020218.pdf",
+    "EarningsInsight_020918.pdf",
+    "EarningsInsight_021618.pdf",
+    "EarningsInsight_022318.pdf"
+   ],
+   "ultimos": [
+    "EarningsInsight_112417.pdf",
+    "EarningsInsight_120117.pdf",
+    "EarningsInsight_120817.pdf",
+    "EarningsInsight_121417.pdf",
+    "EarningsInsight_122217.pdf"
+   ],
+   "lectura": {
+    "url": "https://insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight2_010518.pdf",
+    "pdf": true,
+    "pe": [
+     "18.4",
+     "18.4"
+    ],
+    "trozo": " S&P 500 companies have issued negative EPS guidance and 35 S&P 500 companies \nhave issued positive EPS guidance. \n• Valuation:  The forward 12-month P/E ratio for the S&P 500 is 18.4. This P/E ratio is above the 5-year average (15.9) and above \nthe 10-year average (14.2). \n• Earnings Scorecard:  For Q4 2017 (with 4% of the companies in the S&P 500"
+   }
+  }
+ }
+}
