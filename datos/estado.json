@@ -1,34 +1,31 @@
 {
- "precios": {
-  "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "fecha_error": "2026-11-29"
- },
+ "_corrida": "2026-11-29T23:05:48Z",
  "bonos": {
   "ok": "2026-11-29",
   "info": {
-   "us": "2026-11-27",
-   "de": "2026-11-27",
    "cn": "2026-11-27",
-   "em_CN": "2026-11-27",
-   "em_KR": "2026-11-27",
+   "de": "2026-11-27",
    "em_BR": "2026-11-27",
-   "em_ZA": "2026-11-27",
+   "em_CN": "2026-11-27",
+   "em_ID": "2026-11-27",
+   "em_KR": "2026-11-27",
    "em_MX": "2026-11-28",
-   "em_ID": "2026-11-27"
+   "em_ZA": "2026-11-27",
+   "us": "2026-11-27"
   },
-  "seg": 14.7
+  "seg": 15.7
  },
- "tes": {
-  "error": "RuntimeError: TES: SUAMECA no devolvió la serie",
-  "fecha_error": "2026-11-29"
+ "construir": {
+  "ok": "2026-11-29"
  },
- "monedas": {
+ "factset": {
   "ok": "2026-11-29",
   "info": {
-   "USD": "2026-11-27",
-   "trm": "2026-11-28"
+   "ultimo": "2026-11-20",
+   "n": 445,
+   "nuevos": 157
   },
-  "seg": 3.3
+  "seg": 2008.4
  },
  "ipc": {
   "ok": "2026-11-29",
@@ -49,16 +46,15 @@
    "BR": "2026-10",
    "ID": "2026-10"
   },
-  "seg": 0.5
+  "seg": 0.6
  },
- "factset": {
+ "monedas": {
   "ok": "2026-11-29",
   "info": {
-   "ultimo": "2026-11-20",
-   "n": 288,
-   "nuevos": 288
+   "USD": "2026-11-27",
+   "trm": "2026-11-28"
   },
-  "seg": 2453.0
+  "seg": 4.7
  },
  "msci": {
   "ok": "2026-11-29",
@@ -83,12 +79,55 @@
     "2026-10-30",
     113
    ],
-   "nuevos": 317
+   "nuevos": 0
   },
-  "seg": 404.3
+  "seg": 236.4
  },
- "construir": {
-  "ok": "2026-11-29"
+ "precios": {
+  "ok": "2026-11-29",
+  "info": {
+   "SPX": [
+    "2026-11-27",
+    "eastmoney"
+   ],
+   "EZU": [
+    "2026-11-27",
+    "eastmoney"
+   ],
+   "MCHI": [
+    "2026-11-27",
+    "eastmoney"
+   ],
+   "EEM": [
+    "2026-11-27",
+    "eastmoney"
+   ],
+   "DXY": [
+    "2026-11-30",
+    "eastmoney"
+   ],
+   "ACWI": [
+    "2026-11-27",
+    "eastmoney"
+   ],
+   "SX5E": [
+    "2026-11-27",
+    "eastmoney"
+   ],
+   "COLCAP": [
+    "2026-11-27",
+    "cnbc"
+   ]
+  },
+  "seg": 3.0
  },
- "_corrida": "2026-11-29T22:24:45Z"
+ "tes": {
+  "ok": "2026-11-29",
+  "info": {
+   "co": "2026-11-20",
+   "n": 2794,
+   "id": 15274
+  },
+  "seg": 0.6
+ }
 }
