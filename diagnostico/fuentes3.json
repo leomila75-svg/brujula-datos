@@ -1,0 +1,570 @@
+{
+ "generado": "2026-11-29T21:14:57Z",
+ "suameca_sin_verificar": {
+  "info_640001": {
+   "status": 200,
+   "ctype": "application/json",
+   "bytes": 2,
+   "head": "[]",
+   "tipo": "list"
+  },
+  "info_853": {
+   "status": 200,
+   "ctype": "application/json",
+   "bytes": 28116,
+   "head": "[\n  {\n    \"id\": 853,\n    \"nombre\": \"Meta de inflación\",\n    \"categoria\": \"Inflación al consumidor\",\n    \"subcategoria\": \"Meta de inflación\",\n    \"unidad\": \"Porcentaje\",\n    \"unidadCorta\": \"%\",\n    \"idPeriodicidad\": 18,\n    \"descripcionPeriodicidad\": \"Anual\",\n    \"idPlan\": \"META_INFLACION\",\n    \"categoriaNivel1\": \"Precios e inflación\",\n    \"categoriaNivel2\": \"Inflación total y meta\",\n    \"categoriaNivel3\": \"Inflación total y meta\",\n    \"ajusteEstacional\": \"\",\n    \"base\": \"\",\n    \"descripcion\": \"Meta de inflación\",\n    \"descripcionCorta\": \"Meta de inflación\",\n    \"fichaTecnica\": [\n      \"https://www.banrep.gov.co/es/junta-directiva-del-banco-republica-reitera-su-meta-inflacion-mediano-plazo-se-mantiene-3\"\n    ],\n    \"fuente\": \"Banco de la República\",\n    \"fechaInicial\": \"1991\",\n    \"fechaFinal\": \"2026\",\n    \"notas\": \"La meta de inflación hace referencia al nivel de inflación anual definido como objetivo por el banco central de un país dentro de un esquema de inflación objetivo. En Colombia la meta de inflación es establecida por la Junta Directiva del Banco de la República y en la actualidad se encuentra en el 3 % anual.\\n\\u003cbr/\\u003e\\u003cbr/\\u003e\\nEn Colombia, la meta de inflac",
+   "tipo": "list",
+   "claves0": [
+    "id",
+    "nombre",
+    "categoria",
+    "subcategoria",
+    "unidad",
+    "unidadCorta",
+    "idPeriodicidad",
+    "descripcionPeriodicidad",
+    "idPlan",
+    "categoriaNivel1",
+    "categoriaNivel2",
+    "categoriaNivel3",
+    "ajusteEstacional",
+    "base",
+    "descripcion",
+    "descripcionCorta",
+    "fichaTecnica",
+    "fuente",
+    "fechaInicial",
+    "fechaFinal",
+    "notas",
+    "fechaUltimoCargue",
+    "geografia",
+    "precio",
+    "periodoReferencia",
+    "fecha",
+    "valor",
+    "numeroDecimales",
+    "feErratas",
+    "definicion",
+    "tipoVisualizacion",
+    "palabrasClave",
+    "isSerie",
+    "tieneHijos",
+    "data",
+    "metadataNotas"
+   ],
+   "n": 1
+  },
+  "datos_640001": {
+   "status": 404,
+   "ctype": "text/html",
+   "bytes": 366,
+   "head": "<!doctype html>\r\n<html lang=\"en\" data-critters-container>\r\n\r\n<head>\r\n<meta charset=\"utf-8\" name=\"estadisticas-banrep\"\r\n\tcontent=\"width=device-width, initial-scale=1.0\">\r\n<title>Estadisticas economicas</title>\r\n</head>\r\n\r\n<body>\r\n\t<h3>Error al cargar la pÃ¡gina, por favor intente mÃ¡s tarde</h3>\r\n\t<a href=\"/estadisticas-economicas/\" >Volver</a>\r\n</body>\r\n\t\r\n</html>"
+  },
+  "cert": {
+   "error": "SSLError: HTTPSConnectionPool(host='suameca.banrep.gov.co', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+  }
+ },
+ "cnbc_buscar": {
+  "colombia": [
+   {
+    "symbolName": null,
+    "companyName": null,
+    "exchangeName": null,
+    "symbolType": null
+   },
+   {
+    "symbolName": "CERX",
+    "companyName": "Colombia Energy Resources, Inc.",
+    "exchangeName": "Over The Counter Mkt",
+    "symbolType": null
+   },
+   {
+    "symbolName": "FCGD",
+    "companyName": "First Colombia Gold Corp",
+    "exchangeName": "Over The Counter Mkt",
+    "symbolType": null
+   },
+   {
+    "symbolName": "COLO",
+    "companyName": "Global X MSCI Colombia ETF",
+    "exchangeName": "NYSE Arca",
+    "symbolType": null
+   },
+   {
+    "symbolName": "CFDZY",
+    "companyName": "Corporacion Financiera Colombiana SA",
+    "exchangeName": "OTCPK",
+    "symbolType": null
+   },
+   {
+    "symbolName": "CRPFY",
+    "companyName": "Corporacion Financiera Colombiana SA",
+    "exchangeName": "OTCPK",
+    "symbolType": null
+   },
+   {
+    "symbolName": "COLO39-BR",
+    "companyName": "Global X MSCI Colombia ETF",
+    "exchangeName": "Sao Paulo Stock Exchange",
+    "symbolType": null
+   }
+  ],
+  "COLCAP": [
+   {
+    "symbolName": null,
+    "companyName": null,
+    "exchangeName": null,
+    "symbolType": null
+   }
+  ],
+  "CO10Y": [
+   {
+    "symbolName": null,
+    "companyName": null,
+    "exchangeName": null,
+    "symbolType": null
+   }
+  ],
+  "cotizaciones": [
+   {
+    "symbol": "COL10Y-CO",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "CO10YT",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "CO10Y",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "COLOM10Y",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "KR10Y-KR",
+    "name": "South Korea 10-yr",
+    "last": "3.798%",
+    "code": 0
+   },
+   {
+    "symbol": "TW10Y-TW",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "IN10Y-IN",
+    "name": "Indian 10-Year",
+    "last": "7.265%",
+    "code": 0
+   },
+   {
+    "symbol": "MX10Y-MX",
+    "name": "Mexico 10 Year Bond",
+    "last": "9.251%",
+    "code": 0
+   },
+   {
+    "symbol": "ZA10Y-ZA",
+    "name": "10Y BOND",
+    "last": "8.755%",
+    "code": 0
+   },
+   {
+    "symbol": "ID10Y-ID",
+    "name": "Indonesia 10-Year",
+    "last": "7.745%",
+    "code": 0
+   },
+   {
+    "symbol": "CN10Y-CN",
+    "name": "China 10 Year Bond",
+    "last": "1.593%",
+    "code": 0
+   },
+   {
+    "symbol": "BR10Y-BR",
+    "name": "Brazil 10 Year Bond",
+    "last": "14.36%",
+    "code": 0
+   },
+   {
+    "symbol": ".COLCAP",
+    "name": "MSCI COLCAP INDEX",
+    "last": "2,407.98",
+    "code": 0
+   },
+   {
+    "symbol": "COLCAP-CO",
+    "name": null,
+    "last": null,
+    "code": 1
+   },
+   {
+    "symbol": "MCHI",
+    "name": "iShares MSCI China ETF",
+    "last": "47.99",
+    "code": 0
+   },
+   {
+    "symbol": "COLO",
+    "name": "Global X MSCI Colombia ETF",
+    "last": "42.93",
+    "code": 0
+   }
+  ],
+  "historia": {
+   "IN10Y-IN": {
+    "n": 0,
+    "desde": null,
+    "hasta": null
+   },
+   "MX10Y-MX": {
+    "n": 2986,
+    "desde": "20160104",
+    "hasta": "20261126"
+   },
+   "ZA10Y-ZA": {
+    "n": 2757,
+    "desde": "20160104",
+    "hasta": "20261126"
+   },
+   "ID10Y-ID": {
+    "n": 2605,
+    "desde": "20160103",
+    "hasta": "20261126"
+   },
+   "CN10Y-CN": {
+    "n": 2768,
+    "desde": "20160104",
+    "hasta": "20261126"
+   },
+   "KR10Y-KR": {
+    "n": 2730,
+    "desde": "20160104",
+    "hasta": "20261126"
+   },
+   "TW10Y-TW": {
+    "n": 0,
+    "desde": null,
+    "hasta": null
+   },
+   ".DXY": {
+    "n": 2966,
+    "desde": "20160101",
+    "hasta": "20261126"
+   }
+  }
+ },
+ "eastmoney_colombia": {
+  "105.COLO": {
+   "nombre": null,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  },
+  "106.COLO": {
+   "nombre": null,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  },
+  "107.COLO": {
+   "nombre": "哥伦比亚ETF-Global X MSCI",
+   "n": 362,
+   "primero": "2025-06-23,29.260,29.331",
+   "ultimo": "2026-11-27,42.350,42.930"
+  },
+  "107.ICOL": {
+   "nombre": null,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  },
+  "105.ICOL": {
+   "nombre": null,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  },
+  "106.GXG": {
+   "nombre": null,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  },
+  "105.GXG": {
+   "nombre": null,
+   "n": 0,
+   "primero": null,
+   "ultimo": null
+  }
+ },
+ "datos_gov_tes": {
+  "tasa cero cupon": [],
+  "TES": [
+   {
+    "id": "uhs6-qp53",
+    "nombre": "ESTABLECIMIENTOS VIGILADOS POR EL INVIMA EN LA DISCIPLINA DE ALIMENTOS",
+    "actualizado": "2025-05-27T16:14:37.000Z"
+   },
+   {
+    "id": "ftie-cafh",
+    "nombre": "Establecimientos Vigilados por el INVIMA en la Disciplina Alimentos  del Municipio de Vill",
+    "actualizado": "2025-05-27T16:14:37.000Z"
+   },
+   {
+    "id": "4znr-kvrq",
+    "nombre": "ESTABLECIMIENTOS VIGILADOS POR EL INVIMA EN LA DISCIPLINA DE ALIMENTOS",
+    "actualizado": "2025-05-27T16:14:37.000Z"
+   },
+   {
+    "id": "279k-xwb7",
+    "nombre": "ESTABLECIMIENTOS VIGILADOS POR EL INVIMA EN LA DISCIPLINA DE ALIMENTOS",
+    "actualizado": "2025-05-27T16:14:37.000Z"
+   },
+   {
+    "id": "729x-t3ya",
+    "nombre": "Establecimientos vigilados por el Invima en la Disciplina de alimentos - Los Patios",
+    "actualizado": "2025-05-27T16:14:37.000Z"
+   },
+   {
+    "id": "9ksa-mf4g",
+    "nombre": "Registro de Deuda Pública",
+    "actualizado": "2021-03-02T06:01:23.000Z"
+   }
+  ],
+  "curva cero cupon": [],
+  "títulos de tesorería": [
+   {
+    "id": "9ksa-mf4g",
+    "nombre": "Registro de Deuda Pública",
+    "actualizado": "2021-03-02T06:01:23.000Z"
+   },
+   {
+    "id": "i4qu-4m63",
+    "nombre": "Inventario cobro coactivo",
+    "actualizado": "2025-08-05T15:52:54.000Z"
+   }
+  ]
+ },
+ "msci_wayback": {
+  "EM": {
+   "meses": 93,
+   "desde": "201508",
+   "por_anio": {
+    "2015": 2,
+    "2016": 3,
+    "2017": 3,
+    "2018": 7,
+    "2019": 6,
+    "2020": 8,
+    "2021": 10,
+    "2022": 11,
+    "2023": 10,
+    "2024": 12,
+    "2025": 11,
+    "2026": 10
+   },
+   "por_url": {
+    "msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111": 93,
+    "msci.com/documents/10199/255599/msci-emerging-markets-index-usd-net.pdf": 3
+   },
+   "primeros": {
+    "msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111": "20150815154404",
+    "msci.com/documents/10199/255599/msci-emerging-markets-index-usd-net.pdf": "20260314071948"
+   }
+  },
+  "China": {
+   "meses": 25,
+   "desde": "201810",
+   "por_anio": {
+    "2018": 1,
+    "2019": 3,
+    "2020": 2,
+    "2021": 2,
+    "2022": 4,
+    "2023": 4,
+    "2024": 2,
+    "2025": 3,
+    "2026": 4
+   },
+   "por_url": {
+    "msci.com/documents/10199/e67c4c7b-b016-4e59-a460-b42574cde2e6": 23,
+    "msci.com/documents/10199/255599/msci-china-index-usd-net.pdf": 3
+   },
+   "primeros": {
+    "msci.com/documents/10199/e67c4c7b-b016-4e59-a460-b42574cde2e6": "20181012164218",
+    "msci.com/documents/10199/255599/msci-china-index-usd-net.pdf": "20260401165834"
+   }
+  },
+  "Colombia": {
+   "meses": 9,
+   "desde": "202008",
+   "por_anio": {
+    "2020": 1,
+    "2022": 4,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "por_url": {
+    "msci.com/documents/10199/6386f1c9-ab47-4185-8196-4f0d0ab3d3cc": 9
+   },
+   "primeros": {
+    "msci.com/documents/10199/6386f1c9-ab47-4185-8196-4f0d0ab3d3cc": "20200818201609"
+   }
+  },
+  "EMU": {
+   "meses": 14,
+   "desde": "201706",
+   "por_anio": {
+    "2017": 1,
+    "2019": 3,
+    "2021": 1,
+    "2022": 2,
+    "2023": 2,
+    "2025": 2,
+    "2026": 3
+   },
+   "por_url": {
+    "msci.com/documents/10199/7395c222-b136-4372-baa7-a4480d7d003c": 14
+   },
+   "primeros": {
+    "msci.com/documents/10199/7395c222-b136-4372-baa7-a4480d7d003c": "20170617074816"
+   }
+  },
+  "ACWI": {
+   "meses": 0,
+   "desde": null,
+   "por_anio": {},
+   "por_url": {},
+   "primeros": {}
+  },
+  "USA": {
+   "meses": 0,
+   "desde": null,
+   "por_anio": {},
+   "por_url": {},
+   "primeros": {}
+  },
+  "muestra_EM": {
+   "ts": "20150815154404",
+   "url": "msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111",
+   "fecha": null,
+   "filas": [
+    [
+     "2.73",
+     "13.57",
+     "11.21",
+     "1.49"
+    ],
+    [
+     "2.44",
+     "18.80",
+     "15.68",
+     "2.17"
+    ],
+    [
+     "2.37",
+     "19.53",
+     "16.00",
+     "2.13"
+    ]
+   ],
+   "trozo": "FUNDAMENTALS ( JUL 31, 2015 )\nDiv Yld (%) P/E P/E Fwd P/BV\n2.73 13.57 11.21 1.49\n2.44 18.80 15.68 2.17\n2.37 19.53 16.00 2.13\nINDEX RISK AND RETURN CHARACTERISTICS ( JUL 31, 2015 )\nANNUALIZED STD DEV (%) 2 SHARPE RATIO  2 , 3 MAXIMUM DRAWDOWN\nTurnover\n(%) 1 3 Y"
+  },
+  "muestra_EMU": {
+   "ts": "20170617074816",
+   "url": "msci.com/documents/10199/7395c222-b136-4372-baa7-a4480d7d003c",
+   "fecha": null,
+   "filas": [
+    [
+     "3.03",
+     "20.74",
+     "14.73",
+     "1.67"
+    ],
+    [
+     "2.41",
+     "21.70",
+     "16.61",
+     "2.32"
+    ],
+    [
+     "2.34",
+     "21.51",
+     "16.24",
+     "2.17"
+    ]
+   ],
+   "trozo": "FUNDAMENTALS  ( MAY 31, 2017 )\nDiv Yld  (%) P/E P/E Fwd P/BV\n3.03 20.74 14.73 1.67\n2.41 21.70 16.61 2.32\n2.34 21.51 16.24 2.17\nINDEX RISK AND RETURN CHARACTERISTICS  ( MAY 31, 2017 )\nANNUALIZED STD DEV (%) 2 SHARPE RATIO  2 , 3 MAXIMUM DRAWDOWN\nTurnover\n(%) 1 "
+  },
+  "muestra_China": {
+   "ts": "20181012164218",
+   "url": "msci.com/documents/10199/e67c4c7b-b016-4e59-a460-b42574cde2e6",
+   "fecha": null,
+   "filas": [
+    [
+     "2.17",
+     "13.29",
+     "11.05",
+     "1.72"
+    ],
+    [
+     "2.70",
+     "13.32",
+     "11.11",
+     "1.65"
+    ],
+    [
+     "2.39",
+     "18.43",
+     "14.89",
+     "2.36"
+    ]
+   ],
+   "trozo": "FUNDAMENTALS  ( SEP 28, 2018 )\nDiv Yld  (%) P/E P/E Fwd P/BV\n2.17 13.29 11.05 1.72\n2.70 13.32 11.11 1.65\n2.39 18.43 14.89 2.36\nINDEX RISK AND RETURN CHARACTERISTICS  ( SEP 28, 2018 )\nANNUALIZED STD DEV (%) 2 SHARPE RATIO  2 , 3 MAXIMUM DRAWDOWN\nTurnover\n(%) 1 "
+  },
+  "muestra_Colombia": {
+   "ts": "20200818201609",
+   "url": "msci.com/documents/10199/6386f1c9-ab47-4185-8196-4f0d0ab3d3cc",
+   "fecha": "JUL 31, 2020",
+   "filas": [
+    [
+     "4.96",
+     "9.21",
+     "9.30",
+     "1.00"
+    ],
+    [
+     "2.36",
+     "17.39",
+     "14.94",
+     "1.76"
+    ],
+    [
+     "2.12",
+     "20.93",
+     "19.65",
+     "2.42"
+    ]
+   ],
+   "trozo": "FUNDAMENTALS  (JUL 31, 2020)\nDiv Yld  (%) P/E P/E Fwd P/BV\n4.96 9.21 9.30 1.00\n2.36 17.39 14.94 1.76\n2.12 20.93 19.65 2.42\nINDEX RISK AND RETURN CHARACTERISTICS  (JUL 31, 2020)\nANNUALIZED STD DEV (%) 2 SHARPE RATIO  2 , 3 MAXIMUM DRAWDOWN\nTurnover\n(%) 1 3 Yr 5"
+  }
+ },
+ "factset_archivo": {
+  "error": "ConnectionError: HTTPConnectionPool(host='web.archive.org', port=80): Max retries exceeded with url: /cdx/search/cdx?url=insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/&fl=timestamp,original,statuscode,mimetype&output=json&matchType=prefix&filter=statuscode:200&from"
+ },
+ "msci_usa_nombres": []
+}
