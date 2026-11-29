@@ -227,7 +227,7 @@ def construir():
         "us": ("Tesoro EE.UU. 10 años", bon.get("us", {}), "Departamento del Tesoro de EE.UU."),
         "ez": ("Bund alemán 10 años", bon.get("de", {}), "Bundesbank"),
         "cn": ("Bono de China 10 años", bon.get("cn", {}), "ChinaBond (vía Eastmoney)"),
-        "em": ("Bonos 10 años emergentes (promedio)", em10, "CNBC (China, India, Corea, Brasil, Sudáfrica, México, Indonesia)"),
+        "em": ("Bonos 10 años emergentes (promedio)", em10, "CNBC (China, Corea, Brasil, Sudáfrica, México, Indonesia; India sin historia pública)"),
         "co": ("TES 10 años (cero cupón)", bon.get("co", {}), "Banco de la República"),
     }
     nombres = {"us": "EE.UU.", "ez": "Zona euro", "cn": "China", "em": "Emergentes", "co": "Colombia"}
