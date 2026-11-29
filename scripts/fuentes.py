@@ -142,7 +142,10 @@ def factset_informe(dia):
         for suf in ("", "A", "a"):
             u = f"{base}EarningsInsight_{tag}{suf}.pdf"
             try:
-                r = get(u, tries=1, timeout=(8, 40))
+                r = get(u, tries=2, timeout=(8, 40), pausa=2)
+                if r.status_code in (403, 429):          # límite de consultas: esperar y reintentar una vez
+                    import time as _t; _t.sleep(15)
+                    r = get(u, tries=1, timeout=(8, 40))
             except Exception:
                 continue
             if r.status_code == 200 and r.content[:4] == b"%PDF":
@@ -221,19 +224,44 @@ def suameca_serie(id_serie):
     return out
 
 
+BUSCADOR = "https://suameca.banrep.gov.co/buscador-de-series/rest/buscadorSeriesRestService/"
+
+
+def _candidatos(obj, out):
+    """Recorre el JSON y junta (id, nombre) de cualquier objeto que parezca una serie."""
+    if isinstance(obj, dict):
+        i = next((obj[k] for k in ("idSerie", "id", "codigoSerie", "idSeries") if k in obj and obj[k] not in (None, "")), None)
+        n = next((obj[k] for k in ("nombreSerie", "nombre", "descripcionSerie", "descripcion", "label", "titulo")
+                  if isinstance(obj.get(k), str)), None)
+        if i is not None and n:
+            try:
+                out.append((int(str(i)), n))
+            except ValueError:
+                pass
+        for v in obj.values():
+            _candidatos(v, out)
+    elif isinstance(obj, list):
+        for v in obj:
+            _candidatos(v, out)
+
+
 def suameca_buscar(patrones):
-    """Busca el id de una serie por su nombre en los listados públicos de SUAMECA."""
-    cands = []
-    for ruta in ("consultaListadoSeries", "consultaMegaMenu", "listarSeriesXCategoria", "consultaMenuXId?idMenu=0"):
+    """Busca el id de una serie por su nombre en el buscador público de SUAMECA."""
+    import urllib.parse as up
+    rutas = [BUSCADOR + "busquedaPalabraClave?palabraClave=" + up.quote("cero cupón"),
+             BUSCADOR + "busquedaPalabraClave?palabraClave=" + up.quote("TES pesos 10 años"),
+             BUSCADOR + "listarSeriesXCategoria"]
+    for ruta in rutas:
         try:
-            txt = get(SUAMECA + ruta, verify=False, tries=1, headers={"Accept": "application/json"}).text
-        except Exception:
+            r = get(ruta, verify=False, tries=2, headers={"Accept": "application/json"}, timeout=(10, 90))
+            js = r.json()
+        except Exception as e:  # noqa
+            log("SUAMECA buscador", ruta[-60:], e)
             continue
-        for a, b in re.findall(r'"id(?:Serie)?"\s*:\s*"?(\d+)"?\s*,\s*"(?:nombre|descripcion)(?:Serie)?"\s*:\s*"([^"]+)"', txt):
-            cands.append((int(a), b))
-        for b, a in re.findall(r'"(?:nombre|descripcion)(?:Serie)?"\s*:\s*"([^"]+)"\s*,\s*"id(?:Serie)?"\s*:\s*"?(\d+)"?', txt):
-            cands.append((int(a), b))
+        cands = []
+        _candidatos(js, cands)
         hits = [(i, n) for i, n in cands if all(re.search(p, n, re.I) for p in patrones)]
+        log("SUAMECA buscador", ruta[-50:], len(cands), "series;", hits[:3])
         if hits:
             return hits[0][0], hits[0][1], ruta
     return None, None, None
@@ -243,7 +271,7 @@ def tes_10y(historia=False, id_guardado=None):
     """Tasa cero cupón de los TES en pesos a 10 años (BanRep). Devuelve (serie, id)."""
     ids = [x for x in (id_guardado, TES_ID) if x]
     if not ids:
-        i, nombre, ruta = suameca_buscar([r"cero cup", r"pesos", r"10 a"])
+        i, nombre, ruta = suameca_buscar([r"cero cup", r"pesos", r"10 a", r"^(?!.*uvr)"])
         log("TES: serie encontrada", i, nombre, ruta)
         if i:
             ids.append(i)

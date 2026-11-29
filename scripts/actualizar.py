@@ -34,28 +34,35 @@ def tarea(nombre):
 
 
 # ================================================================== precios
-PRECIOS_EM = {"SPX": "100.SPX", "EZU": "107.EZU", "MCHI": "105.MCHI", "EEM": "107.EEM",
-              "DXY": "100.UDI", "ACWI": "105.ACWI", "SX5E": "100.SX5E"}
+PRECIOS = {  # clave: (Eastmoney, CNBC)
+    "SPX": ("100.SPX", ".SPX"), "EZU": ("107.EZU", "EZU"), "MCHI": ("105.MCHI", "MCHI"),
+    "EEM": ("107.EEM", "EEM"), "DXY": ("100.UDI", ".DXY"), "ACWI": ("105.ACWI", "ACWI"),
+    "SX5E": ("100.SX5E", ".STOXX50E"), "COLCAP": (None, ".COLCAP"),
+}
 
 
 @tarea("precios")
 def precios():
     pre = leer("precios.json", {})
     info = {}
-    for k, sid in PRECIOS_EM.items():
-        s = F.eastmoney_kline(sid)
-        if len(s) > 100:
+    for k, (em, cn) in PRECIOS.items():
+        s, fuente = {}, None
+        for nombre, fn, sym in (("eastmoney", F.eastmoney_kline, em), ("cnbc", F.cnbc_bars, cn)):
+            if not sym:
+                continue
+            try:
+                s = fn(sym)
+                if len(s) > 100:
+                    fuente = nombre
+                    break
+            except Exception as e:  # noqa
+                log("precio", k, nombre, e)
+            time.sleep(1)
+        if fuente:
             pre[k] = fusionar(pre.get(k), s)
-        info[k] = max(pre.get(k, {"-": 0}))
-    for k, sym in {"COLCAP": ".COLCAP"}.items():
-        s = F.cnbc_bars(sym)
-        if len(s) > 100:
-            pre[k] = fusionar(pre.get(k), s)
-        info[k] = max(pre.get(k, {"-": 0}))
-    # respaldo del S&P 500 y DXY por CNBC si Eastmoney falla
-    for k, sym in {"SPX": ".SPX", "DXY": ".DXY"}.items():
-        if not pre.get(k):
-            pre[k] = F.cnbc_bars(sym)
+        info[k] = (max(pre[k]) if pre.get(k) else None, fuente)
+    if not any(v[1] for v in info.values()):
+        raise RuntimeError("ninguna fuente de precios respondió")
     guardar("precios.json", pre)
     return info
 
@@ -144,7 +151,8 @@ def factset():
         inicio = dt.date(2016, 6, 1)
     else:
         inicio = fecha(max(fs)) + dt.timedelta(days=1)
-    pend = [d for d in viernes(inicio, hoy_) if d.isoformat() not in fs]
+    pend = [d for d in viernes(inicio, hoy_)
+            if d.isoformat() not in fs and (d - dt.timedelta(days=1)).isoformat() not in fs]
     def una(d):
         for dia in (d, d - dt.timedelta(days=1)):
             u, x = F.factset_informe(dia)
@@ -152,7 +160,7 @@ def factset():
                 return dia.isoformat(), dict(x, url=u)
         return None, None
     nuevos = 0
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(3) as ex:
         for f in as_completed([ex.submit(una, d) for d in pend]):
             k, x = f.result()
             if k:
