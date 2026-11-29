@@ -1,0 +1,254 @@
+"""Lectores de cada fuente pública. Cada función devuelve series {fecha ISO: valor}."""
+import csv, io, re, datetime as dt
+from comun import get, pdf_text, log, INICIO
+
+# ================================================================== precios
+def eastmoney_kline(secid, beg=INICIO):
+    """Cierres diarios sin ajustar de Eastmoney (índices y ETF de EE.UU.)."""
+    u = ("https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=" + secid +
+         "&fields1=f1,f2,f3&fields2=f51,f52,f53&klt=101&fqt=0&beg=" + beg.replace("-", "") + "&end=20500101")
+    js = get(u, headers={"Referer": "https://quote.eastmoney.com/"}).json() or {}
+    out = {}
+    for k in ((js.get("data") or {}).get("klines") or []):
+        p = k.split(",")
+        out[p[0]] = float(p[2])
+    return out
+
+
+def cnbc_bars(symbol, beg=INICIO):
+    """Cierres diarios de CNBC (bonos, índices)."""
+    b = beg.replace("-", "") + "000000"
+    e = (dt.date.today() + dt.timedelta(days=1)).strftime("%Y%m%d") + "000000"
+    u = f"https://ts-api.cnbc.com/harmony/app/bars/{symbol}/1D/{b}/{e}/adjusted/EST5EDT.json"
+    js = get(u).json()
+    out = {}
+    for x in (js.get("barData") or {}).get("priceBars") or []:
+        t = x["tradeTime"]
+        out[f"{t[:4]}-{t[4:6]}-{t[6:8]}"] = float(x["close"])
+    return out
+
+
+def cnbc_ultimo(symbols):
+    """Última cotización (para completar el día cuando las barras aún no lo traen)."""
+    u = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=" +
+         "%7C".join(symbols) + "&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1")
+    out = {}
+    for q in get(u).json()["FormattedQuoteResult"]["FormattedQuote"]:
+        if q.get("code") == 0 and q.get("last"):
+            try:
+                v = float(q["last"].replace("%", "").replace(",", ""))
+                out[q["symbol"]] = (q.get("last_time", "")[:10], v)
+            except ValueError:
+                pass
+    return out
+
+
+# ================================================================== bonos
+def treasury_10y(anios):
+    out = {}
+    for y in anios:
+        u = (f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+             f"{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
+        rd = csv.DictReader(io.StringIO(get(u).text))
+        for row in rd:
+            v = row.get("10 Yr")
+            if v:
+                m, d, yy = row["Date"].split("/")
+                out[f"{yy}-{m}-{d}"] = float(v)
+    return out
+
+
+def bundesbank_10y():
+    u = ("https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A"
+         "?format=csv&lang=en")
+    out = {}
+    for line in get(u, timeout=(10, 90)).text.splitlines():
+        p = line.split(",")
+        if len(p) >= 2 and re.match(r"\d{4}-\d{2}-\d{2}$", p[0]) and re.match(r"-?\d+(\.\d+)?$", p[1].strip()):
+            if p[0] >= INICIO:
+                out[p[0]] = float(p[1])
+    return out
+
+
+def eastmoney_bonos(paginas=1, campo="EMM00166466"):
+    """Rendimientos diarios China 10A (EMM00166466) y EE.UU. 10A (EMG00001310)."""
+    out = {}
+    for pg in range(1, paginas + 1):
+        u = ("https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_WEB_TREASURYYIELD&columns=ALL"
+             f"&sortColumns=SOLAR_DATE&sortTypes=-1&pageNumber={pg}&pageSize=500&source=WEB&client=WEB")
+        res = (get(u).json() or {}).get("result") or {}
+        for x in res.get("data") or []:
+            v = x.get(campo)
+            if v is not None:
+                out[x["SOLAR_DATE"][:10]] = float(v)
+        if pg >= (res.get("pages") or 0):
+            break
+    return {k: v for k, v in out.items() if k >= INICIO}
+
+
+# ================================================================== monedas
+def ecb(monedas, inicio=INICIO):
+    """Tasas de referencia del BCE: unidades de cada moneda por 1 EUR."""
+    u = ("https://data-api.ecb.europa.eu/service/data/EXR/D." + "+".join(monedas) +
+         f".EUR.SP00.A?format=csvdata&detail=dataonly&startPeriod={inicio}")
+    rd = csv.DictReader(io.StringIO(get(u, timeout=(10, 120)).text))
+    out = {m: {} for m in monedas}
+    for row in rd:
+        if row.get("OBS_VALUE"):
+            out[row["CURRENCY"]][row["TIME_PERIOD"]] = float(row["OBS_VALUE"])
+    return out
+
+
+def trm(inicio=INICIO):
+    u = ("https://www.datos.gov.co/resource/32sa-8pi3.json?$select=valor,vigenciadesde"
+         f"&$where=vigenciadesde%3E='{inicio}T00:00:00'&$order=vigenciadesde&$limit=6000")
+    return {x["vigenciadesde"][:10]: float(x["valor"]) for x in get(u, timeout=(10, 90)).json()}
+
+
+def bis(flow, key, inicio="2014-01"):
+    """Series del BIS (CSV). Devuelve {REF_AREA: {periodo: valor}}."""
+    u = f"https://stats.bis.org/api/v1/data/{flow}/{key}/all?format=csv&startPeriod={inicio}"
+    rd = csv.DictReader(io.StringIO(get(u, timeout=(10, 120)).text))
+    out = {}
+    for row in rd:
+        if row.get("OBS_VALUE") not in (None, "", "NaN"):
+            out.setdefault(row["REF_AREA"], {})[row["TIME_PERIOD"]] = float(row["OBS_VALUE"])
+    return out
+
+
+# ================================================================== P/U adelantado
+FACTSET_BASES = [
+    "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/",
+    "https://insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/",
+    "https://go.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/",
+]
+
+
+def factset_parse(text):
+    t = re.sub(r"\s+", " ", text)
+    m = re.search(r"forward 12-month P/E ratio (?:for the S&P 500 )?(?:is|was) (\d+\.\d)", t)
+    a10 = re.search(r"10-year average \((\d+\.\d)\)", t)
+    a5 = re.search(r"5-year average \((\d+\.\d)\)", t)
+    eps = re.search(r"forward 12-month EPS estimate \(\$\s?(\d[\d,]*\.\d+)\)", t)
+    px = re.search(r"closing price \((\d[\d,]*\.\d+)\)", t)
+    num = lambda g: float(g.group(1).replace(",", "")) if g else None
+    return {"pe": num(m), "p10": num(a10), "p5": num(a5), "eps": num(eps), "px": num(px)}
+
+
+def factset_informe(dia):
+    """Descarga y lee el Earnings Insight del día (viernes, o el jueves si el viernes fue feriado)."""
+    tag = dia.strftime("%m%d%y")
+    for base in FACTSET_BASES:
+        for suf in ("", "A", "a"):
+            u = f"{base}EarningsInsight_{tag}{suf}.pdf"
+            try:
+                r = get(u, tries=1, timeout=(8, 40))
+            except Exception:
+                continue
+            if r.status_code == 200 and r.content[:4] == b"%PDF":
+                return u, factset_parse(pdf_text(r.content, 10))
+    return None, None
+
+
+MESES = {m: i for i, m in enumerate(["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT",
+                                     "NOV", "DEC"], 1)}
+NUM = r"(\d+\.\d+|na|NA|-)"
+
+
+def msci_parse(text):
+    """Lee una ficha de índice MSCI: fecha de cierre, nombres en orden y filas de fundamentales."""
+    m = re.search(r"FUNDAMENTALS\s*\(\s*([A-Z]{3})\s+(\d{1,2}),\s+(\d{4})\s*\)", text)
+    if not m:
+        return None
+    fecha = dt.date(int(m.group(3)), MESES[m.group(1)], int(m.group(2))).isoformat()
+    i = m.end()
+    seg = text[i:i + 600]
+    rows = re.findall(rf"^\s*{NUM}\s+{NUM}\s+{NUM}\s+{NUM}\s*$", seg, re.M)
+    # nombres en el orden de las tablas de rentabilidad (mismo orden que los fundamentales)
+    names = []
+    for ln in text[:i].splitlines():
+        mm = re.match(r"^(MSCI [^\d\-].*?)\s+(-?\d+\.\d+\s+){5,}-?\d+\.\d+\s*$", ln.strip())
+        if mm:
+            nm = mm.group(1).strip()
+            if nm not in names:
+                names.append(nm)
+    tit = re.search(r"(MSCI [^\n|]+?)\s+Index\s*\((?:USD|EUR|HKD|CNY|COP|GBP|JPY|LOCAL)\)\s*\|", text)
+    def f(x):
+        try:
+            return float(x)
+        except ValueError:
+            return None
+    filas = [{"dy": f(a), "pe": f(b), "pef": f(c), "pb": f(d)} for a, b, c, d in rows]
+    titulo = tit.group(1).strip() if tit else None
+    if titulo and titulo not in names and len(names) == len(filas) - 1:
+        names = [titulo] + names          # el nombre propio se partió en dos líneas
+    return {"fecha": fecha, "titulo": titulo, "nombres": names, "filas": filas}
+
+
+def msci_valor(parsed, alias):
+    """P/U adelantado del índice buscado dentro de una ficha (propio o comparador)."""
+    if not parsed or not parsed["filas"]:
+        return None
+    names, filas = parsed["nombres"], parsed["filas"]
+    if len(names) == len(filas):
+        for nm, fila in zip(names, filas):
+            if nm in alias:
+                return fila["pef"]
+        return None
+    if parsed.get("titulo") in alias:
+        return filas[0]["pef"]
+    return None
+
+
+# ================================================================== TES (Banco de la República, SUAMECA)
+SUAMECA = "https://suameca.banrep.gov.co/estadisticas-economicas-back/rest/estadisticaEconomicaRestService/"
+TES_ID = None          # se descubre por nombre la primera vez y queda guardado en datos/crudos/bonos.json
+
+
+def suameca_serie(id_serie):
+    """Serie completa de SUAMECA: lista [[milisegundos, valor], ...] -> {fecha: valor}.
+    (El certificado del sitio no trae la cadena intermedia; los datos son públicos.)"""
+    js = get(SUAMECA + f"consultaInformacionSerie?idSerie={id_serie}", verify=False,
+             headers={"Accept": "application/json"}, timeout=(10, 90)).json()
+    if not js:
+        return {}
+    out = {}
+    for ms, v in js[0].get("data") or []:
+        if v is None:
+            continue
+        d = (dt.datetime(1970, 1, 1) + dt.timedelta(milliseconds=ms) - dt.timedelta(hours=5)).date()
+        out[d.isoformat()] = float(v)
+    return out
+
+
+def suameca_buscar(patrones):
+    """Busca el id de una serie por su nombre en los listados públicos de SUAMECA."""
+    cands = []
+    for ruta in ("consultaListadoSeries", "consultaMegaMenu", "listarSeriesXCategoria", "consultaMenuXId?idMenu=0"):
+        try:
+            txt = get(SUAMECA + ruta, verify=False, tries=1, headers={"Accept": "application/json"}).text
+        except Exception:
+            continue
+        for a, b in re.findall(r'"id(?:Serie)?"\s*:\s*"?(\d+)"?\s*,\s*"(?:nombre|descripcion)(?:Serie)?"\s*:\s*"([^"]+)"', txt):
+            cands.append((int(a), b))
+        for b, a in re.findall(r'"(?:nombre|descripcion)(?:Serie)?"\s*:\s*"([^"]+)"\s*,\s*"id(?:Serie)?"\s*:\s*"?(\d+)"?', txt):
+            cands.append((int(a), b))
+        hits = [(i, n) for i, n in cands if all(re.search(p, n, re.I) for p in patrones)]
+        if hits:
+            return hits[0][0], hits[0][1], ruta
+    return None, None, None
+
+
+def tes_10y(historia=False, id_guardado=None):
+    """Tasa cero cupón de los TES en pesos a 10 años (BanRep). Devuelve (serie, id)."""
+    ids = [x for x in (id_guardado, TES_ID) if x]
+    if not ids:
+        i, nombre, ruta = suameca_buscar([r"cero cup", r"pesos", r"10 a"])
+        log("TES: serie encontrada", i, nombre, ruta)
+        if i:
+            ids.append(i)
+    for i in ids:
+        s = suameca_serie(i)
+        if len(s) > 100:
+            return {k: v for k, v in s.items() if k >= INICIO}, i
+    return {}, None

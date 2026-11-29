@@ -1,0 +1,314 @@
+"""Actualización diaria (y carga histórica) de los datos de Valoración.
+
+Uso:
+  python scripts/actualizar.py            # diario: trae lo reciente y rearma valoracion.json
+  python scripts/actualizar.py --historia # además reconstruye 10 años (FactSet y fichas MSCI archivadas)
+"""
+import sys, json, os, re, time, datetime as dt, traceback
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from comun import get, leer, guardar, fusionar, log, hoy, fecha, pdf_text, INICIO, RAIZ
+import fuentes as F
+import construir
+
+HISTORIA = "--historia" in sys.argv
+ESTADO = leer("estado.json", {})
+
+
+def tarea(nombre):
+    def deco(fn):
+        def run():
+            t0 = time.time()
+            try:
+                info = fn()
+                ESTADO[nombre] = {"ok": hoy(), "info": info, "seg": round(time.time() - t0, 1)}
+                log(f"✓ {nombre}", info)
+            except Exception as e:  # noqa
+                prev = ESTADO.get(nombre, {})
+                prev.update({"error": f"{type(e).__name__}: {e}"[:300], "fecha_error": hoy()})
+                ESTADO[nombre] = prev
+                log(f"✗ {nombre}", e)
+                traceback.print_exc()
+        run.__name__ = nombre
+        return run
+    return deco
+
+
+# ================================================================== precios
+PRECIOS_EM = {"SPX": "100.SPX", "EZU": "107.EZU", "MCHI": "105.MCHI", "EEM": "107.EEM",
+              "DXY": "100.UDI", "ACWI": "105.ACWI", "SX5E": "100.SX5E"}
+
+
+@tarea("precios")
+def precios():
+    pre = leer("precios.json", {})
+    info = {}
+    for k, sid in PRECIOS_EM.items():
+        s = F.eastmoney_kline(sid)
+        if len(s) > 100:
+            pre[k] = fusionar(pre.get(k), s)
+        info[k] = max(pre.get(k, {"-": 0}))
+    for k, sym in {"COLCAP": ".COLCAP"}.items():
+        s = F.cnbc_bars(sym)
+        if len(s) > 100:
+            pre[k] = fusionar(pre.get(k), s)
+        info[k] = max(pre.get(k, {"-": 0}))
+    # respaldo del S&P 500 y DXY por CNBC si Eastmoney falla
+    for k, sym in {"SPX": ".SPX", "DXY": ".DXY"}.items():
+        if not pre.get(k):
+            pre[k] = F.cnbc_bars(sym)
+    guardar("precios.json", pre)
+    return info
+
+
+# ================================================================== bonos
+EM_BONOS = {"CN": "CN10Y-CN", "IN": "IN10Y-IN", "KR": "KR10Y-KR", "BR": "BR10Y-BR", "ZA": "ZA10Y-ZA",
+            "MX": "MX10Y-MX", "ID": "ID10Y-ID"}
+
+
+@tarea("bonos")
+def bonos():
+    bon = leer("bonos.json", {})
+    y0 = int(INICIO[:4])
+    anios = range(y0, dt.date.today().year + 1) if (HISTORIA or not bon.get("us")) else [dt.date.today().year]
+    bon["us"] = fusionar(bon.get("us"), F.treasury_10y(anios))
+    bon["de"] = fusionar(bon.get("de"), F.bundesbank_10y())
+    try:
+        cn = F.eastmoney_bonos(paginas=8 if (HISTORIA or not bon.get("cn")) else 1)
+    except Exception:
+        cn = F.cnbc_bars("CN10Y-CN")
+    bon["cn"] = fusionar(bon.get("cn"), cn)
+    for c, sym in EM_BONOS.items():
+        try:
+            s = F.cnbc_bars(sym)
+            if s:
+                bon["em_" + c] = fusionar(bon.get("em_" + c), s)
+        except Exception as e:  # noqa
+            log("bono EM", c, e)
+    guardar("bonos.json", bon)
+    return {k: max(v) if v else None for k, v in bon.items() if isinstance(v, dict)}
+
+
+@tarea("tes")
+def tes():
+    bon = leer("bonos.json", {})
+    s, i = F.tes_10y(historia=HISTORIA or not bon.get("co"), id_guardado=bon.get("_tes_id"))
+    if s:
+        bon["co"] = fusionar(bon.get("co"), s)
+        bon["_tes_id"] = i
+        guardar("bonos.json", bon)
+    else:
+        raise RuntimeError("TES: SUAMECA no devolvió la serie")
+    return {"co": max(bon["co"]), "n": len(bon["co"]), "id": i}
+
+
+# ================================================================== monedas e IPC
+ECB_MONEDAS = ["USD", "CNY", "JPY", "GBP", "CAD", "SEK", "CHF", "INR", "KRW", "BRL", "ZAR", "MXN", "IDR"]
+
+
+@tarea("monedas")
+def monedas():
+    fx = leer("monedas.json", {})
+    vacio = not fx.get("ecb")
+    ini = INICIO if (HISTORIA or vacio) else (dt.date.today() - dt.timedelta(days=40)).isoformat()
+    nuevo = F.ecb(ECB_MONEDAS, ini)
+    fx.setdefault("ecb", {})
+    for m, s in nuevo.items():
+        fx["ecb"][m] = fusionar(fx["ecb"].get(m), s)
+    fx["trm"] = fusionar(fx.get("trm"), F.trm(INICIO if (HISTORIA or not fx.get("trm")) else ini))
+    guardar("monedas.json", fx)
+    return {"USD": max(fx["ecb"]["USD"]), "trm": max(fx["trm"])}
+
+
+@tarea("ipc")
+def ipc():
+    areas = "US+XM+CN+CO+JP+GB+CA+SE+CH+IN+KR+BR+ZA+MX+ID"
+    s = F.bis("WS_LONG_CPI", f"M.{areas}.628", "2014-01")
+    if len(s) >= 10:
+        guardar("ipc.json", s)
+    return {a: max(v) for a, v in s.items()}
+
+
+# ================================================================== FactSet (EE.UU.)
+def viernes(desde, hasta):
+    d = desde + dt.timedelta(days=(4 - desde.weekday()) % 7)
+    while d <= hasta:
+        yield d
+        d += dt.timedelta(days=7)
+
+
+@tarea("factset")
+def factset():
+    fs = leer("pe_factset.json", {})
+    hoy_ = dt.date.today()
+    if HISTORIA or not fs:
+        inicio = dt.date(2016, 6, 1)
+    else:
+        inicio = fecha(max(fs)) + dt.timedelta(days=1)
+    pend = [d for d in viernes(inicio, hoy_) if d.isoformat() not in fs]
+    def una(d):
+        for dia in (d, d - dt.timedelta(days=1)):
+            u, x = F.factset_informe(dia)
+            if x and x.get("pe"):
+                return dia.isoformat(), dict(x, url=u)
+        return None, None
+    nuevos = 0
+    with ThreadPoolExecutor(6) as ex:
+        for f in as_completed([ex.submit(una, d) for d in pend]):
+            k, x = f.result()
+            if k:
+                fs[k] = x; nuevos += 1
+    # informes antiguos que solo están en el Internet Archive
+    if HISTORIA:
+        nuevos += factset_archivo(fs)
+    guardar("pe_factset.json", dict(sorted(fs.items())))
+    return {"ultimo": max(fs) if fs else None, "n": len(fs), "nuevos": nuevos}
+
+
+def factset_archivo(fs):
+    n = 0
+    for pref in ("insight.factset.com/hubfs/Resources%20Section/Research%20Desk/Earnings%20Insight/",
+                 "factset.com/websitefiles/PDFs/earningsinsight/"):
+        q = ("http://web.archive.org/cdx/search/cdx?url=" + pref + "&matchType=prefix&fl=timestamp,original"
+             "&filter=statuscode:200&from=2016&to=2019&collapse=urlkey&output=json&limit=5000")
+        try:
+            rows = get(q, timeout=(10, 120)).json()[1:]
+        except Exception as e:  # noqa
+            log("CDX FactSet", e); continue
+        for ts, url in rows:
+            m = re.search(r"nsight2?_(\d{2})(\d{2})(\d{2})(?:[Aa])?\.pdf", url) or \
+                re.search(r"nsight_(\d{1,2})\.(\d{1,2})\.(\d{2})", url)
+            if not m:
+                continue
+            try:
+                d = dt.date(2000 + int(m.group(3)), int(m.group(1)), int(m.group(2)))
+            except ValueError:
+                continue
+            if d.isoformat() in fs or d < dt.date(2016, 6, 1):
+                continue
+            try:
+                r = get(f"https://web.archive.org/web/{ts}id_/{url}", timeout=(10, 90), tries=2)
+                if r.content[:4] == b"%PDF":
+                    x = F.factset_parse(pdf_text(r.content, 10))
+                    if x.get("pe"):
+                        fs[d.isoformat()] = dict(x, url="wayback:" + url); n += 1
+            except Exception as e:  # noqa
+                log("Wayback FactSet", url, e)
+            time.sleep(1)
+    return n
+
+
+# ================================================================== fichas MSCI
+MSCI_ACTUAL = {
+    "ez": ["7395c222-b136-4372-baa7-a4480d7d003c", "255599/msci-emu-index-net.pdf"],
+    "cn": ["e67c4c7b-b016-4e59-a460-b42574cde2e6", "255599/msci-china-index-usd-net.pdf"],
+    "em": ["c0db0a48-01f2-4ba9-ad01-226fd5678111", "255599/msci-emerging-markets-index-usd-net.pdf"],
+    "co": ["6386f1c9-ab47-4185-8196-4f0d0ab3d3cc"],
+    "acwi": ["255599/msci-acwi-net.pdf", "a71b65b5-d0ea-4b5c-a709-24b1213bc3c5"],
+}
+ALIAS = {
+    "ez": {"MSCI EMU", "MSCI EMU (USD)", "MSCI EMU (Local)", "MSCI EMU (EUR)"},
+    "cn": {"MSCI China"},
+    "em": {"MSCI Emerging Markets", "MSCI EM"},
+    "co": {"MSCI Colombia"},
+    "acwi": {"MSCI ACWI"},
+}
+from fuentes_msci import MSCI_ARCHIVO  # noqa: E402  (UUID de fichas que traen cada índice)
+
+
+def registrar(ms, parsed, fuente):
+    nuevos = 0
+    for r, alias in ALIAS.items():
+        v = F.msci_valor(parsed, alias)
+        if v:
+            cur = ms.setdefault(r, {}).get(parsed["fecha"])
+            if cur is None:
+                ms[r][parsed["fecha"]] = {"pef": v, "fuente": fuente}; nuevos += 1
+            elif abs(cur["pef"] - v) > 0.02:
+                ms.setdefault("_conflictos", []).append([r, parsed["fecha"], cur["pef"], v, fuente])
+    return nuevos
+
+
+@tarea("msci")
+def msci():
+    ms = leer("pe_msci.json", {})
+    nuevos = 0
+    for r, docs in MSCI_ACTUAL.items():
+        for doc in docs:
+            try:
+                rr = get("https://www.msci.com/documents/10199/" + doc, timeout=(10, 60))
+                if rr.content[:4] != b"%PDF":
+                    continue
+                p = F.msci_parse(pdf_text(rr.content, 2))
+                if p:
+                    nuevos += registrar(ms, p, doc[:8])
+                    break
+            except Exception as e:  # noqa
+                log("MSCI", doc, e)
+    if HISTORIA:
+        nuevos += msci_archivo(ms)
+    ms["_conflictos"] = ms.get("_conflictos", [])[-200:]
+    guardar("pe_msci.json", ms)
+    return {r: (max(ms[r]), len(ms[r])) for r in ALIAS if ms.get(r)} | {"nuevos": nuevos}
+
+
+def msci_archivo(ms):
+    """Recorre las capturas mensuales del Internet Archive de cada ficha y guarda todos los P/U
+    adelantados que encuentre (del índice propio y de los comparadores)."""
+    hechos = set(ms.get("_capturas", []))
+    tareas = []
+    for grupo, uids in MSCI_ARCHIVO.items():
+        for uid in uids:
+            for host in ("msci.com", "support.msci.com"):
+                q = ("http://web.archive.org/cdx/search/cdx?url=" + host + "/documents/10199/" + uid +
+                     "&fl=timestamp,original,mimetype&filter=statuscode:200&collapse=timestamp:6&output=json")
+                try:
+                    rows = get(q, timeout=(10, 90)).json()[1:]
+                except Exception as e:  # noqa
+                    log("CDX", uid, e); rows = []
+                for ts, orig, mime in rows:
+                    key = uid[:8] + ":" + ts[:6]
+                    if key not in hechos and ("pdf" in mime or mime in ("unk", "application/octet-stream")):
+                        tareas.append((ts, orig, uid))
+                time.sleep(1)
+    log("capturas MSCI por leer:", len(tareas))
+    nuevos = 0
+    def leer_cap(t):
+        ts, orig, uid = t
+        r = get(f"https://web.archive.org/web/{ts}id_/{orig}", timeout=(10, 90), tries=2, pausa=5)
+        if r.content[:4] != b"%PDF":
+            return None
+        return F.msci_parse(pdf_text(r.content, 2)), uid, ts
+    with ThreadPoolExecutor(3) as ex:
+        futs = [ex.submit(leer_cap, t) for t in tareas]
+        for i, f in enumerate(as_completed(futs)):
+            try:
+                res = f.result()
+            except Exception as e:  # noqa
+                continue
+            if res and res[0]:
+                nuevos += registrar(ms, res[0], "wb:" + res[1][:8])
+                hechos.add(res[1][:8] + ":" + res[2][:6])
+            if i % 50 == 0:
+                log(f"  {i}/{len(tareas)} capturas, {nuevos} datos nuevos")
+    ms["_capturas"] = sorted(hechos)
+    return nuevos
+
+
+def main():
+    log("Inicio", "historia" if HISTORIA else "diario")
+    for fn in (precios, bonos, tes, monedas, ipc, factset, msci):
+        fn()
+    try:
+        construir.construir()
+        ESTADO["construir"] = {"ok": hoy()}
+    except Exception as e:  # noqa
+        traceback.print_exc()
+        ESTADO["construir"] = {"error": str(e)[:300], "fecha_error": hoy()}
+    ESTADO["_corrida"] = dt.datetime.utcnow().isoformat(timespec="seconds") + "Z"
+    with open(os.path.join(RAIZ, "datos", "estado.json"), "w") as fh:
+        json.dump(ESTADO, fh, ensure_ascii=False, indent=1)
+    guardar("estado.json", ESTADO)
+
+
+if __name__ == "__main__":
+    main()
