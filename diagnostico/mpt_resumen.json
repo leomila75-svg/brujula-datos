@@ -1,0 +1,564 @@
+{
+ "fecha": "2026-11-27",
+ "ventanas": {
+  "2026-11-19": {
+   "2026-12-16": {
+    "Prob: cut": 1.16,
+    "Prob: hike": 98.17,
+    "Rate: 25th percentile": 424.38,
+    "Rate: 75th percentile": 432.4,
+    "Rate: mean": 429.01
+   },
+   "2027-03-17": {
+    "Prob: cut": 4.31,
+    "Prob: hike": 92.27,
+    "Rate: 25th percentile": 438.62,
+    "Rate: 75th percentile": 477.64,
+    "Rate: mean": 455.5
+   },
+   "2027-06-16": {
+    "Prob: cut": 10.19,
+    "Prob: hike": 85.56,
+    "Rate: 25th percentile": 434.38,
+    "Rate: 75th percentile": 513.53,
+    "Rate: mean": 468.46
+   },
+   "2027-09-15": {
+    "Prob: cut": 14.22,
+    "Prob: hike": 81.27,
+    "Rate: 25th percentile": 423.41,
+    "Rate: 75th percentile": 530.32,
+    "Rate: mean": 470.89
+   },
+   "2027-12-15": {
+    "Prob: cut": 17.58,
+    "Prob: hike": 77.18,
+    "Rate: 25th percentile": 408.38,
+    "Rate: 75th percentile": 537.33,
+    "Rate: mean": 467.01
+   },
+   "2028-03-15": {
+    "Prob: cut": 20.61,
+    "Prob: hike": 73.46,
+    "Rate: 25th percentile": 394.2,
+    "Rate: 75th percentile": 538.56,
+    "Rate: mean": 461.84
+   },
+   "2028-06-21": {
+    "Prob: cut": 23.35,
+    "Prob: hike": 70.38,
+    "Rate: 25th percentile": 382.17,
+    "Rate: 75th percentile": 541.22,
+    "Rate: mean": 457.11
+   },
+   "2028-09-20": {
+    "Prob: cut": 25.15,
+    "Prob: hike": 68.44,
+    "Rate: 25th percentile": 374.34,
+    "Rate: 75th percentile": 543.25,
+    "Rate: mean": 454.21
+   },
+   "2028-12-20": {
+    "Prob: cut": 26.76,
+    "Prob: hike": 66.8,
+    "Rate: 25th percentile": 367.09,
+    "Rate: 75th percentile": 545.51,
+    "Rate: mean": 452.45
+   },
+   "2029-03-21": {
+    "Prob: cut": 28.09,
+    "Prob: hike": 64.75,
+    "Rate: 25th percentile": 362.47,
+    "Rate: 75th percentile": 541.61,
+    "Rate: mean": 451.01
+   },
+   "2029-06-20": {
+    "Prob: cut": 29.22,
+    "Prob: hike": 64.77,
+    "Rate: 25th percentile": 353.75,
+    "Rate: 75th percentile": 546.18,
+    "Rate: mean": 450.05
+   },
+   "2029-09-19": {
+    "Prob: cut": 31.49,
+    "Prob: hike": 62.36,
+    "Rate: 25th percentile": 343.49,
+    "Rate: 75th percentile": 552.14,
+    "Rate: mean": 449.47
+   },
+   "2029-12-19": {
+    "Prob: cut": 60.49,
+    "Prob: hike": 36.16,
+    "Rate: 25th percentile": 176.9,
+    "Rate: 75th percentile": 516.16,
+    "Rate: mean": 449.5
+   }
+  },
+  "2026-11-20": {
+   "2026-12-16": {
+    "Prob: cut": 2.27,
+    "Prob: hike": 94.22,
+    "Rate: 25th percentile": 419.52,
+    "Rate: 75th percentile": 430.14,
+    "Rate: mean": 423.52
+   },
+   "2027-03-17": {
+    "Prob: cut": 8.41,
+    "Prob: hike": 85.1,
+    "Rate: 25th percentile": 420.51,
+    "Rate: 75th percentile": 471.6,
+    "Rate: mean": 441.97
+   },
+   "2027-06-16": {
+    "Prob: cut": 15.67,
+    "Prob: hike": 79.24,
+    "Rate: 25th percentile": 413.93,
+    "Rate: 75th percentile": 502.13,
+    "Rate: mean": 450.51
+   },
+   "2027-09-15": {
+    "Prob: cut": 19.44,
+    "Prob: hike": 74.61,
+    "Rate: 25th percentile": 398.61,
+    "Rate: 75th percentile": 518.45,
+    "Rate: mean": 451.0
+   },
+   "2027-12-15": {
+    "Prob: cut": 23.62,
+    "Prob: hike": 69.85,
+    "Rate: 25th percentile": 380.88,
+    "Rate: 75th percentile": 525.99,
+    "Rate: mean": 445.98
+   },
+   "2028-03-15": {
+    "Prob: cut": 27.28,
+    "Prob: hike": 65.87,
+    "Rate: 25th percentile": 365.25,
+    "Rate: 75th percentile": 525.09,
+    "Rate: mean": 439.81
+   },
+   "2028-06-21": {
+    "Prob: cut": 29.74,
+    "Prob: hike": 63.47,
+    "Rate: 25th percentile": 354.4,
+    "Rate: 75th percentile": 528.01,
+    "Rate: mean": 436.02
+   },
+   "2028-09-20": {
+    "Prob: cut": 31.79,
+    "Prob: hike": 61.49,
+    "Rate: 25th percentile": 344.68,
+    "Rate: 75th percentile": 531.42,
+    "Rate: mean": 433.26
+   },
+   "2028-12-20": {
+    "Prob: cut": 32.87,
+    "Prob: hike": 60.59,
+    "Rate: 25th percentile": 337.77,
+    "Rate: 75th percentile": 533.99,
+    "Rate: mean": 431.97
+   },
+   "2029-03-21": {
+    "Prob: cut": 32.62,
+    "Prob: hike": 60.14,
+    "Rate: 25th percentile": 342.69,
+    "Rate: 75th percentile": 526.79,
+    "Rate: mean": 431.46
+   },
+   "2029-06-20": {
+    "Prob: cut": 34.51,
+    "Prob: hike": 59.06,
+    "Rate: 25th percentile": 328.31,
+    "Rate: 75th percentile": 542.59,
+    "Rate: mean": 431.54
+   },
+   "2029-09-19": {
+    "Prob: cut": 35.25,
+    "Prob: hike": 58.57,
+    "Rate: 25th percentile": 323.49,
+    "Rate: 75th percentile": 539.38,
+    "Rate: mean": 432.18
+   },
+   "2029-12-19": {
+    "Prob: cut": 58.84,
+    "Prob: hike": 37.71,
+    "Rate: 25th percentile": 181.26,
+    "Rate: 75th percentile": 525.96,
+    "Rate: mean": 433.0
+   }
+  },
+  "2026-11-23": {
+   "2026-12-16": {
+    "Prob: cut": 1.29,
+    "Prob: hike": 97.07,
+    "Rate: 25th percentile": 424.26,
+    "Rate: 75th percentile": 432.03,
+    "Rate: mean": 428.02
+   },
+   "2027-03-17": {
+    "Prob: cut": 5.58,
+    "Prob: hike": 89.2,
+    "Rate: 25th percentile": 432.24,
+    "Rate: 75th percentile": 474.85,
+    "Rate: mean": 449.99
+   },
+   "2027-06-16": {
+    "Prob: cut": 12.97,
+    "Prob: hike": 81.91,
+    "Rate: 25th percentile": 422.18,
+    "Rate: 75th percentile": 506.53,
+    "Rate: mean": 458.5
+   },
+   "2027-09-15": {
+    "Prob: cut": 18.04,
+    "Prob: hike": 76.5,
+    "Rate: 25th percentile": 405.58,
+    "Rate: 75th percentile": 521.45,
+    "Rate: mean": 457.99
+   },
+   "2027-12-15": {
+    "Prob: cut": 22.59,
+    "Prob: hike": 71.15,
+    "Rate: 25th percentile": 385.42,
+    "Rate: 75th percentile": 526.98,
+    "Rate: mean": 450.99
+   },
+   "2028-03-15": {
+    "Prob: cut": 26.18,
+    "Prob: hike": 66.77,
+    "Rate: 25th percentile": 370.16,
+    "Rate: 75th percentile": 524.25,
+    "Rate: mean": 442.97
+   },
+   "2028-06-21": {
+    "Prob: cut": 29.15,
+    "Prob: hike": 63.73,
+    "Rate: 25th percentile": 357.86,
+    "Rate: 75th percentile": 526.59,
+    "Rate: mean": 437.99
+   },
+   "2028-09-20": {
+    "Prob: cut": 31.01,
+    "Prob: hike": 62.15,
+    "Rate: 25th percentile": 348.42,
+    "Rate: 75th percentile": 527.39,
+    "Rate: mean": 434.74
+   },
+   "2028-12-20": {
+    "Prob: cut": 32.62,
+    "Prob: hike": 60.74,
+    "Rate: 25th percentile": 339.48,
+    "Rate: 75th percentile": 532.73,
+    "Rate: mean": 433.48
+   },
+   "2029-03-21": {
+    "Prob: cut": 32.51,
+    "Prob: hike": 60.59,
+    "Rate: 25th percentile": 341.3,
+    "Rate: 75th percentile": 531.8,
+    "Rate: mean": 433.04
+   },
+   "2029-06-20": {
+    "Prob: cut": 34.09,
+    "Prob: hike": 59.49,
+    "Rate: 25th percentile": 330.28,
+    "Rate: 75th percentile": 535.54,
+    "Rate: mean": 432.98
+   },
+   "2029-09-19": {
+    "Prob: cut": 35.12,
+    "Prob: hike": 58.65,
+    "Rate: 25th percentile": 324.9,
+    "Rate: 75th percentile": 540.31,
+    "Rate: mean": 433.51
+   },
+   "2029-12-19": {
+    "Prob: cut": 62.91,
+    "Prob: hike": 33.86,
+    "Rate: 25th percentile": 168.0,
+    "Rate: 75th percentile": 494.44,
+    "Rate: mean": 434.5
+   }
+  },
+  "2026-11-24": {
+   "2026-12-16": {
+    "Prob: cut": 1.27,
+    "Prob: hike": 97.93,
+    "Rate: 25th percentile": 424.4,
+    "Rate: 75th percentile": 432.02,
+    "Rate: mean": 428.02
+   },
+   "2027-03-17": {
+    "Prob: cut": 4.64,
+    "Prob: hike": 90.95,
+    "Rate: 25th percentile": 436.09,
+    "Rate: 75th percentile": 476.63,
+    "Rate: mean": 452.49
+   },
+   "2027-06-16": {
+    "Prob: cut": 11.9,
+    "Prob: hike": 83.68,
+    "Rate: 25th percentile": 429.03,
+    "Rate: 75th percentile": 509.19,
+    "Rate: mean": 462.49
+   },
+   "2027-09-15": {
+    "Prob: cut": 17.08,
+    "Prob: hike": 77.73,
+    "Rate: 25th percentile": 410.3,
+    "Rate: 75th percentile": 523.42,
+    "Rate: mean": 460.97
+   },
+   "2027-12-15": {
+    "Prob: cut": 21.58,
+    "Prob: hike": 72.53,
+    "Rate: 25th percentile": 390.47,
+    "Rate: 75th percentile": 525.95,
+    "Rate: mean": 452.51
+   },
+   "2028-03-15": {
+    "Prob: cut": 25.61,
+    "Prob: hike": 67.39,
+    "Rate: 25th percentile": 372.49,
+    "Rate: 75th percentile": 522.44,
+    "Rate: mean": 442.45
+   },
+   "2028-06-21": {
+    "Prob: cut": 29.0,
+    "Prob: hike": 63.74,
+    "Rate: 25th percentile": 358.77,
+    "Rate: 75th percentile": 522.32,
+    "Rate: mean": 436.47
+   },
+   "2028-09-20": {
+    "Prob: cut": 31.11,
+    "Prob: hike": 61.69,
+    "Rate: 25th percentile": 349.23,
+    "Rate: 75th percentile": 523.16,
+    "Rate: mean": 432.24
+   },
+   "2028-12-20": {
+    "Prob: cut": 32.95,
+    "Prob: hike": 60.02,
+    "Rate: 25th percentile": 339.66,
+    "Rate: 75th percentile": 526.87,
+    "Rate: mean": 429.98
+   },
+   "2029-03-21": {
+    "Prob: cut": 34.67,
+    "Prob: hike": 58.54,
+    "Rate: 25th percentile": 331.8,
+    "Rate: 75th percentile": 531.37,
+    "Rate: mean": 429.04
+   },
+   "2029-06-20": {
+    "Prob: cut": 34.54,
+    "Prob: hike": 58.5,
+    "Rate: 25th percentile": 332.43,
+    "Rate: 75th percentile": 532.02,
+    "Rate: mean": 428.99
+   },
+   "2029-09-19": {
+    "Prob: cut": 34.56,
+    "Prob: hike": 58.57,
+    "Rate: 25th percentile": 331.03,
+    "Rate: 75th percentile": 523.73,
+    "Rate: mean": 429.52
+   },
+   "2029-12-19": {
+    "Prob: cut": 62.32,
+    "Prob: hike": 34.72,
+    "Rate: 25th percentile": 162.43,
+    "Rate: 75th percentile": 510.42,
+    "Rate: mean": 430.5
+   }
+  },
+  "2026-11-25": {
+   "2026-12-16": {
+    "Prob: cut": 1.39,
+    "Prob: hike": 96.9,
+    "Rate: 25th percentile": 423.12,
+    "Rate: 75th percentile": 431.72,
+    "Rate: mean": 426.52
+   },
+   "2027-03-17": {
+    "Prob: cut": 5.32,
+    "Prob: hike": 89.64,
+    "Rate: 25th percentile": 432.38,
+    "Rate: 75th percentile": 474.84,
+    "Rate: mean": 449.48
+   },
+   "2027-06-16": {
+    "Prob: cut": 12.8,
+    "Prob: hike": 82.51,
+    "Rate: 25th percentile": 426.01,
+    "Rate: 75th percentile": 505.97,
+    "Rate: mean": 459.0
+   },
+   "2027-09-15": {
+    "Prob: cut": 17.98,
+    "Prob: hike": 76.83,
+    "Rate: 25th percentile": 406.95,
+    "Rate: 75th percentile": 520.35,
+    "Rate: mean": 456.98
+   },
+   "2027-12-15": {
+    "Prob: cut": 22.85,
+    "Prob: hike": 70.99,
+    "Rate: 25th percentile": 384.58,
+    "Rate: 75th percentile": 524.61,
+    "Rate: mean": 448.48
+   },
+   "2028-03-15": {
+    "Prob: cut": 27.08,
+    "Prob: hike": 65.93,
+    "Rate: 25th percentile": 366.28,
+    "Rate: 75th percentile": 519.36,
+    "Rate: mean": 437.95
+   },
+   "2028-06-21": {
+    "Prob: cut": 30.5,
+    "Prob: hike": 61.95,
+    "Rate: 25th percentile": 353.49,
+    "Rate: 75th percentile": 519.97,
+    "Rate: mean": 431.58
+   },
+   "2028-09-20": {
+    "Prob: cut": 32.6,
+    "Prob: hike": 59.87,
+    "Rate: 25th percentile": 344.28,
+    "Rate: 75th percentile": 519.16,
+    "Rate: mean": 426.76
+   },
+   "2028-12-20": {
+    "Prob: cut": 34.25,
+    "Prob: hike": 58.62,
+    "Rate: 25th percentile": 334.21,
+    "Rate: 75th percentile": 523.68,
+    "Rate: mean": 424.45
+   },
+   "2029-03-21": {
+    "Prob: cut": 35.73,
+    "Prob: hike": 57.48,
+    "Rate: 25th percentile": 326.08,
+    "Rate: 75th percentile": 526.16,
+    "Rate: mean": 423.52
+   },
+   "2029-06-20": {
+    "Prob: cut": 35.9,
+    "Prob: hike": 57.35,
+    "Rate: 25th percentile": 323.69,
+    "Rate: 75th percentile": 526.86,
+    "Rate: mean": 423.51
+   },
+   "2029-09-19": {
+    "Prob: cut": 35.69,
+    "Prob: hike": 57.37,
+    "Rate: 25th percentile": 326.32,
+    "Rate: 75th percentile": 520.29,
+    "Rate: mean": 424.2
+   },
+   "2029-12-19": {
+    "Prob: cut": 62.04,
+    "Prob: hike": 35.05,
+    "Rate: 25th percentile": 159.48,
+    "Rate: 75th percentile": 515.91,
+    "Rate: mean": 424.5
+   }
+  },
+  "2026-11-27": {
+   "2026-12-16": {
+    "Prob: cut": 1.25,
+    "Prob: hike": 97.59,
+    "Rate: 25th percentile": 423.83,
+    "Rate: 75th percentile": 431.12,
+    "Rate: mean": 426.98
+   },
+   "2027-03-17": {
+    "Prob: cut": 4.31,
+    "Prob: hike": 91.76,
+    "Rate: 25th percentile": 437.02,
+    "Rate: 75th percentile": 476.43,
+    "Rate: mean": 452.48
+   },
+   "2027-06-16": {
+    "Prob: cut": 11.34,
+    "Prob: hike": 84.46,
+    "Rate: 25th percentile": 432.47,
+    "Rate: 75th percentile": 510.66,
+    "Rate: mean": 464.48
+   },
+   "2027-09-15": {
+    "Prob: cut": 15.95,
+    "Prob: hike": 79.25,
+    "Rate: 25th percentile": 415.95,
+    "Rate: 75th percentile": 526.77,
+    "Rate: mean": 464.39
+   },
+   "2027-12-15": {
+    "Prob: cut": 20.78,
+    "Prob: hike": 73.79,
+    "Rate: 25th percentile": 395.04,
+    "Rate: 75th percentile": 529.69,
+    "Rate: mean": 456.98
+   },
+   "2028-03-15": {
+    "Prob: cut": 24.41,
+    "Prob: hike": 68.97,
+    "Rate: 25th percentile": 377.53,
+    "Rate: 75th percentile": 527.06,
+    "Rate: mean": 447.42
+   },
+   "2028-06-21": {
+    "Prob: cut": 27.96,
+    "Prob: hike": 64.92,
+    "Rate: 25th percentile": 362.96,
+    "Rate: 75th percentile": 527.45,
+    "Rate: mean": 440.91
+   },
+   "2028-09-20": {
+    "Prob: cut": 30.3,
+    "Prob: hike": 62.68,
+    "Rate: 25th percentile": 352.5,
+    "Rate: 75th percentile": 528.4,
+    "Rate: mean": 436.26
+   },
+   "2028-12-20": {
+    "Prob: cut": 31.68,
+    "Prob: hike": 61.48,
+    "Rate: 25th percentile": 344.48,
+    "Rate: 75th percentile": 528.29,
+    "Rate: mean": 433.96
+   },
+   "2029-03-21": {
+    "Prob: cut": 33.92,
+    "Prob: hike": 59.5,
+    "Rate: 25th percentile": 333.63,
+    "Rate: 75th percentile": 533.68,
+    "Rate: mean": 432.52
+   },
+   "2029-06-20": {
+    "Prob: cut": 33.41,
+    "Prob: hike": 60.28,
+    "Rate: 25th percentile": 332.05,
+    "Rate: 75th percentile": 533.65,
+    "Rate: mean": 431.91
+   },
+   "2029-09-19": {
+    "Prob: cut": 34.52,
+    "Prob: hike": 58.8,
+    "Rate: 25th percentile": 330.79,
+    "Rate: 75th percentile": 530.67,
+    "Rate: mean": 432.34
+   },
+   "2029-12-19": {
+    "Prob: cut": 52.74,
+    "Prob: hike": 44.46,
+    "Rate: 25th percentile": 191.51,
+    "Rate: 75th percentile": 657.17,
+    "Rate: mean": 433.5
+   }
+  }
+ },
+ "rango_objetivo": "375bps - 400bps"
+}
