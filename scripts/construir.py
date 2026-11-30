@@ -162,6 +162,28 @@ def construir():
     # --- P/U adelantado
     pc = leer("pe_colcap.json", {})
     pe_colcap = {d: x["pe"] for d, x in pc.items() if not d.startswith("_") and x.get("pe")}
+    # EM sin China: la ficha propia tiene pocos datos archivados; entre ellos se usa la ficha de MSCI EM
+    # (casi mensual) multiplicada por la razón EM sin China / EM interpolada entre los datos propios.
+    emx_own = {d: x["pef"] for d, x in ms.get("emx", {}).items()}
+    em_all = {d: x["pef"] for d, x in ms.get("em", {}).items()}
+    razones = sorted((fecha(d), v / em_all[d]) for d, v in emx_own.items() if d in em_all)
+    obs_emx = dict(emx_own)
+    if razones:
+        for d, v in em_all.items():
+            if d in obs_emx:
+                continue
+            t = fecha(d)
+            if t < razones[0][0] - dt.timedelta(days=45):
+                continue
+            prev = [r for r in razones if r[0] <= t]
+            nxt = [r for r in razones if r[0] > t]
+            if prev and nxt:
+                a, b = prev[-1], nxt[0]
+                w = (t - a[0]).days / max(1, (b[0] - a[0]).days)
+                k = a[1] * (1 - w) + b[1] * w
+            else:
+                k = (prev[-1] if prev else nxt[0])[1]
+            obs_emx[d] = round(v * k, 3)
     obs_us = {}
     for rep, x in fs.items():
         if not rep.startswith("_") and x.get("pe"):
@@ -177,9 +199,8 @@ def construir():
         "cn": (pe_diario({d: x["pef"] for d, x in ms.get("cn", {}).items()}, pre.get("MCHI", {})),
                {d: x["pef"] for d, x in ms.get("cn", {}).items()}, "MSCI China",
                "Ficha mensual MSCI China y precio diario de MCHI"),
-        "em": (pe_diario({d: x["pef"] for d, x in ms.get("emx", {}).items()}, emxc_local),
-               {d: x["pef"] for d, x in ms.get("emx", {}).items()}, "MSCI EM sin China",
-               "Ficha mensual MSCI Emerging Markets ex China y precio diario de EMXC en monedas locales"),
+        "em": (pe_diario(obs_emx, emxc_local), obs_emx, "MSCI EM sin China",
+               "Fichas MSCI EM ex China (y MSCI EM entre fichas) y precio diario de EMXC en monedas locales"),
         "co": (pe_colcap, pe_colcap, "COLCAP",
                "Estimados de analistas por empresa (TradingView), ponderados por capitalización flotante; historia desde 30-nov-2026"),
     }
