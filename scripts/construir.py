@@ -164,7 +164,7 @@ def construir():
     pe_colcap = {d: x["pe"] for d, x in pc.items() if not d.startswith("_") and x.get("pe")}
     obs_us = {}
     for rep, x in fs.items():
-        if x.get("pe"):
+        if not rep.startswith("_") and x.get("pe"):
             d = fecha(rep) - dt.timedelta(days=1)          # el informe del viernes usa el cierre del jueves
             # si el informe trae precio y utilidad esperada, el P/U exacto; si no, el redondeado a 1 decimal
             obs_us[d.isoformat()] = round(x["px"] / x["eps"], 3) if x.get("px") and x.get("eps") else x["pe"]

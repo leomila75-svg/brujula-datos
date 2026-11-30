@@ -208,6 +208,8 @@ def msci_valor(parsed, alias):
     if not parsed or not parsed["filas"]:
         return None
     names, filas = parsed["nombres"], parsed["filas"]
+    if parsed.get("titulo") in alias:          # la primera fila siempre es el índice de la ficha
+        return filas[0]["pef"]
     if len(names) == len(filas):
         for nm, fila in zip(names, filas):
             if nm in alias:

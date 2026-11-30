@@ -167,8 +167,10 @@ def factset():
         inicio = dt.date(2016, 6, 1)
     else:
         inicio = fecha(max(fs)) + dt.timedelta(days=1)
+    sin = set(fs.pop("_sin", []))              # viernes ya buscados sin informe (no se repiten)
     pend = [d for d in viernes(inicio, hoy_)
-            if d.isoformat() not in fs and (d - dt.timedelta(days=1)).isoformat() not in fs]
+            if d.isoformat() not in fs and (d - dt.timedelta(days=1)).isoformat() not in fs
+            and d.isoformat() not in sin]
     def una(d):
         for dia in (d, d - dt.timedelta(days=1)):
             u, x = F.factset_informe(dia)
@@ -181,11 +183,17 @@ def factset():
             k, x = f.result()
             if k:
                 fs[k] = x; nuevos += 1
+    for d in pend:
+        if d.isoformat() not in fs and (d - dt.timedelta(days=1)).isoformat() not in fs and (hoy_ - d).days > 10:
+            sin.add(d.isoformat())
     # informes antiguos que solo están en el Internet Archive
     if HISTORIA:
         nuevos += factset_archivo(fs)
+    ult = max(fs) if fs else None
+    n = len(fs)
+    fs["_sin"] = sorted(sin)
     guardar("pe_factset.json", dict(sorted(fs.items())))
-    return {"ultimo": max(fs) if fs else None, "n": len(fs), "nuevos": nuevos}
+    return {"ultimo": ult, "n": n, "nuevos": nuevos, "sin_informe": len(sin)}
 
 
 def factset_archivo(fs):
