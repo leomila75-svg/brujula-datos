@@ -1,0 +1,510 @@
+{
+ "atlanta_mpt": {
+  "ok": true,
+  "res": {
+   "n_links": 74,
+   "candidatos": [
+    "/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/market-probability-tracker/mpt_histdata.xlsx",
+    "/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/market-probability-tracker/mpt_source.zip"
+   ],
+   "descargas": [
+    {
+     "url": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/market-probability-tracker/mpt_histdata.xlsx",
+     "status": 200,
+     "bytes": 7365625,
+     "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "hojas": [
+      "LICENSE",
+      "DICTIONARY",
+      "DATA"
+     ],
+     "columnas": [],
+     "filas": []
+    },
+    {
+     "url": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/market-probability-tracker/mpt_source.zip",
+     "status": 200,
+     "bytes": 9307,
+     "tipo": "application/x-zip-compressed"
+    }
+   ]
+  }
+ },
+ "nyfed_effr_sofr": {
+  "ok": true,
+  "res": {
+   "effr": [
+    [
+     "2026-11-27",
+     3.88,
+     3.75,
+     4.0
+    ],
+    [
+     "2026-11-25",
+     3.88,
+     3.75,
+     4.0
+    ],
+    [
+     "2026-11-24",
+     3.88,
+     3.75,
+     4.0
+    ]
+   ],
+   "sofr": [
+    [
+     "2026-11-27",
+     3.98
+    ],
+    [
+     "2026-11-25",
+     3.95
+    ],
+    [
+     "2026-11-24",
+     3.94
+    ]
+   ]
+  }
+ },
+ "treasury_bills": {
+  "ok": true,
+  "res": {
+   "Date": "11/27/2026",
+   "1 Mo": "4.27",
+   "2 Mo": "4.30",
+   "3 Mo": "4.35",
+   "4 Mo": "4.38",
+   "6 Mo": "4.46",
+   "1 Yr": "4.61",
+   "2 Yr": "4.69"
+  }
+ },
+ "ecb_estr_curva_dfr": {
+  "ok": true,
+  "res": {
+   "estr": [
+    [
+     "2026-11-25",
+     "2.444"
+    ],
+    [
+     "2026-11-26",
+     "2.445"
+    ],
+    [
+     "2026-11-27",
+     "2.443"
+    ]
+   ],
+   "dfr": [
+    [
+     "2026-11-28",
+     "2.5"
+    ],
+    [
+     "2026-11-29",
+     "2.5"
+    ],
+    [
+     "2026-11-30",
+     "2.5"
+    ]
+   ],
+   "yc_3m": [
+    [
+     "2026-11-25",
+     "2.6770286177"
+    ],
+    [
+     "2026-11-26",
+     "2.6927927136"
+    ],
+    [
+     "2026-11-27",
+     "2.6963121576"
+    ]
+   ],
+   "yc_6m": [
+    [
+     "2026-11-25",
+     "2.7988530412"
+    ],
+    [
+     "2026-11-26",
+     "2.8246658354"
+    ],
+    [
+     "2026-11-27",
+     "2.8199573556"
+    ]
+   ],
+   "yc_1y": [
+    [
+     "2026-11-25",
+     "2.9238717697"
+    ],
+    [
+     "2026-11-26",
+     "2.9669105619"
+    ],
+    [
+     "2026-11-27",
+     "2.9540025953"
+    ]
+   ],
+   "yc_2y": [
+    [
+     "2026-11-25",
+     "2.9686993028"
+    ],
+    [
+     "2026-11-26",
+     "3.0307478957"
+    ],
+    [
+     "2026-11-27",
+     "3.0156630567"
+    ]
+   ]
+  }
+ },
+ "bis_tasas_politica": {
+  "ok": true,
+  "res": {
+   "CN": [
+    "2026-11-19",
+    "3"
+   ],
+   "CO": [
+    "2026-11-20",
+    "12.25"
+   ],
+   "IN": [
+    "2026-10-19",
+    "5.5"
+   ],
+   "KR": [
+    "2026-11-02",
+    "3"
+   ],
+   "US": [
+    "2026-11-24",
+    "3.875"
+   ],
+   "XM": [
+    "2026-11-24",
+    "2.5"
+   ],
+   "ZA": [
+    "2026-11-20",
+    "7.25"
+   ],
+   "BR": [
+    "2026-11-24",
+    "13.75"
+   ]
+  }
+ },
+ "suameca_ibr": {
+  "ok": true,
+  "res": {
+   "IBR": [
+    [
+     15325,
+     "Indicador Bancario de Referencia (IBR) a 1 mes, efectiva"
+    ],
+    [
+     242,
+     "Indicador Bancario de Referencia (IBR) a 1 mes, nominal"
+    ],
+    [
+     16563,
+     "Indicador Bancario de Referencia (IBR) a 12 meses, efectiva"
+    ],
+    [
+     16562,
+     "Indicador Bancario de Referencia (IBR) a 12 meses, nominal"
+    ],
+    [
+     15326,
+     "Indicador Bancario de Referencia (IBR) a 3 meses, efectiva"
+    ],
+    [
+     243,
+     "Indicador Bancario de Referencia (IBR) a 3 meses, nominal"
+    ],
+    [
+     16561,
+     "Indicador Bancario de Referencia (IBR) a 6 meses, efectiva"
+    ],
+    [
+     16560,
+     "Indicador Bancario de Referencia (IBR) a 6 meses, nominal"
+    ],
+    [
+     15324,
+     "Indicador Bancario de Referencia (IBR) overnight, efectiva"
+    ],
+    [
+     241,
+     "Indicador Bancario de Referencia (IBR) overnight, nominal"
+    ]
+   ],
+   "indicador bancario de referencia": [
+    [
+     15325,
+     "Indicador Bancario de Referencia (IBR) a 1 mes, efectiva"
+    ],
+    [
+     242,
+     "Indicador Bancario de Referencia (IBR) a 1 mes, nominal"
+    ],
+    [
+     16563,
+     "Indicador Bancario de Referencia (IBR) a 12 meses, efectiva"
+    ],
+    [
+     16562,
+     "Indicador Bancario de Referencia (IBR) a 12 meses, nominal"
+    ],
+    [
+     15326,
+     "Indicador Bancario de Referencia (IBR) a 3 meses, efectiva"
+    ],
+    [
+     243,
+     "Indicador Bancario de Referencia (IBR) a 3 meses, nominal"
+    ],
+    [
+     16561,
+     "Indicador Bancario de Referencia (IBR) a 6 meses, efectiva"
+    ],
+    [
+     16560,
+     "Indicador Bancario de Referencia (IBR) a 6 meses, nominal"
+    ],
+    [
+     15324,
+     "Indicador Bancario de Referencia (IBR) overnight, efectiva"
+    ],
+    [
+     241,
+     "Indicador Bancario de Referencia (IBR) overnight, nominal"
+    ]
+   ],
+   "ultimos": {
+    "15325": {
+     "n": 3492,
+     "desde": "2012-08-01",
+     "ultimo": [
+      "2026-11-30",
+      12.278
+     ]
+    },
+    "242": {
+     "n": 3492,
+     "desde": "2012-08-01",
+     "ultimo": [
+      "2026-11-30",
+      11.477
+     ]
+    },
+    "16563": {
+     "n": 1087,
+     "desde": "2022-06-13",
+     "ultimo": [
+      "2026-11-30",
+      12.359
+     ]
+    },
+    "16562": {
+     "n": 1087,
+     "desde": "2022-06-13",
+     "ultimo": [
+      "2026-11-30",
+      12.19
+     ]
+    },
+    "15326": {
+     "n": 3492,
+     "desde": "2012-08-01",
+     "ultimo": [
+      "2026-11-30",
+      12.402
+     ]
+    },
+    "243": {
+     "n": 3492,
+     "desde": "2012-08-01",
+     "ultimo": [
+      "2026-11-30",
+      11.695
+     ]
+    },
+    "16561": {
+     "n": 2565,
+     "desde": "2016-05-23",
+     "ultimo": [
+      "2026-11-30",
+      12.443
+     ]
+    },
+    "16560": {
+     "n": 2565,
+     "desde": "2016-05-23",
+     "ultimo": [
+      "2026-11-30",
+      11.906
+     ]
+    },
+    "15324": {
+     "n": 4611,
+     "desde": "2008-01-02",
+     "ultimo": [
+      "2026-11-30",
+      12.26
+     ]
+    },
+    "241": {
+     "n": 4611,
+     "desde": "2008-01-02",
+     "ultimo": [
+      "2026-11-30",
+      11.408
+     ]
+    }
+   }
+  }
+ },
+ "china_curva_eastmoney": {
+  "ok": true,
+  "res": {
+   "SOLAR_DATE": "2026-11-30 00:00:00",
+   "EMM00588704": 1.2021,
+   "EMM00166462": 1.3162,
+   "EMM00166466": 1.584,
+   "EMM00166469": 2.0706,
+   "EMM01276014": 0.3819,
+   "EMM00000024": null,
+   "EMG00001306": null,
+   "EMG00001308": null,
+   "EMG00001310": null,
+   "EMG00001312": null,
+   "EMG01339436": null,
+   "EMG00159635": null
+  }
+ },
+ "china_chinamoney": {
+  "ok": true,
+  "res": {
+   "shibor": {
+    "status": 200,
+    "inicio": "{\"head\":{\"version\":\"2.0\",\"provider\":\"CWAP\",\"req_code\":\"\",\"rep_code\":\"200\",\"rep_message\":\"\",\"ts\":1796008215103,\"producer\":\"\"},\"data\":{\"showDateEN\":\"30/11/2026 11:00\",\"showDateCN\":\"2026-11-30 11:00\"},\"records\":[{\"termCode\":\"O/N\",\"shibor\":\"1.2980\",\"shibIdUpDown\":\"1.80\",\"shibIdUpDownNum\":1.8000000000,\"termCodePath\":\"O/N\"},{\"termCode\":\"1W\",\"shibor\":\"1.4290\",\"shibIdUpDown\":\"5.20\",\"shibIdUpDownNum\":5.200"
+   },
+   "fr007_irs": {
+    "status": 404,
+    "inicio": "{\n    \"Error\" : \"Path not found.\"\n}\n"
+   },
+   "repo": {
+    "status": 200,
+    "inicio": "{\"head\":{\"version\":\"2.0\",\"provider\":\"CWAP\",\"req_code\":\"\",\"rep_code\":\"200\",\"rep_message\":\"\",\"ts\":1796009528172,\"producer\":\"\"},\"data\":{\"showDateEN\":\"30/11/2026 11:30\",\"showDateCN\":\"2026-11-30 11:30\"},\"records\":[{\"productCode\":\"FR001\",\"productShow\":\"1\",\"produceDate\":\"2026-11-30\",\"value\":\"1.3900\",\"intBp\":0},{\"productCode\":\"FR007\",\"productShow\":\"2-7\",\"produceDate\":\"2026-11-30\",\"value\":\"1.4300\",\"intBp\":"
+   }
+  }
+ },
+ "cnbc_cortos": {
+  "ok": true,
+  "res": {
+   "cotizacion": {
+    "US1Y": [
+     "2026-11-30",
+     4.644
+    ],
+    "US2Y": [
+     "2026-11-30",
+     4.735
+    ],
+    "DE1Y-DE": [
+     "2026-11-30",
+     3.03
+    ],
+    "DE2Y-DE": [
+     "2026-11-30",
+     3.0841
+    ],
+    "CN2Y-CN": [
+     "2026-11-30",
+     1.256
+    ],
+    "BR1Y-BR": [
+     "2026-11-30",
+     13.575
+    ],
+    "BR2Y-BR": [
+     "2026-11-26",
+     14.465
+    ]
+   },
+   "historia_2026": {
+    "KR2Y-KR": {
+     "n": 0,
+     "ultimo": null
+    },
+    "BR1Y-BR": {
+     "n": 258,
+     "ultimo": [
+      "2026-11-27",
+      13.7325
+     ]
+    },
+    "BR2Y-BR": {
+     "n": 222,
+     "ultimo": [
+      "2026-11-26",
+      14.465
+     ]
+    },
+    "ZA2Y-ZA": {
+     "n": 0,
+     "ultimo": null
+    },
+    "IN1Y-IN": {
+     "n": 0,
+     "ultimo": null
+    },
+    "TW2Y-TW": {
+     "n": 0,
+     "ultimo": null
+    },
+    "CN1Y-CN": {
+     "n": 0,
+     "ultimo": null
+    },
+    "DE1Y-DE": {
+     "n": 278,
+     "ultimo": [
+      "2026-11-30",
+      3.04
+     ]
+    }
+   }
+  }
+ },
+ "brasil_di_b3": {
+  "ok": true,
+  "res": {
+   "b3_di1": {
+    "status": 200,
+    "bytes": 50640,
+    "tiene_DI1": false
+   },
+   "anbima": {
+    "status": 200,
+    "bytes": 46016,
+    "tiene_DI1": false
+   }
+  }
+ }
+}
