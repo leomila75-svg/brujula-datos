@@ -366,13 +366,13 @@ def sen():
         return {"omitido": "solo días hábiles después de las 13:00"}
     x = F.sen_conh()
     s = leer("sen.json", {})
-    if x["fecha"] and x["filas"]:
-        s[x["fecha"]] = x["filas"]
+    if x["fecha"] and x["bonos"]:
+        s[x["fecha"]] = {"bonos": x["bonos"]}
         guardar("sen.json", dict(sorted(s.items())[-400:]))
     elif x.get("html"):
         with open(os.path.join(RAIZ, "datos", "crudos", "sen_muestra.html"), "w") as fh:
             fh.write(x["html"])
-    return {"fecha": x["fecha"], "filas": len(x["filas"])}
+    return {"fecha": x["fecha"], "bonos": len(x["bonos"])}
 
 
 def main():

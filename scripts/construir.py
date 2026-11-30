@@ -116,9 +116,81 @@ def comp(nombre, serie, sentido, unidad, fuente, nota=None, dec=3, extra=None):
     return c
 
 
+# ---------------------------------------------------------------- TES 10 años: curva oficial + SEN diario
+def venc_tes(nemo):
+    """Vencimiento de un TES por su nemotécnico: los 6 dígitos finales son DDMMAA (TFIT16090736 → 9-jul-2036)."""
+    import re
+    m = re.match(r"^T[A-Z]{3}\d{2}(\d{2})(\d{2})(\d{2})", nemo)
+    if not m:
+        return None
+    try:
+        return dt.date(2000 + int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    except ValueError:
+        return None
+
+
+def sen_10y(sen, plazo=10.0):
+    """TES tasa fija en pesos a 10 años con los cierres del SEN de cada día: interpolación lineal (por plazo) de la
+    tasa del último cierre entre los dos títulos líquidos más cercanos a 10 años (uno antes y otro después)."""
+    out, det = {}, {}
+    for d, x in sen.items():
+        bonos = x.get("bonos") if isinstance(x, dict) else None
+        if not bonos:
+            continue
+        f0 = fecha(d)
+        pts = []
+        for b in bonos:
+            if not b.get("nemo", "").startswith("TFIT"):
+                continue
+            ul = b.get("ul") or b.get("me") or b.get("ap")
+            if not ul or ul[1] is None or not (2 < ul[1] < 30):
+                continue
+            if (b.get("n") or 0) < 3 and (b.get("monto") or 0) < 20000:   # liquidez mínima
+                continue
+            v = venc_tes(b["nemo"])
+            if not v:
+                continue
+            t = (v - f0).days / 365.25
+            if t > 0.5:
+                pts.append((t, ul[1], b["nemo"]))
+        pts.sort()
+        lo = [p for p in pts if p[0] <= plazo]
+        hi = [p for p in pts if p[0] > plazo]
+        if lo and hi and hi[0][0] - lo[-1][0] <= 7:
+            a, b = lo[-1], hi[0]
+            out[d] = round(a[1] + (b[1] - a[1]) * (plazo - a[0]) / (b[0] - a[0]), 3)
+            det[d] = [[a[2], round(a[0], 2), a[1]], [b[2], round(b[0], 2), b[1]]]
+        else:
+            cerca = [p for p in pts if abs(p[0] - plazo) <= 1.5]
+            if cerca:
+                c = min(cerca, key=lambda p: abs(p[0] - plazo))
+                out[d] = c[1]
+                det[d] = [[c[2], round(c[0], 2), c[1]]]
+    return out, det
+
+
+def empalme_tes(oficial, sen10):
+    """Curva cero cupón oficial (BanRep, se publica con rezago) y, después de su último dato, el TES a 10 años del
+    SEN. Para que la serie no salte, al SEN se le suma la diferencia típica entre ambas (mediana de los últimos 10
+    días con los dos datos); mientras no haya días en común, la diferencia es cero."""
+    if not sen10:
+        return dict(oficial), None
+    ult = max(oficial) if oficial else ""
+    comunes = sorted(d for d in sen10 if d in oficial)[-10:]
+    difs = sorted(oficial[d] - sen10[d] for d in comunes)
+    base = (difs[len(difs) // 2] if len(difs) % 2 else (difs[len(difs) // 2 - 1] + difs[len(difs) // 2]) / 2) if difs else 0.0
+    out = dict(oficial)
+    nuevos = sorted(d for d in sen10 if d > ult)
+    for d in nuevos:
+        out[d] = round(sen10[d] + base, 3)
+    return out, {"oficial_hasta": ult or None, "sen_desde": nuevos[0] if nuevos else None, "dias_sen": len(nuevos),
+                 "ajuste_pb": round(base * 100, 1), "dias_comunes": len(comunes)}
+
+
 def construir():
     pre = leer("precios.json", {})
     bon = leer("bonos.json", {})
+    sen = leer("sen.json", {})
     fx = leer("monedas.json", {})
     ipc = leer("ipc.json", {})
     fs = leer("pe_factset.json", {})
@@ -281,13 +353,21 @@ def construir():
         "em": ("Monedas EM sin China vs USD (índice)", emfx, +1, emfx_factor, "BCE y CNBC (canasta con pesos MSCI EM ex China)"),
         "co": ("USD/COP (TRM)", trm, -1, rel("CO", -1), "Superfinanciera (datos.gov.co)"),
     }
+    # --- TES 10 años: oficial (cero cupón, rezagada) + SEN diario empalmado
+    sen10, sen_det = sen_10y(sen)
+    tes_co, emp = empalme_tes(bon.get("co", {}), sen10)
+    if emp:
+        u = max(sen10)
+        emp["ultimo_sen"] = {"fecha": u, "tasa": sen10[u], "titulos": sen_det.get(u)}
+        log("TES 10A:", emp)
     bonos = {
         "us": ("Tesoro EE.UU. 10 años", bon.get("us", {}), "Departamento del Tesoro de EE.UU."),
         "ez": ("Bund alemán 10 años", bon.get("de", {}), "Bundesbank"),
         "cn": ("Bono de China 10 años", bon.get("cn", {}), "ChinaBond (vía Eastmoney)"),
         "em": ("Bonos 10 años EM sin China (promedio ponderado)", em10, "CNBC; pesos MSCI EM ex China: " +
                ", ".join(f"{c} {pesos_emx[c]:.1f}%" + ("" if c in series_em else " (sin datos)") for c in pesos_emx)),
-        "co": ("TES 10 años (cero cupón)", bon.get("co", {}), "Banco de la República"),
+        "co": ("TES 10 años", tes_co, "Banco de la República: curva cero cupón a 10 años y, después de su último dato, "
+               "cierres diarios del SEN (TES tasa fija interpolados a 10 años)"),
     }
     nombres = {"us": "EE.UU.", "ez": "Zona euro", "cn": "China", "em": "Emergentes (sin China)", "co": "Colombia"}
     mc = {}
@@ -318,7 +398,7 @@ def construir():
             "rv": comp(idx + (" · P/U estimado del año fiscal" if r == "co" else " · P/U adelantado 12m"), serie, +1, "x", fuente, dec=2,
                        extra={"obs": [[d, v] for d, v in sorted(obs.items())][-160:], "n_obs": len(obs),
                               **({"en_construccion": True, "detalle": pc.get("_ultimo")} if r == "co" else {})}),
-            "bono": comp(nb, sb, -1, "%", fb, dec=3),
+            "bono": comp(nb, sb, -1, "%", fb, dec=3, extra=({"empalme": emp} if r == "co" and emp else None)),
             "fx": {"nominal": comp(nm_fx, nom, sg, "", fu_fx, dec=5),
                    "real": comp(nm_fx + " real", real, sg, "", fu_fx + " e IPC del BIS",
                                 nota="Ajustada por inflación relativa frente a EE.UU., a precios de hoy", dec=5)},

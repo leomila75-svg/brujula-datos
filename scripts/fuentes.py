@@ -372,17 +372,32 @@ def _S_post(url, body, headers):
 
 # ================================================================== TES negociados hoy en el SEN (BanRep)
 def sen_conh():
-    """Cierres de compraventas t+0 del SEN (primer escalón, rueda CONH). Se lee una vez al día, después del cierre."""
+    """Cierres de compraventas t+0 del SEN (primer escalón, rueda CONH). Se lee una vez al día, después del cierre.
+    La tabla trae, por título, una fila con nemotécnico, ISIN, CFI, nominal transado (millones), número de cierres,
+    apertura (precio limpio y tasa) y variación (%); y debajo, filas «Último», «Mínimo», «Medio» y «Máximo»."""
     r = get("https://quimbaya.banrep.gov.co/sistema-financiero/cierres-sen/CONH.htm", verify=False, timeout=(10, 40))
     html = r.content.decode("latin1", "replace")
     m = re.search(r"Cierres:\s*\w+\s+(\d{1,2})\s+de\s+(\w+)\s+de\s+(\d{4})", re.sub(r"\s+", " ", html))
     MES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
            "septiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
     fecha = dt.date(int(m.group(3)), MES.get(m.group(2).lower(), 1), int(m.group(1))).isoformat() if m else None
-    filas = []
+
+    def num(x):
+        try:
+            return float(x.replace(",", ""))
+        except (ValueError, AttributeError):
+            return None
+    CLASE = {"ultimo": "ul", "último": "ul", "minimo": "mi", "mínimo": "mi", "medio": "me", "maximo": "ma", "máximo": "ma"}
+    bonos, act = [], None
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
         celdas = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).strip()
                   for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)]
-        if any(re.match(r"^(TF|TU|TC)[A-Z0-9]{6,}", c) for c in celdas):
-            filas.append(celdas)
-    return {"fecha": fecha, "filas": filas, "html": html if not filas else None}
+        if not celdas:
+            continue
+        if re.match(r"^(TF|TU|TC)[A-Z0-9]{6,}", celdas[0]) and len(celdas) >= 10:
+            act = {"nemo": celdas[0], "isin": celdas[1], "cfi": celdas[2], "monto": num(celdas[3]),
+                   "n": int(num(celdas[4]) or 0), "ap": [num(celdas[6]), num(celdas[7])], "var": [num(celdas[8]), num(celdas[9])]}
+            bonos.append(act)
+        elif act and celdas[0].lower() in CLASE and len(celdas) >= 3:
+            act[CLASE[celdas[0].lower()]] = [num(celdas[1]), num(celdas[2])]
+    return {"fecha": fecha, "bonos": bonos, "html": html if not bonos else None}
