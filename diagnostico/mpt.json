@@ -1,0 +1,594 @@
+{
+ "LICENSE": {
+  "forma": [
+   0,
+   0
+  ],
+  "inicio": []
+ },
+ "DICTIONARY": {
+  "forma": [
+   19,
+   3
+  ],
+  "inicio": [
+   [
+    NaN,
+    NaN,
+    NaN
+   ],
+   [
+    NaN,
+    "The Market Probability Tracker uses Chicago Mercantile Exchange (CME) 3-month SOFR options to estimate the probability ditributions implied by their prices and specified reference window.   Below are a selection of statistics generated from those distributions, organized by date and reference window.",
+    NaN
+   ],
+   [
+    NaN,
+    NaN,
+    NaN
+   ],
+   [
+    NaN,
+    NaN,
+    NaN
+   ],
+   [
+    NaN,
+    NaN,
+    NaN
+   ],
+   [
+    NaN,
+    NaN,
+    NaN
+   ],
+   [
+    NaN,
+    "date",
+    "Observation date"
+   ],
+   [
+    NaN,
+    "reference_start",
+    "Start date of the 3-month window referenced by CME 3-month SOFR contracts"
+   ],
+   [
+    NaN,
+    "target_range",
+    "FOMC federal funds rate target range on the indicated observation date"
+   ],
+   [
+    NaN,
+    "field",
+    "Statistics generated from the distributions estimated by the Market Probability Tracker"
+   ],
+   [
+    NaN,
+    "Rate: 25th percentile",
+    "The rate, in basis points, associated with the 25th percentile of the estimated distribution for a given reference window"
+   ],
+   [
+    NaN,
+    "Rate: mean",
+    "The rate, in basis points, associated with the mean of the estimated distribution for a given reference window"
+   ],
+   [
+    NaN,
+    "Rate: mode",
+    "The rate, in basis points, associated with the mode of the estimated distribution for a given reference window"
+   ],
+   [
+    NaN,
+    "Rate: mean",
+    "The rate, in basis points, associated with the mean of the estimated distribution for a given reference window"
+   ],
+   [
+    NaN,
+    "Rate: 75th percentile",
+    "The average, in basis points, associated with the 75th percentile of the distribution for a given reference window"
+   ],
+   [
+    NaN,
+    "Prob: cut",
+    "The probability, in percent, average SOFR over the reference window will be below the FOMC's target range"
+   ],
+   [
+    NaN,
+    "Prob: hike",
+    "The probability, in percent, average SOFR over the reference window will be above the FOMC's target range"
+   ],
+   [
+    NaN,
+    "Prob: various 25bps ranges",
+    "The probability, in percent, average SOFR over the reference window will fall between a given 25bps range"
+   ],
+   [
+    NaN,
+    "value",
+    "The value of the indicated statistic"
+   ]
+  ]
+ },
+ "DATA": {
+  "forma": [
+   327178,
+   5
+  ],
+  "inicio": [
+   [
+    "date",
+    "reference_start",
+    "target_range",
+    "field",
+    "value"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Rate: 25th percentile",
+    " 471.21"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Rate: mean",
+    " 481.98"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Rate: mode",
+    " 498.33"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Rate: 75th percentile",
+    " 518.52"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: cut",
+    "  27.98"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: hike",
+    "  45.18"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 275bps - 300bps",
+    "   0.72"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 300bps - 325bps",
+    "   1.31"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 325bps - 350bps",
+    "   1.89"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 350bps - 375bps",
+    "   2.03"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 375bps - 400bps",
+    "   1.62"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 400bps - 425bps",
+    "   1.29"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 425bps - 450bps",
+    "   3.41"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 450bps - 475bps",
+    "  13.21"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 475bps - 500bps",
+    "  26.84"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 500bps - 525bps",
+    "  25.70"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 525bps - 550bps",
+    "  12.70"
+   ],
+   [
+    "2023-03-29",
+    "2023-06-21 00:00:00",
+    "475bps - 500bps",
+    "Prob: 550bps - 575bps",
+    "   4.38"
+   ],
+   [
+    "2023-03-29",
+    "2023-09-20 00:00:00",
+    "475bps - 500bps",
+    "Rate: 25th percentile",
+    " 420.12"
+   ],
+   [
+    "2023-03-29",
+    "2023-09-20 00:00:00",
+    "475bps - 500bps",
+    "Rate: mean",
+    " 455.93"
+   ],
+   [
+    "2023-03-29",
+    "2023-09-20 00:00:00",
+    "475bps - 500bps",
+    "Rate: mode",
+    " 510.56"
+   ],
+   [
+    "2023-03-29",
+    "2023-09-20 00:00:00",
+    "475bps - 500bps",
+    "Rate: 75th percentile",
+    " 534.53"
+   ],
+   [
+    "2023-03-29",
+    "2023-09-20 00:00:00",
+    "475bps - 500bps",
+    "Prob: cut",
+    "  41.48"
+   ],
+   [
+    "2023-03-29",
+    "2023-09-20 00:00:00",
+    "475bps - 500bps",
+    "Prob: hike",
+    "  45.10"
+   ]
+  ],
+  "columnas": [
+   "date",
+   "reference_start",
+   "target_range",
+   "field",
+   "value"
+  ],
+  "final": [
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 325bps - 350bps",
+    "3.41"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 350bps - 375bps",
+    "3.11"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 375bps - 400bps",
+    "2.8"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 400bps - 425bps",
+    "2.52"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 425bps - 450bps",
+    "2.28"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 450bps - 475bps",
+    "2.08"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 475bps - 500bps",
+    "1.92"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 500bps - 525bps",
+    "1.8"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 525bps - 550bps",
+    "1.72"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 550bps - 575bps",
+    "1.67"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 575bps - 600bps",
+    "1.65"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 600bps - 625bps",
+    "1.66"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 625bps - 650bps",
+    "1.68"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 650bps - 675bps",
+    "1.72"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 675bps - 700bps",
+    "1.76"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 700bps - 725bps",
+    "1.82"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 725bps - 750bps",
+    "1.86"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 750bps - 775bps",
+    "1.89"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 775bps - 800bps",
+    "1.89"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 800bps - 825bps",
+    "1.85"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 825bps - 850bps",
+    "1.77"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 850bps - 875bps",
+    "1.65"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 875bps - 900bps",
+    "1.5"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 900bps - 925bps",
+    "1.31"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 925bps - 950bps",
+    "1.12"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 950bps - 975bps",
+    "0.92"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 975bps - 1000bps",
+    "0.74"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 1000bps - 1025bps",
+    "0.58"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 1025bps - 1050bps",
+    "0.44"
+   ],
+   [
+    "2026-11-27",
+    "2029-12-19",
+    "375bps - 400bps",
+    "Prob: 1050bps - 1075bps",
+    "0.34"
+   ]
+  ],
+  "unicos": {
+   "date": [
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27"
+   ],
+   "reference_start": [
+    "2026-06-17 00:00:00",
+    "2026-09-16 00:00:00",
+    "2026-12-16 00:00:00",
+    "2027-03-17 00:00:00",
+    "2027-06-16 00:00:00",
+    "2027-09-15 00:00:00",
+    "2027-12-15 00:00:00",
+    "2028-03-15 00:00:00",
+    "2028-06-21 00:00:00",
+    "2028-12-20 00:00:00",
+    "2028-09-20 00:00:00",
+    "2029-03-21 00:00:00",
+    "2029-06-20 00:00:00",
+    "2029-09-19 00:00:00",
+    "2029-12-19 00:00:00"
+   ],
+   "target_range": [
+    "475bps - 500bps",
+    "500bps - 525bps",
+    "525bps - 550bps",
+    "450bps - 475bps",
+    "425bps - 450bps",
+    "400bps - 425bps",
+    "375bps - 400bps",
+    "350bps - 375bps"
+   ],
+   "field": [
+    "Prob: 1325bps - 1350bps",
+    "Prob: 1350bps - 1375bps",
+    "Prob: 1375bps - 1400bps",
+    "Prob: 1400bps - 1425bps",
+    "Prob: 1425bps - 1450bps",
+    "Prob: 1450bps - 1475bps",
+    "Prob: 1475bps - 1500bps",
+    "Prob: 1500bps - 1525bps",
+    "Prob: 1525bps - 1550bps",
+    "Prob: 1550bps - 1575bps",
+    "Prob: 1575bps - 1600bps",
+    "Prob: 1600bps - 1625bps",
+    "Prob: 1625bps - 1650bps",
+    "Prob: 1650bps - 1675bps",
+    "Prob: 1675bps - 1700bps"
+   ],
+   "value": [
+    "227.99",
+    "515.91",
+    "431.12",
+    "65.16",
+    "464.48",
+    "510.66",
+    "473.71",
+    "527.06",
+    "527.45",
+    "436.26",
+    "62.68",
+    "333.63",
+    "191.51",
+    "240.2",
+    "657.17"
+   ]
+  }
+ }
+}
