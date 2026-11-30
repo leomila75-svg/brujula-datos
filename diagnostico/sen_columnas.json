@@ -1,0 +1,80 @@
+{
+ "primeras_filas": [
+  [
+   "Resumen de cierres"
+  ],
+  [
+   "SEN - Primer Escal&oacute;n - CONH"
+  ],
+  [
+   "Cierres: Lunes 30 de noviembre de 2026 hasta : \"+Fecha()+\" \"); //-->"
+  ],
+  [
+   "La información se actualiza automáticamente cada 2 minutos...",
+   "TITULOS Tasa fija - Totales Pesos PRECIO/TASA Instrumentos Negociados",
+   "ISIN",
+   "CFI",
+   "Nominal Transado (Millones)",
+   "No. Cierres",
+   "Clase de Precio Limpio / Tasa",
+   "Precio Limpio / Tasa",
+   "Equiva.",
+   "Variación (%)"
+  ],
+  [
+   "Precio Limpio/ Tasa",
+   "Equiva."
+  ],
+  [
+   "TFIT08031127-000",
+   "COL17CT03672",
+   "DBFTFR",
+   "12,000.00",
+   "4",
+   "Apertura",
+   "95.944",
+   "10.551",
+   "-0.293",
+   "3.317"
+  ],
+  [
+   "Ultimo",
+   "95.662",
+   "10.901"
+  ],
+  [
+   "Mínimo",
+   "95.661",
+   "10.903"
+  ],
+  [
+   "Medio",
+   "95.685",
+   "10.872"
+  ],
+  [
+   "Máximo",
+   "95.944",
+   "10.551"
+  ],
+  [
+   "TFIT16280428-000",
+   "COL17CT02914",
+   "DMFTFR",
+   "37,500.00",
+   "7",
+   "Apertura",
+   "92.279",
+   "12.228",
+   "0.021",
+   "-0.147"
+  ],
+  [
+   "Ultimo",
+   "92.299",
+   "12.210"
+  ]
+ ],
+ "texto_inicio": " Banco de la República, Sistema financiero, Sistemas de pagos, SEN Resumen de cierres SEN - Primer Escal&oacute;n - CONH Cierres: Lunes 30 de noviembre de 2026 hasta : \"+Fecha()+\" \"); //--> La información se actualiza automáticamente cada 2 minutos... TITULOS Tasa fija - Totales Pesos PRECIO/TASA Instrumentos Negociados ISIN CFI Nominal Transado (Millones) No. Cierres Clase de Precio Limpio / Tasa Precio Limpio / Tasa Equiva. Variación (%) Precio Limpio/ Tasa Equiva. TFIT08031127-000 COL17CT03672 DBFTFR 12,000.00 4 Apertura 95.944 10.551 -0.293 3.317 Ultimo 95.662 10.901 Mínimo 95.661 10.903 Medio 95.685 10.872 Máximo 95.944 10.551 TFIT16280428-000 COL17CT02914 DMFTFR 37,500.00 7 Apertura 92.279 12.228 0.021 -0.147 Ultimo 92.299 12.210 Mínimo 92.264 12.241 Medio 92.282 12.224 Máximo 92.299 12.210 TFIT05220829-000 COL17CT03995 DMBXXR 193,000.00 27 Apertura 96.359 12.601 0.046 -0.166 Ultimo 96.404 12.580 Mínimo 96.359 12.601 Medio 96.381 12.590 Máximo 96.406 12.579 TFIT05270230-000 COL17CT04142 DMBXXR 327,000.00 62 Apertura 98.695 12.961 0.132 -0.401 Ultimo 98.826 12.909 Mínimo 98.695 12.961 Medio 98.776 12.928 Máximo 98.884 12.886 TFIT16180930-000 COL17CT03342 DMFTFR 85,000.00 16 Apertura 84.983 12.976 0.229 -0.585 Ultimo 85.178 12.900 Mínimo 84.965 12.983 Medio 85.001 12.968 Máximo 85.178 12.900 TFIT10260331-000 COL17CT03771 DBFTFR 25,000.00 5 Apertura 80.835 13.053 0.159 -0.360 Ultimo 80.964 13.006 Mínimo 80.835 13.053 Medio 80.847 13.048 Máximo 80.964 13.006 TFIT16300632-00",
+ "largo": 91438
+}
