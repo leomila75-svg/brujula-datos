@@ -202,29 +202,45 @@ def construir():
         "em": (pe_diario(obs_emx, emxc_local), obs_emx, "MSCI EM sin China",
                "Fichas MSCI EM ex China (y MSCI EM entre fichas) y precio diario de EMXC en monedas locales"),
         "co": (pe_colcap, pe_colcap, "COLCAP",
-               "Estimados de analistas por empresa (TradingView), ponderados por capitalización flotante; historia desde 30-nov-2026"),
+               "Estimados de analistas por empresa (TradingView), ponderados por capitalización flotante; historia desde el " +
+               (fecha(min(pe_colcap)).strftime("%d-%m-%Y") if pe_colcap else "inicio")),
     }
 
-    # --- bono de Emergentes sin China: índice encadenado de los 10A locales con pesos MSCI (cada país entra
-    #     cuando tiene dato, sin saltos de nivel; Taiwán no tiene fuente pública diaria)
-    series_em = {c: dict(ordenar(bon.get("em_" + c, {}))) for c in pesos_emx if bon.get("em_" + c)}
+    # --- bono de Emergentes sin China: promedio ponderado (pesos MSCI) de los 10A locales con datos.
+    #     Se limpian saltos de un día (datos erróneos), se usan solo días hábiles y se arrastra el último dato
+    #     hasta 5 días. Un país que entra tarde (India) se suma con un ajuste fijo en su fecha de entrada, para
+    #     que no haya salto de nivel. Taiwán no tiene fuente pública diaria.
+    def limpio(ser):
+        it = [(k, v) for k, v in ordenar(ser) if fecha(k).weekday() < 5]
+        out = {}
+        for i, (k, v) in enumerate(it):
+            vec = [x for _, x in it[max(0, i - 3):i + 4]]
+            med = sorted(vec)[len(vec) // 2]
+            if len(vec) >= 5 and abs(v - med) > 0.75:
+                continue
+            out[k] = v
+        return out
+    series_em = {c: limpio(bon.get("em_" + c, {})) for c in pesos_emx if bon.get("em_" + c)}
+    series_em = {c: v for c, v in series_em.items() if v}
+    arr = {c: asof_factory(v, 5) for c, v in series_em.items()}
+    inicio_c = {c: min(v) for c, v in series_em.items()}
+    base_c = [c for c in series_em if inicio_c[c] <= INICIO[:8] + "28"]
     fechas = sorted(set().union(*[set(v) for v in series_em.values()])) if series_em else []
-    em10, prev = {}, {}
-    nivel = None
+    em10, ajuste = {}, {}
     for d in fechas:
-        hoy_ = {c: s_[d] for c, s_ in series_em.items() if d in s_}
-        if nivel is None:
-            if hoy_:
-                w = sum(pesos_emx[c] for c in hoy_)
-                nivel = sum(pesos_emx[c] * y for c, y in hoy_.items()) / w
-        else:
-            com = [c for c in hoy_ if c in prev]
-            if com:
-                w = sum(pesos_emx[c] for c in com)
-                nivel += sum(pesos_emx[c] * (hoy_[c] - prev[c]) for c in com) / w
-        prev.update(hoy_)
-        if nivel is not None:
-            em10[d] = round(nivel, 4)
+        ys = {c: arr[c](d) for c in series_em}
+        if any(ys[c] is None for c in base_c) or not base_c:
+            continue
+        wb = sum(pesos_emx[c] for c in base_c)
+        nivel_base = sum(pesos_emx[c] * ys[c] for c in base_c) / wb
+        num, den = nivel_base * wb, wb
+        for c in series_em:
+            if c in base_c or ys[c] is None:
+                continue
+            if c not in ajuste:
+                ajuste[c] = nivel_base - ys[c]      # entra sin mover el nivel
+            num += pesos_emx[c] * (ys[c] + ajuste[c]); den += pesos_emx[c]
+        em10[d] = round(num / den, 4)
     cobertura_em = {c: (min(v), len(v)) for c, v in series_em.items()}
 
     # --- monedas nominales y reales
@@ -269,7 +285,7 @@ def construir():
         "us": ("Tesoro EE.UU. 10 años", bon.get("us", {}), "Departamento del Tesoro de EE.UU."),
         "ez": ("Bund alemán 10 años", bon.get("de", {}), "Bundesbank"),
         "cn": ("Bono de China 10 años", bon.get("cn", {}), "ChinaBond (vía Eastmoney)"),
-        "em": ("Bonos 10 años EM sin China (índice encadenado)", em10, "CNBC; pesos MSCI EM ex China: " +
+        "em": ("Bonos 10 años EM sin China (promedio ponderado)", em10, "CNBC; pesos MSCI EM ex China: " +
                ", ".join(f"{c} {pesos_emx[c]:.1f}%" + ("" if c in series_em else " (sin datos)") for c in pesos_emx)),
         "co": ("TES 10 años (cero cupón)", bon.get("co", {}), "Banco de la República"),
     }
