@@ -266,6 +266,7 @@ def msci():
                     continue
                 p = F.msci_parse(pdf_text(rr.content, 2))
                 if p:
+                    log("ficha", r, doc[:8], p["fecha"], p.get("titulo"), p.get("nombres"), [f["pef"] for f in p["filas"]])
                     nuevos += registrar(ms, p, doc[:8])
                     if p.get("titulo") in ALIAS[r] or (p.get("nombres") and p["nombres"][0] in ALIAS[r]):
                         meta = ms.setdefault("_meta", {})

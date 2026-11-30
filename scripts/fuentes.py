@@ -1,6 +1,6 @@
 """Lectores de cada fuente pública. Cada función devuelve series {fecha ISO: valor}."""
 import csv, io, re, datetime as dt
-from comun import get, pdf_text, log, INICIO
+from comun import get, pdf_text, log, INICIO, UA
 
 # ================================================================== precios
 def eastmoney_kline(secid, beg=INICIO):
