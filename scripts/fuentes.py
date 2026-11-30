@@ -284,6 +284,25 @@ def suameca_buscar(patrones):
     return None, None, None
 
 
+def tpm(id_guardado=None):
+    """Tasa de política monetaria del Banco de la República (diaria). Devuelve (serie, id)."""
+    ids = [x for x in (id_guardado, 59) if x]
+    for i in ids:
+        try:
+            s = suameca_serie(i)
+        except Exception:
+            s = {}
+        if len(s) > 100 and 0 < list(s.values())[-1] < 30:
+            return {k: v for k, v in s.items() if k >= INICIO}, i
+    i, nombre, ruta = suameca_buscar([r"pol[ií]tica monetaria", r"^(?!.*real)"])
+    log("TPM: serie encontrada", i, nombre)
+    if i:
+        s = suameca_serie(i)
+        if len(s) > 100:
+            return {k: v for k, v in s.items() if k >= INICIO}, i
+    return {}, None
+
+
 def tes_10y(historia=False, id_guardado=None):
     """Tasa cero cupón de los TES en pesos a 10 años (BanRep). Devuelve (serie, id)."""
     ids = [x for x in (id_guardado, TES_ID) if x]

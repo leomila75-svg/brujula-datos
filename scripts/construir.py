@@ -289,7 +289,7 @@ def construir():
         nota_pesos = "Capitalización en USD de las fichas MSCI (EE.UU. = ACWI × peso de EE.UU.)"
     else:
         pesos_global, nota_pesos = PESOS_GLOBAL_DEF, "Pesos de respaldo (no se pudieron leer todas las capitalizaciones)"
-    out = {"v": 2, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
+    out = {"v": 2, "generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "pesos_global": pesos_global, "pesos_global_nota": nota_pesos, "mcap_usd_mill": mc,
            "pesos_emx": pesos_emx, "cobertura_bono_em": cobertura_em, "regiones": {}}
     for r in nombres:
@@ -307,6 +307,7 @@ def construir():
                    "real": comp(nm_fx + " real", real, sg, "", fu_fx + " e IPC del BIS",
                                 nota="Ajustada por inflación relativa frente a EE.UU., a precios de hoy", dec=5)},
         }
+    out["extra"] = {"tpm": comp("Tasa de política monetaria (BanRep)", bon.get("tpm", {}), -1, "%", "Banco de la República", dec=2)}
     p = os.path.join(RAIZ, "datos", "valoracion.json")
     with open(p, "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))

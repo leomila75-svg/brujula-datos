@@ -115,7 +115,14 @@ def tes():
         guardar("bonos.json", bon)
     else:
         raise RuntimeError("TES: SUAMECA no devolvió la serie")
-    return {"co": max(bon["co"]), "n": len(bon["co"]), "id": i}
+    try:
+        t, j = F.tpm(bon.get("_tpm_id"))
+        if t:
+            bon["tpm"] = fusionar(bon.get("tpm"), t); bon["_tpm_id"] = j
+            guardar("bonos.json", bon)
+    except Exception as e:  # noqa
+        log("TPM", e)
+    return {"co": max(bon["co"]), "n": len(bon["co"]), "id": i, "tpm": max(bon["tpm"]) if bon.get("tpm") else None}
 
 
 # ================================================================== monedas e IPC
