@@ -49,6 +49,8 @@ def eeuu():
     for k, r in list(piv.iterrows())[:6]:
         k = pd.Timestamp(k)
         tasa = float(r.get("Rate: mean"))
+        if tasa > 20:                       # el archivo trae la tasa en puntos básicos
+            tasa /= 100
         out["mercado"].append({"plazo": f"{MESES[k.month - 1]}-{str(k.year)[2:]}", "desde": k.date().isoformat(), "tasa": round(tasa, 3),
                                "cambio_pb": round((tasa - ref) * 100), "prob_recorte": round(float(r.get("Prob: cut", 0) or 0)),
                                "prob_alza": round(float(r.get("Prob: hike", 0) or 0))})

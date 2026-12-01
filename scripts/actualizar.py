@@ -392,6 +392,18 @@ def rendimientos():
     return R.construir_rendimientos(pesos or {"BR": 4.9, "IN": 14.7, "ZA": 3.8, "KR": 24.6, "TW": 36.1})
 
 
+@tarea("wirp")
+def wirp_t():
+    import wirp
+    return wirp.construir_wirp()
+
+
+@tarea("calendario")
+def calendario_t():
+    import calendario
+    return calendario.construir_calendario()
+
+
 def main():
     log("Inicio", "historia" if HISTORIA else "diario")
     for fn in (precios, bonos, tes, monedas, ipc, factset, msci, colcap, sen, largos):
@@ -403,6 +415,8 @@ def main():
         traceback.print_exc()
         ESTADO["construir"] = {"error": str(e)[:300], "fecha_error": hoy()}
     rendimientos()
+    wirp_t()
+    calendario_t()
     ESTADO["_corrida"] = dt.datetime.utcnow().isoformat(timespec="seconds") + "Z"
     with open(os.path.join(RAIZ, "datos", "estado.json"), "w") as fh:
         json.dump(ESTADO, fh, ensure_ascii=False, indent=1)
