@@ -1,0 +1,481 @@
+{
+ "yahoo SPY": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.2
+ },
+ "yahoo EZU": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.1
+ },
+ "yahoo MCHI": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.2
+ },
+ "yahoo FXI": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.5
+ },
+ "yahoo EEM": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.2
+ },
+ "yahoo EMXC": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.1
+ },
+ "yahoo GXG": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.1
+ },
+ "yahoo ICOL": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.3
+ },
+ "yahoo ^SP500TR": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.3
+ },
+ "yahoo ^VIX": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.3
+ },
+ "yahoo ^COLCAP": {
+  "error": "query2: HTTPError: HTTP 429",
+  "seg": 18.1
+ },
+ "eastmoney 107.SPY": {
+  "fqt0": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 140.22,
+   "hasta": "2026-12-01",
+   "v1": 736.035
+  },
+  "fqt1": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 140.22,
+   "hasta": "2026-12-01",
+   "v1": 736.02
+  },
+  "fqt2": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 140.22,
+   "hasta": "2026-12-01",
+   "v1": 736.14
+  },
+  "seg": 7.1
+ },
+ "eastmoney 107.EZU": {
+  "fqt0": {
+   "n": 5028,
+   "desde": "2006-12-01",
+   "v0": 101.35,
+   "hasta": "2026-12-01",
+   "v1": 63.84
+  },
+  "fqt1": {
+   "n": 5028,
+   "desde": "2006-12-01",
+   "v0": 101.35,
+   "hasta": "2026-12-01",
+   "v1": 63.84
+  },
+  "fqt2": {
+   "n": 5028,
+   "desde": "2006-12-01",
+   "v0": 101.35,
+   "hasta": "2026-12-01",
+   "v1": 63.84
+  },
+  "seg": 4.8
+ },
+ "eastmoney 105.MCHI": {
+  "fqt0": {
+   "n": 2724,
+   "desde": "2016-02-02",
+   "v0": 37.57,
+   "hasta": "2026-12-01",
+   "v1": 47.76
+  },
+  "fqt1": {
+   "n": 2724,
+   "desde": "2016-02-02",
+   "v0": 37.57,
+   "hasta": "2026-12-01",
+   "v1": 47.76
+  },
+  "fqt2": {
+   "n": 2724,
+   "desde": "2016-02-02",
+   "v0": 37.57,
+   "hasta": "2026-12-01",
+   "v1": 47.76
+  },
+  "seg": 5.0
+ },
+ "eastmoney 107.FXI": {
+  "fqt0": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 94.15,
+   "hasta": "2026-12-01",
+   "v1": 31.815
+  },
+  "fqt1": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 94.15,
+   "hasta": "2026-12-01",
+   "v1": 31.815
+  },
+  "fqt2": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 94.15,
+   "hasta": "2026-12-01",
+   "v1": 31.815
+  },
+  "seg": 5.0
+ },
+ "eastmoney 107.EEM": {
+  "fqt0": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 109.35,
+   "hasta": "2026-12-01",
+   "v1": 60.26
+  },
+  "fqt1": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 109.35,
+   "hasta": "2026-12-01",
+   "v1": 60.26
+  },
+  "fqt2": {
+   "n": 5029,
+   "desde": "2006-12-01",
+   "v0": 109.35,
+   "hasta": "2026-12-01",
+   "v1": 60.27
+  },
+  "seg": 4.7
+ },
+ "eastmoney 105.EMXC": {
+  "fqt0": {
+   "n": 2338,
+   "desde": "2017-07-21",
+   "v0": 50.74,
+   "hasta": "2026-12-01",
+   "v1": 88.99
+  },
+  "fqt1": {
+   "n": 2338,
+   "desde": "2017-07-21",
+   "v0": 50.74,
+   "hasta": "2026-12-01",
+   "v1": 89.02
+  },
+  "fqt2": {
+   "n": 2338,
+   "desde": "2017-07-21",
+   "v0": 50.74,
+   "hasta": "2026-12-01",
+   "v1": 89.02
+  },
+  "seg": 4.4
+ },
+ "eastmoney 107.GXG": {
+  "seg": 4.2
+ },
+ "cnbc .COLCAP": {
+  "n": 4599,
+  "desde": "2008-01-04",
+  "hasta": "2026-11-30",
+  "v0": 1000.0,
+  "v1": 2419.1,
+  "seg": 1.8
+ },
+ "cnbc CN10Y-CN": {
+  "n": 4467,
+  "desde": "2006-12-01",
+  "hasta": "2026-11-30",
+  "v0": 3.01,
+  "v1": 1.628,
+  "seg": 2.1
+ },
+ "cnbc BR10Y-BR": {
+  "n": 5204,
+  "desde": "2006-12-22",
+  "hasta": "2026-11-30",
+  "v0": 12.7,
+  "v1": 14.28,
+  "seg": 1.8
+ },
+ "cnbc MX10Y-MX": {
+  "n": 5258,
+  "desde": "2006-12-04",
+  "hasta": "2026-11-30",
+  "v0": 7.72,
+  "v1": 9.243,
+  "seg": 3.3
+ },
+ "cnbc KR10Y-KR": {
+  "n": 4972,
+  "desde": "2006-12-01",
+  "hasta": "2026-12-01",
+  "v0": 4.95,
+  "v1": 3.85,
+  "seg": 4.8
+ },
+ "cnbc ZA10Y-ZA": {
+  "n": 4910,
+  "desde": "2006-12-01",
+  "hasta": "2026-11-30",
+  "v0": 8.01,
+  "v1": 8.7,
+  "seg": 2.0
+ },
+ "cnbc ID10Y-ID": {
+  "n": 3474,
+  "desde": "2011-09-20",
+  "hasta": "2026-11-30",
+  "v0": 7.115,
+  "v1": 7.785,
+  "seg": 2.0
+ },
+ "cnbc US10Y": {
+  "n": 5081,
+  "desde": "2006-12-01",
+  "hasta": "2026-11-30",
+  "v0": 4.44,
+  "v1": 4.926,
+  "seg": 3.0
+ },
+ "cnbc DE10Y-DE": {
+  "n": 5648,
+  "desde": "2006-12-01",
+  "hasta": "2026-11-28",
+  "v0": 3.692,
+  "v1": 3.2663,
+  "seg": 4.4
+ },
+ "cnbc .VIX": {
+  "n": 5064,
+  "desde": "2006-12-01",
+  "hasta": "2026-11-30",
+  "v0": 11.66,
+  "v1": 21.96,
+  "seg": 1.9
+ },
+ "cnbc .SPXTR": {
+  "n": 5015,
+  "desde": "2006-12-01",
+  "hasta": "2026-11-27",
+  "v0": 2149.8494,
+  "v1": 16393.8598,
+  "seg": 3.1
+ },
+ "cnbc GXG": {
+  "n": 0,
+  "seg": 0.9
+ },
+ "cnbc BR1Y-BR": {
+  "n": 5154,
+  "desde": "2006-12-01",
+  "hasta": "2026-11-30",
+  "v0": 12.65,
+  "v1": 13.575,
+  "seg": 3.8
+ },
+ "stooq spy.us": {
+  "filas": 3,
+  "cabecera": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no",
+  "primera": "(async()=>{const c=\"AAAAAGsO3lcsMBbrbPdADfAnUcrlsRTUOZdcQlaDrLqPYM2alJ6-SbAucZ4\"",
+  "ultima": "</script></body></html>",
+  "seg": 0.5
+ },
+ "stooq ^spx": {
+  "filas": 3,
+  "cabecera": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no",
+  "primera": "(async()=>{const c=\"AAAAAGsO3lfP3JetIB6HW02WsgKorjWoOZdcQl-2yG86xfKuXBiQULJtDQQ\"",
+  "ultima": "</script></body></html>",
+  "seg": 0.1
+ },
+ "cboe VIX": {
+  "filas": 9328,
+  "cabecera": "DATE,OPEN,HIGH,LOW,CLOSE",
+  "primera": "01/02/1990,17.240000,17.240000,17.240000,17.240000",
+  "ultima": "11/30/2026,23.260000,24.080000,21.490000,21.960000",
+  "seg": 0.2
+ },
+ "suameca 15324": {
+  "n": 4611,
+  "desde": "2008-01-02",
+  "hasta": "2026-11-30",
+  "v0": 9.498,
+  "v1": 12.26,
+  "seg": 0.1
+ },
+ "suameca 15274": {
+  "n": 5815,
+  "desde": "2003-01-02",
+  "hasta": "2026-11-27",
+  "v0": 14.69,
+  "v1": 13.74,
+  "seg": 0.1
+ },
+ "suameca 59": {
+  "n": 10518,
+  "desde": "1998-02-13",
+  "hasta": "2026-12-01",
+  "v0": 27.0,
+  "v1": 12.25,
+  "seg": 0.1
+ },
+ "bundesbank 10a": {
+  "n": 9193,
+  "desde": "2001-10-01",
+  "hasta": "2026-12-01",
+  "seg": 1.5
+ },
+ "tesoro 10a 2007": {
+  "n": 251,
+  "desde": "2007-01-02",
+  "hasta": "2007-12-31",
+  "v0": 4.68,
+  "v1": 4.04,
+  "seg": 0.4
+ },
+ "ecb monedas 2007": {
+  "USD": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 1.3244,
+   "v1": 1.0894
+  },
+  "CNY": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 10.378,
+   "v1": 7.2472
+  },
+  "KRW": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 1229.84,
+   "v1": 1449.87
+  },
+  "INR": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 59.08,
+   "v1": 100.5595
+  },
+  "BRL": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 2.8613,
+   "v1": 6.0563
+  },
+  "ZAR": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 9.4606,
+   "v1": 19.0111
+  },
+  "MXN": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 14.531,
+   "v1": 21.4597
+  },
+  "IDR": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 12144.75,
+   "v1": 20038.75
+  },
+  "HKD": {
+   "n": 5117,
+   "desde": "2006-12-01",
+   "hasta": "2026-11-30",
+   "v0": 10.2983,
+   "v1": 8.5326
+  },
+  "seg": 1.5
+ },
+ "trm 2007": {
+  "n": 4737,
+  "desde": "2006-12-01",
+  "hasta": "2026-12-01",
+  "v0": 2295.99,
+  "v1": 3495.77,
+  "seg": 1.8
+ },
+ "forexfactory semana": {
+  "n": 107,
+  "monedas": [
+   "AUD",
+   "All",
+   "CAD",
+   "CHF",
+   "CNY",
+   "EUR",
+   "GBP",
+   "JPY",
+   "NZD",
+   "USD"
+  ],
+  "ejemplo": [
+   {
+    "title": "OPEC-JMMC Meetings",
+    "country": "All",
+    "date": "2026-11-29T05:15:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "OPEC Meetings",
+    "country": "All",
+    "date": "2026-11-29T06:15:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "Spanish Parliamentary Election",
+    "country": "EUR",
+    "date": "2026-11-29T06:15:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
+  "seg": 0.0
+ },
+ "fred csv sin clave": {
+  "error": "ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)",
+  "seg": 153.2
+ },
+ "mpt licencia": {
+  "hojas": [
+   "LICENSE",
+   "DICTIONARY",
+   "DATA"
+  ],
+  "LICENSE": "",
+  "seg": 1.6
+ }
+}
