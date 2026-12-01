@@ -1,0 +1,49 @@
+{
+ "cors": {
+  "finnhub": {
+   "status": 401,
+   "acao": "*",
+   "vary": null
+  },
+  "twelvedata": {
+   "status": 200,
+   "acao": "*",
+   "vary": "Accept-Encoding"
+  },
+  "datos.gov.co": {
+   "status": 200,
+   "acao": "*",
+   "vary": "Accept-Encoding"
+  },
+  "fred": {
+   "status": 400,
+   "acao": null,
+   "vary": null
+  },
+  "yahoo": {
+   "error": "HTTP 429"
+  },
+  "raw.githubusercontent": {
+   "status": 200,
+   "acao": "*",
+   "vary": "Authorization,Accept-Encoding"
+  }
+ },
+ "voces": {
+  "es_MX-claude-high": {
+   "error": "[Errno 2] No such file or directory: 'ffmpeg'"
+  },
+  "es_MX-ald-medium": {
+   "error": "[Errno 2] No such file or directory: 'ffmpeg'"
+  },
+  "es_ES-davefx-medium": {
+   "error": "[Errno 2] No such file or directory: 'ffmpeg'"
+  },
+  "es_ES-sharvard-medium": {
+   "error": "[Errno 2] No such file or directory: 'ffmpeg'"
+  },
+  "es_AR-daniela-high": {
+   "error": "[Errno 2] No such file or directory: 'ffmpeg'"
+  }
+ }
+}
