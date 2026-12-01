@@ -1,0 +1,276 @@
+{
+ "wirp": {
+  "us": "ok",
+  "eu": "ok",
+  "co": "ok",
+  "cn": "ok",
+  "em": "ok"
+ },
+ "wirp_json": {
+  "us": {
+   "nombre": "EE.UU. · Fed",
+   "politica": {
+    "valor": 3.875,
+    "texto": "3,75–4,00 %",
+    "fecha": "2026-11-30"
+   },
+   "referencia": {
+    "nombre": "SOFR",
+    "valor": 4.03,
+    "fecha": "2026-11-30"
+   },
+   "fuente": "Fed de Atlanta, Market Probability Tracker (opciones de CME sobre futuros de SOFR a 3 meses); Fed de Nueva York",
+   "nota": "Promedio esperado del SOFR en cada trimestre. El SOFR suele estar unos 10 pb por encima de la tasa efectiva de la Fed.",
+   "mercado": [
+    {
+     "plazo": "dic-26",
+     "desde": "2026-12-16",
+     "tasa": 428.73,
+     "cambio_pb": 42470,
+     "prob_recorte": 1,
+     "prob_alza": 98
+    },
+    {
+     "plazo": "mar-27",
+     "desde": "2027-03-17",
+     "tasa": 455.98,
+     "cambio_pb": 45195,
+     "prob_recorte": 4,
+     "prob_alza": 93
+    },
+    {
+     "plazo": "jun-27",
+     "desde": "2027-06-16",
+     "tasa": 467.94,
+     "cambio_pb": 46391,
+     "prob_recorte": 10,
+     "prob_alza": 86
+    },
+    {
+     "plazo": "sep-27",
+     "desde": "2027-09-15",
+     "tasa": 467.91,
+     "cambio_pb": 46388,
+     "prob_recorte": 15,
+     "prob_alza": 80
+    },
+    {
+     "plazo": "dic-27",
+     "desde": "2027-12-15",
+     "tasa": 460.99,
+     "cambio_pb": 45696,
+     "prob_recorte": 19,
+     "prob_alza": 75
+    },
+    {
+     "plazo": "mar-28",
+     "desde": "2028-03-15",
+     "tasa": 452.0,
+     "cambio_pb": 44797,
+     "prob_recorte": 24,
+     "prob_alza": 70
+    }
+   ],
+   "fecha_mercado": "2026-11-30"
+  },
+  "eu": {
+   "nombre": "Zona euro · BCE",
+   "politica": {
+    "valor": 2.5,
+    "texto": "2,50 %",
+    "fecha": "2026-12-01"
+   },
+   "referencia": {
+    "nombre": "€STR",
+    "valor": 2.445,
+    "fecha": "2026-11-30"
+   },
+   "fuente": "BCE: tasa de depósito, €STR y curva de bonos AAA de la zona euro",
+   "nota": "Aproximación con la curva de bonos AAA: incluye una prima por plazo, por eso exagera algo las alzas.",
+   "mercado": [
+    {
+     "plazo": "3 meses",
+     "tasa": 2.693,
+     "cambio_pb": 25
+    },
+    {
+     "plazo": "6 meses",
+     "tasa": 2.822,
+     "cambio_pb": 38
+    },
+    {
+     "plazo": "1 año",
+     "tasa": 2.961,
+     "cambio_pb": 52
+    },
+    {
+     "plazo": "2 años",
+     "tasa": 3.025,
+     "cambio_pb": 58
+    }
+   ],
+   "fecha_mercado": "2026-11-30"
+  },
+  "co": {
+   "nombre": "Colombia · Banco de la República",
+   "politica": {
+    "valor": 12.25,
+    "texto": "12,25 %",
+    "fecha": "2026-12-01"
+   },
+   "referencia": {
+    "nombre": "IBR overnight",
+    "valor": 12.26,
+    "fecha": "2026-11-30"
+   },
+   "fuente": "Banco de la República (SUAMECA): tasa de política e IBR efectiva",
+   "nota": "La IBR a cada plazo es el promedio esperado de la tasa overnight en ese período.",
+   "mercado": [
+    {
+     "plazo": "1 mes",
+     "tasa": 12.278,
+     "cambio_pb": 3
+    },
+    {
+     "plazo": "3 meses",
+     "tasa": 12.402,
+     "cambio_pb": 15
+    },
+    {
+     "plazo": "6 meses",
+     "tasa": 12.443,
+     "cambio_pb": 19
+    },
+    {
+     "plazo": "12 meses",
+     "tasa": 12.359,
+     "cambio_pb": 11
+    }
+   ],
+   "fecha_mercado": "2026-11-30"
+  },
+  "cn": {
+   "nombre": "China · PBoC",
+   "politica": {
+    "valor": 1.4,
+    "texto": "1,40 %",
+    "fecha": "2026-12-01"
+   },
+   "referencia": {
+    "nombre": "Repo a 7 días",
+    "valor": 1.4,
+    "fecha": "2026-12-01"
+   },
+   "fuente": "chinamoney (Shibor y repo a 7 días) y bono del gobierno a 2 años (CNBC)",
+   "nota": "Aproximación: China no tiene un mercado público de expectativas de tasas; se compara la curva corta con el repo a 7 días.",
+   "mercado": [
+    {
+     "plazo": "Shibor 3 meses",
+     "tasa": 1.4,
+     "cambio_pb": 0
+    },
+    {
+     "plazo": "Shibor 6 meses",
+     "tasa": 1.419,
+     "cambio_pb": 2
+    },
+    {
+     "plazo": "Shibor 1 año",
+     "tasa": 1.438,
+     "cambio_pb": 4
+    },
+    {
+     "plazo": "Bono a 2 años",
+     "tasa": 1.256,
+     "cambio_pb": -14
+    }
+   ],
+   "fecha_mercado": "2026-12-01"
+  },
+  "em": {
+   "nombre": "EM sin China",
+   "paises": [
+    {
+     "pais": "Taiwán",
+     "politica": null,
+     "fecha": null
+    },
+    {
+     "pais": "Corea",
+     "politica": 3.0,
+     "fecha": "2026-11-02"
+    },
+    {
+     "pais": "India",
+     "politica": 5.5,
+     "fecha": "2026-10-19"
+    },
+    {
+     "pais": "Brasil",
+     "politica": 13.75,
+     "fecha": "2026-11-24",
+     "mercado_1a": 13.575,
+     "cambio_pb": -18
+    },
+    {
+     "pais": "Sudáfrica",
+     "politica": 7.25,
+     "fecha": "2026-11-20"
+    }
+   ],
+   "fuente": "BIS (tasas de política); Brasil: bono a 1 año (CNBC)",
+   "nota": "Solo Brasil tiene una tasa de mercado diaria gratuita; en los demás se muestra la tasa de política."
+  }
+ },
+ "ff_next": {
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "ff_this_keys": [
+  "country",
+  "date",
+  "forecast",
+  "impact",
+  "previous",
+  "title"
+ ],
+ "dane_calendario": {
+  "status": 200,
+  "len": 102677,
+  "muestra": "26 7 Lunes, 7 Diciembre 2026 Boletín diario de Precios de Alimentos (SIPSA) Estadísticas de Concreto Premezclado (EC) Mercado laboral para la población víctima (GEIH) Sistema de Precios del Sector Agropecuario Componente de Abastecimiento - SIPSA_A Boletín quincenal Índice de Precios al Consumidor (IPC) 8 Martes, 8 Diciembre 2026 9 Miércoles, 9 Diciembre 2026 Boletín diario de Precios de Alimentos (SIPSA) Indicadores Económicos alrededor de la Construcción - IEAC 10 Jueves, 10 Diciembre 2026 Boletín diario de Precios de Alimentos (SIPSA) Boletín mensual de Precios de Alimentos (SIPSA-P) Encuesta sobre Ambiente y Desempeño Institucional Departamental -EDID Encuesta sobre ambiente y desempeño institucional nacional (EDI) 11 Viernes, 11 Diciembre 2026 Boletín diario de Precios de Alimentos (SIPSA) GEIH - Empleo informal y seguridad social GEIH - Mercado laboral de la juventud GEIH - Mercado laboral de la población LGBT GEIH - Mercado laboral de la población campesina GEIH - Mercado labora"
+ },
+ "banrep_calendario": {
+  "status": 200,
+  "muestra": "so detectado previamente en su red, por favor pida que se desbloquee el sitio. Incident ID: de0b6378-c473-4976-bc16-da4249529f65 Por favor resuelva este CAPTCHA para que se desbloquee el sitio If you think this is an error please contact us at contactus@shieldsquare.com . You reached this page while trying to access https://www.banrep.gov.co/es/calendario-junta-directiva, 4.155.237.5, December 01 2026, 15:11:06 UTC, Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36 "
+ },
+ "bls_desempleo": {
+  "status": "REQUEST_SUCCEEDED",
+  "n": 34,
+  "ultimo": {
+   "year": "2026",
+   "period": "M10",
+   "periodName": "October",
+   "latest": "true",
+   "value": "4.1",
+   "footnotes": [
+    {}
+   ]
+  }
+ },
+ "eurostat_desempleo": {
+  "n": 0,
+  "ultimo": [
+   "2026-10",
+   null
+  ]
+ },
+ "oecd_pib": {
+  "status": 200,
+  "n": 75,
+  "cab": "STRUCTURE,STRUCTURE_ID,STRUCTURE_NAME,ACTION,FREQ,Frequency of observation,ADJUSTMENT,Adjustment,REF_AREA,Reference area,SECTOR,Institutional sector,COUNTERPART_SECTOR,Counterpart institutional sector,TRANSACTION,Transaction,INSTR_ASSET,Financial instruments and non-financial assets,ACTIVITY,Economi",
+  "ej": [
+   "DATAFLOW,OECD.SDD.NAD:DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD(1.1),Quarterly real GDP growth - OECD countries,I,Q,Quarterly,Y,Calendar and seasonally adjusted,USA,United States,S1,Total economy,S1,Total economy,B1GQ,Gross domestic product,_Z,Not applicable,_Z,Not applicable,_Z,Not applicable,PC,Percentage change,L,Chain linked volume,G1,\"Growth rate, period on period\",T0102,Table 0102 - GDP identity from the expenditure side,2026-Q3,,1.053711423,,,,,,F,Free (free for publication),1,One,A,Normal value,0,Units,_Z,Not applicable",
+   "DATAFLOW,OECD.SDD.NAD:DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD(1.1),Quarterly real GDP growth - OECD countries,I,Q,Quarterly,Y,Calendar and seasonally adjusted,CHN,China (People’s Republic of),S1,Total economy,S1,Total economy,B1GQ,Gross domestic product,_Z,Not applicable,_Z,Not applicable,_Z,Not applicable,PC,Percentage change,L,Chain linked volume,G1,\"Growth rate, period on period\",T0102,Table 0102 - GDP identity from the expenditure side,2024-Q3,,1.4,,,,,,F,Free (free for publication),1,One,A,Normal value,0,Units,_Z,Not applicable",
+   "DATAFLOW,OECD.SDD.NAD:DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD(1.1),Quarterly real GDP growth - OECD countries,I,Q,Quarterly,Y,Calendar and seasonally adjusted,COL,Colombia,S1,Total economy,S1,Total economy,B1GQ,Gross domestic product,_Z,Not applicable,_Z,Not applicable,_Z,Not applicable,PC,Percentage change,L,Chain linked volume,G1,\"Growth rate, period on period\",T0102,Table 0102 - GDP identity from the expenditure side,2024-Q1,,0.647607118,,,,,,F,Free (free for publication),1,One,A,Normal value,0,Units,_Z,Not applicable"
+  ]
+ }
+}
