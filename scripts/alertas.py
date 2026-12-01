@@ -1,0 +1,113 @@
+"""Alertas de riesgo (idea 14): VIX y volatilidad del S&P 500.
+
+Reglas (decididas el 1-dic-2026, Leonardo puede cambiarlas):
+- VIX ≥ 20: vigilar; VIX ≥ 30: alerta.
+- Salto del VIX de 4 puntos o más frente al cierre anterior.
+- Volatilidad realizada del S&P 500 a 1 mes por encima del percentil 80 de 5 años.
+
+Salida pública (sin datos personales): datos/alertas.json. Si existen los secretos VAPID_PRIVATE y PUSH_SUB en GitHub,
+además envía una notificación al teléfono cuando aparece una alerta nueva (no repite la misma alerta el mismo día).
+"""
+import json, math, os, datetime as dt
+from comun import get, leer, guardar, log, RAIZ
+import fuentes as F
+
+UMBRAL = {"vigilar": 20.0, "alerta": 30.0, "salto": 4.0, "pctl_vol": 80.0}
+CONTACTO = "mailto:alertas@brujula-de-mercado.invalid"
+
+
+def vix_historia():
+    t = get("https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv", timeout=(10, 60)).text.splitlines()
+    out = {}
+    for ln in t[1:]:
+        p = ln.split(",")
+        if len(p) >= 5:
+            m, d, y = p[0].split("/")
+            out[f"{y}-{m}-{d}"] = float(p[4])
+    return out
+
+
+def vol_spx():
+    L = leer("largos.json", {})
+    s = L.get("SPXTR") or {}
+    ks = sorted(s)
+    r = [math.log(s[b] / s[a]) for a, b in zip(ks[:-1], ks[1:]) if s[a] and s[b]]
+    if len(r) < 1300:
+        return None, None
+    vols = [math.sqrt(sum(x * x for x in r[i - 21:i]) / 21 * 252) * 100 for i in range(len(r) - 1260, len(r) + 1)]
+    hoy = vols[-1]
+    pctl = sum(1 for v in vols if v <= hoy) / len(vols) * 100
+    return round(hoy, 1), round(pctl)
+
+
+def enviar(titulo, cuerpo):
+    priv, sub = os.environ.get("VAPID_PRIVATE"), os.environ.get("PUSH_SUB")
+    if not priv or not sub:
+        return "sin suscripción (faltan los secretos VAPID_PRIVATE y PUSH_SUB)"
+    from pywebpush import webpush
+    subs = json.loads(sub)
+    subs = subs if isinstance(subs, list) else [subs]
+    res = []
+    for s in subs:
+        try:
+            webpush(subscription_info=s, data=json.dumps({"title": titulo, "body": cuerpo, "url": "./#riesgo"}),
+                    vapid_private_key=priv, vapid_claims={"sub": CONTACTO}, ttl=6 * 3600)
+            res.append("ok")
+        except Exception as e:  # noqa
+            res.append(f"error: {e}"[:120])
+    return res
+
+
+def revisar():
+    hist = vix_historia()
+    ks = sorted(hist)
+    cierre_ant = hist[ks[-1]]
+    vivo = None
+    try:
+        q = F.cnbc_ultimo([".VIX"])
+        if ".VIX" in q:
+            vivo = q[".VIX"]
+    except Exception as e:  # noqa
+        log("alertas: VIX en vivo", e)
+    fecha_v, vix = (vivo if vivo and vivo[0] else (ks[-1], cierre_ant))
+    previo = cierre_ant if fecha_v > ks[-1] else hist[ks[-2]]
+    salto = round(vix - previo, 2)
+    vol, pctl = vol_spx()
+    estado = "alerta" if vix >= UMBRAL["alerta"] else "vigilar" if vix >= UMBRAL["vigilar"] else "calma"
+    mensajes = []
+    if estado == "alerta":
+        mensajes.append(("vix_alerta", f"VIX en {vix:.1f}: volatilidad alta (umbral {UMBRAL['alerta']:.0f})."))
+    elif estado == "vigilar":
+        mensajes.append(("vix_vigilar", f"VIX en {vix:.1f}: por encima de {UMBRAL['vigilar']:.0f}, para vigilar."))
+    if salto >= UMBRAL["salto"]:
+        mensajes.append(("vix_salto", f"El VIX sube {salto:.1f} puntos frente al cierre anterior ({previo:.1f})."))
+    if pctl is not None and pctl >= UMBRAL["pctl_vol"]:
+        mensajes.append(("vol_spx", f"Volatilidad del S&P 500 a 1 mes en {vol:.1f} %, percentil {pctl} de 5 años."))
+    # Notifica solo alertas nuevas del día (y cuando el estado empeora)
+    est = leer("alertas_estado.json", {})
+    hoy = dt.date.today().isoformat()
+    enviadas = set(est.get(hoy, []))
+    nuevas = [(k, m) for k, m in mensajes if k not in enviadas]
+    envio = None
+    if nuevas:
+        titulo = "Brújula: alerta de volatilidad" if estado == "alerta" or any(k == "vix_salto" for k, _ in nuevas) else "Brújula: para vigilar"
+        envio = enviar(titulo, " ".join(m for _, m in nuevas))
+        est[hoy] = sorted(enviadas | {k for k, _ in nuevas})
+        est = dict(sorted(est.items())[-30:])
+        guardar("alertas_estado.json", est)
+    p = os.path.join(RAIZ, "datos", "alertas.json")
+    prev = json.load(open(p)) if os.path.exists(p) else {}
+    registro = prev.get("registro", [])
+    if nuevas:
+        registro = ([{"fecha": dt.datetime.utcnow().isoformat(timespec="minutes") + "Z", "mensajes": [m for _, m in nuevas]}] + registro)[:30]
+    out = {"v": 1, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "umbral": UMBRAL,
+           "vix": vix, "vix_fecha": fecha_v, "vix_previo": previo, "salto": salto, "vol_spx": vol, "pctl_vol": pctl,
+           "estado": estado, "mensajes": [m for _, m in mensajes], "registro": registro,
+           "fuente": "CBOE (VIX), CNBC (VIX en vivo) y S&P 500 con dividendos (CNBC)"}
+    with open(p, "w") as fh:
+        json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
+    return {"vix": vix, "estado": estado, "nuevas": len(nuevas), "envio": envio}
+
+
+if __name__ == "__main__":
+    print(revisar())
