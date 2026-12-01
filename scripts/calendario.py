@@ -19,6 +19,7 @@ CATS = [  # (patrón en el título, categoría, título en español)
     (r"Main Refinancing Rate", "tasas", "Decisión de tasas del BCE"),
     (r"ECB Press Conference", "tasas", "Rueda de prensa del BCE"),
     (r"Loan Prime Rate", "tasas", "Tasa preferencial de préstamos (LPR)"),
+    (r"Inflation Expectations", "inflacion", "Expectativas de inflación (U. de Michigan)"),
     (r"Core PCE Price Index", "inflacion", "Inflación PCE básica"),
     (r"Core CPI", "inflacion", "Inflación básica (IPC)"),
     (r"CPI|Inflation", "inflacion", "Inflación (IPC)"),
@@ -40,6 +41,17 @@ SERIE = {("us", "inflacion"): "ipc_US", ("eu", "inflacion"): "ipc_XM", ("cn", "i
          ("us", "tasas"): "tasa_US", ("eu", "tasas"): "tasa_XM", ("cn", "tasas"): "tasa_CN", ("co", "tasas"): "tasa_CO"}
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
          "septiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
+
+
+def serie_de(reg, cat, titulo):
+    """Serie que se grafica para un evento: solo cuando el dato publicado es el mismo de la serie."""
+    if cat == "empleo" and not re.search(r"Unemployment Rate", titulo):
+        return None
+    if cat == "inflacion" and re.search(r"Expectations|PCE|PPI", titulo):
+        return None
+    if cat == "pmi":
+        return None
+    return SERIE.get((reg, cat))
 
 
 def eventos_ff():
@@ -74,7 +86,7 @@ def eventos_ff():
             vistos.add(clave)
             out.append({"fecha": x.get("date"), "region": reg, "titulo": tit, "original": t, "categoria": cat[0],
                         "impacto": "alto" if x.get("impact") == "High" else "medio", "pronostico": x.get("forecast") or None,
-                        "anterior": x.get("previous") or None, "serie": SERIE.get((reg, cat[0])), "fuente": "Forex Factory"})
+                        "anterior": x.get("previous") or None, "serie": serie_de(reg, cat[0], t), "fuente": "Forex Factory"})
     return out
 
 
@@ -92,7 +104,7 @@ def eventos_dane():
                                  (r"Mercado laboral \(GEIH\)|GEIH - Mercado laboral(?! de| para)|Gran Encuesta Integrada de Hogares", "empleo", "Mercado laboral (desempleo) · DANE"),
                                  (r"Producto Interno Bruto \(PIB\)", "pib", "PIB · DANE")):
             if re.search(patron, txt):
-                out.append({"fecha": d.isoformat() + "T10:00:00-05:00", "region": "co", "titulo": tit, "categoria": cat, "impacto": "alto",
+                out.append({"fecha": d.isoformat() + "T00:00:00-05:00", "region": "co", "titulo": tit, "categoria": cat, "impacto": "alto",
                             "pronostico": None, "anterior": None, "serie": SERIE.get(("co", cat)), "fuente": "DANE"})
     return out
 
@@ -156,14 +168,19 @@ def serie_desempleo():
         except Exception as e:  # noqa
             log("calendario Eurostat", geo, e)
     try:
-        u = ("https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/COL..._Z.Y._T.Y_GE15..M"
+        u = ("https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/COL+USA+EA20..._Z.Y._T.Y_GE15..M"
              "?startPeriod=2018-01&dimensionAtObservation=AllDimensions&format=csvfilewithlabels")
         rows = list(csv.DictReader(io.StringIO(get(u, timeout=(10, 90)).text)))
-        datos = sorted({r["TIME_PERIOD"]: float(r["OBS_VALUE"]) for r in rows if r.get("OBS_VALUE")}.items())
-        if datos:
-            out["des_CO"] = {"nombre": "Tasa de desempleo · Colombia", "unidad": "%", "frec": "M", "fuente": "OCDE", "datos": [list(x) for x in datos]}
+        por = {}
+        for r in rows:
+            if r.get("OBS_VALUE"):
+                por.setdefault(r["REF_AREA"], {})[r["TIME_PERIOD"]] = round(float(r["OBS_VALUE"]), 2)
+        for area, clave, nom in (("COL", "des_CO", "Colombia"), ("USA", "des_US", "EE.UU."), ("EA20", "des_EA", "Zona euro")):
+            if por.get(area) and clave not in out:
+                out[clave] = {"nombre": f"Tasa de desempleo · {nom}", "unidad": "%", "frec": "M", "fuente": "OCDE",
+                              "datos": [list(x) for x in sorted(por[area].items())]}
     except Exception as e:  # noqa
-        log("calendario OCDE desempleo CO", e)
+        log("calendario OCDE desempleo", e)
     return out
 
 
