@@ -114,4 +114,6 @@ def revisar():
 
 
 if __name__ == "__main__":
+    if os.environ.get("PRUEBA") == "true":
+        print("prueba:", enviar("Brújula de Mercado", "Prueba: las notificaciones de alertas de riesgo funcionan en este teléfono."))
     print(revisar())

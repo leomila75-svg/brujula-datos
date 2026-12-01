@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "11 13-21 * * 1-5"   # cada hora de 8 a. m. a 4 p. m. de Bogotá, de lunes a viernes (GitHub puede demorarlas)
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Enviar una notificación de prueba"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -22,6 +27,7 @@ jobs:
         env:
           VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
           PUSH_SUB: ${{ secrets.PUSH_SUB }}
+          PRUEBA: ${{ inputs.prueba && 'true' || 'false' }}
         run: python -u scripts/alertas.py
       - name: Guardar
         if: always()
