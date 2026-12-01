@@ -1,0 +1,349 @@
+{
+ "descarga": {
+  "completa": true,
+  "ultimos": {
+   "SPXTR": "2026-11-27",
+   "SX5ER": "2026-11-30",
+   "MSCI_CN": "2026-11-30",
+   "MSCI_EM": "2026-11-30",
+   "EMXC": "2026-11-30",
+   "COLCAP": "2026-11-30",
+   "b_us": "2026-11-30",
+   "b_de": "2026-11-28",
+   "b_cn": "2026-11-30",
+   "b_BR": "2026-11-30",
+   "b_KR": "2026-12-01",
+   "b_ZA": "2026-11-30",
+   "b_MX": "2026-11-30",
+   "b_ID": "2026-11-30",
+   "fx_USD": "2026-12-01",
+   "fx_CNY": "2026-12-01",
+   "fx_KRW": "2026-12-01",
+   "fx_INR": "2026-12-01",
+   "fx_BRL": "2026-12-01",
+   "fx_ZAR": "2026-12-01",
+   "fx_MXN": "2026-12-01",
+   "fx_IDR": "2026-12-01",
+   "fx_TWD": "2026-11-30",
+   "trm": "2026-12-01",
+   "tes": "2026-11-27",
+   "ibr": "2026-11-30",
+   "tpm": "2026-12-01",
+   "effr": "2026-11-30"
+  }
+ },
+ "construir": {
+  "fin": "2026-11-27",
+  "n": 3000,
+  "bloques": 12
+ },
+ "tam_kb": 260,
+ "bloques": {
+  "us_rv": {
+   "nombre": "Acciones EE.UU.",
+   "nulos": 0,
+   "anual5_origen": 12.02,
+   "anual5_usd": 12.02,
+   "vol5": 17.0,
+   "ultimo": 1587
+  },
+  "us_rf": {
+   "nombre": "Bonos EE.UU. 10 años",
+   "nulos": 0,
+   "anual5_origen": -1.28,
+   "anual5_usd": -1.28,
+   "vol5": 8.0,
+   "ultimo": -545
+  },
+  "eu_rv": {
+   "nombre": "Acciones Zona euro",
+   "nulos": 0,
+   "anual5_origen": 10.67,
+   "anual5_usd": 10.31,
+   "vol5": 17.0,
+   "ultimo": 1230
+  },
+  "eu_rf": {
+   "nombre": "Bonos Zona euro 10 años",
+   "nulos": 0,
+   "anual5_origen": -3.56,
+   "anual5_usd": -3.88,
+   "vol5": 7.9,
+   "ultimo": 9
+  },
+  "cn_rv": {
+   "nombre": "Acciones China",
+   "nulos": 0,
+   "anual5_origen": -1.73,
+   "anual5_usd": -1.73,
+   "vol5": 26.5,
+   "ultimo": 3200
+  },
+  "cn_rf": {
+   "nombre": "Bonos China 10 años",
+   "nulos": 0,
+   "anual5_origen": 4.27,
+   "anual5_usd": 3.34,
+   "vol5": 3.0,
+   "ultimo": 243
+  },
+  "em_rv": {
+   "nombre": "Acciones EM sin China",
+   "nulos": 0,
+   "anual5_origen": 13.49,
+   "anual5_usd": 10.25,
+   "vol5": 19.0,
+   "ultimo": 2632
+  },
+  "em_rf": {
+   "nombre": "Bonos EM sin China 10 años",
+   "nulos": 0,
+   "anual5_origen": 3.83,
+   "anual5_usd": 2.05,
+   "vol5": 5.6,
+   "ultimo": 311
+  },
+  "co_rv": {
+   "nombre": "Acciones Colombia",
+   "nulos": 0,
+   "anual5_origen": 14.42,
+   "anual5_usd": 16.32,
+   "vol5": 17.9,
+   "ultimo": 1521
+  },
+  "co_rf": {
+   "nombre": "TES 10 años",
+   "nulos": 0,
+   "anual5_origen": 6.68,
+   "anual5_usd": 8.46,
+   "vol5": 12.5,
+   "ultimo": -861
+  },
+  "co_caja": {
+   "nombre": "Efectivo en pesos (IBR)",
+   "nulos": 0,
+   "anual5_origen": 10.14,
+   "anual5_usd": 11.98,
+   "vol5": 0.4,
+   "ultimo": 32
+  },
+  "usd_caja": {
+   "nombre": "Dólar (efectivo en dólares)",
+   "nulos": 0,
+   "anual5_origen": 4.0,
+   "anual5_usd": 4.0,
+   "vol5": 0.2,
+   "ultimo": 11
+  }
+ },
+ "estres": {
+  "2008": {
+   "nombre": "Crisis financiera global",
+   "usdcop": 0.24241,
+   "us_rv": {
+    "r": -0.80409,
+    "fx": 0.0
+   },
+   "us_rf": {
+    "r": 0.20391,
+    "fx": 0.0
+   },
+   "eu_rv": {
+    "r": -0.85884,
+    "fx": -0.11078
+   },
+   "eu_rf": {
+    "r": 0.17113,
+    "fx": -0.11078
+   },
+   "cn_rv": {
+    "r": -0.92129,
+    "fx": 0.0
+   },
+   "cn_rf": {
+    "r": null,
+    "fx": 0.09437
+   },
+   "em_rv": {
+    "r": -0.65816,
+    "fx": -0.26697
+   },
+   "em_rf": {
+    "r": 0.12425,
+    "fx": -0.46222
+   },
+   "co_rv": {
+    "r": -0.12344,
+    "fx": -0.24241
+   },
+   "co_rf": {
+    "r": 0.19749,
+    "fx": -0.24241
+   },
+   "co_caja": {
+    "r": 0.12969,
+    "fx": -0.24241
+   },
+   "usd_caja": {
+    "r": 0.03034,
+    "fx": 0.0
+   }
+  },
+  "2013": {
+   "nombre": "Taper tantrum",
+   "usdcop": 0.051,
+   "us_rv": {
+    "r": -0.00218,
+    "fx": 0.0
+   },
+   "us_rf": {
+    "r": -0.08589,
+    "fx": 0.0
+   },
+   "eu_rv": {
+    "r": -0.01251,
+    "fx": 0.02578
+   },
+   "eu_rf": {
+    "r": -0.05338,
+    "fx": 0.02578
+   },
+   "cn_rv": {
+    "r": 0.00034,
+    "fx": 0.0
+   },
+   "cn_rf": {
+    "r": -0.03553,
+    "fx": 0.00295
+   },
+   "em_rv": {
+    "r": -0.06993,
+    "fx": -0.03888
+   },
+   "em_rf": {
+    "r": -0.0731,
+    "fx": -0.03289
+   },
+   "co_rv": {
+    "r": 0.04614,
+    "fx": -0.051
+   },
+   "co_rf": {
+    "r": -0.15972,
+    "fx": -0.051
+   },
+   "co_caja": {
+    "r": 0.00925,
+    "fx": -0.051
+   },
+   "usd_caja": {
+    "r": 0.00026,
+    "fx": 0.0
+   }
+  },
+  "2020": {
+   "nombre": "Covid",
+   "usdcop": 0.1793,
+   "us_rv": {
+    "r": -0.41235,
+    "fx": 0.0
+   },
+   "us_rf": {
+    "r": 0.07732,
+    "fx": 0.0
+   },
+   "eu_rv": {
+    "r": -0.44096,
+    "fx": -0.00158
+   },
+   "eu_rf": {
+    "r": -0.00364,
+    "fx": -0.00158
+   },
+   "cn_rv": {
+    "r": -0.22093,
+    "fx": 0.0
+   },
+   "cn_rf": {
+    "r": 0.02046,
+    "fx": -0.01273
+   },
+   "em_rv": {
+    "r": -0.41272,
+    "fx": -0.04448
+   },
+   "em_rf": {
+    "r": -0.06578,
+    "fx": -0.09805
+   },
+   "co_rv": {
+    "r": -0.59639,
+    "fx": -0.1793
+   },
+   "co_rf": {
+    "r": -0.22706,
+    "fx": -0.1793
+   },
+   "co_caja": {
+    "r": 0.00376,
+    "fx": -0.1793
+   },
+   "usd_caja": {
+    "r": 0.00102,
+    "fx": 0.0
+   }
+  },
+  "2022": {
+   "nombre": "Colombia 2022: TES y peso",
+   "usdcop": 0.25689,
+   "us_rv": {
+    "r": 0.03168,
+    "fx": 0.0
+   },
+   "us_rf": {
+    "r": -0.06189,
+    "fx": 0.0
+   },
+   "eu_rv": {
+    "r": 0.07395,
+    "fx": -0.06034
+   },
+   "eu_rf": {
+    "r": -0.04807,
+    "fx": -0.06034
+   },
+   "cn_rv": {
+    "r": -0.27687,
+    "fx": 0.0
+   },
+   "cn_rf": {
+    "r": 0.01972,
+    "fx": -0.06864
+   },
+   "em_rv": {
+    "r": 0.06554,
+    "fx": -0.0716
+   },
+   "em_rf": {
+    "r": 0.00658,
+    "fx": -0.0702
+   },
+   "co_rv": {
+    "r": -0.13834,
+    "fx": -0.25689
+   },
+   "co_rf": {
+    "r": -0.10192,
+    "fx": -0.25689
+   },
+   "co_caja": {
+    "r": 0.03182,
+    "fx": -0.25689
+   },
+   "usd_caja": {
+    "r": 0.00912,
+    "fx": 0.0
+   }
+  }
+ }
+}
