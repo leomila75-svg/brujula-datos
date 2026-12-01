@@ -170,11 +170,11 @@ def viernes(desde, hasta):
 def factset():
     fs = leer("pe_factset.json", {})
     hoy_ = dt.date.today()
+    sin = set(fs.pop("_sin", []))              # viernes ya buscados sin informe (no se repiten)
     if HISTORIA or not fs:
         inicio = dt.date(2016, 6, 1)
     else:
-        inicio = fecha(max(fs)) + dt.timedelta(days=1)
-    sin = set(fs.pop("_sin", []))              # viernes ya buscados sin informe (no se repiten)
+        inicio = fecha(max(k for k in fs if not k.startswith("_"))) + dt.timedelta(days=1)
     pend = [d for d in viernes(inicio, hoy_)
             if d.isoformat() not in fs and (d - dt.timedelta(days=1)).isoformat() not in fs
             and d.isoformat() not in sin]
@@ -196,7 +196,7 @@ def factset():
     # informes antiguos que solo están en el Internet Archive
     if HISTORIA:
         nuevos += factset_archivo(fs)
-    ult = max(fs) if fs else None
+    ult = max((k for k in fs if not k.startswith("_")), default=None)
     n = len(fs)
     fs["_sin"] = sorted(sin)
     guardar("pe_factset.json", dict(sorted(fs.items())))
