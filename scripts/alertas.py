@@ -58,6 +58,10 @@ def enviar(titulo, cuerpo):
     return res
 
 
+def n(x, d=1):
+    return f"{x:.{d}f}".replace(".", ",")
+
+
 def revisar():
     hist = vix_historia()
     ks = sorted(hist)
@@ -76,13 +80,13 @@ def revisar():
     estado = "alerta" if vix >= UMBRAL["alerta"] else "vigilar" if vix >= UMBRAL["vigilar"] else "calma"
     mensajes = []
     if estado == "alerta":
-        mensajes.append(("vix_alerta", f"VIX en {vix:.1f}: volatilidad alta (umbral {UMBRAL['alerta']:.0f})."))
+        mensajes.append(("vix_alerta", f"VIX en {n(vix)}: volatilidad alta (umbral {UMBRAL['alerta']:.0f})."))
     elif estado == "vigilar":
-        mensajes.append(("vix_vigilar", f"VIX en {vix:.1f}: por encima de {UMBRAL['vigilar']:.0f}, para vigilar."))
+        mensajes.append(("vix_vigilar", f"VIX en {n(vix)}: por encima de {UMBRAL['vigilar']:.0f}, para vigilar."))
     if salto >= UMBRAL["salto"]:
-        mensajes.append(("vix_salto", f"El VIX sube {salto:.1f} puntos frente al cierre anterior ({previo:.1f})."))
+        mensajes.append(("vix_salto", f"El VIX sube {n(salto)} puntos frente al cierre anterior ({n(previo)})."))
     if pctl is not None and pctl >= UMBRAL["pctl_vol"]:
-        mensajes.append(("vol_spx", f"Volatilidad del S&P 500 a 1 mes en {vol:.1f} %, percentil {pctl} de 5 años."))
+        mensajes.append(("vol_spx", f"Volatilidad del S&P 500 a 1 mes en {n(vol)} %, percentil {pctl} de 5 años."))
     # Notifica solo alertas nuevas del día (y cuando el estado empeora)
     est = leer("alertas_estado.json", {})
     hoy = dt.date.today().isoformat()
