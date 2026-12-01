@@ -375,9 +375,26 @@ def sen():
     return {"fecha": x["fecha"], "bonos": len(x["bonos"])}
 
 
+@tarea("largos")
+def largos():
+    import rendimientos as R
+    return R.descargar(HISTORIA)
+
+
+@tarea("rendimientos")
+def rendimientos():
+    import rendimientos as R
+    try:
+        with open(os.path.join(RAIZ, "datos", "valoracion.json")) as fh:
+            pesos = json.load(fh).get("pesos_emx") or {}
+    except Exception:  # noqa
+        pesos = {}
+    return R.construir_rendimientos(pesos or {"BR": 4.9, "IN": 14.7, "ZA": 3.8, "KR": 24.6, "TW": 36.1})
+
+
 def main():
     log("Inicio", "historia" if HISTORIA else "diario")
-    for fn in (precios, bonos, tes, monedas, ipc, factset, msci, colcap, sen):
+    for fn in (precios, bonos, tes, monedas, ipc, factset, msci, colcap, sen, largos):
         fn()
     try:
         construir.construir()
@@ -385,6 +402,7 @@ def main():
     except Exception as e:  # noqa
         traceback.print_exc()
         ESTADO["construir"] = {"error": str(e)[:300], "fecha_error": hoy()}
+    rendimientos()
     ESTADO["_corrida"] = dt.datetime.utcnow().isoformat(timespec="seconds") + "Z"
     with open(os.path.join(RAIZ, "datos", "estado.json"), "w") as fh:
         json.dump(ESTADO, fh, ensure_ascii=False, indent=1)
