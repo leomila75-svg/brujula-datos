@@ -1,0 +1,80 @@
+{
+ "modelo": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://us.aws.cdn.hf.co/xet-bridge-us/6687a6528ddbdb7b45f5f1be/6a515487f014ad2b4808518b13",
+  "len": "63122309",
+  "cache": null,
+  "hist": [
+   302
+  ]
+ },
+ "modelo_json": {
+  "status": 200,
+  "acao": "https://brujula-de-mercado.netlify.app",
+  "final": "https://huggingface.co/api/resolve-cache/models/diffusionstudio/piper-voices/840e38a7e26d8",
+  "len": null,
+  "cache": null,
+  "hist": [
+   307
+  ]
+ },
+ "ald": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://us.aws.cdn.hf.co/xet-bridge-us/6687a6528ddbdb7b45f5f1be/84f05bd7d7faf6988dbbb63208",
+  "len": "63201294",
+  "cache": null,
+  "hist": [
+   302
+  ]
+ },
+ "ort_js": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.18.0/ort.wasm.min.js",
+  "len": "47462",
+  "cache": "no-transform, public, s-maxage=30672000, max-age=30672000, immutable",
+  "hist": []
+ },
+ "ort_wasm": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.18.0/ort-wasm-simd.wasm",
+  "len": "2824132",
+  "cache": "no-transform, public, s-maxage=30672000, max-age=30672000, immutable",
+  "hist": []
+ },
+ "ort_jsd": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.18.0/dist/ort-wasm-simd.wasm",
+  "len": "2824223",
+  "cache": "public, max-age=31536000, s-maxage=31536000, immutable",
+  "hist": []
+ },
+ "phon_wasm": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize.wasm",
+  "len": "222917",
+  "cache": "public, max-age=31536000, s-maxage=31536000, immutable",
+  "hist": []
+ },
+ "phon_data": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize.data",
+  "len": "9079821",
+  "cache": "public, max-age=31536000, s-maxage=31536000, immutable",
+  "hist": []
+ },
+ "piper_esm": {
+  "status": 200,
+  "acao": "*",
+  "final": "https://cdn.jsdelivr.net/npm/@diffusionstudio/vits-web@1.0.3/dist/piper-DeOu3H9E.js",
+  "len": "27877",
+  "cache": "public, max-age=31536000, s-maxage=31536000, immutable",
+  "hist": []
+ }
+}
