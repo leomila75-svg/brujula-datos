@@ -266,7 +266,10 @@ def construir_rendimientos(pesos_emx):
     L = leer("largos.json", {})
     if not L.get("SPXTR") or not L.get("trm"):
         raise RuntimeError("faltan series largas")
-    fin = min(max(L["SPXTR"]), max(L["trm"]))
+    # Último día hábil con cierre de al menos una bolsa (los índices con dividendos de CNBC a veces llegan un día
+    # después: ese día queda sin dato y se completa en la corrida siguiente).
+    fin = max(max(L[k]) for k in ("SPXTR", "SX5ER", "MSCI_EM", "COLCAP") if L.get(k))
+    fin = min(fin, (dt.date.today() - dt.timedelta(days=0)).isoformat())
     eje = dias_habiles("2007-01-02", fin)
     B, f_cop = bloques(L, eje, pesos_emx)
     i0 = eje.index(next(d for d in eje if d >= INI_SALIDA))
