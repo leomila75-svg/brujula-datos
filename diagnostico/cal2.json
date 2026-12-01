@@ -1,0 +1,433 @@
+{
+ "wirp": {
+  "us": "ok",
+  "eu": "ok",
+  "co": "ok",
+  "cn": "ok",
+  "em": "ok"
+ },
+ "cal": {
+  "ff": 9,
+  "dane": 2,
+  "manual": 1,
+  "s_ipc": 8,
+  "s_tasas": 8,
+  "s_desempleo": 1,
+  "s_pib": 7
+ },
+ "eventos": [
+  {
+   "fecha": "2026-11-30T02:29:00-05:00",
+   "region": "eu",
+   "titulo": "Alemania · Inflación (IPC) (mensual), preliminar",
+   "original": "German Prelim CPI m/m",
+   "categoria": "inflacion",
+   "impacto": "medio",
+   "pronostico": "-0.3%",
+   "anterior": "-0.2%",
+   "serie": "ipc_XM",
+   "fuente": "Forex Factory",
+   "ultimo": [
+    "2026-10",
+    4.03
+   ]
+  },
+  {
+   "fecha": "2026-12-01T05:00:00-05:00",
+   "region": "eu",
+   "titulo": "Inflación básica (IPC) (anual), preliminar",
+   "original": "Core CPI Flash Estimate y/y",
+   "categoria": "inflacion",
+   "impacto": "medio",
+   "pronostico": "2.6%",
+   "anterior": "2.5%",
+   "serie": "ipc_XM",
+   "fuente": "Forex Factory",
+   "ultimo": [
+    "2026-10",
+    4.03
+   ]
+  },
+  {
+   "fecha": "2026-12-01T05:00:00-05:00",
+   "region": "eu",
+   "titulo": "Inflación (IPC) (anual), preliminar",
+   "original": "CPI Flash Estimate y/y",
+   "categoria": "inflacion",
+   "impacto": "medio",
+   "pronostico": "3.8%",
+   "anterior": "4.0%",
+   "serie": "ipc_XM",
+   "fuente": "Forex Factory",
+   "ultimo": [
+    "2026-10",
+    4.03
+   ]
+  },
+  {
+   "fecha": "2026-12-01T10:00:00-05:00",
+   "region": "us",
+   "titulo": "PMI manufacturero ISM",
+   "original": "ISM Manufacturing PMI",
+   "categoria": "pmi",
+   "impacto": "medio",
+   "pronostico": "55.0",
+   "anterior": "55.5",
+   "serie": null,
+   "fuente": "Forex Factory"
+  },
+  {
+   "fecha": "2026-12-01T10:00:00-05:00",
+   "region": "us",
+   "titulo": "Vacantes laborales (JOLTS)",
+   "original": "JOLTS Job Openings",
+   "categoria": "empleo",
+   "impacto": "medio",
+   "pronostico": "7.44M",
+   "anterior": "7.52M",
+   "serie": "des_US",
+   "fuente": "Forex Factory"
+  },
+  {
+   "fecha": "2026-12-03T10:00:00-05:00",
+   "region": "us",
+   "titulo": "PMI de servicios ISM",
+   "original": "ISM Services PMI",
+   "categoria": "pmi",
+   "impacto": "medio",
+   "pronostico": "54.6",
+   "anterior": "54.5",
+   "serie": null,
+   "fuente": "Forex Factory"
+  },
+  {
+   "fecha": "2026-12-04T08:30:00-05:00",
+   "region": "us",
+   "titulo": "Nómina no agrícola",
+   "original": "Non-Farm Employment Change",
+   "categoria": "empleo",
+   "impacto": "alto",
+   "pronostico": "94K",
+   "anterior": "165K",
+   "serie": "des_US",
+   "fuente": "Forex Factory"
+  },
+  {
+   "fecha": "2026-12-04T08:30:00-05:00",
+   "region": "us",
+   "titulo": "Tasa de desempleo",
+   "original": "Unemployment Rate",
+   "categoria": "empleo",
+   "impacto": "alto",
+   "pronostico": "4.1%",
+   "anterior": "4.1%",
+   "serie": "des_US",
+   "fuente": "Forex Factory"
+  },
+  {
+   "fecha": "2026-12-04T10:00:00-05:00",
+   "region": "us",
+   "titulo": "Inflación (IPC), preliminar",
+   "original": "Prelim UoM Inflation Expectations",
+   "categoria": "inflacion",
+   "impacto": "medio",
+   "pronostico": null,
+   "anterior": "4.3%",
+   "serie": "ipc_US",
+   "fuente": "Forex Factory",
+   "ultimo": [
+    "2026-09",
+    3.74
+   ]
+  },
+  {
+   "fecha": "2026-12-07T10:00:00-05:00",
+   "region": "co",
+   "titulo": "Inflación (IPC) · DANE",
+   "categoria": "inflacion",
+   "impacto": "alto",
+   "pronostico": null,
+   "anterior": null,
+   "serie": "ipc_CO",
+   "fuente": "DANE",
+   "ultimo": [
+    "2026-10",
+    6.3
+   ]
+  },
+  {
+   "fecha": "2026-12-11T10:00:00-05:00",
+   "region": "co",
+   "titulo": "Mercado laboral (desempleo) · DANE",
+   "categoria": "empleo",
+   "impacto": "alto",
+   "pronostico": null,
+   "anterior": null,
+   "serie": "des_CO",
+   "fuente": "DANE",
+   "ultimo": [
+    "2026-09",
+    8.497915
+   ]
+  },
+  {
+   "fecha": "2026-12-18T13:00:00-05:00",
+   "region": "co",
+   "titulo": "Decisión de tasas del Banco de la República",
+   "categoria": "tasas",
+   "impacto": "alto",
+   "pronostico": null,
+   "anterior": "12,25 %",
+   "fuente": "Banco de la República",
+   "serie": "tasa_CO",
+   "ultimo": [
+    "2026-11",
+    12.25
+   ]
+  }
+ ],
+ "series": {
+  "ipc_US": [
+   "Inflación anual · EE.UU.",
+   120,
+   [
+    "2026-09",
+    3.74
+   ]
+  ],
+  "ipc_XM": [
+   "Inflación anual · Zona euro",
+   120,
+   [
+    "2026-10",
+    4.03
+   ]
+  ],
+  "ipc_CN": [
+   "Inflación anual · China",
+   120,
+   [
+    "2026-10",
+    0.7
+   ]
+  ],
+  "ipc_CO": [
+   "Inflación anual · Colombia",
+   120,
+   [
+    "2026-10",
+    6.3
+   ]
+  ],
+  "ipc_BR": [
+   "Inflación anual · Brasil",
+   120,
+   [
+    "2026-10",
+    4.63
+   ]
+  ],
+  "ipc_IN": [
+   "Inflación anual · India",
+   120,
+   [
+    "2026-09",
+    5.54
+   ]
+  ],
+  "ipc_KR": [
+   "Inflación anual · Corea",
+   120,
+   [
+    "2026-10",
+    2.82
+   ]
+  ],
+  "ipc_ZA": [
+   "Inflación anual · Sudáfrica",
+   120,
+   [
+    "2026-10",
+    5.22
+   ]
+  ],
+  "tasa_CN": [
+   "Tasa de política · China",
+   131,
+   [
+    "2026-11",
+    3.0
+   ]
+  ],
+  "tasa_CO": [
+   "Tasa de política · Colombia (BanRep)",
+   131,
+   [
+    "2026-11",
+    12.25
+   ]
+  ],
+  "tasa_IN": [
+   "Tasa de política · India",
+   130,
+   [
+    "2026-10",
+    5.5
+   ]
+  ],
+  "tasa_KR": [
+   "Tasa de política · Corea",
+   131,
+   [
+    "2026-11",
+    3.0
+   ]
+  ],
+  "tasa_US": [
+   "Tasa de política · EE.UU. (Fed)",
+   131,
+   [
+    "2026-11",
+    3.875
+   ]
+  ],
+  "tasa_XM": [
+   "Tasa de política · Zona euro (BCE)",
+   131,
+   [
+    "2026-11",
+    2.5
+   ]
+  ],
+  "tasa_ZA": [
+   "Tasa de política · Sudáfrica",
+   131,
+   [
+    "2026-11",
+    7.25
+   ]
+  ],
+  "tasa_BR": [
+   "Tasa de política · Brasil",
+   131,
+   [
+    "2026-11",
+    13.75
+   ]
+  ],
+  "des_CO": [
+   "Tasa de desempleo · Colombia",
+   105,
+   [
+    "2026-09",
+    8.497915
+   ]
+  ],
+  "pib_CHN": [
+   "PIB, variación trimestral · China",
+   43,
+   [
+    "2026-Q3",
+    1.2
+   ]
+  ],
+  "pib_ZAF": [
+   "PIB, variación trimestral · Sudáfrica",
+   42,
+   [
+    "2026-Q2",
+    -0.24
+   ]
+  ],
+  "pib_KOR": [
+   "PIB, variación trimestral · Corea",
+   43,
+   [
+    "2026-Q3",
+    0.97
+   ]
+  ],
+  "pib_USA": [
+   "PIB, variación trimestral · EE.UU.",
+   43,
+   [
+    "2026-Q3",
+    1.05
+   ]
+  ],
+  "pib_IND": [
+   "PIB, variación trimestral · India",
+   42,
+   [
+    "2026-Q2",
+    1.79
+   ]
+  ],
+  "pib_COL": [
+   "PIB, variación trimestral · Colombia",
+   43,
+   [
+    "2026-Q3",
+    -0.78
+   ]
+  ],
+  "pib_BRA": [
+   "PIB, variación trimestral · Brasil",
+   42,
+   [
+    "2026-Q2",
+    0.48
+   ]
+  ]
+ },
+ "us": [
+  {
+   "plazo": "dic-26",
+   "desde": "2026-12-16",
+   "tasa": 4.287,
+   "cambio_pb": 26,
+   "prob_recorte": 1,
+   "prob_alza": 98
+  },
+  {
+   "plazo": "mar-27",
+   "desde": "2027-03-17",
+   "tasa": 4.56,
+   "cambio_pb": 53,
+   "prob_recorte": 4,
+   "prob_alza": 93
+  },
+  {
+   "plazo": "jun-27",
+   "desde": "2027-06-16",
+   "tasa": 4.679,
+   "cambio_pb": 65,
+   "prob_recorte": 10,
+   "prob_alza": 86
+  },
+  {
+   "plazo": "sep-27",
+   "desde": "2027-09-15",
+   "tasa": 4.679,
+   "cambio_pb": 65,
+   "prob_recorte": 15,
+   "prob_alza": 80
+  },
+  {
+   "plazo": "dic-27",
+   "desde": "2027-12-15",
+   "tasa": 4.61,
+   "cambio_pb": 58,
+   "prob_recorte": 19,
+   "prob_alza": 75
+  },
+  {
+   "plazo": "mar-28",
+   "desde": "2028-03-15",
+   "tasa": 4.52,
+   "cambio_pb": 49,
+   "prob_recorte": 24,
+   "prob_alza": 70
+  }
+ ]
+}
