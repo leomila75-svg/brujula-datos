@@ -13,7 +13,10 @@ from comun import get, leer, guardar, log, RAIZ
 import fuentes as F
 
 UMBRAL = {"vigilar": 20.0, "alerta": 30.0, "salto": 4.0, "pctl_vol": 80.0}
-CONTACTO = "mailto:alertas@brujula-de-mercado.invalid"
+# Apple rechaza (403 BadJwtToken) contactos que no son una dirección real; se usa la dirección https de la app.
+CONTACTO = "https://fastidious-kleicha-ca92d1.netlify.app"
+# Clave pública VAPID de la app (es pública: está también en js/config.js). Sirve para comprobar el secreto.
+VAPID_PUBLIC = "BDnOO9AqOrMvqvTlw6DPlPw3OgjzMKmul6lleDdeUK44VLKQYknuZEyD82bPhgVwVMbdKSW-BuJguyLXZ5t227Q"
 
 
 def vix_historia():
@@ -40,11 +43,27 @@ def vol_spx():
     return round(hoy, 1), round(pctl)
 
 
+def clave_ok(priv):
+    """Comprueba, sin mostrarla, que la clave privada del secreto corresponde a VAPID_PUBLIC."""
+    try:
+        import base64
+        from cryptography.hazmat.primitives.asymmetric import ec
+        from cryptography.hazmat.primitives import serialization
+        b = base64.urlsafe_b64decode(priv + "=" * (-len(priv) % 4))
+        k = ec.derive_private_key(int.from_bytes(b, "big"), ec.SECP256R1())
+        pub = k.public_key().public_bytes(serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint)
+        return base64.urlsafe_b64encode(pub).rstrip(b"=").decode() == VAPID_PUBLIC
+    except Exception:  # noqa
+        return False
+
+
 def enviar(titulo, cuerpo):
     priv, sub = os.environ.get("VAPID_PRIVATE"), os.environ.get("PUSH_SUB")
     if not priv or not sub:
         return "sin suscripción (faltan los secretos VAPID_PRIVATE y PUSH_SUB)"
     from pywebpush import webpush
+    priv, sub = priv.strip().strip('"').strip("'"), sub.strip()
+    log(f"clave privada: {len(priv)} caracteres; corresponde a la clave pública de la app: {'sí' if clave_ok(priv) else 'NO'}")
     subs = json.loads(sub)
     subs = subs if isinstance(subs, list) else [subs]
     res = []
