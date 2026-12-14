@@ -53,7 +53,7 @@ jobs:
           cp /tmp/mercado_hoy.log datos/mercado_hoy.log 2>/dev/null || true
           git config user.name "brujula-bot"
           git config user.email "brujula-bot@users.noreply.github.com"
-          git add datos/mercado_hoy.json datos/mercado_hoy.log 2>/dev/null || true
+          for f in datos/mercado_hoy.json datos/mercado_hoy.log; do [ -f "$f" ] && git add "$f"; done
           git commit -q -m "El mercado hoy $(date -u +%F\ %H:%M)" || echo "sin cambios"
           for i in 1 2 3; do
             git pull --rebase -X theirs -q && git push -q && break
