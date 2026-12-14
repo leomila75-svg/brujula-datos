@@ -17,14 +17,15 @@ on:
     paths: [scripts/mercado_hoy.py, .github/workflows/mercado-hoy.yml]
 permissions:
   contents: write
-  models: read
 concurrency:
   group: mercado-hoy
   cancel-in-progress: false
 jobs:
   sintesis:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,9 +43,31 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: kokoro-82m-v1
+      # Modelo abierto que escribe la síntesis sin cuentas: Qwen 2.5 7B con llama.cpp (respaldo si hay clave de Gemini).
+      - name: llama.cpp
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p ~/llama && cd ~/llama
+          gh release download --repo ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.*'
+          for f in *; do case "$f" in *.zip) unzip -q "$f";; *.tar.gz) tar -xzf "$f";; esac; done
+          echo "SRV=$(find ~/llama -name llama-server -type f | head -1)" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: ~/modelos
+          key: qwen25-7b-instruct-q4km
+      - name: Modelo
+        run: |
+          mkdir -p ~/modelos
+          [ -s ~/modelos/qwen.gguf ] || curl -sSL --retry 3 -o ~/modelos/qwen.gguf https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/main/Qwen2.5-7B-Instruct-Q4_K_M.gguf
+          ls -la ~/modelos
+          chmod +x "$SRV"
+          LD_LIBRARY_PATH="$(dirname "$SRV")" nohup "$SRV" -m ~/modelos/qwen.gguf -c 8192 -t 4 --port 8080 > /tmp/llama.log 2>&1 &
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:8080/health > /dev/null && break; sleep 2; done
+          curl -s http://127.0.0.1:8080/health; tail -3 /tmp/llama.log
       - name: Síntesis y audio
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LLM_LOCAL: http://127.0.0.1:8080
           MUESTRAS: ${{ (github.event_name == 'push' || inputs.muestras) && '1' || '0' }}
         run: python -u scripts/mercado_hoy.py 2>&1 | tee /tmp/mercado_hoy.log
       - name: Guardar

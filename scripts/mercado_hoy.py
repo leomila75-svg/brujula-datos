@@ -3,7 +3,7 @@
 1. Reúne los movimientos del mercado (Yahoo Finance, cierres y precios del día), la agenda económica
    (datos/calendario.json) y titulares públicos de CNBC, Bloomberg, Investing.com y medios colombianos (RSS y
    Google Noticias).
-2. Pide a un modelo de lenguaje de GitHub Models (gratis con el GITHUB_TOKEN del flujo, permiso models: read) una
+2. Pide a un modelo de lenguaje (Gemini si hay clave; si no, un modelo abierto que corre en el mismo proceso) una
    síntesis propia en español para Global y para Colombia: qué pasó, por qué, qué implica para cada mercado, qué
    vigilar, con las fuentes. El texto es original: los titulares solo se citan y enlazan.
 3. Convierte la locución a audio con Kokoro (voz neuronal de código abierto, Apache 2.0) y la publica en la rama
@@ -27,9 +27,17 @@ RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "datos" / "mercado_hoy.json"
 UA = {"User-Agent": "Mozilla/5.0 (brujula-de-mercado; +https://github.com/leomila75-svg/brujula-datos)"}
 COT = dt.timezone(dt.timedelta(hours=-5))
-MODELOS = [m.strip() for m in os.environ.get("MODELOS", "openai/gpt-4.1,openai/gpt-4.1-mini,openai/gpt-4o-mini").split(",") if m.strip()]
 VOZ = os.environ.get("VOZ", "em_alex")
-PUNTOS = ["https://models.github.ai/inference/chat/completions", "https://models.inference.ai.azure.com/chat/completions"]
+# Quién escribe: Gemini (gratis con una clave de Google AI Studio, si se guarda como secreto GEMINI_API_KEY) y, si no
+# hay clave o falla, un modelo abierto (Qwen 2.5 de 7.000 millones de parámetros) que corre dentro del mismo proceso de
+# GitHub con llama.cpp, sin cuentas ni costo. GitHub Models, la opción gratuita prevista, fue retirado por GitHub.
+PROVEEDORES = []
+if os.environ.get("GEMINI_API_KEY"):
+    PROVEEDORES += [{"nombre": m, "modelo": m, "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+                     "cab": {"Authorization": "Bearer " + os.environ["GEMINI_API_KEY"]}, "espera": 120} for m in ("gemini-2.5-flash", "gemini-2.0-flash")]
+if os.environ.get("LLM_LOCAL"):
+    PROVEEDORES.append({"nombre": os.environ.get("LLM_NOMBRE", "Qwen2.5-7B-Instruct"), "modelo": "local",
+                        "url": os.environ["LLM_LOCAL"].rstrip("/") + "/v1/chat/completions", "cab": {}, "espera": 1500})
 
 ACTIVOS = [  # (código Yahoo, nombre, tipo)
     ("^GSPC", "S&P 500", "acc"), ("^NDX", "Nasdaq 100", "acc"), ("^STOXX50E", "Euro Stoxx 50", "acc"), ("^N225", "Nikkei 225", "acc"),
@@ -119,7 +127,7 @@ def titulares():
                 fuente = src.text.strip()
                 t = re.sub(r"\s+-\s+[^-]+$", "", t)
             desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
-            desc = re.sub(r"\s+", " ", desc).strip()[:220]
+            desc = re.sub(r"\s+", " ", desc).strip()[:160]
             pub = it.findtext("pubDate") or ""
             try:
                 fp = dt.datetime.strptime(pub[:25].strip(), "%a, %d %b %Y %H:%M:%S")
@@ -164,7 +172,7 @@ def pedir(ambito, mov, agen, heads):
             if ambito == "global" else
             "COLOMBIA: peso colombiano (dólar/peso), TES, acciones colombianas (COLCAP, GXG), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.")
     hs = [h for h in heads if h["ambito"] == ambito] + ([h for h in heads if h["ambito"] == "global"][:8] if ambito == "colombia" else [])
-    hs = hs[:26]
+    hs = hs[:20]
     datos = {
         "fecha_hora_colombia": dt.datetime.now(COT).strftime("%A %d de %B de %Y, %H:%M"),
         "enfoque": foco,
@@ -173,22 +181,19 @@ def pedir(ambito, mov, agen, heads):
         "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
     }
     prompt = f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON:\n{ESQUEMA}"
-    token = os.environ.get("GITHUB_TOKEN", "")
     ultimo = None
-    for url, modelo in [(u, m) for u in PUNTOS for m in MODELOS]:
-        if url != PUNTOS[0]:
-            modelo = modelo.split("/")[-1]  # el punto anterior (Azure) usa nombres sin prefijo
+    for prov in PROVEEDORES:
         for intento in range(2):
             try:
-                r = requests.post(url,
-                                  headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", "Accept": "application/json"},
-                                  json={"model": modelo, "messages": [{"role": "system", "content": SISTEMA}, {"role": "user", "content": prompt}],
-                                        "temperature": 0.3, "max_tokens": 2600, "response_format": {"type": "json_object"}}, timeout=120)
+                cuerpo = {"model": prov["modelo"], "messages": [{"role": "system", "content": SISTEMA}, {"role": "user", "content": prompt}],
+                          "temperature": 0.3, "max_tokens": 2600, "response_format": {"type": "json_object"}}
+                r = requests.post(prov["url"], headers={"Content-Type": "application/json", **prov["cab"]}, json=cuerpo, timeout=prov["espera"])
                 if r.status_code == 429:
-                    ultimo = f"{modelo}: límite de uso (429)"
+                    ultimo = f"{prov['nombre']}: límite de uso (429)"
+                    log("modelo", ultimo)
                     break
                 if r.status_code >= 400 or "json" not in r.headers.get("content-type", ""):
-                    raise ValueError(f"HTTP {r.status_code} {r.headers.get('content-type', '')} {r.url[:80]} · {r.text[:240]!r}")
+                    raise ValueError(f"HTTP {r.status_code} {r.headers.get('content-type', '')} · {r.text[:240]!r}")
                 txt = r.json()["choices"][0]["message"]["content"]
                 txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
                 j = json.loads(txt)
@@ -196,13 +201,13 @@ def pedir(ambito, mov, agen, heads):
                     raise ValueError("respuesta incompleta")
                 usados = {int(x) for x in j.get("fuentes", []) if str(x).isdigit()}
                 j["fuentes"] = [{"n": h["id"], "medio": h["medio"], "titulo": h["titulo"], "url": h["url"], "hora": h["hora"]} for h in hs if h["id"] in usados][:8]
-                j["modelo"] = modelo
+                j["modelo"] = prov["nombre"]
                 return j
             except Exception as e:  # noqa: BLE001
-                ultimo = f"{modelo} @ {url}: {e}"
+                ultimo = f"{prov['nombre']}: {e}"
                 log("modelo", ultimo)
                 if "HTTP 4" in str(e):
-                    break  # error de acceso o de modelo: no se reintenta igual
+                    break
                 time.sleep(4)
     raise RuntimeError(ultimo or "sin modelo")
 
