@@ -29,6 +29,7 @@ UA = {"User-Agent": "Mozilla/5.0 (brujula-de-mercado; +https://github.com/leomil
 COT = dt.timezone(dt.timedelta(hours=-5))
 MODELOS = [m.strip() for m in os.environ.get("MODELOS", "openai/gpt-4.1,openai/gpt-4.1-mini,openai/gpt-4o-mini").split(",") if m.strip()]
 VOZ = os.environ.get("VOZ", "em_alex")
+PUNTOS = ["https://models.github.ai/inference/chat/completions", "https://models.inference.ai.azure.com/chat/completions"]
 
 ACTIVOS = [  # (código Yahoo, nombre, tipo)
     ("^GSPC", "S&P 500", "acc"), ("^NDX", "Nasdaq 100", "acc"), ("^STOXX50E", "Euro Stoxx 50", "acc"), ("^N225", "Nikkei 225", "acc"),
@@ -174,17 +175,20 @@ def pedir(ambito, mov, agen, heads):
     prompt = f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON:\n{ESQUEMA}"
     token = os.environ.get("GITHUB_TOKEN", "")
     ultimo = None
-    for modelo in MODELOS:
+    for url, modelo in [(u, m) for u in PUNTOS for m in MODELOS]:
+        if url != PUNTOS[0]:
+            modelo = modelo.split("/")[-1]  # el punto anterior (Azure) usa nombres sin prefijo
         for intento in range(2):
             try:
-                r = requests.post("https://models.github.ai/inference/chat/completions",
+                r = requests.post(url,
                                   headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", "Accept": "application/json"},
                                   json={"model": modelo, "messages": [{"role": "system", "content": SISTEMA}, {"role": "user", "content": prompt}],
                                         "temperature": 0.3, "max_tokens": 2600, "response_format": {"type": "json_object"}}, timeout=120)
                 if r.status_code == 429:
                     ultimo = f"{modelo}: límite de uso (429)"
                     break
-                r.raise_for_status()
+                if r.status_code >= 400 or "json" not in r.headers.get("content-type", ""):
+                    raise ValueError(f"HTTP {r.status_code} {r.headers.get('content-type', '')} {r.url[:80]} · {r.text[:240]!r}")
                 txt = r.json()["choices"][0]["message"]["content"]
                 txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
                 j = json.loads(txt)
@@ -195,8 +199,10 @@ def pedir(ambito, mov, agen, heads):
                 j["modelo"] = modelo
                 return j
             except Exception as e:  # noqa: BLE001
-                ultimo = f"{modelo}: {e}"
+                ultimo = f"{modelo} @ {url}: {e}"
                 log("modelo", ultimo)
+                if "HTTP 4" in str(e):
+                    break  # error de acceso o de modelo: no se reintenta igual
                 time.sleep(4)
     raise RuntimeError(ultimo or "sin modelo")
 
