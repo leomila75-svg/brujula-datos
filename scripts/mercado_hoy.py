@@ -1,0 +1,291 @@
+"""El mercado hoy: síntesis escrita con IA y audio con voz neuronal.
+
+1. Reúne los movimientos del mercado (Yahoo Finance, cierres y precios del día), la agenda económica
+   (datos/calendario.json) y titulares públicos de CNBC, Bloomberg, Investing.com y medios colombianos (RSS y
+   Google Noticias).
+2. Pide a un modelo de lenguaje de GitHub Models (gratis con el GITHUB_TOKEN del flujo, permiso models: read) una
+   síntesis propia en español para Global y para Colombia: qué pasó, por qué, qué implica para cada mercado, qué
+   vigilar, con las fuentes. El texto es original: los titulares solo se citan y enlazan.
+3. Convierte la locución a audio con Kokoro (voz neuronal de código abierto, Apache 2.0) y la publica en la rama
+   «audio» (se reemplaza en cada corrida, para que el repositorio no crezca).
+4. Escribe datos/mercado_hoy.json. Si algo falla, conserva el archivo anterior (la app usa su lectura por reglas).
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import requests
+
+RAIZ = Path(__file__).resolve().parent.parent
+SALIDA = RAIZ / "datos" / "mercado_hoy.json"
+UA = {"User-Agent": "Mozilla/5.0 (brujula-de-mercado; +https://github.com/leomila75-svg/brujula-datos)"}
+COT = dt.timezone(dt.timedelta(hours=-5))
+MODELOS = [m.strip() for m in os.environ.get("MODELOS", "openai/gpt-4.1,openai/gpt-4.1-mini,openai/gpt-4o-mini").split(",") if m.strip()]
+VOZ = os.environ.get("VOZ", "em_alex")
+
+ACTIVOS = [  # (código Yahoo, nombre, tipo)
+    ("^GSPC", "S&P 500", "acc"), ("^NDX", "Nasdaq 100", "acc"), ("^STOXX50E", "Euro Stoxx 50", "acc"), ("^N225", "Nikkei 225", "acc"),
+    ("EEM", "Emergentes (EEM)", "acc"), ("MCHI", "China (MCHI)", "acc"), ("ILF", "Latinoamérica (ILF)", "acc"), ("GXG", "Colombia (GXG)", "acc"),
+    ("^VIX", "VIX", "vix"), ("^TNX", "Tesoro EE.UU. 10 años", "tasa"), ("DX-Y.NYB", "Dólar (DXY)", "fx"), ("COP=X", "Dólar/peso colombiano", "fx"),
+    ("BZ=F", "Petróleo Brent", "cmd"), ("GC=F", "Oro", "cmd"), ("BTC-USD", "Bitcoin", "cmd"),
+]
+RSS = [  # (medio, url, ámbito)
+    ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "global"),
+    ("CNBC", "https://www.cnbc.com/id/20910258/device/rss/rss.html", "global"),
+    ("CNBC", "https://www.cnbc.com/id/10000664/device/rss/rss.html", "global"),
+    ("Bloomberg", "https://feeds.bloomberg.com/markets/news.rss", "global"),
+    ("Investing.com", "https://www.investing.com/rss/news_25.rss", "global"),
+    ("Investing.com", "https://www.investing.com/rss/news.rss", "global"),
+    ("Google Noticias", "https://news.google.com/rss/search?q=mercados+OR+bolsa+OR+Fed+OR+Wall+Street+when:1d&hl=es-419&gl=US&ceid=US:es-419", "global"),
+    ("Google Noticias", "https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+Colcap+OR+%22Banco+de+la+Rep%C3%BAblica%22+OR+inflaci%C3%B3n)+Colombia+when:1d&hl=es-419&gl=CO&ceid=CO:es-419", "colombia"),
+    ("Google Noticias", "https://news.google.com/rss/search?q=site:larepublica.co+OR+site:valoraanalitik.com+OR+site:portafolio.co+when:1d&hl=es-419&gl=CO&ceid=CO:es-419", "colombia"),
+]
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+# ------------------------------------------------------------------ mercado
+def cotizaciones():
+    out = []
+    for sym, nombre, tipo in ACTIVOS:
+        try:
+            r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(sym)}",
+                             params={"range": "1mo", "interval": "1d"}, headers=UA, timeout=20)
+            j = r.json()["chart"]["result"][0]
+            c = [x for x in j["indicators"]["quote"][0]["close"] if x is not None]
+            meta = j["meta"]
+            last = meta.get("regularMarketPrice") or c[-1]
+            prev = meta.get("chartPreviousClose") if len(c) < 2 else c[-2]
+            if c and abs(c[-1] - last) / max(1e-9, abs(last)) > 1e-6:
+                prev = c[-1]  # el último cierre ya es de ayer: hoy va en curso
+            wk = c[-6] if len(c) >= 6 else c[0]
+            mo = c[0]
+            if tipo == "tasa":  # rendimiento en %: los cambios van en puntos básicos
+                out.append({"activo": nombre, "nivel": round(last, 3), "dia_pb": round((last - prev) * 100, 1), "semana_pb": round((last - wk) * 100, 1), "mes_pb": round((last - mo) * 100, 1)})
+            else:
+                out.append({"activo": nombre, "nivel": round(last, 2), "dia_%": round((last / prev - 1) * 100, 2), "semana_%": round((last / wk - 1) * 100, 2), "mes_%": round((last / mo - 1) * 100, 2)})
+        except Exception as e:  # noqa: BLE001
+            log("cotización", sym, e)
+        time.sleep(0.4)
+    return out
+
+
+def agenda():
+    try:
+        c = json.loads((RAIZ / "datos" / "calendario.json").read_text())
+    except Exception:  # noqa: BLE001
+        return []
+    hoy = dt.datetime.now(COT)
+    out = []
+    for e in c.get("eventos", []):
+        try:
+            f = dt.datetime.fromisoformat(e["fecha"])
+        except Exception:  # noqa: BLE001
+            continue
+        if -1 <= (f - hoy).total_seconds() / 86400 <= 3:
+            out.append({"fecha": f.strftime("%Y-%m-%d %H:%M"), "region": e.get("region"), "evento": e.get("titulo"), "impacto": e.get("impacto"),
+                        "pronostico": e.get("pronostico"), "anterior": e.get("anterior"), "ultimo": e.get("ultimo")})
+    return out[:14]
+
+
+def titulares():
+    vistos, out = set(), []
+    ahora = dt.datetime.now(dt.timezone.utc)
+    for medio, url, ambito in RSS:
+        try:
+            r = requests.get(url, headers=UA, timeout=20)
+            r.raise_for_status()
+            raiz = ET.fromstring(r.content)
+        except Exception as e:  # noqa: BLE001
+            log("rss", medio, url[:60], e)
+            continue
+        n = 0
+        for it in raiz.iter("item"):
+            t = html.unescape((it.findtext("title") or "").strip())
+            link = (it.findtext("link") or "").strip()
+            fuente = medio
+            src = it.find("source")
+            if medio == "Google Noticias" and src is not None and src.text:
+                fuente = src.text.strip()
+                t = re.sub(r"\s+-\s+[^-]+$", "", t)
+            desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+            desc = re.sub(r"\s+", " ", desc).strip()[:220]
+            pub = it.findtext("pubDate") or ""
+            try:
+                fp = dt.datetime.strptime(pub[:25].strip(), "%a, %d %b %Y %H:%M:%S")
+                fp = fp.replace(tzinfo=dt.timezone.utc)
+                if (ahora - fp).total_seconds() > 36 * 3600:
+                    continue
+                hora = fp.astimezone(COT).strftime("%d/%m %H:%M")
+            except Exception:  # noqa: BLE001
+                hora = ""
+            k = re.sub(r"\W+", " ", t.lower())[:70]
+            if not t or k in vistos:
+                continue
+            vistos.add(k)
+            out.append({"id": len(out) + 1, "medio": fuente, "titulo": t, "resumen": desc if desc and desc.lower() != t.lower() else "", "hora": hora, "url": link, "ambito": ambito})
+            n += 1
+            if n >= (14 if ambito == "global" else 12):
+                break
+    return out
+
+
+# ------------------------------------------------------------------ modelo de lenguaje (GitHub Models)
+SISTEMA = """Eres el estratega jefe de mercados de una administradora de pensiones en Colombia. Escribes «El mercado hoy» para clientes de pensiones voluntarias e inversionistas: claro, sobrio, en español de Colombia, sin jerga innecesaria, en tercera persona y sin recomendar comprar o vender nada.
+Reglas:
+- Conecta las noticias con los movimientos: qué pasó, por qué pasó (las noticias o datos que lo explican) y qué implica para cada mercado.
+- Usa solo las cifras de MOVIMIENTOS y los hechos de TITULARES y AGENDA. No inventes cifras, fechas ni declaraciones. Si algo no está en los datos, no lo afirmes.
+- Escribe con tus propias palabras: no copies frases de los titulares. Cita las fuentes por su número.
+- Responde SOLO con un objeto JSON válido, sin texto adicional."""
+
+ESQUEMA = """{
+ "titular": "una frase de máximo 14 palabras que diga la causa principal y el efecto",
+ "resumen": "2 o 3 frases (máximo 60 palabras) con lo esencial",
+ "parrafos": ["qué pasó (cifras clave)", "por qué (las noticias o datos detrás)", "qué implica"],
+ "implicaciones": [{"mercado": "nombre corto", "texto": "una o dos frases"}],
+ "vigilar": ["evento o riesgo concreto de los próximos días (máximo 3)"],
+ "fuentes": [números de los titulares usados],
+ "locucion": "el mismo análisis escrito para ser escuchado en unos 90 segundos (220 a 260 palabras): frases cortas, sin abreviaturas ni siglas difíciles (di «Estados Unidos», «puntos básicos», «el índice S and P quinientos»), cifras redondeadas a un decimal y escritas como se dicen (por ejemplo, «uno coma cinco por ciento»), sin listas ni paréntesis, con una apertura del tipo «Esto es El mercado hoy» y un cierre breve"
+}"""
+
+
+def pedir(ambito, mov, agen, heads):
+    foco = ("GLOBAL: mercados de Estados Unidos, Europa, Asia y emergentes, tasas, dólar y materias primas; menciona Colombia solo si es relevante."
+            if ambito == "global" else
+            "COLOMBIA: peso colombiano (dólar/peso), TES, acciones colombianas (COLCAP, GXG), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.")
+    hs = [h for h in heads if h["ambito"] == ambito] + ([h for h in heads if h["ambito"] == "global"][:8] if ambito == "colombia" else [])
+    hs = hs[:26]
+    datos = {
+        "fecha_hora_colombia": dt.datetime.now(COT).strftime("%A %d de %B de %Y, %H:%M"),
+        "enfoque": foco,
+        "MOVIMIENTOS": mov,
+        "AGENDA": agen,
+        "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
+    }
+    prompt = f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON:\n{ESQUEMA}"
+    token = os.environ.get("GITHUB_TOKEN", "")
+    ultimo = None
+    for modelo in MODELOS:
+        for intento in range(2):
+            try:
+                r = requests.post("https://models.github.ai/inference/chat/completions",
+                                  headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", "Accept": "application/json"},
+                                  json={"model": modelo, "messages": [{"role": "system", "content": SISTEMA}, {"role": "user", "content": prompt}],
+                                        "temperature": 0.3, "max_tokens": 2600, "response_format": {"type": "json_object"}}, timeout=120)
+                if r.status_code == 429:
+                    ultimo = f"{modelo}: límite de uso (429)"
+                    break
+                r.raise_for_status()
+                txt = r.json()["choices"][0]["message"]["content"]
+                txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
+                j = json.loads(txt)
+                if not j.get("titular") or not j.get("locucion"):
+                    raise ValueError("respuesta incompleta")
+                usados = {int(x) for x in j.get("fuentes", []) if str(x).isdigit()}
+                j["fuentes"] = [{"n": h["id"], "medio": h["medio"], "titulo": h["titulo"], "url": h["url"], "hora": h["hora"]} for h in hs if h["id"] in usados][:8]
+                j["modelo"] = modelo
+                return j
+            except Exception as e:  # noqa: BLE001
+                ultimo = f"{modelo}: {e}"
+                log("modelo", ultimo)
+                time.sleep(4)
+    raise RuntimeError(ultimo or "sin modelo")
+
+
+# ------------------------------------------------------------------ voz (Kokoro)
+def a_voz(textos):
+    """textos: {nombre: texto}. Devuelve {nombre: (ruta mp3, segundos)} en una carpeta temporal."""
+    from kokoro import KPipeline  # noqa: PLC0415
+    import numpy as np  # noqa: PLC0415
+    import soundfile as sf  # noqa: PLC0415
+    pipe = KPipeline(lang_code="e")
+    out = {}
+    carpeta = Path("/tmp/voz")
+    carpeta.mkdir(exist_ok=True)
+    for nombre, (texto, voz) in textos.items():
+        partes = [a for _, _, a in pipe(texto, voice=voz, speed=1.0, split_pattern=r"\n+")]
+        if not partes:
+            continue
+        pausa = np.zeros(int(24000 * 0.25), dtype=np.float32)
+        audio = np.concatenate([np.concatenate([np.asarray(p, dtype=np.float32), pausa]) for p in partes])
+        wav, mp3 = carpeta / f"{nombre}.wav", carpeta / f"{nombre}.mp3"
+        sf.write(wav, audio, 24000)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "64k", str(mp3)], check=True)
+        out[nombre] = (mp3, round(len(audio) / 24000, 1))
+    return out
+
+
+def publicar_audio(archivos):
+    """Sube los mp3 a la rama «audio» (huérfana, se reemplaza en cada corrida) y devuelve el commit."""
+    tmp = Path("/tmp/rama-audio")
+    subprocess.run(["rm", "-rf", str(tmp)], check=True)
+    tmp.mkdir()
+    for nombre, (ruta, _) in archivos.items():
+        (tmp / f"{nombre}.mp3").write_bytes(Path(ruta).read_bytes())
+    (tmp / "README.md").write_text("Audio de «El mercado hoy» (se reemplaza en cada corrida).\n")
+    remoto = subprocess.run(["git", "-C", str(RAIZ), "remote", "get-url", "origin"], capture_output=True, text=True, check=True).stdout.strip()
+    cab = subprocess.run(["git", "-C", str(RAIZ), "config", "--get-all", "http.https://github.com/.extraheader"], capture_output=True, text=True).stdout.strip()
+    g = ["git", "-C", str(tmp)]
+    subprocess.run(g + ["init", "-q", "-b", "audio"], check=True)
+    subprocess.run(g + ["config", "user.name", "brujula-bot"], check=True)
+    subprocess.run(g + ["config", "user.email", "brujula-bot@users.noreply.github.com"], check=True)
+    if cab:
+        subprocess.run(g + ["config", "http.https://github.com/.extraheader", cab], check=True)
+    subprocess.run(g + ["add", "-A"], check=True)
+    subprocess.run(g + ["commit", "-q", "-m", "Audio " + dt.datetime.utcnow().strftime("%F %H:%M")], check=True)
+    subprocess.run(g + ["push", "-q", "-f", remoto, "audio"], check=True)
+    return subprocess.run(g + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+
+
+# ------------------------------------------------------------------ principal
+def main():
+    t0 = time.time()
+    previo = json.loads(SALIDA.read_text()) if SALIDA.exists() else {}
+    mov = cotizaciones()
+    agen = agenda()
+    heads = titulares()
+    log(f"movimientos {len(mov)} · agenda {len(agen)} · titulares {len(heads)}")
+    if len(mov) < 6 or len(heads) < 6:
+        log("datos insuficientes: se conserva el archivo anterior")
+        return 0
+    res = {"v": 1, "generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "fuentes_rss": sorted({h["medio"] for h in heads})}
+    for ambito in ("global", "colombia"):
+        try:
+            res[ambito] = pedir(ambito, mov, agen, heads)
+            log(ambito, "·", res[ambito]["modelo"], "·", res[ambito]["titular"])
+        except Exception as e:  # noqa: BLE001
+            log(ambito, "sin síntesis:", e)
+            if previo.get(ambito):
+                res[ambito] = previo[ambito]
+                res[ambito]["viejo"] = True
+    if not res.get("global") and not res.get("colombia"):
+        return 0
+    try:
+        textos = {k: (res[k]["locucion"], VOZ) for k in ("global", "colombia") if res.get(k) and not res[k].get("viejo")}
+        if os.environ.get("MUESTRAS") == "1" and res.get("global"):
+            for v in ("ef_dora", "em_alex", "em_santa"):
+                textos[f"muestra_{v}"] = (res["global"]["locucion"], v)
+        if textos:
+            arch = a_voz(textos)
+            sha = publicar_audio(arch)
+            res["audio"] = {k: {"url": f"https://raw.githubusercontent.com/leomila75-svg/brujula-datos/{sha}/{k}.mp3", "seg": s} for k, (_, s) in arch.items()}
+            res["voz"] = VOZ
+    except Exception as e:  # noqa: BLE001
+        log("audio no disponible:", e)
+    res["seg"] = round(time.time() - t0, 1)
+    SALIDA.write_text(json.dumps(res, ensure_ascii=False, indent=1))
+    log("listo en", res["seg"], "s")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

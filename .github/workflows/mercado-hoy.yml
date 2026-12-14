@@ -1,0 +1,62 @@
+name: El mercado hoy (síntesis con IA y voz)
+on:
+  schedule:
+    - cron: "41 11 * * 1-5"   # 6:41 a. m. Bogotá: antes de la apertura, con Asia y Europa
+    - cron: "12 14 * * 1-5"   # 9:12 a. m. Bogotá: primera hora de Wall Street
+    - cron: "13 17 * * 1-5"   # 12:13 p. m. Bogotá: mediodía
+    - cron: "38 21 * * 1-5"   # 4:38 p. m. Bogotá: cierre de EE.UU.
+    - cron: "21 14 * * 6"     # sábado 9:21 a. m.: balance de la semana
+  workflow_dispatch:
+    inputs:
+      muestras:
+        description: "Generar también muestras de las tres voces (Dora, Álex, Santa)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [scripts/mercado_hoy.py, .github/workflows/mercado-hoy.yml]
+permissions:
+  contents: write
+  models: read
+concurrency:
+  group: mercado-hoy
+  cancel-in-progress: false
+jobs:
+  sintesis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/workflows/mercado-hoy.yml
+      - name: Voz (espeak-ng y ffmpeg)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg > /dev/null
+      - name: Paquetes
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q requests "kokoro>=0.9.4" soundfile "misaki[en]"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-82m-v1
+      - name: Síntesis y audio
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MUESTRAS: ${{ (github.event_name == 'push' || inputs.muestras) && '1' || '0' }}
+        run: python -u scripts/mercado_hoy.py 2>&1 | tee /tmp/mercado_hoy.log
+      - name: Guardar
+        if: always()
+        run: |
+          cp /tmp/mercado_hoy.log datos/mercado_hoy.log 2>/dev/null || true
+          git config user.name "brujula-bot"
+          git config user.email "brujula-bot@users.noreply.github.com"
+          git add datos/mercado_hoy.json datos/mercado_hoy.log 2>/dev/null || true
+          git commit -q -m "El mercado hoy $(date -u +%F\ %H:%M)" || echo "sin cambios"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs -q && git push -q && break
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
