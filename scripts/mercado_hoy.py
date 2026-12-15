@@ -29,14 +29,14 @@ UA = {"User-Agent": "Mozilla/5.0 (brujula-de-mercado; +https://github.com/leomil
 COT = dt.timezone(dt.timedelta(hours=-5))
 VOZ = os.environ.get("VOZ", "em_alex")
 # Quién escribe: Gemini (gratis con una clave de Google AI Studio, si se guarda como secreto GEMINI_API_KEY) y, si no
-# hay clave o falla, un modelo abierto (Qwen 2.5 de 7.000 millones de parámetros) que corre dentro del mismo proceso de
+# hay clave o falla, un modelo abierto (Qwen3 de 8.000 millones de parámetros) que corre dentro del mismo proceso de
 # GitHub con llama.cpp, sin cuentas ni costo. GitHub Models, la opción gratuita prevista, fue retirado por GitHub.
 PROVEEDORES = []
 if os.environ.get("GEMINI_API_KEY"):
     PROVEEDORES += [{"nombre": m, "modelo": m, "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
                      "cab": {"Authorization": "Bearer " + os.environ["GEMINI_API_KEY"]}, "espera": 120} for m in ("gemini-2.5-flash", "gemini-2.0-flash")]
 if os.environ.get("LLM_LOCAL"):
-    PROVEEDORES.append({"nombre": os.environ.get("LLM_NOMBRE", "Qwen2.5-7B-Instruct"), "modelo": "local",
+    PROVEEDORES.append({"nombre": os.environ.get("LLM_NOMBRE", "modelo abierto"), "modelo": "local",
                         "url": os.environ["LLM_LOCAL"].rstrip("/") + "/v1/chat/completions", "cab": {}, "espera": 1500})
 
 ACTIVOS = [  # (código Yahoo, nombre, tipo)
@@ -207,6 +207,8 @@ def pedir(ambito, mov, agen, heads):
             try:
                 cuerpo = {"model": prov["modelo"], "messages": [{"role": "system", "content": SISTEMA}, {"role": "user", "content": prompt}],
                           "temperature": 0.2, "max_tokens": 2600, "response_format": {"type": "json_object"}}
+                if prov["modelo"] == "local":
+                    cuerpo["chat_template_kwargs"] = {"enable_thinking": False}  # Qwen3: responde sin «pensar» en voz alta
                 r = requests.post(prov["url"], headers={"Content-Type": "application/json", **prov["cab"]}, json=cuerpo, timeout=prov["espera"])
                 if r.status_code == 429:
                     ultimo = f"{prov['nombre']}: límite de uso (429)"
@@ -215,6 +217,7 @@ def pedir(ambito, mov, agen, heads):
                 if r.status_code >= 400 or "json" not in r.headers.get("content-type", ""):
                     raise ValueError(f"HTTP {r.status_code} {r.headers.get('content-type', '')} · {r.text[:240]!r}")
                 txt = r.json()["choices"][0]["message"]["content"]
+                txt = re.sub(r"<think>.*?</think>", "", txt, flags=re.S)
                 txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
                 j = json.loads(txt)
                 if not j.get("titular") or not j.get("locucion"):

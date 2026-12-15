@@ -26,6 +26,9 @@ jobs:
     timeout-minutes: 50
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      LLM_ARCHIVO: Qwen_Qwen3-8B-Q4_K_M.gguf
+      LLM_REPO: bartowski/Qwen_Qwen3-8B-GGUF
+      LLM_NOMBRE: Qwen3-8B
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,7 +46,7 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: kokoro-82m-v1
-      # Modelo abierto que escribe la síntesis sin cuentas: Qwen 2.5 7B con llama.cpp (respaldo si hay clave de Gemini).
+      # Modelo abierto que escribe la síntesis sin cuentas (Qwen3 8B con llama.cpp ; respaldo si hay clave de Gemini).
       - name: llama.cpp
         env:
           GH_TOKEN: ${{ github.token }}
@@ -57,14 +60,14 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: ~/modelos
-          key: qwen25-7b-instruct-q4km
+          key: llm-${{ env.LLM_ARCHIVO }}
       - name: Modelo
         run: |
           mkdir -p ~/modelos
-          [ -s ~/modelos/qwen.gguf ] || curl -sSL --retry 3 -o ~/modelos/qwen.gguf https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/main/Qwen2.5-7B-Instruct-Q4_K_M.gguf
+          [ -s ~/modelos/$LLM_ARCHIVO ] || curl -sSL --retry 3 -o ~/modelos/$LLM_ARCHIVO https://huggingface.co/$LLM_REPO/resolve/main/$LLM_ARCHIVO
           ls -la ~/modelos
           chmod +x "$SRV"
-          LD_LIBRARY_PATH="$(dirname "$SRV")" nohup "$SRV" -m ~/modelos/qwen.gguf -c 8192 -t 4 --port 8080 > /tmp/llama.log 2>&1 &
+          LD_LIBRARY_PATH="$(dirname "$SRV")" nohup "$SRV" -m ~/modelos/$LLM_ARCHIVO -c 8192 -t 4 --port 8080 > /tmp/llama.log 2>&1 &
           for i in $(seq 1 90); do curl -sf http://127.0.0.1:8080/health > /dev/null && break; sleep 2; done
           curl -s http://127.0.0.1:8080/health; tail -3 /tmp/llama.log
       - name: Síntesis y audio
