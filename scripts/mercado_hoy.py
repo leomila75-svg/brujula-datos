@@ -167,12 +167,21 @@ ESQUEMA = """{
 }"""
 
 
+EN = set("the and of to in is on for with as by at from that this are was be has have its will but after amid stocks shares rise rises fall falls higher lower market markets says".split())
+ES = set("el la los las de del y en que por con para se una un su al es como más sube baja mercado mercados dólar tasas".split())
+
+
+def ingles(t):
+    w = re.findall(r"[a-záéíóúñ]+", t.lower())
+    return sum(x in EN for x in w) > sum(x in ES for x in w)
+
+
 def pedir(ambito, mov, agen, heads):
     foco = ("GLOBAL: mercados de Estados Unidos, Europa, Asia y emergentes, tasas, dólar y materias primas; menciona Colombia solo si es relevante."
             if ambito == "global" else
             "COLOMBIA: peso colombiano (dólar/peso), TES, acciones colombianas (COLCAP, GXG), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.")
     hs = [h for h in heads if h["ambito"] == ambito] + ([h for h in heads if h["ambito"] == "global"][:8] if ambito == "colombia" else [])
-    hs = hs[:20]
+    hs = hs[:16]
     datos = {
         "fecha_hora_colombia": dt.datetime.now(COT).strftime("%A %d de %B de %Y, %H:%M"),
         "enfoque": foco,
@@ -180,7 +189,9 @@ def pedir(ambito, mov, agen, heads):
         "AGENDA": agen,
         "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
     }
-    prompt = f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON:\n{ESQUEMA}"
+    prompt = (f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON:\n{ESQUEMA}\n\n"
+              "IMPORTANTE: escribe TODOS los textos en español de Colombia. Muchos titulares están en inglés: no los copies, "
+              "explica su contenido en español con tus palabras. Solo los nombres propios y de índices quedan como son.")
     ultimo = None
     for prov in PROVEEDORES:
         for intento in range(2):
@@ -199,6 +210,8 @@ def pedir(ambito, mov, agen, heads):
                 j = json.loads(txt)
                 if not j.get("titular") or not j.get("locucion"):
                     raise ValueError("respuesta incompleta")
+                if ingles(j["titular"] + " " + j.get("resumen", "") + " " + j["locucion"][:400]):
+                    raise ValueError("respondió en inglés: " + j["titular"][:80])
                 usados = {int(x) for x in j.get("fuentes", []) if str(x).isdigit()}
                 j["fuentes"] = [{"n": h["id"], "medio": h["medio"], "titulo": h["titulo"], "url": h["url"], "hora": h["hora"]} for h in hs if h["id"] in usados][:8]
                 j["modelo"] = prov["nombre"]
