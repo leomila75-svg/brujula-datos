@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-15T14:45:06Z",
+ "generado": "2026-12-15T14:48:42Z",
  "sp500": {
   "eps_fwd_hist": [
    [
@@ -706,6 +706,8 @@
    "reportado": 91.0,
    "trimestre": "Q3 2026",
    "superan": 84.0,
+   "superan5": 78.0,
+   "superan10": 77.0,
    "sorpresa": 3.1,
    "sorpresa5": 7.5,
    "sorpresa10": 8.0,
