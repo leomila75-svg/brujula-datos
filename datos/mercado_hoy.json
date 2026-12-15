@@ -1,9 +1,8 @@
 {
  "v": 1,
- "generado": "2026-12-15T00:26:35Z",
+ "generado": "2026-12-15T00:38:40Z",
  "fuentes_rss": [
   "Bloomberg",
-  "Bloomberg Línea",
   "CNBC",
   "Caracol Radio",
   "Clarin.com",
@@ -14,7 +13,7 @@
   "El Espectador",
   "El Nuevo Siglo",
   "El Tiempo Latino",
-  "Expansión",
+  "ElOriente.com",
   "FXStreet",
   "HolaNews",
   "Howl.Link",
@@ -32,23 +31,31 @@
   "Yahoo Finanzas"
  ],
  "global": {
-  "titular": "Earnings report de Oracle impacta al mercado de acciones",
-  "resumen": "Oracle superó las expectativas en su informe trimestral, lo que impulsó a las acciones tecnológicas, pero el mercado de acciones globales mostró debilidad.",
+  "titular": "Las acciones caen en Estados Unidos y Europa, el dólar sube y el petróleo baja",
+  "resumen": "Las acciones en Estados Unidos y Europa registran caídas, mientras que el dólar sube y el petróleo baja. Las expectativas de tasas del BCE son altas.",
   "parrafos": [
-   "El S&P 500 cayó 1.15% y el Nasdaq 100 1.37%, mientras que el Euro Stoxx 50 se mantuvo estable.",
-   "Oracle reportó un aumento de 80% en sus ingresos de nube, superando las expectativas de los analistas. Sin embargo, el mercado global mostró debilidad debido a preocupaciones sobre tasas de interés y la economía global.",
-   "La debilidad en el mercado global podría afectar la confianza de los inversores y la inversión en activos de riesgo."
+   "El S&P 500 y el Nasdaq 100 pierden un 1,15% y un 1,37% respectivamente, mientras que el Euro Stoxx 50 se mantiene estable. El dólar sube un 0,40% y el Brent baja un 0,27%. Las tasas del Tesoro EE.UU. 10 años bajan 2 puntos básicos.",
+   "Las expectativas de tasas del BCE son altas, con un pronóstico de 2,90% para la decisión de tasas del 17 de diciembre. La economía europea mantiene una tendencia mixta, con PMIs mixtos en Francia y Alemania.",
+   "Estos movimientos reflejan incertidumbre en los mercados financieros, especialmente en Estados Unidos y Europa, debido a las expectativas de subidas de tasas y a la economía europea. El petróleo baja en respuesta a la caída en las expectativas económicas globales."
   ],
   "implicaciones": [
    {
-    "mercado": "mercado de acciones globales",
-    "texto": "La debilidad en el mercado de acciones globales podría afectar la confianza de los inversores y la inversión en activos de riesgo."
+    "mercado": "Acciones",
+    "texto": "Las acciones en Estados Unidos y Europa siguen bajo presión, lo que podría afectar a los rendimientos de las pensiones."
+   },
+   {
+    "mercado": "Dólar",
+    "texto": "El fortalecimiento del dólar podría afectar a las pensiones en moneda extranjera, especialmente en Colombia."
+   },
+   {
+    "mercado": "Petróleo",
+    "texto": "La caída del petróleo podría beneficiar a las pensiones que invierten en este activo, pero también afectar a las empresas petroleras."
    }
   ],
   "vigilar": [
-   "Decisión de tasas del BCE",
-   "Rueda de prensa del BCE",
-   "PMI manufacturero y de servicios en Francia y Alemania"
+   "Decisión de tasas del BCE 17 de diciembre",
+   "PMI de Francia y Alemania 16 de diciembre",
+   "Rueda de prensa del BCE 17 de diciembre"
   ],
   "fuentes": [
    {
@@ -85,69 +92,43 @@
     "titulo": "Judge dismisses criminal leak case against James Comey",
     "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
     "hora": "14/12 17:42"
-   },
-   {
-    "n": 6,
-    "medio": "CNBC",
-    "titulo": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-    "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-    "hora": "14/12 17:27"
-   },
-   {
-    "n": 7,
-    "medio": "CNBC",
-    "titulo": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-    "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-    "hora": "14/12 16:18"
-   },
-   {
-    "n": 8,
-    "medio": "CNBC",
-    "titulo": "OpenAI rolls out AI that lets users control a computer by talking to it",
-    "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-    "hora": "14/12 15:12"
    }
   ],
-  "locucion": "Esto es El mercado hoy. Oracle superó las expectativas en su informe trimestral, lo que impulsó a las acciones tecnológicas, pero el mercado de acciones globales mostró debilidad. El S&P 500 cayó 1.15%, el Nasdaq 100 1.37%, y el Euro Stoxx 50 se mantuvo estable. Oracle reportó un aumento de 80% en sus ingresos de nube, superando las expectativas de los analistas. Sin embargo, el mercado global mostró debilidad debido a preocupaciones sobre tasas de interés y la economía global. La debilidad en el mercado global podría afectar la confianza de los inversores y la inversión en activos de riesgo. El BCE tomará una decisión sobre las tasas de interés el 17 de diciembre, y se espera que suba a 2.90%. Además, se publicarán PMI manufacturero y de servicios en Francia y Alemania. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. Las acciones en Estados Unidos y Europa registran caídas, mientras que el dólar sube y el petróleo baja. El S&P 500 pierde un 1,15%, el Nasdaq 100 un 1,37%, y el Euro Stoxx 50 se mantiene estable. El dólar sube un 0,40% y el Brent baja un 0,27%. Las expectativas de tasas del BCE son altas, con un pronóstico de 2,90% para la decisión de tasas del 17 de diciembre. La economía europea mantiene una tendencia mixta, con PMIs mixtos en Francia y Alemania. Estos movimientos reflejan incertidumbre en los mercados financieros, especialmente en Estados Unidos y Europa, debido a las expectativas de subidas de tasas y a la economía europea. Las acciones en Estados Unidos y Europa siguen bajo presión, lo que podría afectar a los rendimientos de las pensiones. El fortalecimiento del dólar podría afectar a las pensiones en moneda extranjera, especialmente en Colombia. La caída del petróleo podría beneficiar a las pensiones que invierten en este activo, pero también afectar a las empresas petroleras. Vigilen la decisión de tasas del BCE el 17 de diciembre, los PMI de Francia y Alemania el 16 de diciembre, y la rueda de prensa del BCE el mismo día. Esto es El mercado hoy.",
   "modelo": "Qwen2.5-7B-Instruct"
  },
  "colombia": {
-  "titular": "Dólar sube en Colombia por reforma tributaria, inflación baja en el mundo",
-  "resumen": "El dólar en Colombia subió a $3.513,49, impulsado por expectativas de reforma tributaria. La inflación global sigue bajando, afectando a activos como el petróleo.",
+  "titular": "Dólar sube en Colombia, reflejo de la volatilidad global",
+  "resumen": "El dólar en Colombia subió 2,73%, reflejando la volatilidad del mercado global. La inflación y la fortaleza del dólar en Estados Unidos también contribuyeron.",
   "parrafos": [
-   "El dólar en Colombia cerró en $3.513,49, subiendo 2,73 por ciento. La reforma tributaria genera expectativas de mejoras en la economía, impulsando la divisa. La inflación global sigue en declive, con el Brent bajando 6,06 por ciento en la semana.",
-   "La inflación global sigue en declive, con el Brent bajando 6,06 por ciento en la semana. La decisión de tasas del BCE el 17 de diciembre podría ser crucial. La inflación en el mundo afecta a activos como el petróleo, que bajó 8,65 por ciento en el mes.",
-   "Estos movimientos reflejan la volatilidad en el mercado global, con el petróleo y la inflación como factores clave. La reforma tributaria en Colombia podría impulsar la economía y el dólar, mientras que la decisión del BCE podría influir en tasas y activos globales."
+   "El dólar en Colombia cerró en 3.513,49, subiendo 2,73%.",
+   "Esta subida se da en medio de una volatilidad global, con el S&P 500 y el Nasdaq 100 en retroceso. La inflación y la fortaleza del dólar en Estados Unidos también influyen.",
+   "Para los mercados locales, este movimiento refleja la incertidumbre global y podría afectar la confianza de los inversionistas."
   ],
   "implicaciones": [
    {
-    "mercado": "peso colombiano",
-    "texto": "El dólar subiendo puede presionar al peso colombiano, afectando la estabilidad monetaria."
-   },
-   {
     "mercado": "acciones colombianas",
-    "texto": "La reforma tributaria podría impulsar las acciones colombianas, pero la volatilidad global podría generar incertidumbre."
+    "texto": "La volatilidad del dólar podría afectar la confianza de los inversionistas en las acciones colombianas."
    },
    {
-    "mercado": "inflación",
-    "texto": "La inflación global bajando podría beneficiar a Colombia, reduciendo la presión inflacionaria."
+    "mercado": "tesoro",
+    "texto": "La caída en la tasa del Tesoro EE.UU. 10 años podría reflejar una menor demanda de bonos en el mercado local."
    }
   ],
   "vigilar": [
    "Decisión de tasas del BCE el 17 de diciembre",
-   "PMI manufacturero y servicios en Francia y Alemania el 16 de diciembre",
-   "Reformas tributarias en Colombia"
+   "PMI manufacturero y de servicios en Francia y Alemania el 16 de diciembre"
   ],
   "fuentes": [
    {
-    "n": 65,
+    "n": 64,
     "medio": "El Espectador",
     "titulo": "Precio del dólar hoy: así cerró la moneda este 14 de diciembre",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN3FsZGw3Y0FKcXFaSENqSExVVTdoYnhnMGFpU2NQRWpfQUExV290OWwyNFA2bmNhdktSam15ZjlPUzhjY1MyRmxYbG5BdXZNMF9oWGhad0ZiRkZsVUYyZVhTWUt3OExKQnU1WENNei1DYTgyb3FPdW85R3NHN2FLZlUtNVdYcmJKc3I5SmlwZzBudHVWZ1ozNkJYMkNTVE0zYm9JZDhJcnhaYndEa01yUTU2eFI3Nl9Xa0JmVdIB0AFBVV95cUxNNU9ldmxvVU5YZEpNU25rM2tBemJtbEFYTzN1RGpwdXJTcEhSUDNfSEx1ZW5kTnZ6QVFOR21rRzVUNThLMF93RXZTRHVkZEg0YUp4QWJYNkprUFhPWkRZT3hHenRlcmx2cUhXVm96YmRZdU1CQV9FX0VtWVo5Ul95NnZLWFFsc3FFNWl4MmlockJBMWRyRkVSaUNKWXVuNkJSQ3I4ZkJ6aTVZM2Npdk9qTTl0T3ZIY09jenFvSGZ2NUYyVnIxZWJ3Z1RpbUZkYkh1?oc=5",
     "hora": "14/12 13:51"
    },
    {
-    "n": 66,
+    "n": 65,
     "medio": "Infobae",
     "titulo": "Dólar hoy en Colombia: cotización de cierre del 14 de diciembre",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTHYxaW04SzhHaUdkV0d6YTkxMG8wUUpBeFhNeXhFa2tKSnJ3YVNZMG4zNFViTk56ZUtLd2l2MGV1WG5mZ1Npa082S09iY2hqbXFmYWw0WE9MOWlLOGJUeXpVYUpjVUd6c1JVVzlLR2lBbm1hdmMyc2JZNWVvQUxVNFd0X0FzbW4za0NKU2k2Y2tnSnBDTWxmRTJSRXNXZVphZXJ3RTNkQUpVbTDSAcYBQVVfeXFMTkRDSUxxSU9OS1k3QTdwUmNLU2VEenZGdFluQXJVUGZjTllENGF1VXJPSVNKczFueWtZTnRpS1loRFpEZU1jbFZvTmZGYUFONE9oQ1hPckhoWm05VFJsZ3ZrY0g3cDBGY2NoOUtKNkhlNGlvY181cUZ5cnpnZ1dteGZfNHN3YjNUcTlOakRnNUJkZnRFU1BnRVJ2R3M4N2tpbURmOEYzQTZsS09Dekplak5nd21qb1BhczBtcXdYVU1VY29xc1VR?oc=5",
@@ -168,59 +149,38 @@
     "hora": "14/12 10:50"
    },
    {
-    "n": 69,
-    "medio": "El Comercio Perú",
-    "titulo": "Precio del Dólar en Colombia hoy, lunes 14 de diciembre 2026: TRM, compra y venta, tipo de cambio USD a COP",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNE5wdUV3VHcwX01oY0pvbUpEanpGM0NpdjkzUHlUSUtia2JGb2NOYVNyUWo0cEw3ZXdyRklfTC1jYll1cy1oQW9aeFJXbW0yYjQ4NTNCb01hTjZPd2FTdFN0TlE1bUVNR214dkk4Sm13amJ0aTRhMlBleEFWYl9uVFlLbXlzWG13Ul9Dbzh0ZEVPdWtDaDFnRUhyQmNhUGhNV2EwQy0ybVhYRHF0N0VRaThscTVWbW5wdzVYYU1oaXVtVUVWb3B4ME9kcFlPcTFpMW5uekoyZ0IxSGdVWDgtaUJub1Y5UHBTbGw0ck5KRnJwOGJl?oc=5",
-    "hora": "14/12 17:15"
-   },
-   {
-    "n": 70,
+    "n": 71,
     "medio": "Metropolitano",
     "titulo": "Dólar en Colombia vuelve a subir y supera los $3.500: reforma tributaria genera expectativa en los mercados",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHVyc2dYNk5rOVdpRjlGM3gwLWFwM0IwbHlCbFUxT1BsQ0FjRnBWT3hDM3c1TmdrV0dZSlpkNlNVaEZTM2FOeTJ3M1VxdWVGYmZwbk5yNzdFTzZnNVo1c1dBSC1mMEFFZEwyWE50NFU1LVc5dXZlSTU3RXZDdDRqcUFwZVM4OWhYRERR?oc=5",
     "hora": "14/12 11:30"
-   },
-   {
-    "n": 71,
-    "medio": "FXStreet",
-    "titulo": "Precio del Dólar en Colombia hoy 14 de diciembre: El Peso colombiano se deprecia al inicio de la semana de la decisión de tasas del Banco de la República",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWTBEbE1CaWFXYmRSNGpub3M1QmtJX0ZUcTVuOGhxNE50SmUxZnVCcVpIV05RSmZLdjlTRkNobERHbkdQNVlpWjhZaV9WYnZrZTVhUENNV1g4YUw2d2JHcE1uOG9TMEVNaEtCd2lHWm5ZTEtvMmRpbnVfSUU1bXZJWHVQemoxSDFhZHlQSWZ5WkRVaUhPMlRlUlN6d1lRT29BNWZCWXFjY2pQSzA3emllRVJodENTeHZVOEFraUNLMEZGOV9BZXBURGk2ajl4aktNbWNtNFJsS2drZW9yWVBNZGtXNVpLbk00U3NKVHltVEZQZ0o5cTZrQ21LUXJ1RmZiTDB0T3gxVk5hYlRqazktdkdURHRKeUItcGVmRjVPQQ?oc=5",
-    "hora": "14/12 09:50"
-   },
-   {
-    "n": 72,
-    "medio": "Portafolio.co",
-    "titulo": "Ley de Rescate y tasa de interés pondrá a prueba al dólar: así podría reaccionar la divisa esta semana en Colombia",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUGRBVGNLNERyNzd1MDdpYVZieTlyYlJtMXNBSVZBdVNuWjFORXhGNzFsOGc4ZW9TX3Q2c0VZbDNwM2ItTmZkUEwxenRzLWhQcDRqekZYazM0dUc5Q3I3T0xuYVBTYUxRNVhYNUtmZHQ4SC1vMWtsNlRvTHdWbmtIbi1iN0ZhSjNVOUpUd2U0ZWJkejVaZDBLVTYxLXZ5ckFMR0Q3SzZ0VThkWlFnSFNJSm1kdU5zXzZkSlZLTFl2R0MxV1ZxZmp1YllwU09wMXB4Zkw1SkxJS2VCaGlxaE9fYmJpeXhRdTk3azZwaDBCdGFhWFV4eU5N0gH8AUFVX3lxTE9BQjluTHM1SWFKNGVmZVdUd1lpekNrMFB5X09xR2RJclNmM0szdG83ZDBOYUxnSG5RSDNjc3hQc083LTFpaXJyYmZUZm9tWEJTUFltcTJFVUEtT3hRVUVFbm5CMGNXRHNiRl9IX25TRGo1OG13VENuZWhuOUhiUXlEVjM5My1KOGg1OHBfd0dpMk0wWUlKYlZGR1JQYkluTDFxaU1Sb0lFbHZLNm85eFNXb3lVSnlnSXlha0xuM3NjMlFEb0drbGFQN09lNG96eUVwcFdlLU1ObTBjUV85Y2pCdUhiclF5a2tXV3lHOHFOS3dkQjlzLURXSGFpaA?oc=5",
-    "hora": "14/12 09:49"
    }
   ],
-  "locucion": "Esto es El mercado hoy. El dólar en Colombia subió a $3.513,49, impulsado por expectativas de reforma tributaria. La inflación global sigue bajando, afectando a activos como el petróleo. La reforma tributaria en Colombia podría impulsar la economía y el dólar, mientras que la decisión del BCE el 17 de diciembre podría influir en tasas y activos globales. La volatilidad global afecta al peso colombiano y a las acciones colombianas. La inflación en el mundo bajando podría beneficiar a Colombia, reduciendo la presión inflacionaria. Vigilen la decisión de tasas del BCE, los PMI en Francia y Alemania, y las reformas tributarias en Colombia. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. En Colombia, el dólar subió 2,73%, reflejando la volatilidad del mercado global. El índice S and P quinientos y el Nasdaq 100 en Estados Unidos también retrocedieron. Esto se debe a la inflación y a la fortaleza del dólar en Estados Unidos. Este movimiento refleja la incertidumbre global y podría afectar la confianza de los inversionistas en las acciones colombianas. Además, la tasa del Tesoro EE.UU. 10 años cayó, lo que podría indicar menor demanda de bonos en el mercado local. En los próximos días, vigilemos la decisión de tasas del BCE y el PMI manufacturero y de servicios en Francia y Alemania. Esto es El mercado hoy.",
   "modelo": "Qwen2.5-7B-Instruct"
  },
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/global.mp3",
-   "seg": 51.6
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/3669bd4735c96839c5da4fa1385b522784afe811/global.mp3",
+   "seg": 71.7
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/colombia.mp3",
-   "seg": 40.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/3669bd4735c96839c5da4fa1385b522784afe811/colombia.mp3",
+   "seg": 38.7
   },
   "muestra_ef_dora": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/muestra_ef_dora.mp3",
-   "seg": 51.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/3669bd4735c96839c5da4fa1385b522784afe811/muestra_ef_dora.mp3",
+   "seg": 71.7
   },
   "muestra_em_alex": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/muestra_em_alex.mp3",
-   "seg": 51.6
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/3669bd4735c96839c5da4fa1385b522784afe811/muestra_em_alex.mp3",
+   "seg": 71.7
   },
   "muestra_em_santa": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/muestra_em_santa.mp3",
-   "seg": 51.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/3669bd4735c96839c5da4fa1385b522784afe811/muestra_em_santa.mp3",
+   "seg": 70.8
   }
  },
  "voz": "em_alex",
- "seg": 591.7
+ "seg": 601.7
 }

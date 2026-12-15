@@ -1,14 +1,25 @@
 cotización GXG 'NoneType' object is not subscriptable
-movimientos 14 · agenda 6 · titulares 88
-global · Qwen2.5-7B-Instruct · Earnings report de Oracle impacta al mercado de acciones
-modelo Qwen2.5-7B-Instruct: respuesta incompleta
-colombia · Qwen2.5-7B-Instruct · Dólar sube en Colombia por reforma tributaria, inflación baja en el mundo
+movimientos 14 · agenda 6 · titulares 87
+   S&P 500: 6.984,58; hoy −1,15 %, 5 días −3,3 %, 1 mes −5,8 %
+   Nasdaq 100: 25.951,63; hoy −1,37 %, 5 días −1,9 %, 1 mes −4,6 %
+   Euro Stoxx 50: 6.075,15; hoy −0,00 %, 5 días −2,0 %, 1 mes −4,3 %
+   Nikkei 225: 58.277,39; hoy +1,24 %, 5 días −2,3 %, 1 mes −2,3 %
+   Emergentes (EEM): 56,46; hoy −1,47 %, 5 días −2,7 %, 1 mes −4,1 %
+   China (MCHI): 46,82; hoy −1,27 %, 5 días −0,4 %, 1 mes −4,5 %
+   Latinoamérica (ILF): 29,37; hoy −1,38 %, 5 días −3,3 %, 1 mes −6,1 %
+   VIX: 24,61; hoy +5,85 %, 5 días +5,8 %, 1 mes +7,4 %
+   Tesoro EE.UU. 10 años: 4,86 %; hoy −2 pb, 5 días −15 pb, 1 mes −26 pb
+   Dólar (DXY): 105,93; hoy +0,40 %, 5 días +1,2 %, 1 mes +2,3 %
+   Dólar/peso colombiano: 3.513,49; hoy +2,73 %, 5 días +4,6 %, 1 mes +5,9 %
+   Petróleo Brent: 84,54; hoy −0,27 %, 5 días −6,0 %, 1 mes −8,5 %
+   Oro: 3.698,50; hoy −1,21 %, 5 días −2,3 %, 1 mes −4,0 %
+   Bitcoin: 45.669,02; hoy −4,03 %, 5 días −9,4 %, 1 mes −30,1 %
+global · Qwen2.5-7B-Instruct · Las acciones caen en Estados Unidos y Europa, el dólar sube y el petróleo baja
+colombia · Qwen2.5-7B-Instruct · Dólar sube en Colombia, reflejo de la volatilidad global
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-/home/runner/work/brujula-datos/brujula-datos/scripts/mercado_hoy.py:268: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  subprocess.run(g + ["commit", "-q", "-m", "Audio " + dt.datetime.utcnow().strftime("%F %H:%M")], check=True)
-listo en 591.7 s
+listo en 601.7 s
