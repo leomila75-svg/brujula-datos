@@ -154,7 +154,8 @@ def factset_temporada(text):
               r"(?P<p>\d+)% of (?:the )?(?:companies in the )?S&P 500 (?:companies )?have reported (?:actual )?results for Q(?P<q>\d) (?P<y>\d{4})")
     if m:
         out.update(reportado=f(m.group("p")), trimestre=f"Q{m.group('q')} {m.group('y')}")
-    m = first(r"(?P<v>\d+)% of (?:the )?S&P 500 companies have reported (?:an )?actual EPS above (?:the )?(?:mean )?(?:EPS )?estimates?[^%]{0,80}?5-year average of (?P<a5>\d+)%[^%]{0,40}?10-year average of (?P<a10>\d+)%",
+    m = first(r"Of these companies, (?P<v>\d+)% have reported actual EPS above (?:the )?(?:mean )?(?:EPS )?estimates?[^%]{0,60}?5-year average (?:of )?\(?(?P<a5>\d+)%\)?[^%]{0,40}?10-year average (?:of )?\(?(?P<a10>\d+)%",
+              r"(?P<v>\d+)% of (?:the )?S&P 500 companies have reported (?:an )?actual EPS above (?:the )?(?:mean )?(?:EPS )?estimates?[^%]{0,80}?5-year average of (?P<a5>\d+)%[^%]{0,40}?10-year average of (?P<a10>\d+)%",
               r"(?P<v>\d+)% of (?:the )?S&P 500 companies have reported a positive EPS surprise[^%]{0,80}?5-year average of (?P<a5>\d+)%[^%]{0,40}?10-year average of (?P<a10>\d+)%")
     if m:
         out.update(superan=f(m.group("v")), superan5=f(m.group("a5")), superan10=f(m.group("a10")))
