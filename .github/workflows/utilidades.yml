@@ -13,7 +13,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: [scripts/utilidades.py, .github/workflows/utilidades.yml]
+    paths: [scripts/utilidades.py, scripts/empresas.py, .github/workflows/utilidades.yml]
 permissions:
   contents: write
 concurrency:
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests pypdf pandas openpyxl
+      - run: pip install -q requests pypdf pandas openpyxl yfinance
       - name: Historia MSCI (P/U de 12 meses; una vez, o si se pide)
         run: |
           if [ "${{ inputs.historia_msci }}" = "true" ] || ! python -c "import json,sys; sys.exit(0 if '_capturas_pe' in json.load(open('datos/crudos/pe_msci.json')) else 1)"; then
@@ -43,13 +43,17 @@ jobs:
           fi
       - name: Utilidades
         run: python -u scripts/utilidades.py 2>&1 | tee /tmp/utilidades.log
+      - name: Por sector y por acción (Yahoo Finance)
+        continue-on-error: true
+        run: python -u scripts/empresas.py 2>&1 | tee /tmp/empresas.log
       - name: Guardar
         if: always()
         run: |
           cp /tmp/utilidades.log datos/utilidades.log 2>/dev/null || true
+          cp /tmp/empresas.log datos/utilidades_empresas.log 2>/dev/null || true
           git config user.name "brujula-bot"
           git config user.email "brujula-bot@users.noreply.github.com"
-          for f in datos/utilidades.json datos/utilidades.log datos/crudos/utilidades_factset.json datos/crudos/pe_msci.json; do [ -f "$f" ] && git add "$f"; done
+          for f in datos/utilidades.json datos/utilidades.log datos/utilidades_empresas.json datos/utilidades_empresas.log datos/crudos/utilidades_factset.json datos/crudos/pe_msci.json; do [ -f "$f" ] && git add "$f"; done
           git commit -q -m "Utilidades $(date -u +%F\ %H:%M)" || echo "sin cambios"
           for i in 1 2 3; do
             git pull --rebase -X theirs -q && git push -q && break
