@@ -1,8 +1,8 @@
-movimientos 17 · agenda 6 · titulares 86
+movimientos 17 · agenda 6 · titulares 89
    [spy] S&P 500: 6.984,58; hoy −1,15 %, 5 días −3,3 %, 1 mes −5,8 %
    [qqq] Nasdaq 100: 25.951,63; hoy −1,37 %, 5 días −1,9 %, 1 mes −4,6 %
    [ezu] Euro Stoxx 50: 6.075,15; hoy −0,00 %, 5 días −1,8 %, 1 mes −4,3 %
-   [ewj] Nikkei 225: 58.108,61; hoy −0,98 %, 5 días −3,2 %, 1 mes −2,6 %
+   [ewj] Nikkei 225: 58.037,72; hoy −1,10 %, 5 días −3,3 %, 1 mes −2,7 %
    [eem] Emergentes (EEM): 56,46; hoy −1,47 %, 5 días −2,7 %, 1 mes −4,1 %
    [emxc] Emergentes sin China (EMXC): 82,23; hoy −1,70 %, 5 días −3,5 %, 1 mes −4,2 %
    [mchi] China (MCHI): 46,82; hoy −1,27 %, 5 días −0,4 %, 1 mes −4,5 %
@@ -10,18 +10,18 @@ movimientos 17 · agenda 6 · titulares 86
    [colo] Colombia (COLO): 41,80; hoy −0,92 %, 5 días +0,6 %, 1 mes −6,4 %
    [-] VIX: 24,61; hoy +5,85 %, 5 días +5,8 %, 1 mes +7,4 %
    [dgs10] Tesoro EE.UU. 10 años: 4,86 %; hoy −2 pb, 5 días −15 pb, 1 mes −26 pb
-   [broad] Dólar (DXY): 105,96; hoy +0,04 %, 5 días +1,2 %, 1 mes +2,3 %
+   [broad] Dólar (DXY): 105,95; hoy +0,03 %, 5 días +1,2 %, 1 mes +2,3 %
    [usdcop] Dólar/peso colombiano: 3.513,49; hoy +2,73 %, 5 días +0,3 %, 1 mes +5,9 %
-   [brent] Petróleo Brent: 84,63; hoy −0,18 %, 5 días −6,7 %, 1 mes −8,4 %
-   [gold] Oro: 3.714,20; hoy +0,67 %, 5 días −2,2 %, 1 mes −3,6 %
-   [copper] Cobre: 5,28; hoy +0,93 %, 5 días −4,0 %, 1 mes −11,9 %
-   [btc] Bitcoin: 44.944,95; hoy −5,55 %, 5 días −10,9 %, 1 mes −31,2 %
-global · Qwen3-8B · Mercados globales caen por incertidumbre económica y ajustes en tasas
-colombia · Qwen3-8B · El dólar subió en Colombia, mientras los mercados globales cerraron con caídas
+   [brent] Petróleo Brent: 84,61; hoy −0,20 %, 5 días −6,8 %, 1 mes −8,5 %
+   [gold] Oro: 3.718,40; hoy +0,78 %, 5 días −2,1 %, 1 mes −3,5 %
+   [copper] Cobre: 5,29; hoy +1,02 %, 5 días −3,9 %, 1 mes −11,8 %
+   [btc] Bitcoin: 44.781,78; hoy −5,89 %, 5 días −11,2 %, 1 mes −31,4 %
+global · Qwen3-8B · El mercado global cae por desaceleración económica y volatilidad
+colombia · Qwen3-8B · Dólar subió en Colombia por expectativas de tasas, mientras bolsas caen
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-listo en 1064.8 s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+listo en 1076.6 s

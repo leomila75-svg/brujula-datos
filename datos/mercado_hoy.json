@@ -1,18 +1,18 @@
 {
  "v": 1,
- "generado": "2026-12-15T04:06:39Z",
+ "generado": "2026-12-15T04:27:22Z",
  "fuentes_rss": [
   "Bloomberg",
   "Bloomberg Línea",
   "CNBC",
   "Clarin.com",
   "EL CEO",
+  "El Colombiano",
   "El Comercio Perú",
+  "El Economista",
   "El Espectador",
   "El Nuevo Siglo",
   "El Tiempo Latino",
-  "ElOriente.com",
-  "Expansión",
   "FXStreet",
   "HolaNews",
   "Howl.Link",
@@ -32,35 +32,39 @@
   "Yahoo Finanzas"
  ],
  "global": {
-  "titular": "Mercados globales caen por incertidumbre económica y ajustes en tasas",
-  "resumen": "Los principales índices mundiales registraron caídas significativas, mientras el dólar subió y el petróleo bajó. La incertidumbre sobre la economía china y ajustes en tasas en Europa presionaron los mercados.",
+  "titular": "El mercado global cae por desaceleración económica y volatilidad",
+  "resumen": "Los principales índices de Estados Unidos, Europa y Asia bajan hoy, mientras el dólar sube y el petróleo cae. La volatilidad aumenta con el VIX en alza. En Colombia, el peso sigue subiendo frente al dólar.",
   "parrafos": [
-   "El S&P 500 cayó un 1,15% a 6.984,58, mientras el Nasdaq 100 bajó un 1,37% a 25.951,63. El Euro Stoxx 50 no varió, pero el Nikkei 225 cayó un 0,98% a 58.108,61. Los mercados emergentes y latinoamericanos también registraron pérdidas, con el índice de Colombia (-0,92%) entre los más afectados.",
-   "La caída de los índices se debe principalmente a la debilidad económica china y a la incertidumbre sobre la política monetaria en Europa. Además, el dólar subió en respuesta a expectativas de ajustes en tasas y a la volatilidad del mercado.",
-   "La situación refleja una presión general sobre los mercados globales, con riesgos de continuidad en la desaceleración económica y ajustes monetarios que podrían afectar la liquidez y el crecimiento."
+   "Los principales índices de Estados Unidos, Europa y Asia registraron caídas hoy, con el S&P 500 en -1,15% y el Nasdaq 100 en -1,37%. El Euro Stoxx 50 y el Nikkei 225 también cayeron, mientras que los índices de emergentes y Latinoamérica bajaron más. El dólar subió ligeramente, pero el peso colombiano ganó más de 2,73% frente al dólar.",
+   "La caída de los mercados se debe a una desaceleración económica global, con datos de China que muestran debilidad y una incertidumbre sobre la demanda. Además, el aumento del VIX refleja mayor preocupación por la volatilidad. En Colombia, el peso sigue subiendo por presiones cambiarias.",
+   "La desaceleración económica y la incertidumbre sobre las políticas monetarias pueden afectar la confianza de los inversores. La decisión de tasas del BCE el 17 de diciembre podría tener un impacto significativo en los mercados financieros."
   ],
   "implicaciones": [
    {
     "mercado": "Estados Unidos",
-    "texto": "La caída del Nasdaq y el S&P 500 reflejan preocupación por la volatilidad y la incertidumbre en la tecnología y el sector financiero."
+    "texto": "La caída del S&P 500 y el Nasdaq 100 refleja preocupación por la desaceleración económica y la volatilidad."
    },
    {
     "mercado": "Europa",
-    "texto": "La incertidumbre sobre las tasas del BCE y la economía francesa y alemana presionan los mercados europeos."
+    "texto": "El Euro Stoxx 50 cae por presiones de la economía global y la incertidumbre sobre las políticas monetarias."
    },
    {
     "mercado": "Asia",
-    "texto": "La debilidad china y la caída del Nikkei 225 muestran presión sobre los mercados asiáticos."
+    "texto": "El Nikkei 225 baja por una desaceleración en Japón y la debilidad de la economía china."
    },
    {
     "mercado": "Emergentes",
-    "texto": "Los mercados emergentes, incluido Colombia, enfrentan presión por la caída de los índices globales y la volatilidad del dólar."
+    "texto": "Los índices de emergentes y Latinoamérica caen por presiones globales y una desaceleración económica."
+   },
+   {
+    "mercado": "Colombia",
+    "texto": "El peso sigue subiendo frente al dólar por presiones cambiarias y una demanda de divisas."
    }
   ],
   "vigilar": [
-   "La decisión de tasas del BCE el 17 de diciembre podría afectar la liquidez y los mercados europeos.",
-   "La situación económica china y la incertidumbre sobre su recuperación son factores clave para los mercados emergentes.",
-   "El impacto de la desaceleración económica en América Latina, especialmente en Colombia, sigue siendo un riesgo."
+   "Decisión de tasas del BCE el 17 de diciembre",
+   "Resultados de los PMI en Francia y Alemania el 16 de diciembre",
+   "Desempeño del dólar frente al peso en los próximos días"
   ],
   "fuentes": [
    {
@@ -95,111 +99,107 @@
   "porque": [
    {
     "id": "spy",
-    "texto": "Cayó por presión de la volatilidad global y ajustes en tasas."
+    "texto": "Bajó por desaceleración económica y volatilidad"
    },
    {
     "id": "qqq",
-    "texto": "Bajó por caída en tecnología y ajustes en expectativas."
+    "texto": "Cayó por desaceleración económica y volatilidad"
    },
    {
     "id": "ewj",
-    "texto": "Cayó por presión de la economía global y volatilidad."
+    "texto": "Bajó por desaceleración económica y volatilidad"
    },
    {
     "id": "eem",
-    "texto": "Bajó por debilidad en mercados emergentes y caída del dólar."
+    "texto": "Cayó por desaceleración económica y volatilidad"
    },
    {
     "id": "ilf",
-    "texto": "Cayó por presión global y desaceleración en América Latina."
+    "texto": "Bajó por desaceleración económica y volatilidad"
    },
    {
     "id": "colo",
-    "texto": "Bajó por presión global y volatilidad del dólar."
+    "texto": "Cayó por presiones cambiarias y demanda de divisas"
    }
   ],
-  "locucion": "Esto es El mercado hoy. Hoy los principales índices mundiales cayeron, con el S&P 500 en un 1,15% y el Nasdaq 100 en un 1,37%. El dólar subió un poco, mientras el petróleo bajó un poco. La incertidumbre sobre la economía china y ajustes en tasas en Europa presionaron los mercados. Los mercados emergentes, incluido Colombia, también registraron caídas. La situación refleja una presión general sobre los mercados globales. La decisión de tasas del BCE el 17 de diciembre es algo a vigilar. La situación económica china y la incertidumbre sobre su recuperación son factores clave. El impacto de la desaceleración económica en América Latina, especialmente en Colombia, sigue siendo un riesgo. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. Hoy los principales índices de Estados Unidos, Europa y Asia bajaron, con el S&P 500 en -1,15% y el Nasdaq 100 en -1,37%. El Euro Stoxx 50 y el Nikkei 225 también cayeron, mientras que los índices de emergentes y Latinoamérica bajaron más. El dólar subió ligeramente, pero el peso colombiano ganó más de 2,73% frente al dólar. La caída de los mercados se debe a una desaceleración económica global, con datos de China que muestran debilidad y una incertidumbre sobre la demanda. Además, el aumento del VIX refleja mayor preocupación por la volatilidad. En Colombia, el peso sigue subiendo por presiones cambiarias. La desaceleración económica y la incertidumbre sobre las políticas monetarias pueden afectar la confianza de los inversores. La decisión de tasas del BCE el 17 de diciembre podría tener un impacto significativo en los mercados financieros. Vigile la decisión de tasas del BCE el 17 de diciembre, los resultados de los PMI en Francia y Alemania el 16 de diciembre, y el desempeño del dólar frente al peso en los próximos días.",
   "modelo": "Qwen3-8B"
  },
  "colombia": {
-  "titular": "El dólar subió en Colombia, mientras los mercados globales cerraron con caídas",
-  "resumen": "El dólar en Colombia subió 2,73% al cierre del día, mientras los principales índices mundiales registraron pérdidas. El Banco de la República y la agenda de tasas del BCE marcan la próxima semana.",
+  "titular": "Dólar subió en Colombia por expectativas de tasas, mientras bolsas caen",
+  "resumen": "El dólar subió 2,73% en Colombia, mientras las bolsas locales cerraron con pérdidas. Los mercados globales también registraron caídas, con el S&P 500 y Nasdaq 100 en baja. El petróleo y el oro mostraron variaciones mixtas.",
   "parrafos": [
-   "El dólar/peso subió 2,73% al cierre del día, a $3.513,49, mientras los principales índices globales como el S&P 500 y el Nasdaq 100 cerraron con caídas del 1,15% y 1,37%, respectivamente. El COLCAP también cayó 0,63%.",
-   "La subida del dólar se debe a la expectativa de una posible decisión de tasas del Banco de la República y la reforma tributaria en Colombia. Los mercados globales se ajustaron ante una presión de inflación y una caída del petróleo Brent.",
-   "La semana próxima podría ser clave para el dólar y los mercados financieros, especialmente con la decisión de tasas del BCE el 17 de diciembre."
+   "El dólar/peso colombiano subió 2,73% a 3.513,49, mientras el índice COLCAP cayó 0,92%. El S&P 500 bajó 1,15% y el Nasdaq 100 1,37%, mientras el oro subió 0,78% y el petróleo Brent cayó 0,20%.",
+   "La subida del dólar se debe a expectativas de ajustes en tasas del Banco de la República y a la reforma tributaria. Las bolsas locales y globales cayeron por presiones de inflación y ajustes en tasas de deuda estadounidense.",
+   "La decisión de tasas del BCE el 17 de diciembre y la agenda de datos económicos en Europa podrían afectar la volatilidad del dólar y los mercados financieros."
   ],
   "implicaciones": [
    {
-    "mercado": "Colombia",
-    "texto": "El dólar sigue en alza, lo que presiona la moneda local y la inflación."
+    "mercado": "dólar",
+    "texto": "La subida del dólar podría presionar la inflación y afectar el costo de vida."
    },
    {
-    "mercado": "Bolsas globales",
-    "texto": "Los índices mundiales cerraron con caídas, reflejando una presión de riesgo global."
-   },
-   {
-    "mercado": "Deuda",
-    "texto": "Los bonos del Tesoro EE.UU. bajaron, lo que indica una expectativa de alza en las tasas de interés."
+    "mercado": "bolsas",
+    "texto": "Las caídas en los mercados locales y globales reflejan inquietud por la inflación y ajustes en tasas."
    }
   ],
   "vigilar": [
    "Decisión de tasas del BCE el 17 de diciembre",
-   "Reforma tributaria en Colombia",
-   "Movimiento del dólar frente a la agenda de tasas"
+   "Resultados del PMI de Francia y Alemania el 16 de diciembre",
+   "Movimiento del dólar frente a la agenda de tasas en Colombia"
   ],
   "fuentes": [
    {
-    "n": 63,
+    "n": 66,
     "medio": "Infobae",
     "titulo": "Precio del dólar en Colombia: tuvo una nueva bajada, pero sigue caro y así cerró el 14 de diciembre de 2026 en medio de un entorno menos favorable",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTHYxaW04SzhHaUdkV0d6YTkxMG8wUUpBeFhNeXhFa2tKSnJ3YVNZMG4zNFViTk56ZUtLd2l2MGV1WG5mZ1Npa082S09iY2hqbXFmYWw0WE9MOWlLOGJUeXpVYUpjVUd6c1JVVzlLR2lBbm1hdmMyc2JZNWVvQUxVNFd0X0FzbW4za0NKU2k2Y2tnSnBDTWxmRTJSRXNXZVphZXJ3RTNkQUpVbTDSAcYBQVVfeXFMTkRDSUxxSU9OS1k3QTdwUmNLU2VEenZGdFluQXJVUGZjTllENGF1VXJPSVNKczFueWtZTnRpS1loRFpEZU1jbFZvTmZGYUFONE9oQ1hPckhoWm05VFJsZ3ZrY0g3cDBGY2NoOUtKNkhlNGlvY181cUZ5cnpnZ1dteGZfNHN3YjNUcTlOakRnNUJkZnRFU1BnRVJ2R3M4N2tpbURmOEYzQTZsS09Dekplak5nd21qb1BhczBtcXdYVU1VY29xc1VR?oc=5",
     "hora": "14/12 19:49"
    },
    {
-    "n": 64,
+    "n": 67,
     "medio": "El Espectador",
     "titulo": "Precio del dólar hoy: así cerró la moneda este 14 de diciembre",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN3FsZGw3Y0FKcXFaSENqSExVVTdoYnhnMGFpU2NQRWpfQUExV290OWwyNFA2bmNhdktSam15ZjlPUzhjY1MyRmxYbG5BdXZNMF9oWGhad0ZiRkZsVUYyZVhTWUt3OExKQnU1WENNei1DYTgyb3FPdW85R3NHN2FLZlUtNVdYcmJKc3I5SmlwZzBudHVWZ1ozNkJYMkNTVE0zYm9JZDhJcnhaYndEa01yUTU2eFI3Nl9Xa0JmVdIB0AFBVV95cUxNNU9ldmxvVU5YZEpNU25rM2tBemJtbEFYTzN1RGpwdXJTcEhSUDNfSEx1ZW5kTnZ6QVFOR21rRzVUNThLMF93RXZTRHVkZEg0YUp4QWJYNkprUFhPWkRZT3hHenRlcmx2cUhXVm96YmRZdU1CQV9FX0VtWVo5Ul95NnZLWFFsc3FFNWl4MmlockJBMWRyRkVSaUNKWXVuNkJSQ3I4ZkJ6aTVZM2Npdk9qTTl0T3ZIY09jenFvSGZ2NUYyVnIxZWJ3Z1RpbUZkYkh1?oc=5",
     "hora": "14/12 13:51"
    },
    {
-    "n": 65,
+    "n": 68,
     "medio": "Valora Analitik",
     "titulo": "Morgan Stanley prevé dólar al alza en Colombia; ve importante oportunidad en tasas de interés",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZG5IOS1EZGQ5UWhOZDQzZlBxWlRmUXUyaWRMQmZjSzRrZ3VaTlhwNFRFZ3NmM2JFNFZFdFdmNEtXUFBfanFKNk5Fc0RTdU16VDQ1dWpzal9lVDY1cU1yV0I4T0xyRFlUck52d1RXbDFMS2FxUWt1WU5kdF9UeVZiZU41VHMyWl9CbW9BR2JTVi1Tb29fNnlvenZZVkxadkVXQ1FpSXFSaUxRa042NVVMTnp4MmZKQnpjaFhtNnd1UFZ2QdIBxwFBVV95cUxQMDJRMTdaT1daN0paaEVHcVc0NzEwUHRqcEwwa0NZektBWHd3aVJPdzFITUZ5NGp6QTdldndoY3dFRi1SMmtEMzBURkVtdGhQYXVuaWpnRUI0R2VaLVB4dElSQnI4VlpRbnhpcDJ5ZjA1eUhkZXZtWHZuZHpnOGt0Y0dhM2Qzb2ZLUEhyby0xaWpmdFJNckxLOXdJN05ZMXJRUWZBOVFVU0tTa2FYaDRJTzVBdjZTeTVra3FPOEtReHZKYW5zUlJ3?oc=5",
     "hora": "14/12 10:30"
    },
    {
-    "n": 66,
+    "n": 69,
     "medio": "El Nuevo Siglo",
     "titulo": "Dólar en Colombia cerró en $3,502 hoy 14 de diciembre de 2026",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUURKbUh3cmtSWl9PTk42SFI4TFVqUkNJS1RqbVNZNmcwN1V2SjFuZmd0UXRkd2Z4RExaX19iMEozTHVETVl4aTBtNjFqMlFQdThrYmg1WXdHcWFJSlE4SVFMRGgzbWVONk9NYWtIYnlybjQ4UE5WcndBcl9Ec203YUE3c29ia01hMHR1Vzg4OVhLMmQwLVk4ck05b2I1QQ?oc=5",
     "hora": "14/12 22:02"
    },
    {
-    "n": 67,
+    "n": 70,
     "medio": "El Comercio Perú",
     "titulo": "Precio del Dólar en Colombia hoy, lunes 14 de diciembre 2026: TRM, compra y venta, tipo de cambio USD a COP",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNE5wdUV3VHcwX01oY0pvbUpEanpGM0NpdjkzUHlUSUtia2JGb2NOYVNyUWo0cEw3ZXdyRklfTC1jYll1cy1oQW9aeFJXbW0yYjQ4NTNCb01hTjZPd2FTdFN0TlE1bUVNR214dkk4Sm13amJ0aTRhMlBleEFWYl9uVFlLbXlzWG13Ul9Dbzh0ZEVPdWtDaDFnRUhyQmNhUGhNV2EwQy0ybVhYRHF0N0VRaThscTVWbW5wdzVYYU1oaXVtVUVWb3B4ME9kcFlPcTFpMW5uekoyZ0IxSGdVWDgtaUJub1Y5UHBTbGw0ck5KRnJwOGJl?oc=5",
     "hora": "14/12 17:15"
    },
    {
-    "n": 68,
+    "n": 71,
     "medio": "Revista Semana",
     "titulo": "Precio del dólar hoy en Colombia: así se mueve la divisa y cuánto pagan las casas de cambio",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR05EVTBHYlFYRnVBUmhkdGEzTUdqYjNkejNKMjRZWkdBa3NQOXBBUWl1RzNBekFzV1JDRWJJMDdOVUZ3aVBzQ21MZHBYVEU4aGx6MlVDVHdxcFBzSHZxTDBOQ3V5TWRxV0xjRW1SeDJrbmkzR0JlMi11MVdUNVo2bFlMN3ctRzdoSk1Pb1ZDZXRnWWhDUFJCdHZ5dFpNMG9nQ3dXZ3g2eWpYaG9iV3NKdHJxblQxZlZSaGxZZ0R5dkprTHFWWlRlUUJNZmxXVng3Nlh6cjUzeTFoYUlPd1liRGxjZVZYeE940gHuAUFVX3lxTE1HdGR5cWFXYVdGamxMNEVGcDNIbUhxYmQyQ1Q0ZmM1cEV0VVY2U0NfNUhEZXpWajRPNm5zem8wVE9MeEhIRjhTR2Z6QUZFTGNQcUtheWZFell3cFNPZTAzYzFJY002bDZfRXc5SXdQc282cmpuWXpDaVdfLUMzNmZHMjVXeVE1c1E1U0dCZUk4cVctNXA0bjNrNzFwc2VMd0lKckxfS2lzMHc2OWJRQk0wVGNsVUlkUFhMRVprTVJTQ1ltX0NXYjJLbExsa3FyTFhmWHdvU292b0lkUkhOWS16Nlhab21RZ0dGaFlwbmc?oc=5",
     "hora": "14/12 10:50"
    },
    {
-    "n": 69,
+    "n": 72,
     "medio": "Investing.com México - Finanzas, Bolsa y Forex",
     "titulo": "Las bolsas de valores de Colombia cerraron con caídas; el COLCAP perdió un 0.63% - Investing.com México",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdXJCOHpfS1VXQ1NDaTJCYkV1WURrQWxsM0ZGMXhrd2ZZNDZPeFNqSl83cVdfdTdLT1BfRHJYWXdJV25HdmNDX2xmR0IzeVpGMXhid1FuMXp3QkhrV2NreEZ5QmpyMkFOMFc2QlBqSXFHX3RVZE1tTEQ3cV9lN3VGcUpZNWJleVk0R2wzakZZYmVCdEJ5V000Q2JUN2E1Q01mSnA5Y05URTVBbF9reV9ZeXlMWFVSRGF0TUVDTmJZTjZSTEl0MUE4YUZkeUhmQQ?oc=5",
     "hora": "14/12 22:04"
    },
    {
-    "n": 70,
+    "n": 73,
     "medio": "Portafolio.co",
     "titulo": "Ley de Rescate y tasa de interés pondrá a prueba al dólar: así podría reaccionar la divisa esta semana en Colombia",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUGRBVGNLNERyNzd1MDdpYVZieTlyYlJtMXNBSVZBdVNuWjFORXhGNzFsOGc4ZW9TX3Q2c0VZbDNwM2ItTmZkUEwxenRzLWhQcDRqekZYazM0dUc5Q3I3T0xuYVBTYUxRNVhYNUtmZHQ4SC1vMWtsNlRvTHdWbmtIbi1iN0ZhSjNVOUpUd2U0ZWJkejVaZDBLVTYxLXZ5ckFMR0Q3SzZ0VThkWlFnSFNJSm1kdU5zXzZkSlZLTFl2R0MxV1ZxZmp1YllwU09wMXB4Zkw1SkxJS2VCaGlxaE9fYmJpeXhRdTk3azZwaDBCdGFhWFV4eU5N0gH8AUFVX3lxTE9BQjluTHM1SWFKNGVmZVdUd1lpekNrMFB5X09xR2RJclNmM0szdG83ZDBOYUxnSG5RSDNjc3hQc083LTFpaXJyYmZUZm9tWEJTUFltcTJFVUEtT3hRVUVFbm5CMGNXRHNiRl9IX25TRGo1OG13VENuZWhuOUhiUXlEVjM5My1KOGg1OHBfd0dpMk0wWUlKYlZGR1JQYkluTDFxaU1Sb0lFbHZLNm85eFNXb3lVSnlnSXlha0xuM3NjMlFEb0drbGFQN09lNG96eUVwcFdlLU1ObTBjUV85Y2pCdUhiclF5a2tXV3lHOHFOS3dkQjlzLURXSGFpaA?oc=5",
@@ -209,50 +209,50 @@
   "porque": [
    {
     "id": "usdcop",
-    "texto": "Acompañó a la subida del dólar por expectativa de tasas en Colombia"
-   },
-   {
-    "id": "spy",
-    "texto": "Cayó por presión de inflación y ajuste global"
-   },
-   {
-    "id": "qqq",
-    "texto": "Cayó por presión de inflación y ajuste global"
-   },
-   {
-    "id": "ewj",
-    "texto": "Cayó por presión de inflación y ajuste global"
-   },
-   {
-    "id": "eem",
-    "texto": "Cayó por presión de inflación y ajuste global"
-   },
-   {
-    "id": "emxc",
-    "texto": "Cayó por presión de inflación y ajuste global"
-   },
-   {
-    "id": "ilf",
-    "texto": "Cayó por presión de inflación y ajuste global"
+    "texto": "Subió 2,73% por expectativas de ajustes en tasas y reforma tributaria"
    },
    {
     "id": "colo",
-    "texto": "Cayó por presión de inflación y ajuste global"
+    "texto": "Cayó 0,92% por presión de inflación y ajustes en tasas"
+   },
+   {
+    "id": "spy",
+    "texto": "Bajó 1,15% por inquietud por inflación y ajustes en tasas"
+   },
+   {
+    "id": "qqq",
+    "texto": "Cayó 1,37% por presión de inflación y ajustes en tasas"
+   },
+   {
+    "id": "ewj",
+    "texto": "Bajó 1,10% por inquietud por inflación y ajustes en tasas"
+   },
+   {
+    "id": "eem",
+    "texto": "Cayó 1,47% por presión de inflación y ajustes en tasas"
+   },
+   {
+    "id": "emxc",
+    "texto": "Cayó 1,70% por inquietud por inflación y ajustes en tasas"
+   },
+   {
+    "id": "ilf",
+    "texto": "Cayó 1,38% por presión de inflación y ajustes en tasas"
    }
   ],
-  "locucion": "Esto es El mercado hoy. El dólar en Colombia subió 2,73% al cierre del día, a $3.513,49. Los principales índices globales como el S&P 500 y el Nasdaq 100 cerraron con caídas del 1,15% y 1,37%, respectivamente. El COLCAP también cayó 0,63%. La subida del dólar se debe a la expectativa de una posible decisión de tasas del Banco de la República y la reforma tributaria en Colombia. Los mercados globales se ajustaron ante una presión de inflación y una caída del petróleo Brent. La semana próxima podría ser clave para el dólar y los mercados financieros, especialmente con la decisión de tasas del BCE el 17 de diciembre. Vigilemos la decisión de tasas del BCE, la reforma tributaria en Colombia y el movimiento del dólar frente a la agenda de tasas.",
+  "locucion": "Esto es El mercado hoy. El dólar subió 2,73% en Colombia, mientras el índice COLCAP cayó 0,92%. Los mercados globales también registraron caídas, con el S&P 500 y el Nasdaq 100 en baja. El oro subió 0,78%, pero el petróleo Brent bajó 0,20%. La subida del dólar se debe a expectativas de ajustes en tasas del Banco de la República y a la reforma tributaria. Las bolsas locales y globales cayeron por presión de inflación y ajustes en tasas. La decisión de tasas del BCE el 17 de diciembre y los datos económicos de Francia y Alemania el 16 de diciembre son eventos clave que podrían afectar la volatilidad. El dólar sigue siendo un factor importante en la economía colombiana. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B"
  },
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d5e6cbc2c050176f0b43eadc250ae9c5adf43ce2/global.mp3",
-   "seg": 44.2
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/57a5df03862b2c041840f335d15f8d215c7f06a8/global.mp3",
+   "seg": 68.9
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d5e6cbc2c050176f0b43eadc250ae9c5adf43ce2/colombia.mp3",
-   "seg": 46.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/57a5df03862b2c041840f335d15f8d215c7f06a8/colombia.mp3",
+   "seg": 45.2
   }
  },
  "voz": "ef_dora",
- "seg": 1064.8
+ "seg": 1076.6
 }
