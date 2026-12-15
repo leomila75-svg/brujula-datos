@@ -106,7 +106,10 @@ def ficha(y, sym):
     out = {
         "s": sym, "n": pr.get("shortName") or pr.get("longName") or sym,
         "sec": SECTOR.get(sp.get("sector"), sp.get("sector") or "Sin sector"), "ind": sp.get("industry"),
-        "mon": pr.get("currency"), "mcap": raw(pr.get("marketCap")) or raw(sd.get("marketCap")),
+        "mon": pr.get("currency"),
+        "mcap": raw(pr.get("marketCap")) or raw(sd.get("marketCap")) or (
+            raw(ks.get("sharesOutstanding")) * raw(pr.get("regularMarketPrice"))
+            if raw(ks.get("sharesOutstanding")) and raw(pr.get("regularMarketPrice")) else None),
         "px": raw(pr.get("regularMarketPrice")),
         "eps_tr": raw(ks.get("trailingEps")), "eps_fwd": raw(ks.get("forwardEps")),
         "pe_tr": raw(sd.get("trailingPE")), "pe_fwd": raw(sd.get("forwardPE")) or raw(ks.get("forwardPE")),
@@ -119,7 +122,7 @@ def ficha(y, sym):
         if act is None:
             continue
         sor = raw(h.get("surprisePercent"))
-        q.append({"t": dt.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d") if t else None, "est": est, "act": act,
+        q.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%d") if t else None, "est": est, "act": act,
                   "sor": pct(sor) if sor is not None else (round((act / est - 1) * 100 * (1 if est > 0 else -1), 1) if est else None)})
     out["q"] = sorted(q, key=lambda x: x["t"] or "")[-4:]
     for tr in (r.get("earningsTrend") or {}).get("trend") or []:
@@ -141,7 +144,7 @@ def ficha(y, sym):
     fechas = [raw(x) for x in ce.get("earningsDate") or []]
     fechas = [f for f in fechas if f]
     if fechas:
-        out["prox"] = dt.datetime.utcfromtimestamp(min(fechas)).strftime("%Y-%m-%d")
+        out["prox"] = dt.datetime.fromtimestamp(min(fechas), dt.timezone.utc).strftime("%Y-%m-%d")
     return out
 
 
