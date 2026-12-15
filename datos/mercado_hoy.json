@@ -2,35 +2,31 @@
  "v": 2,
  "voz": "ef_dora",
  "global": {
-  "titular": "Mercados globales caen por presiones inflacionarias y expectativas de ajustes monetarios",
-  "resumen": "Los mercados globales registraron caídas en la apertura, con el S&P 500 y el Nasdaq 100 liderando las pérdidas. El dólar subió ligeramente, mientras el petróleo y el oro mostraron fluctuaciones. Las expectativas de ajustes monetarios en Europa y la incertidumbre sobre la economía china presionaron los índices.",
+  "titular": "Mercados globales caen por presión inflacionaria y expectativas de estancamiento",
+  "resumen": "Los principales índices mundiales cerraron en baja, con el S&P 500 y el Nasdaq liderando la caída. El dólar subió y el petróleo cayó. Los analistas destacan la presión inflacionaria y la falta de impulso económico.",
   "parrafos": [
-   "El índice S&P 500 cayó 0,34% a 7.007,99, mientras el Nasdaq 100 bajó 0,75% a 26.146,66. El Euro Stoxx 50 cayó 0,92% a 6.019,07, y el Nikkei 225 bajó 0,83% a 58.198,21. Los mercados emergentes y latinoamericanos también registraron pérdidas, con el ILF en -0,11% y el COLO en +0,56%. El VIX subió 4,67% a 23,46, mientras el dólar subió 0,03% a 105,95.",
-   "La caída en los mercados se debe a presiones inflacionarias en Estados Unidos y Europa, con el índice de precios al por mayor de Estados Unidos mostrando una disminución del 0,1% en noviembre, aunque la inflación subyacente subió 0,4%. Además, la economía china mostró debilidad, con indicadores clave decepcionantes, lo que generó preocupación sobre el crecimiento global.",
-   "La caída en los mercados sugiere una preocupación por la inflación persistente y la incertidumbre sobre las políticas monetarias. La decisión de tasas del Banco Central Europeo el 17 de diciembre y la evolución de la economía china serán puntos clave para los próximos días."
+   "El índice S&P 500 cerró en 6.963,75, con una caída del 0,30 %, mientras el Nasdaq 100 subió 0,15 %. El Euro Stoxx 50 y el Nikkei 225 bajaron 1,05 % y 0,83 %, respectivamente. Los mercados emergentes y latinoamericanos también registraron pérdidas. El dólar subió 0,03 %, mientras el petróleo Brent cayó 1,20 %.",
+   "La caída en los mercados se debe principalmente a la presión inflacionaria persistente y a la falta de impulso económico. El índice de precios al por mayor en Estados Unidos mostró una ligera disminución, pero las presiones subyacentes persistieron. Además, la expectativa de estancamiento en la economía global afectó la confianza de los inversores.",
+   "La situación indica una posible desaceleración en la actividad económica, lo que podría afectar la volatilidad de los mercados. Los inversores deben estar atentos a las señales de los datos macroeconómicos y a las decisiones de política monetaria."
   ],
   "implicaciones": [
    {
     "mercado": "Estados Unidos",
-    "texto": "La caída en los índices refleja preocupación por la inflación y el desempeño corporativo."
+    "texto": "La presión inflacionaria y la falta de impulso económico afectan la confianza de los inversores."
    },
    {
     "mercado": "Europa",
-    "texto": "La presión sobre los mercados europeos se debe a la inflación y a la expectativa de ajustes monetarios."
+    "texto": "La caída en los índices europeos refleja preocupación por la economía y la política monetaria."
    },
    {
     "mercado": "Asia",
-    "texto": "La caída en el Nikkei 225 y la debilidad en China reflejan preocupación por la economía regional."
-   },
-   {
-    "mercado": "Emergentes",
-    "texto": "Los mercados emergentes continúan bajo presión, con pérdidas acumuladas en el mes."
+    "texto": "Los mercados asiáticos muestran signos de debilidad, con el petróleo y el oro en baja."
    }
   ],
   "vigilar": [
-   "La decisión de tasas del Banco Central Europeo el 17 de diciembre.",
-   "La evolución de la economía china y sus indicadores económicos.",
-   "La inflación en Estados Unidos y su impacto en las expectativas de ajustes monetarios."
+   "La decisión de tasas del BCE el 17 de diciembre",
+   "Las expectativas de inflación en Estados Unidos el 18 de diciembre",
+   "Los datos de PMI en Francia y Alemania el 16 de diciembre"
   ],
   "fuentes": [
    {
@@ -39,6 +35,27 @@
     "titulo": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
     "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
     "hora": "15/12 09:20"
+   },
+   {
+    "n": 2,
+    "medio": "CNBC",
+    "titulo": "The economy isn't doing Main Street many favors",
+    "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+    "hora": "15/12 09:45"
+   },
+   {
+    "n": 3,
+    "medio": "CNBC",
+    "titulo": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+    "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+    "hora": "15/12 07:24"
+   },
+   {
+    "n": 6,
+    "medio": "CNBC",
+    "titulo": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+    "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+    "hora": "15/12 09:43"
    },
    {
     "n": 11,
@@ -64,351 +81,362 @@
   ],
   "porque": [
    {
+    "id": "spy",
+    "texto": "Bajó 0,30 % por presión inflacionaria y falta de impulso económico",
+    "chg": -0.3
+   },
+   {
+    "id": "qqq",
+    "texto": "Subió 0,15 % por estabilidad en la tecnología y expectativas moderadas",
+    "chg": 0.15
+   },
+   {
     "id": "ezu",
-    "texto": "Bajó 0,92% por presión inflacionaria y expectativas de ajustes monetarios.",
-    "chg": -0.92
+    "texto": "Bajó 1,05 % por preocupación por la economía europea",
+    "chg": -1.05
    },
    {
     "id": "ewj",
-    "texto": "Cayó 0,83% por debilidad en la economía japonesa y expectativas de ajustes monetarios.",
+    "texto": "Bajó 0,83 % por desaceleración en la actividad económica",
     "chg": -0.83
    },
    {
     "id": "eem",
-    "texto": "Cayó 0,73% por presión sobre los mercados emergentes y debilidad en China.",
-    "chg": -0.73
+    "texto": "Bajó 1,20 % por presión inflacionaria global",
+    "chg": -1.2
    },
    {
     "id": "emxc",
-    "texto": "Cayó 0,86% por presión sobre los mercados emergentes y debilidad en China.",
-    "chg": -0.86
+    "texto": "Bajó 1,28 % por desaceleración en los mercados emergentes",
+    "chg": -1.28
    },
    {
     "id": "ilf",
-    "texto": "Cayó 0,11% por presión sobre los mercados emergentes y debilidad en China.",
-    "chg": -0.11
+    "texto": "Bajó 0,03 % por debilidad en la región latinoamericana",
+    "chg": -0.03
    },
    {
-    "id": "colo",
-    "texto": "Subió 0,56% por fortaleza local y estabilidad del peso colombiano.",
-    "chg": 0.56
+    "id": "broad",
+    "texto": "Subió 0,03 % por fortaleza del dólar y expectativas de estancamiento",
+    "chg": 0.03
    }
   ],
-  "locucion": "Esto es El mercado hoy. Los mercados globales cerraron con caídas, liderados por el S&P 500 y el Nasdaq 100. El índice S&P 500 bajó 0,34% a 7.007,99, mientras el Nasdaq 100 cayó 0,75% a 26.146,66. El Euro Stoxx 50 también bajó 0,92% a 6.019,07. El Nikkei 225 cayó 0,83% a 58.198,21. Los mercados emergentes y latinoamericanos también registraron pérdidas, con el ILF en -0,11% y el COLO en +0,56%. El VIX subió 4,67% a 23,46, mientras el dólar subió 0,03% a 105,95. La caída en los mercados se debe a presiones inflacionarias y expectativas de ajustes monetarios. La economía china mostró debilidad, lo que generó preocupación. La decisión de tasas del Banco Central Europeo el 17 de diciembre y la evolución de la economía china serán puntos clave para los próximos días.",
+  "locucion": "Esto es El mercado hoy. Los principales índices mundiales cerraron en baja, con el S&P 500 en 6.963,75, con una caída del 0,30 %. El Nasdaq 100 subió 0,15 %. El Euro Stoxx 50 y el Nikkei 225 bajaron 1,05 % y 0,83 %, respectivamente. Los mercados emergentes y latinoamericanos también registraron pérdidas. El dólar subió 0,03 %, mientras el petróleo Brent cayó 1,20 %. La caída se debe principalmente a la presión inflacionaria persistente y a la falta de impulso económico. El índice de precios al por mayor en Estados Unidos mostró una ligera disminución, pero las presiones subyacentes persistieron. Además, la expectativa de estancamiento en la economía global afectó la confianza de los inversores. La situación indica una posible desaceleración en la actividad económica, lo que podría afectar la volatilidad de los mercados. Los inversores deben estar atentos a las señales de los datos macroeconómicos y a las decisiones de política monetaria.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "spy",
-   "chg": 0.335
+   "chg": -0.298
   },
-  "generado": "2026-12-15T14:52:03Z",
+  "generado": "2026-12-15T15:42:49Z",
   "fuentes_rss": [
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "CNBC",
    "CNN en Español",
+   "HolaNews",
    "IDNFinancials",
    "Investing.com",
-   "PR Newswire",
    "Revista ADVFN",
    "Secret San Francisco",
    "Sports Betting Dime",
    "TradingView",
-   "Yahoo",
-   "es.qz.com"
+   "Yahoo"
   ],
-  "seg_audio": 48.3,
-  "seg": 754.7
+  "seg_audio": 60.2,
+  "seg": 607.1
  },
  "us": {
-  "titular": "Mercados globales se mueven bajo presión de inflación y ajustes monetarios",
-  "resumen": "El mercado de Estados Unidos cerró con ganancias moderadas, mientras que Europa y Asia enfrentaron caídas. Los títulos de deuda estadounidenses subieron tras datos de inflación. Los activos emergentes y latinoamericanos continuaron en baja.",
+  "titular": "Mercado global se ajusta tras datos mixtos y ajustes de expectativas",
+  "resumen": "Los mercados globales mostraron ajustes en la sesión de hoy, con caídas en los índices estadounidenses y emergentes. El dólar subió ligeramente, mientras el oro y el cobre mostraron variaciones mixtas. Los datos de inflación y ajustes de expectativas influyeron en los movimientos.",
   "parrafos": [
-   "El índice S&P 500 subió 0,35% a 7.009,20, mientras que el Nasdaq 100 ganó 0,69% a 26.131,36. El Euro Stoxx 50 cayó 0,94% a 6.018,26, y el Nikkei 225 bajó 0,83% a 58.198,21. Los mercados emergentes y latinoamericanos también registraron pérdidas, con el ILF en -0,11% y el COLO en +0,56%.",
-   "La subida del rendimiento del Tesoro a 10 años fue impulsada por datos de inflación más altos de lo esperado. Además, el dólar estadounidense subió ligeramente, mientras que el dólar/peso colombiano bajó 0,25%. Los precios del petróleo y el cobre también cayeron.",
-   "La incertidumbre sobre la política monetaria y la inflación sigue afectando los mercados. Los eventos de la próxima semana, como la decisión de tasas del BCE, podrían generar volatilidad."
+   "El índice S&P 500 cayó un 0,32% a 6.962,47, mientras el Nasdaq 100 subió un 0,17% a 25.995,19. El índice de emergentes (EEM) bajó un 1,16% a 55,03, y el dólar subió un 0,03% a 105,95.",
+   "Los datos de inflación y ajustes de expectativas de los analistas influyeron en los movimientos. La tasa del Tesoro a 10 años se mantuvo estable, pero el oro subió un 0,66% y el cobre subió un 0,48%.",
+   "Los ajustes en los índices reflejan una reacción a los datos mixtos de inflación y a las expectativas de ajustes en las políticas monetarias. El mercado sigue en una fase de ajuste tras un año fuerte en 2026."
   ],
   "implicaciones": [
    {
     "mercado": "Estados Unidos",
-    "texto": "Los índices bursátiles muestran una recuperación moderada, pero las expectativas de ajustes monetarios continúan presionando el mercado."
-   },
-   {
-    "mercado": "Europa",
-    "texto": "Los índices europeos enfrentan presión de caídas, especialmente en sectores sensibles a la inflación y a la política monetaria."
+    "texto": "Los índices estadounidenses muestran una caída moderada, con ajustes en las expectativas de crecimiento y políticas monetarias."
    },
    {
     "mercado": "Emergentes",
-    "texto": "Los mercados emergentes continúan en baja, afectados por la volatilidad global y la desaceleración económica en regiones clave."
+    "texto": "Los mercados emergentes continúan bajo presión, con caídas en los índices de emergentes y sin China."
+   },
+   {
+    "mercado": "Divisas",
+    "texto": "El dólar subió ligeramente, mientras el peso colombiano y el euro mostraron variaciones mixtas."
    }
   ],
   "vigilar": [
    "Decisión de tasas del BCE el 17 de diciembre",
-   "Resultados de empresas en Estados Unidos",
-   "Movimientos en los mercados de deuda"
+   "Expectativas de inflación (U. de Michigan) el 18 de diciembre",
+   "Resultados de empresas en la agenda de la semana"
   ],
   "fuentes": [
    {
-    "n": 60,
+    "n": 62,
     "medio": "CNBC",
     "titulo": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
     "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
     "hora": "14/12 18:51"
    },
    {
-    "n": 61,
+    "n": 63,
     "medio": "WSJ",
     "titulo": "U.S. Futures Rise Ahead of Inflation Data",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
     "hora": "15/12 08:45"
    },
    {
-    "n": 62,
+    "n": 64,
+    "medio": "Nasdaq",
+    "titulo": "Nasdaq’s 2026 was the Strongest Year for Listings Ever",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmFXVGZMNkV0UW1lbDJKX1pKWUdiV283SHRYTGswUkU4b2hGRkJ6QnBnTWZkZXlRY19XZXZaRF81V0hjMGs1YnpUMWJkRUJaVUNyMkk3cG5ZdFRVWFZRVXA4QTRuaXpEYTZBVXZ1VUo4OFRULTI2NXBKMWR4ekR0ekJYNGxFOE1W?oc=5",
+    "hora": "15/12 10:15"
+   },
+   {
+    "n": 65,
+    "medio": "AFP.com",
+    "titulo": "Wall Street stocks strive to rebound, again",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OeWluUHl0NDd5ejBQcHo0UlVpSElBUWFnSXM4Z0ZHN1JIMGRjYWwxdm1uSl85N0tSMy1aU3hBd0Z1azZkQTlzNFVvdFRWTmRmcTRZdXpzWHNnaEt3XzVkeHU3MFhRejZ4WFBLUklhYw?oc=5",
+    "hora": "15/12 10:05"
+   },
+   {
+    "n": 66,
     "medio": "CNBC",
     "titulo": "10-year Treasury yield ticks higher after November core producer prices was higher than expected",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5",
     "hora": "15/12 02:26"
    },
    {
-    "n": 63,
-    "medio": "Nasdaq",
-    "titulo": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1pPcnBiRE9KM3VheG1KQ3Y4Z0NBRmtiTlBSckloVmYxR08xTktuSzJ0Yno3YkNVbUpUZEptbDJNYTVUSFEzMUttcDlxN05ScTFVekZkYWxyUno2b3FnRVptSE90S25NUDdFaUVpV2FkcmtaeTd3aHRDaVNqVXdMVmdYZEhXZ19zZHlMMURBbnpYQ1d3Q29V?oc=5",
-    "hora": "15/12 05:50"
-   },
-   {
-    "n": 64,
+    "n": 67,
     "medio": "Reuters",
     "titulo": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc=5",
     "hora": "15/12 07:01"
    },
    {
-    "n": 65,
-    "medio": "Chase Bank",
-    "titulo": "Investing in Treasury securities: Types of Treasuries and their yield changes in 2026",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVU5THNSSUxUTlFjWkZJNURtYzZOR0JuQkVHbVhDY2pOMzlnN3hvdXNBQXpVNW5RbDgxSU5vRFhya0ZTclYwcHp6U1BrRlFSaXJiTVBFQkFlU0w5M1l5VlpPZ0VJTElzS2g1UjI5WEFTUFI4dEVMUVhmSUFXRDFBN2FmcTNkVndtTFNXSzRBbk1RTm14VUU4MjdsOTRzYlFlelkzaTRvUUJMZHZJeXQ1bmFZeXBDZlY3bHJBVg?oc=5",
-    "hora": "15/12 05:31"
+    "n": 68,
+    "medio": "WSJ",
+    "titulo": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+    "hora": "15/12 09:52"
    },
    {
-    "n": 66,
-    "medio": "Securities Finance Times",
-    "titulo": "Clearstream supports China Merchants Bank on Korean Treasury Bond settlement",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHJkamZvUXI3a3JQOE13cFdlbmprQTQtZ2dERms4a0FxYWdjeVZtX3BDam5VbjlnNEo4YW93RDJrdTZQZDR0LWdkUGtzWVNfTDlXUkgyeC1aUklWLTZLMDZvVDhUdjNteGZDaFFXTDFrNWdWVzlHNlZpdVBzeDFhcjhPQ2xwU0Izd1d4cGkxaEk2b0lTMDBMWUp0WmZyT1k?oc=5",
-    "hora": "15/12 08:01"
-   },
-   {
-    "n": 67,
-    "medio": "U.S. News & World Report",
-    "titulo": "World Stocks Drop After Wall Street Ends Lower in a Shaky Day of Trading",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFNScmV0NWh5TWhNUF9YVVRpcHVhMmhRckRUamJ5Q2pKRTk0TTJtcDN2TV94TUhwRjdwYjFoWWxSVkZsWUc5MkV0c0ktYnZIU3RQSmhGTUhWbkZBUXVRWHlPcFpyNWFLVHFBSkRoNm8yUUM5alZESmY4UU1hbUZMaUNDV1IzYnVoZGVqbEJUQU5MaTVxMkxVTVJUTmstMEVHY3pyMHlTN1Z6N1BfcS15dUdoZDBjN1E5ZWYyOEFERTU2b3pvbFpZSg?oc=5",
-    "hora": "15/12 05:31"
+    "n": 69,
+    "medio": "Nasdaq",
+    "titulo": "Stocks End Lower as Chip Stocks Crumble",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BZFBnSU5kd2lvSWJEYy1wM1BadXNweXBiQmQ2Q3JQZlNJS1hJQ1VtWVZzbG9nSnNUREMzWnFweEVwZm9OMy1BaE9ndTJMTXp5NHF1SjB3RFh1RVNfNUpmUXFjTlRhTXhqTEtobU15aHdYWnVzY0k4?oc=5",
+    "hora": "15/12 07:49"
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "Subió por ganancias moderadas en el S&P 500, acompañó al Nasdaq.",
-    "chg": 0.35
+    "texto": "Bajó un 0,32% por ajustes en las expectativas de crecimiento y políticas monetarias",
+    "chg": -0.32
    },
    {
     "id": "qqq",
-    "texto": "Subió por ganancias en el Nasdaq 100, acompañó al S&P 500.",
-    "chg": 0.69
-   },
-   {
-    "id": "ezu",
-    "texto": "Bajó por presión de inflación y ajustes monetarios.",
-    "chg": -0.94
-   },
-   {
-    "id": "ewj",
-    "texto": "Bajó por presión de inflación y ajustes monetarios.",
-    "chg": -0.83
+    "texto": "Subió un 0,17% por ajustes en el Nasdaq-100 y rebalanceo de carteras",
+    "chg": 0.17
    },
    {
     "id": "eem",
-    "texto": "Bajó por presión de inflación y ajustes monetarios.",
-    "chg": -0.74
+    "texto": "Bajó un 1,16% por presión en los mercados emergentes y caídas en empresas",
+    "chg": -1.16
    },
    {
     "id": "emxc",
-    "texto": "Bajó por presión de inflación y ajustes monetarios.",
-    "chg": -0.83
+    "texto": "Bajó un 1,25% por presión en los mercados emergentes sin China",
+    "chg": -1.25
    },
    {
-    "id": "ilf",
-    "texto": "Bajó por presión de inflación y ajustes monetarios.",
-    "chg": -0.11
+    "id": "dgs10",
+    "texto": "No cambió por datos mixtos de inflación y ajustes en expectativas",
+    "chg": -0.0
    },
    {
-    "id": "colo",
-    "texto": "Subió por apoyo local, acompañó al mercado emergente.",
-    "chg": 0.56
+    "id": "broad",
+    "texto": "Subió un 0,03% por ajustes en el dólar y expectativas de inflación",
+    "chg": 0.03
+   },
+   {
+    "id": "brent",
+    "texto": "Bajó un 1,21% por caídas en el petróleo y presión en precios",
+    "chg": -1.21
+   },
+   {
+    "id": "gold",
+    "texto": "Subió un 0,66% por demanda de refugio y ajustes en el oro",
+    "chg": 0.66
    }
   ],
-  "locucion": "Esto es El mercado hoy. El índice S&P 500 subió 0,35% a 7.009,20, mientras que el Nasdaq 100 ganó 0,69% a 26.131,36. El Euro Stoxx 50 cayó 0,94% a 6.018,26, y el Nikkei 225 bajó 0,83% a 58.198,21. Los mercados emergentes y latinoamericanos también registraron pérdidas, con el ILF en -0,11% y el COLO en +0,56%. La subida del rendimiento del Tesoro a 10 años fue impulsada por datos de inflación más altos de lo esperado. Además, el dólar estadounidense subió ligeramente, mientras que el dólar/peso colombiano bajó 0,25%. Los precios del petróleo y el cobre también cayeron. La incertidumbre sobre la política monetaria y la inflación sigue afectando los mercados. Los eventos de la próxima semana, como la decisión de tasas del BCE, podrían generar volatilidad. Vigile la decisión de tasas del BCE el 17 de diciembre, los resultados de empresas en Estados Unidos y los movimientos en los mercados de deuda.",
+  "locucion": "Esto es El mercado hoy. Hoy los mercados globales mostraron ajustes, con caídas en los índices estadounidenses y emergentes. El índice S&P 500 bajó un 0,32% a 6.962,47, mientras el Nasdaq 100 subió un 0,17% a 25.995,19. El índice de emergentes (EEM) cayó un 1,16% a 55,03, y el dólar subió un 0,03% a 105,95. Los datos de inflación y ajustes de expectativas influyeron en los movimientos. El oro subió un 0,66% y el cobre subió un 0,48%. Los mercados emergentes continúan bajo presión. El dólar subió ligeramente, mientras el peso colombiano y el euro mostraron variaciones mixtas. Los ajustes en los índices reflejan una reacción a los datos mixtos de inflación y a las expectativas de ajustes en las políticas monetarias. El mercado sigue en una fase de ajuste tras un año fuerte en 2026. Vigile la decisión de tasas del BCE el 17 de diciembre, las expectativas de inflación el 18 de diciembre y los resultados de empresas en la agenda de la semana.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "spy",
-   "chg": 0.352
+   "chg": -0.317
   },
-  "generado": "2026-12-15T14:50:44Z",
+  "generado": "2026-12-15T15:43:10Z",
   "fuentes_rss": [
+   "AFP.com",
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
-   "Bloomberg.com",
    "CNBC",
    "CNN en Español",
-   "Chase Bank",
    "IDNFinancials",
    "Investing.com",
    "Nasdaq",
    "Reuters",
    "Revista ADVFN",
    "Secret San Francisco",
-   "Securities Finance Times",
    "Sports Betting Dime",
    "TradingView",
-   "U.S. News & World Report",
    "WSJ",
    "Yahoo",
    "Yahoo Finance",
    "es.qz.com"
   ],
-  "seg_audio": 61.1,
-  "seg": 742.2
+  "seg_audio": 61.9,
+  "seg": 728.6
  },
  "eu": {
-  "titular": "El BCE se prepara para una decisión clave, presionando al euro y a las bolsas europeas",
-  "resumen": "El euro cae ante la expectativa de una decisión del BCE. Las bolsas europeas abren a la baja, mientras los mercados emergentes y latinoamericanos también pierden terreno. El dólar sube ligeramente frente al peso colombiano.",
+  "titular": "El BCE enfrenta incertidumbre por su decisión de tasas y nuevas monedas",
+  "resumen": "Los mercados europeos y globales cerraron con caídas, presionados por preocupaciones sobre la inflación y la política monetaria. El BCE se prepara para una decisión clave el 17 de diciembre.",
   "parrafos": [
-   "El euro cae un 0,05% a 1,08 frente al dólar, mientras el índice Euro Stoxx 50 pierde un 0,92% a 6.019,07. El dólar (DXY) sube un 0,03% a 105,95, y el dólar/peso colombiano baja un 0,25% a 3.504,86. Los mercados emergentes y latinoamericanos también caen, con el índice ILF a 28,67 y el COLO a 41,99.",
-   "La caída del euro se debe a la expectativa de una decisión del BCE el 17 de diciembre. El euro FX futures caen a 1,0735, mientras que el BCE podría elevar las tasas a 2,75% antes de adoptar una postura de espera. Además, las bolsas europeas abren a la baja, presionadas por sectores tecnológico y bancario.",
-   "La decisión del BCE el 17 de diciembre será clave para la dirección de los mercados. La incertidumbre sobre las tasas y la inflación continúa afectando el euro y las bolsas europeas. Los mercados emergentes y latinoamericanos enfrentan presión por la caída de los índices."
+   "El Euro Stoxx 50 cayó un 1,00 %, mientras que el Nasdaq 100 subió un 0,14 %, y el índice S&P 500 bajó un 0,33 %. El dólar subió frente al euro, y el oro subió un 0,67 %.",
+   "La decisión del BCE sobre tasas y la presentación de nuevas monedas europeas generaron incertidumbre. La caída de las bolsas europeas se debe a preocupaciones sobre el gasto en inteligencia artificial y la inflación.",
+   "La decisión del BCE el 17 de diciembre podría afectar la moneda y los mercados globales. La incertidumbre sobre la política monetaria continúa presionando los activos."
   ],
   "implicaciones": [
    {
     "mercado": "Euro Stoxx 50",
-    "texto": "La caída del índice refleja la presión sobre los sectores tecnológico y bancario en Europa."
+    "texto": "La caída del índice refleja preocupaciones sobre la economía europea y la política monetaria."
    },
    {
     "mercado": "Dólar",
-    "texto": "El dólar sube frente al euro y al peso colombiano, presionado por la expectativa de una decisión del BCE."
+    "texto": "El dólar subió frente al euro, lo que podría presionar a los mercados europeos."
    },
    {
-    "mercado": "Emergentes",
-    "texto": "Los mercados emergentes continúan bajo presión, con caídas en los índices EEM y EMXC."
+    "mercado": "Oro",
+    "texto": "El oro subió, lo que sugiere que los inversores buscan refugio ante la incertidumbre."
    }
   ],
   "vigilar": [
-   "La decisión del BCE el 17 de diciembre sobre las tasas de interés.",
-   "El PMI manufacturero y de servicios de Francia y Alemania el 16 de diciembre.",
-   "La evolución del euro frente al dólar antes de la reunión del BCE."
+   "La decisión del BCE sobre tasas el 17 de diciembre",
+   "El PMI de Francia y Alemania el 16 de diciembre",
+   "Las expectativas de inflación en Estados Unidos el 18 de diciembre"
   ],
   "fuentes": [
    {
-    "n": 73,
+    "n": 75,
     "medio": "European Central Bank",
     "titulo": "Report on surveys on potential new euro banknote designs",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2haOFlfYnNRT1R4SWVuV3FwaEd0bzBqYTVtUHFfdHBTQTViM05UbHhtcTR6NV9TS2lHZEZGMjVuaFBDbFFiRHBhaUJLenB5S2dGYXRhVXRKalB3WDVDNjJlS3VJeHdRWS1mQ041b3ZVbnI0YUtNSXVHR1NxV2h4LUtzRTZVdENyREVTX0N2MHpDaS05NGlz?oc=5",
     "hora": "15/12 09:09"
    },
    {
-    "n": 74,
+    "n": 76,
     "medio": "CaixaBank Research",
     "titulo": "Lagarde, the ECB’s «owl»",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDBQaWh6RmVMZE4tRWQ3eXk3UmZvR2R5OVRkN2hZT0VMd1FQN2JiZG5oeWtjQ3ZYZi0wcTlYNHQwN0JKU2RlSWhuOFhEMXVXNjZHWDdTcGUxU0liWVlGWTc2dGw4ZXpwQVFsVkZVV283TlBNaThMTTFLR01tMWxfMGFjMGI5dnV0d19QNFhtbncyZTA?oc=5",
     "hora": "15/12 07:30"
    },
    {
-    "n": 75,
+    "n": 77,
     "medio": "DW.com",
     "titulo": "ECB presents new euro banknotes",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GekF6QkpfNnJ0bHFCM0lsMklNckhYMzh1TFJuZ3R5Y0N2RF8yM1ZmRDlWUlNzbTlIenpIaV9fS21xcTRzeG0wWkxjWXRLX01UdDNBb3BCSjN4R01DdFUzekhhZkU2UFQ2YjRjWlFpcUFOd9IBckFVX3lxTE9Cb2VBbTJRZUlQX0ZWZ0dsZTA3RXlRTVRnX3BDNkY1alBEZDhlUmU4SlZKZjVJelAxaUswdlhqUG1jVHRBY2FjdHVma0d1YUdTTXhaaVZmUmMxc05oTWpXcUhRYmwzWENEYWItR2pLblFjdw?oc=5",
     "hora": "15/12 04:04"
    },
    {
-    "n": 76,
+    "n": 78,
     "medio": "Bloomberg",
     "titulo": "Lagarde’s Early Exit Clouds the ECB’s Rate Outlook",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1RxdkdUNW5tSVp3aGNJRVRqNWJ4NHBrRUFENFA1dXp6SnVjcEpPQjRLdmtNa2tmVHhYdHJiNng5VFhZZEVHU0FxaXZDb0djcEFDZVFHTS1FeEFGS2J2OVU1U3VZUGlMOTZKYkFVYW5yLW9ISGVWOU4zZjN3VkI3RloyQnAtTU5qdnM2Sm1Gak5sYjNITWppRERZckRVMW1WU29lZXVoZw?oc=5",
-    "hora": "15/12 08:30"
+    "hora": "15/12 10:00"
    },
    {
-    "n": 77,
+    "n": 79,
     "medio": "ing think",
     "titulo": "December ECB cheat sheet: FX concerns (re-)enter the room",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbkNXWm1xY1ktbTBDWU9IQW1TcTVvZVo4V1ZjVDc1eWVtYWJ4WTB0XzRxVHBfa3hycU1mZ3Vkbk5aWWFyOXFmclVqaFZFcDk2M19wOEpRcG81OTFPOU5ORVFrcFhlVURPbnUybHFOWEpHcV81d2RoOTdzRXdGZVlPRW03NEdId1dvbzVub015SQ?oc=5",
     "hora": "15/12 08:32"
    },
    {
-    "n": 78,
+    "n": 80,
     "medio": "The Guardian",
     "titulo": "ECB could face legal challenge to franchise commitments from Alex Hales",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNem1QcUZYR1FqekV6TlV1cDYtU190WEJ0OW5xUGVGbWlEbDc1bkhXZ3J4blpKOG9ZRFpoWWd2MV9YZDRpQkJUSGFOTV9xWGMteHJkX1Q2LTl4ZHlLdEVVNDZKZExaaWdqS3JHcGR0NnNnMmxTMVF0Q19IT0xycU9NRDlJS3h2Q2RicUc2cVd0MGhRMWYtNVRwcjFhR0RhenFYdnBORGd6LUhtcmg2ZkpzSHNLNl9Zd05q?oc=5",
     "hora": "14/12 21:30"
    },
    {
-    "n": 79,
-    "medio": "Yahoo Sports",
-    "titulo": "Explained: Why ECB rejected Harry Brook's ₹92 crore PSL deal with Multan Sultans despite allowing IPL participation",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2Z3YTZ1MDg3M1YzX1pnRU1xQ2lSSEQwSDIzWWlUcXcxTXhTeHp6THN3c0hrckFreTZ4a0lzc1JRUlRWOXhWWlNpUWpVTXBRUnZ2U1g5aURBNnJpVzh6VjM1RGxROXRhdVdsbGtjZzJza2JzNzdRTkdFeTN5ckhEOUNEOGxLdlphSld2cTlObkt6alE?oc=5",
-    "hora": "14/12 23:21"
+    "n": 81,
+    "medio": "EUobserver",
+    "titulo": "MEPs back Hernández de Cos for ECB chief by wider margin than Lagarde got in 2019",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRW1qcDA5MC1maEt1bThhYjdHN2hIMmx6RHc3czd0ZmJOZzZWeTBtc1RwaEtDQ0FMS0ZSaEE1Q2VoWDNBMThzVTJiR3otY3owQVRIazVrNXE2OHBNLXdmamJYVGswbC12Z3dHTVV6T1hpMzJEOGJmOE1Fd3dqdWFpcmpxSFViWWV6V2VmVHN0SUFhRUNYX3hlSWxCMkx2Y0g0UnEzZkpDemJVbXlrbGlvekZn?oc=5",
+    "hora": "15/12 10:11"
    },
    {
-    "n": 80,
-    "medio": "CME Group",
-    "titulo": "Euro FX futures drop to 1.0735 ahead of ECB meeting.",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenlYckVmVFpELUkxejF5RVNmVDY4ME9LQmsxdmRldVZmTHBmalFhbllVSDNEX0UzTDRrY0ViNUkzZnRKcWI0RUROVk5QYi12cUFaM18tTTlmSUxYdk9nMnVlRVgxZDgyZ3NPRDRqXzFlMkFoRjZuVk1xZHI5NDJ1UFF4c3NIc3I2TndicUo4T3N0dEF3a1JxVkItZ2ZTR3gtYVBEaC1rS05FeHNnbFJBOFZuTjFld2U0eV91Sm4xeXdnY1V3cVVN?oc=5",
-    "hora": "14/12 18:46"
+    "n": 82,
+    "medio": "RankiaPro",
+    "titulo": "ECB preview: one more hike to 2.75%, then a wait-and-see stance",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kYUZXNjlPV1ZOOHYxZTBpYVpHMU8xa3RvXzNKV2dCdnE5dHllNzJ4b2dfUUQ2Um02bk5CM0lZSElpRThGYXdmOGlPSGFyWjFWdkpWRjh3eXFkdEktWHBFT050Z3N3SGF0R0czbjc2Yk1oTG8?oc=5",
+    "hora": "15/12 05:52"
    }
   ],
   "porque": [
    {
     "id": "ezu",
-    "texto": "Bajó por la presión sobre los sectores tecnológico y bancario en Europa.",
-    "chg": -0.92
+    "texto": "Cayó un 1,00 % por preocupaciones sobre la economía europea.",
+    "chg": -1.0
+   },
+   {
+    "id": "spy",
+    "texto": "Bajó un 0,33 % por incertidumbre sobre la política monetaria.",
+    "chg": -0.33
+   },
+   {
+    "id": "qqq",
+    "texto": "Subió un 0,14 % por estabilidad en el sector tecnológico.",
+    "chg": 0.14
    },
    {
     "id": "broad",
-    "texto": "Subió por la expectativa de una decisión del BCE que podría afectar el dólar.",
+    "texto": "Subió un 0,03 % por fortaleza del dólar frente a otras monedas.",
     "chg": 0.03
    },
    {
-    "id": "ilf",
-    "texto": "Cayó por la caída generalizada en los mercados emergentes.",
-    "chg": -0.11
-   },
-   {
-    "id": "colo",
-    "texto": "Subió por un repunte local, aunque sigue en caída a lo largo del mes.",
-    "chg": 0.56
-   },
-   {
     "id": "dgs10",
-    "texto": "Subió por la expectativa de una decisión del BCE que podría afectar las tasas de interés.",
-    "chg": 1.0
+    "texto": "Bajó 1 punto básico por expectativas de políticas monetarias más suaves.",
+    "chg": -1.0
+   },
+   {
+    "id": "gold",
+    "texto": "Subió un 0,67 % por demanda de refugio ante la incertidumbre.",
+    "chg": 0.67
+   },
+   {
+    "id": "usdcop",
+    "texto": "Bajó un 0,35 % por estabilidad del peso colombiano.",
+    "chg": -0.35
    },
    {
     "id": "brent",
-    "texto": "Cayó por la caída en el precio del petróleo, acompañando a los mercados globales.",
-    "chg": -1.02
-   },
-   {
-    "id": "btc",
-    "texto": "Cayó por la presión general en los mercados de criptomonedas, sin causa clara.",
-    "chg": -1.78
+    "texto": "Cayó un 1,24 % por preocupaciones sobre la demanda global.",
+    "chg": -1.24
    }
   ],
-  "locucion": "Esto es El mercado hoy. El euro cae un 0,05% a 1,08 frente al dólar, mientras el índice Euro Stoxx 50 pierde un 0,92% a 6.019,07. El dólar (DXY) sube un 0,03% a 105,95, y el dólar/peso colombiano baja un 0,25% a 3.504,86. Los mercados emergentes y latinoamericanos también caen, con el índice ILF a 28,67 y el COLO a 41,99. La caída del euro se debe a la expectativa de una decisión del BCE el 17 de diciembre. El euro FX futures caen a 1,0735, mientras que el BCE podría elevar las tasas a 2,75% antes de adoptar una postura de espera. Además, las bolsas europeas abren a la baja, presionadas por sectores tecnológico y bancario. La decisión del BCE el 17 de diciembre será clave para la dirección de los mercados. La incertidumbre sobre las tasas y la inflación continúa afectando el euro y las bolsas europeas. Los mercados emergentes y latinoamericanos enfrentan presión por la caída de los índices. Vigila la decisión del BCE el 17 de diciembre, el PMI manufacturero y de servicios de Francia y Alemania el 16 de diciembre, y la evolución del euro frente al dólar antes de la reunión del BCE.",
+  "locucion": "Esto es El mercado hoy. Hoy los mercados globales cerraron con caídas, presionados por preocupaciones sobre la inflación y la política monetaria. El Euro Stoxx 50 bajó un 1,00 %, mientras que el Nasdaq 100 subió un 0,14 %, y el índice S&P 500 bajó un 0,33 %. El dólar subió frente al euro, y el oro subió un 0,67 %. La decisión del BCE sobre tasas y la presentación de nuevas monedas europeas generaron incertidumbre. La caída de las bolsas europeas se debe a preocupaciones sobre el gasto en inteligencia artificial y la inflación. La decisión del BCE el 17 de diciembre podría afectar la moneda y los mercados globales. La incertidumbre sobre la política monetaria continúa presionando los activos. Vigila la decisión del BCE el 17 de diciembre, el PMI de Francia y Alemania el 16 de diciembre, y las expectativas de inflación en Estados Unidos el 18 de diciembre.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "ezu",
-   "chg": -0.923
+   "chg": -0.998
   },
-  "generado": "2026-12-15T14:52:19Z",
+  "generado": "2026-12-15T15:42:31Z",
   "fuentes_rss": [
    "Beconet Noticias",
    "BitFinanzas",
@@ -418,160 +446,180 @@
    "CNBC",
    "CNN en Español",
    "CaixaBank Research",
-   "Cinco Días",
    "DW.com",
    "Daily Forex",
    "ECB Publishing, Inc.",
    "EFE - Agencia de noticias",
+   "EUobserver",
    "European Central Bank",
    "European Parliament",
-   "Finect",
-   "Howl.Link",
-   "IDNFinancials",
+   "FXStreet",
+   "HolaNews",
+   "Infobae",
+   "Insurance Journal",
    "Investing.com",
-   "MarketScreener España",
    "Morningstar",
-   "PR Newswire",
    "RankiaPro",
-   "Reuters",
    "Revista ADVFN",
+   "Secret San Francisco",
    "Sports Betting Dime",
    "The Guardian",
    "TradingView",
    "Vietnam.vn",
    "Yahoo",
+   "Yahoo Finance UK",
    "Yahoo Finanzas",
-   "Yahoo Sports",
    "es.qz.com",
    "ing think",
    "investingLive"
   ],
-  "seg_audio": 70.4,
-  "seg": 800.4
+  "seg_audio": 57.5,
+  "seg": 680.6
  },
  "cn": {
-  "titular": "China enfrenta presión económica, afectando a mercados emergentes",
-  "resumen": "Los mercados emergentes y China registraron caídas hoy, mientras el dólar se fortalece. La economía china muestra signos de debilidad, lo que impacta en los índices regionales.",
+  "titular": "China se desacelera, afectando a mercados emergentes y acciones globales",
+  "resumen": "Los mercados emergentes y acciones chinas bajaron hoy, mientras el dólar subió. China enfrenta desaceleración económica y tensiones comerciales, lo que afecta a los mercados globales.",
   "parrafos": [
-   "Los mercados emergentes y China bajaron hoy, con el índice MCHI en -0,03% y el EMXC en -0,86%. El índice ILF también cayó un 0,11%, mientras que el COLO subió un 0,56%.",
-   "La economía china muestra signos de debilidad, con datos de producción industrial y exportaciones que no alcanzan las expectativas. El Banco Popular de China ajustó la tasa del yuan ligeramente más débil frente al dólar.",
-   "La debilidad económica china y la incertidumbre comercial afectan a los mercados emergentes, mientras que el dólar se fortalece en respuesta a la expectativa de políticas monetarias más agresivas."
+   "El índice MCHI de China bajó un 0,29%, mientras que los mercados emergentes (EEM y EMXC) cayeron un 1,19% y 1,24%, respectivamente. El dólar subió un 0,03% y el dólar/peso colombiano bajó un 0,31%.",
+   "China enfrenta una desaceleración económica, con datos de producción industrial y exportaciones que muestran signos de debilidad. El Banco Popular de China ajustó la tasa de referencia del yuan ligeramente más débil frente al dólar.",
+   "La desaceleración china podría afectar a los mercados emergentes y a la demanda global, especialmente en sectores como la industria y la tecnología. La agenda de riesgos incluye la decisión de tasas del BCE y la inflación en Estados Unidos."
   ],
   "implicaciones": [
    {
     "mercado": "Emergentes",
-    "texto": "La caída de los índices emergentes refleja la presión económica china y la incertidumbre comercial."
+    "texto": "La desaceleración china afecta a los mercados emergentes, especialmente en sectores exportadores."
    },
    {
-    "mercado": "China",
-    "texto": "La economía china enfrenta desafíos, lo que podría afectar su crecimiento a largo plazo."
+    "mercado": "Acciones globales",
+    "texto": "La debilidad en China y su economía afecta a los índices globales como el S&P 500 y el Nasdaq 100."
    },
    {
     "mercado": "Dólar",
-    "texto": "El fortalecimiento del dólar refleja la expectativa de políticas monetarias más agresivas en Estados Unidos."
+    "texto": "El dólar subió debido a la incertidumbre en China y la expectativa de políticas monetarias más agresivas en Estados Unidos."
    }
   ],
   "vigilar": [
    "Decisión de tasas del BCE el 17 de diciembre",
-   "PMI de Francia y Alemania el 16 de diciembre",
-   "Movimientos en el yuan frente al dólar"
+   "Expectativas de inflación en Estados Unidos el 18 de diciembre",
+   "Resultados de los PMI en Europa el 16 de diciembre"
   ],
   "fuentes": [
    {
-    "n": 97,
-    "medio": "Bloomberg",
-    "titulo": "China’s Record Dollar Receipts Signal Source of Yuan Support",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3VHai1lV2toaU12aHJnLWNKRndTVjRadHIxWU1KRGFicFpMWDBZam5aUU1lZUpEdTU2UnNmWUtUM3dxV29QRzhLRFlpY0ozczRSTVBfM3dsM0JWTXhueUtmTHZoMXJLc1pLeG82VktReFNCeUNwQ2s3Zi1SZmk2VndBODVZbU5LYl9lYzRMbmRMSVU5d1ZCbUFWSmlITVNSeEZYOTlzNWZuQjZ3MTZiYQ?oc=5",
-    "hora": "15/12 07:45"
-   },
-   {
-    "n": 98,
+    "n": 100,
     "medio": "WSJ",
     "titulo": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGN4QjV3dDdiUUlyYUhmMG5ZNlJkWDZlRlVyY243eXNsV1ZERzZBRUxJbDJiNk5ucjItejFscU92anVqcXAzQXZWOUxtX1hENkNzNWE0QVEyRm0xbU94Mjlfekp2N2xRRXBremFJQkRjQnZHYlg4dnFYMGw3cFVudkstYXZUNTRpYzh6aUpoS255Qy0zZ3kxZFhjVlJRelpRYndUNUdKR3k?oc=5",
     "hora": "14/12 23:12"
    },
    {
-    "n": 99,
+    "n": 101,
     "medio": "Reuters",
     "titulo": "China's economy limps towards year-end as trade risks mount",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
     "hora": "14/12 22:49"
    },
    {
+    "n": 102,
+    "medio": "Gasgoo",
+    "titulo": "Daimon Robotics Secures Hundreds of Millions of Yuan in Strategic Funding",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaEFPWjVKMlVOMEI1d0JINjR6Wmhwd2FocXA0am1aWDlEYzkzZm9zY2d6TFFsdVNjQmxoSDVCSjJLRWJseThGRVhVTlNNRFJ1MENUR25kdWpQWFhaai1nNHhfZ1Q2T29PMXNkcEtMckdzRm5IV01wYnpGbml4VXZIWlNFZ2NCS0w2WXlOXzl1UXhTR0QwUnZuWXpYSXVFNHVUTS0yQ1R3Wlh3cjBBX0xRcUtTcDNxNzVXd0VVV3U5Yjd5ZVJ4U3hxamtwcHBhYktT?oc=5",
+    "hora": "15/12 01:27"
+   },
+   {
+    "n": 103,
+    "medio": "Yicai Global",
+    "titulo": "HKEX to Launch Hong Kong Dollar/Offshore Chinese Yuan Futures in March",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnEtcjNDRHNhejg5VE9hNy1YNzBlWFdpeTI2Q293TjdPVDd6X3kxNmY3YTV2Uk1Zd0FOM2I3UVo5V2NsNXpFZW0temxYYmRhVGVXZnVrZTFBUWNvNWlmUXRCazRZenJiZjNQeGl5Vlh4TkkyM2dxWEh0TzMyOU9XT1dGUjFiUUxmOG9zVlNweFBfZUF4MC04Rk5VS04xekxrMkVIMQ?oc=5",
+    "hora": "15/12 02:32"
+   },
+   {
     "n": 104,
+    "medio": "South China Morning Post",
+    "titulo": "Export juggernaut: Ningbo joins China’s trillion-yuan club amid Western pushback",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcmpPRE5IRGlsUWc2Q0RWMTI3WHFkYjhlR1haX3pUa1p3azE4VTVrM3kzb3VlUHhZcWxkQ3dKajBfTGNUOG9rWHdDNzVHRDFxWURZUHFCbTdSU1cyRk55cE1aNDFpWnlwUEFiQ0RIenltWmxnemQwQ25rTXVIZ2x6LXRuQzhHX3NVQ3ZJTTBoeV95UFhiZGMtdVlwSU1DQTFmZXRSMHRCRWMxTF9ZV1g2bXFicUU1SlFrS1ZHelVQUGF1Z2E2cWh1aEltaE00YkQtVmNtQU5LQzU5d9IB2gFBVV95cUxPMjMzSGF0a1VVN29YQl9iTGx3YWQ5ZzdWMkZhM2tPbUM5QmlCOEtvR1h0WTdiUGhQbmR4SVpTejNJYjNOZ0VLTUZ3SjliWjJGTWZLRUhSNGZubDJfb2xHQmlMeWtfSjlON3BENjZEdU5NOXdpMklKTk82Y3A3ek9oQXlkbGpqcU5kdWI2ZURqakUwTGw1X3ZpZGtfVGZ1czE1UVVhalh2YWFkV2g4N3F5S2hENHMtdkh4ZlR1eXBkY05yM25iUkZmd1JzbDBTdGNqUTZpTzVyeGdCZw?oc=5",
+    "hora": "15/12 02:00"
+   },
+   {
+    "n": 105,
     "medio": "TradingPedia",
     "titulo": "PBOC Sets Yuan Reference Rate Slightly Weaker vs. USD",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1lCVVVIY09LOVlvZHZpRzJVZjhtMzVzZnd0aEhoNUp3b2duMlhjZmNqNF9QNHR0c1FMODVBTkItWkRHdF90dEg1dTRrb0FmNDM1M2RFNVpQVkNFNzZNTGZUUTh4bG9WSmt1QjZRZEctM3RfOHZKaEhxT0JuS2NuT3MyOUZvTExVa3d2T3Z2TzEtX2E3M25GWQ?oc=5",
     "hora": "15/12 02:16"
    },
    {
-    "n": 108,
-    "medio": "Bloomberg",
-    "titulo": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
-    "hora": "15/12 05:26"
+    "n": 106,
+    "medio": "36Kr",
+    "titulo": "Tanboer Hit 2.1 Billion Yuan in Sales Without Relying on the Middle Class: How It Became the \"First Listed Stock in China's Ice & Snow Outdoor Industry\"",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11WUVONHZzM01vOVZSbUpDaGJUNEhVc2FWemFyWGRhbHFacnZucnhnbnVFY0lPR0dlS3FITGZMVUtuYXZjTzVRdnd1NzgzM29vM1lJ?oc=5",
+    "hora": "15/12 06:04"
    },
    {
-    "n": 1,
-    "medio": "CNBC",
-    "titulo": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-    "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-    "hora": "15/12 09:20"
-   },
-   {
-    "n": 2,
-    "medio": "CNBC",
-    "titulo": "The economy isn't doing Main Street many favors",
-    "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-    "hora": "15/12 09:11"
-   },
-   {
-    "n": 3,
-    "medio": "CNBC",
-    "titulo": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-    "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
-    "hora": "15/12 07:24"
+    "n": 107,
+    "medio": "Позірк",
+    "titulo": "Rubel up against US dollar, euro, yuan on December 15",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQS2dwTG1qLVR0UE1Fc1l6NXoxNzBWWjVvTWs0RVA0eFRDTWJIN1cwYzdtZkU3bDlYb25KSjBLVFk0RHdsN1RCaVQ4bUFnQQ?oc=5",
+    "hora": "15/12 07:26"
    }
   ],
   "porque": [
    {
     "id": "mchi",
-    "texto": "Bajó un 0,03% por debilidad económica y presión comercial.",
-    "chg": -0.03
+    "texto": "Bajó un 0,29% por debilidad económica y tensiones comerciales",
+    "chg": -0.29
+   },
+   {
+    "id": "eem",
+    "texto": "Bajó un 1,19% por desaceleración china y exportaciones",
+    "chg": -1.19
    },
    {
     "id": "emxc",
-    "texto": "Cayó un 0,86% por afectación de la economía china.",
-    "chg": -0.86
+    "texto": "Bajó un 1,24% por desaceleración china y exportaciones",
+    "chg": -1.24
+   },
+   {
+    "id": "spy",
+    "texto": "Bajó un 0,36% acompañando a los mercados globales",
+    "chg": -0.36
+   },
+   {
+    "id": "qqq",
+    "texto": "Subió un 0,09% acompañando a los mercados globales",
+    "chg": 0.09
+   },
+   {
+    "id": "ewj",
+    "texto": "Bajó un 0,83% por desaceleración china y exportaciones",
+    "chg": -0.83
    },
    {
     "id": "ilf",
-    "texto": "Disminuyó un 0,11% por desempeño general de los mercados emergentes.",
-    "chg": -0.11
+    "texto": "Subió un 0,03% por estabilidad en América Latina",
+    "chg": 0.03
    },
    {
     "id": "colo",
-    "texto": "Subió un 0,56% por fortaleza local a pesar de la caída regional.",
-    "chg": 0.56
+    "texto": "Subió un 0,12% por estabilidad en Colombia",
+    "chg": 0.12
    }
   ],
-  "locucion": "Esto es El mercado hoy. Hoy los mercados emergentes y China registraron caídas, mientras el dólar se fortalece. El índice MCHI bajó un 0,03%, mientras que el EMXC cayó un 0,86%. El ILF también disminuyó un 0,11%, pero el COLO subió un 0,56%. La economía china muestra signos de debilidad, con datos de producción industrial y exportaciones que no alcanzan las expectativas. El Banco Popular de China ajustó la tasa del yuan ligeramente más débil frente al dólar. La debilidad económica china y la incertidumbre comercial afectan a los mercados emergentes, mientras que el dólar se fortalece en respuesta a la expectativa de políticas monetarias más agresivas. Vigile la decisión de tasas del BCE el 17 de diciembre, los PMI de Francia y Alemania el 16 de diciembre, y los movimientos en el yuan frente al dólar. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. Hoy los mercados emergentes y acciones chinas bajaron, mientras el dólar subió. China enfrenta una desaceleración económica, con datos de producción industrial y exportaciones que muestran signos de debilidad. El Banco Popular de China ajustó la tasa de referencia del yuan ligeramente más débil frente al dólar. La desaceleración china podría afectar a los mercados emergentes y a la demanda global, especialmente en sectores como la industria y la tecnología. El índice S&P 500 bajó un 0,36%, mientras que el Nasdaq 100 subió un 0,09%. El dólar subió un 0,03%, mientras que el dólar/peso colombiano bajó un 0,31%. La agenda de riesgos incluye la decisión de tasas del BCE el 17 de diciembre, la expectativa de inflación en Estados Unidos el 18 de diciembre y los resultados de los PMI en Europa el 16 de diciembre. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "mchi",
-   "chg": -0.03
+   "chg": -0.29
   },
-  "generado": "2026-12-15T14:47:19Z",
+  "generado": "2026-12-15T15:43:27Z",
   "fuentes_rss": [
    "36Kr",
-   "Avi-Go",
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "CNBC",
    "CNN en Español",
    "Gasgoo",
+   "HolaNews",
+   "IDNFinancials",
    "Investing.com",
    "Reuters",
    "Revista ADVFN",
@@ -583,131 +631,140 @@
    "WSJ",
    "Yahoo",
    "Yicai Global",
-   "es.qz.com",
    "Позірк"
   ],
-  "seg_audio": 52.9,
-  "seg": 484.9
+  "seg_audio": 57.0,
+  "seg": 734.9
  },
  "em": {
   "titular": "Temor a burbuja tecnológica afecta a mercados emergentes y Asia",
-  "resumen": "Los mercados emergentes y Asia registraron caídas por preocupaciones sobre la burbuja tecnológica. El dólar subió ligeramente, mientras que el oro y el petróleo mostraron fluctuaciones negativas.",
+  "resumen": "Los mercados emergentes y Asia registraron caídas por temor a burbuja tecnológica. El índice EMXC bajó 1,26% y el petróleo cayó 1,19%. El dólar subió frente al peso colombiano.",
   "parrafos": [
-   "El índice EMXC cayó un 0,86%, mientras que el índice EEM bajó un 0,74%. El índice de Corea (KOSPI) y Taiwán (Taiwan Weighted) también registraron pérdidas significativas. El dólar estadounidense subió un 0,04%, mientras que el dólar/peso colombiano bajó un 0,25%.",
-   "La preocupación sobre la burbuja tecnológica, especialmente en relación con la inteligencia artificial, afectó a los mercados asiáticos. El índice de Corea (KOSPI) cayó un 3%, mientras que el índice de Taiwán (Taiwan Weighted) perdió un 2,39%. Estos movimientos se acompañaron de una caída en el precio del petróleo Brent y del cobre.",
-   "La caída en los mercados emergentes y asiáticos podría afectar la confianza de los inversores, especialmente si persisten las preocupaciones sobre la tecnología y las tasas de interés. El mercado de materias primas también muestra señales de debilidad."
+   "El índice EMXC (Emergentes sin China) cayó 1,26%, mientras que el índice EEM (Emergentes) bajó 1,18%. El petróleo Brent perdió 1,19% y el oro subió 0,62%. El dólar estadounidense subió 0,03% frente al euro y el dólar/peso colombiano bajó 0,31%.",
+   "La caída en los mercados emergentes y Asia se debe a preocupaciones sobre una posible burbuja tecnológica, especialmente en Corea del Sur y Taiwán, donde los índices cayeron más del 2%. Además, el temor a nuevas subidas de tasas globales afectó a los mercados.",
+   "Estas fluctuaciones reflejan la incertidumbre en los mercados, especialmente en sectores tecnológicos y energéticos. La agenda de riesgos incluye la decisión de tasas del BCE y la inflación en Estados Unidos."
   ],
   "implicaciones": [
    {
     "mercado": "Emergentes",
-    "texto": "La caída en los mercados emergentes refleja preocupaciones sobre la burbuja tecnológica y la incertidumbre global."
+    "texto": "La caída en los mercados emergentes refleja la preocupación por la volatilidad tecnológica y la incertidumbre global."
    },
    {
     "mercado": "Asia",
-    "texto": "La caída en los mercados asiáticos se debe a preocupaciones sobre la inteligencia artificial y el impacto de las tasas de interés."
+    "texto": "La caída en los mercados asiáticos, especialmente en Corea del Sur y Taiwán, muestra el impacto de los temores sobre la tecnología y la economía global."
    },
    {
     "mercado": "Dólar",
-    "texto": "El dólar estadounidense subió ligeramente, lo que podría afectar a los mercados emergentes con monedas locales débiles."
+    "texto": "El dólar estadounidense sigue en alza frente a la mayoría de las monedas, lo que puede afectar a los mercados emergentes y a la economía colombiana."
    }
   ],
   "vigilar": [
    "La decisión de tasas del BCE el 17 de diciembre",
-   "El PMI de Francia y Alemania el 16 de diciembre",
-   "La evolución de los precios del petróleo y el cobre"
+   "Las expectativas de inflación en Estados Unidos el 18 de diciembre",
+   "El impacto de la burbuja tecnológica en los mercados emergentes"
   ],
   "fuentes": [
    {
-    "n": 109,
+    "n": 111,
     "medio": "Reuters",
     "titulo": "Indian shares end muted as investors assess US trade deal",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFpvejVTMFBGdmZFTTVxbmR3TUhIQmlJZVFxZ21WWlZjbDd6Uk1WQl9UemoyWkFLbFZ3dzZJOERERDk5YnJxcERIcktVSGFyeGhrbVI3Q0Z4bUJTMUdHUExXVy1CNEpJX2p3VDJXZjFYOElEdVBKdUN6eTFSZ09WOWV3QmJ3YkdtbmV3Z2Fra0dkWG53UlFDbmJTTFJNWjl1ZjE3a1U2YXg0T0xxU2syLQ?oc=5",
     "hora": "15/12 06:36"
    },
    {
-    "n": 112,
+    "n": 114,
     "medio": "Coinpedia",
     "titulo": "Stock Selloff Breaking Point as South Korea Stocks Fall 3% on AI Fears",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdDZGY2ZZcEtNSVF5MUwwVkRwN2k3U3lmREs4VnBnRThleWticzdEbVg4bXE5VW9FcExnMEVudGRNRE9tM1NJZWk2UEgyaDloZWUtM1NfLS1OTzlrcG1Xa2lSemhhRWdGM1JXTmZfendOT1JQbWN1SGthRkhOZFNJV0xUZnFWcFdTZWRwQ3VHZS1qUElfQTEySmdWY3NQMGpPMkxYeU1fN0llQ1FZdEHSAbMBQVVfeXFMUFBQYTJYYjR0cDBTeFl1UnJFR2tzNTZWVXVuSWRpai0xNmNNVmFrTzdPZlozNHZ4UVZhR01qdXV4WlhzS2pHYjVOT2JIajJFaDRnak9UTzdXTUJGdFBQcWRTeGtYWW93cVR1VTQ2OFV4M29RS2NCZUFUSXczMW02bXowWjZ5VUk1NVRtWDhnc1d1eGFkaU5iaHhGckxjOXdyd2pJY2xCTmx4SGxCQmEyeGpfWWc?oc=5",
     "hora": "15/12 00:53"
    },
    {
-    "n": 113,
+    "n": 115,
     "medio": "Focus Taiwan",
     "titulo": "Taiwan shares plunge over 900 points amid lingering AI concerns",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aaGR0ZW9nWUJmd2hDUDJUR1hzYTNMNDVPczFyRGNVN1BwRWNZSE93cDctOWJNamJXdGFVZWIybmxTd1d1YUtTWlRUZTFFM0w5MTZSX3FOTQ?oc=5",
     "hora": "15/12 02:55"
    },
    {
-    "n": 114,
-    "medio": "Bloomberg",
-    "titulo": "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHZaSTdaa3BHc1dDZUc5aFh3N3Z6aHl2MzFxaW1nVW9Yb2d1REdqTzhfNUg0ZG4zWGtsQUlScWNuanI4SGtuNFNVcTZ2Y29tZ2FIcVRiMERUNmlBT2pZYU1vSE5naXpsdFhvVGVLSkhacnU5S21hRE9OOXZnNDdkdDRrZWU0NEFGMEk5NEd6cVJ2bHZTdWNwYXFVakJ5QWxZOWlnRHc2WkxnbWdZMzBSelo1NA?oc=5",
-    "hora": "15/12 03:05"
-   },
-   {
-    "n": 115,
+    "n": 116,
     "medio": "Investing.com",
     "titulo": "Taiwan stocks lower at close of trade; Taiwan Weighted down 2.39%",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV09vbFVvUGtaUkNVcGExcXY5MFNselRBWUJsVlZ2WWdaZ2ZMVXk4bmpMelM5Rmh0dF84ekZxdUc1QzlnbS1ZMnFrczhjVnhwR19pdTZFWXowT1doRkZQUm45Zm56MF9JdFZaTFR0SWpXM2xjMzdrMHU3Z2FNYkQ5MndqelRZcWxnZXNsUkRKdWh0YW9vREhkV2d1U3lYc1JXU1NaZXZKR2pQVkdFWE9rNVA4Sml6cnJ3bXpz?oc=5",
     "hora": "15/12 05:23"
    },
    {
-    "n": 116,
+    "n": 117,
+    "medio": "Bloomberg",
+    "titulo": "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHZaSTdaa3BHc1dDZUc5aFh3N3Z6aHl2MzFxaW1nVW9Yb2d1REdqTzhfNUg0ZG4zWGtsQUlScWNuanI4SGtuNFNVcTZ2Y29tZ2FIcVRiMERUNmlBT2pZYU1vSE5naXpsdFhvVGVLSkhacnU5S21hRE9OOXZnNDdkdDRrZWU0NEFGMEk5NEd6cVJ2bHZTdWNwYXFVakJ5QWxZOWlnRHc2WkxnbWdZMzBSelo1NA?oc=5",
+    "hora": "15/12 03:05"
+   },
+   {
+    "n": 118,
     "medio": "Finimize",
     "titulo": "South Korea Stocks Stumbled As Doubts Grew Around The AI Boom",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3Z3U1l5WlA2TjhxYlFqM1FQUHFUb0x0a090SC1hYVRKbktLM2lHQUdVa0xKLVE3U0V6Y0NMaF9CMk1MZjFwSkJIcENKeTZscHpUTTBsM29jbnZnNHA1WkdpT1VqUWU3cWhWeTBQdTFRNnA5RkZJLWpVemdMQzlPWDYtbzV5SEVISWpKbW5aQ0ozTld5?oc=5",
     "hora": "15/12 00:02"
    },
    {
-    "n": 117,
+    "n": 119,
+    "medio": "BigGo Finance",
+    "titulo": "AI Bubble Fears Erupt! Taiwan Stocks Plunge 926 Points, Barely Hold 36K; TSMC's NT$2,000 Level Lost and Regained",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NW96UlpwbXZ1eWpXUE44YVhJempubkJfQUJZSnFBZl9NWGVXN3EzWjc3SDZGRkI3MFhTOFdVbWVCS3NjbGRZYjZtb3ppQUlTSXZMcWphM3ZKbDg1LVNXMS13ZENtRDNwZ1RFUmw3eWhobHpJcWc?oc=5",
+    "hora": "15/12 01:25"
+   },
+   {
+    "n": 120,
     "medio": "Euronext Markets: Real-time Stock Market Data | live",
     "titulo": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries - Euronext Markets: Real-time Stock Market Data | live",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQURNSEFVZ1lfRzhXMm16VjVCQVRxTDlzbldPNVBlMU9YYjJnN0VtZG5ESS1oVUZwdE1BQXdmRDcxdV9sblhIVXBiRzhTbTJ4OEFNdG9TRk05ZW00QzlPdEUzYTVSX0tEVFFNam9hUW11ZG9Sbk5kbGxLakExMnRHUDV4STBTakNYejVaZlppY1dpMXAtU2E5TkpPczBlX2dpNkhNYkln?oc=5",
     "hora": "15/12 04:26"
-   },
-   {
-    "n": 118,
-    "medio": "Newsquawk",
-    "titulo": "PRE-MARKET JAPANESE AND SOUTH KOREA STOCKS NEWS: Samsung Electronics (005930 KS) will reportedly begin mass production of HBM4E in March, while SK Hynix (000660 KS) plans to build its first semiconductor fabrication plant in Japan",
-    "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNRlRIS29xa2cxUFZMM3R3UWhCdC1lTVRDNFI4S1FNS3UtbHdiN0YtT2ZtaWVlSmlKVm5Pekh2aWdsanlOMFZRMWdmSjI2clQ0Rld0TmpRRXF6alh0cHBNd3UtaDNYcDExWTZZak1NVzhLRVhUTFJrNGtFMktVSTlRYVZ0SXdPZ3ZKQldrb2E5WE13bmtVWUNpa0JSMWNhTnd3VkZnb2JpYTZXMGJqZU5xU3g1Zko4NGs0NGZnaHF2bmg5YlFiTTc0dnJBLU53QjZfWVJlMk05bjItSWIzQkJlUk9QSzVpeWE4RE9NZ1owM0djRTJFbDFiS1EtelI3NUJUMndMLUY3djNlTWlFdE9oTXA3NnJieThVbERpQXh3YmNIZ2xkU19tTzZqbGwwSm9ISHd1TDJEVlRIclhVTUttUGZ2WnV5ZThNZFFsLXhGUlE0UmNfMTdwWUFJdTA4WTk1Nl9KQkx0a1BBc0VkbWRXVzJFR0k?oc=5",
-    "hora": "14/12 18:40"
    }
   ],
   "porque": [
    {
     "id": "emxc",
-    "texto": "Bajó un 0,86% por preocupaciones sobre la burbuja tecnológica y el impacto de las tasas de interés.",
-    "chg": -0.86
+    "texto": "Bajó 1,26% por temor a burbuja tecnológica y caídas en Corea del Sur y Taiwán",
+    "chg": -1.26
    },
    {
     "id": "eem",
-    "texto": "Bajó un 0,74% por caídas en los mercados emergentes y Asia, acompañando a la tendencia global.",
-    "chg": -0.74
+    "texto": "Bajó 1,18% por caídas en los mercados emergentes y preocupación global",
+    "chg": -1.18
    },
    {
     "id": "brent",
-    "texto": "Bajó un 1,02% por caídas en los precios del petróleo y la demanda global.",
-    "chg": -1.02
-   },
-   {
-    "id": "copper",
-    "texto": "Bajó un 0,88% por caídas en los precios del cobre y la demanda industrial.",
-    "chg": -0.88
+    "texto": "Cayó 1,19% por presión de precios y demanda global",
+    "chg": -1.19
    },
    {
     "id": "usdcop",
-    "texto": "Bajó un 0,25% por estabilidad del dólar y la depreciación del peso colombiano.",
-    "chg": -0.25
+    "texto": "Bajó 0,31% por estabilidad del peso frente al dólar",
+    "chg": -0.31
+   },
+   {
+    "id": "dgs10",
+    "texto": "Bajó 1 pb por presión de tasas y expectativas de inflación",
+    "chg": -1.0
+   },
+   {
+    "id": "btc",
+    "texto": "Bajó 1,95% por preocupación sobre burbuja tecnológica",
+    "chg": -1.95
+   },
+   {
+    "id": "ilf",
+    "texto": "Subió 0,06% por estabilidad en Latinoamérica",
+    "chg": 0.06
    }
   ],
-  "locucion": "Esto es El mercado hoy. Los mercados emergentes y Asia registraron caídas por preocupaciones sobre la burbuja tecnológica. El índice EMXC bajó un 0,86%, mientras que el índice EEM cayó un 0,74%. El índice de Corea (KOSPI) y Taiwán (Taiwan Weighted) también mostraron pérdidas significativas. El dólar estadounidense subió un 0,04%, mientras que el dólar/peso colombiano bajó un 0,25%. La preocupación sobre la inteligencia artificial afectó a los mercados asiáticos, especialmente en Corea y Taiwán. El petróleo Brent y el cobre también mostraron caídas. La decisión de tasas del BCE el 17 de diciembre es un evento clave a vigilar. Los inversores deben estar atentos a la evolución de los precios de las materias primas y a la incertidumbre global.",
+  "locucion": "Esto es El mercado hoy. Los mercados emergentes y Asia registraron caídas por temor a burbuja tecnológica. El índice EMXC bajó 1,26%, mientras que el índice EEM cayó 1,18%. El petróleo Brent perdió 1,19% y el oro subió 0,62%. El dólar estadounidense subió 0,03% frente al euro y el dólar/peso colombiano bajó 0,31%. La caída en los mercados emergentes y Asia se debe a preocupaciones sobre una posible burbuja tecnológica, especialmente en Corea del Sur y Taiwán, donde los índices cayeron más del 2%. Además, el temor a nuevas subidas de tasas globales afectó a los mercados. Estas fluctuaciones reflejan la incertidumbre en los mercados, especialmente en sectores tecnológicos y energéticos. La agenda de riesgos incluye la decisión de tasas del BCE y la inflación en Estados Unidos. Vigile la decisión de tasas del BCE el 17 de diciembre, las expectativas de inflación en Estados Unidos el 18 de diciembre y el impacto de la burbuja tecnológica en los mercados emergentes.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "emxc",
-   "chg": -0.859
+   "chg": -1.261
   },
-  "generado": "2026-12-15T14:49:45Z",
+  "generado": "2026-12-15T15:44:19Z",
   "fuentes_rss": [
    "BigGo Finance",
    "BitFinanzas",
@@ -724,173 +781,173 @@
    "Finimize",
    "Focus Taiwan",
    "Fortuna y Poder",
+   "HolaNews",
    "IDNFinancials",
    "IndustriaMusical.com",
    "Infobae",
    "Investing.com",
    "Investing.com México - Finanzas, Bolsa y Forex",
-   "Líder Empresarial",
+   "Lexis Ecuador",
    "N+",
    "Nasdaq",
-   "Newsquawk",
    "Reuters",
    "Revista ADVFN",
    "Secret San Francisco",
+   "Seeking Alpha",
    "Sports Betting Dime",
    "TradingView",
    "Tribuna de Andalucía",
    "Yahoo",
    "Yahoo Finance",
-   "es.qz.com",
    "marketscreener.com"
   ],
-  "seg_audio": 46.0,
-  "seg": 615.7
+  "seg_audio": 65.8,
+  "seg": 766.1
  },
  "colombia": {
-  "titular": "Dólar en Colombia sube al inicio del día, mientras los mercados globales muestran volatilidad",
-  "resumen": "El dólar colombiano abre al alza, superando los $3.515, mientras los mercados globales muestran fluctuaciones. Los índices de Estados Unidos suben, mientras que Europa y emergentes caen. El petróleo y el oro también registran movimientos.",
+  "titular": "Dólar baja ligeramente por factores externos y expectativas de política monetaria",
+  "resumen": "El dólar colombiano cerró hoy a $3.501,31, con una baja del 0,35%. Los mercados globales mostraron caídas en varios índices, mientras el petróleo Brent bajó un 1,21%. La agenda de riesgos incluye la decisión de tasas del BCE y la inflación en Estados Unidos.",
   "parrafos": [
-   "El dólar en Colombia abrió al alza, cotizando en $3.505,48, con una variación de -0,23 % en la sesión. Los índices de Estados Unidos, como el S&P 500 y el Nasdaq 100, subieron 0,35 % y 0,73 %, respectivamente, mientras que el Euro Stoxx 50 y el Nikkei 225 cayeron 0,93 % y 0,83 %. Los mercados emergentes también mostraron caídas, con el EMXC y el ILF bajando 0,85 % y 0,11 %.",
-   "La subida del dólar se debe a la expectativa de una posible decisión del Banco de la República sobre la tasa de interés. Además, los mercados globales muestran volatilidad por la incertidumbre en la agenda económica, especialmente en Europa, donde se espera la decisión de tasas del BCE el 17 de diciembre.",
-   "La situación del dólar y la incertidumbre en la agenda económica pueden afectar la dinámica de los mercados financieros en Colombia y en el exterior. Los inversionistas estarán atentos a la evolución de los índices y a las decisiones de los bancos centrales."
+   "El dólar colombiano cerró hoy a $3.501,31, con una baja del 0,35% frente al cierre anterior. El índice S&P 500 cayó un 0,32%, mientras que el Nasdaq 100 subió un 0,14%. El petróleo Brent bajó un 1,21% a $82,29, y el oro subió un 0,66% a $3.714,00.",
+   "La caída del dólar se debe a factores externos y expectativas sobre la política monetaria. Los titulares mencionan que el dólar abrió por encima de la TRM, impulsado por el salario mínimo y la Ley de Rescate Económico. Además, se espera una decisión de tasas del BCE el 17 de diciembre, lo que podría afectar la volatilidad del mercado.",
+   "La caída del dólar y la volatilidad en los mercados globales sugieren una incertidumbre sobre la política monetaria y la inflación. La agenda de riesgos incluye la decisión del BCE y la inflación en Estados Unidos, lo que podría impactar la dinámica del dólar y los activos financieros."
   ],
   "implicaciones": [
    {
-    "mercado": "dólar",
-    "texto": "La subida del dólar puede afectar la competitividad de las exportaciones y la inflación en Colombia."
+    "mercado": "Colombia",
+    "texto": "El dólar muestra una tendencia a la baja, pero sigue bajo presión por factores externos y expectativas de política monetaria."
    },
    {
-    "mercado": "acciones",
-    "texto": "La volatilidad en los mercados globales puede influir en la confianza de los inversionistas en los activos locales."
+    "mercado": "Acciones",
+    "texto": "Los índices globales mostraron caídas, lo que podría afectar la confianza de los inversores en los mercados emergentes."
    },
    {
-    "mercado": "tesoro",
-    "texto": "La subida de los rendimientos del Tesoro estadounidense puede atraer más capital a los mercados financieros globales."
+    "mercado": "Petróleo",
+    "texto": "La caída del petróleo Brent refleja una presión sobre los precios globales, lo que podría impactar la economía colombiana y los sectores energéticos."
    }
   ],
   "vigilar": [
-   "La decisión de tasas del BCE el 17 de diciembre puede impactar en la dinámica de los mercados financieros.",
-   "La evolución del dólar en Colombia y su relación con la tasa de interés del Banco de la República.",
-   "La posible entrada de capital en los mercados emergentes si hay una mejora en la confianza de los inversionistas."
+   "Decisión de tasas del BCE el 17 de diciembre",
+   "Expectativas de inflación en Estados Unidos",
+   "Movimiento del dólar frente a la TRM y la Ley de Rescate Económico"
   ],
   "fuentes": [
    {
-    "n": 133,
-    "medio": "Valora Analitik",
-    "titulo": "Dólar en Colombia abre al alza este 15 de diciembre y se cotiza por encima de $3.515",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclpiLXJsUk9Yb3FLZjZ2RnlmekVBS1lqUG9RUGRNbllGeDJvT3gyMjBJYjdoMUxFUUlER3VVdWltdk5xWVZzbGJfZXJLRHhyd2xWazJ6RkM1ZFBpaUQ2RnVRTEhkMnZhSjVXNl9Kc1hDOXYyRzgtdTJESks2X0Y1X9IBhgFBVV95cUxQUm1VUnRyQmdHMkJuVjA4NldZM21nN2UyZUpzNzg5bmp4SzUwWGFjMjl2dGs2WVNPN2NJRlFJR25UeXFEZXFWdTM5eHFIZkxJNGNwMzFSc2hSQ2duTlNhN2I2UXQ0Z3QxYTI5T21CZExPOE9yQXgyU20zekVuSGhuWWJnUlNFUQ?oc=5",
-    "hora": "15/12 08:35"
-   },
-   {
-    "n": 134,
+    "n": 123,
     "medio": "Caracol Radio",
     "titulo": "Precio del dólar HOY, 15 de diciembre 2026 en Colombia: La divisa cae levemente",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWRuNlhncUFuNFlISGpxSkdSY0tVYWh0V3V2dDBKaFhRZGJuN3Rtc3VjanF4X3FEYkw1VXpLbFgzODFPa0dLS2lBNFNZZVVtZmxaeGFMRlY2OVAzak9PVFNjdEM3S1BKWUxXcXJFbE1jLVU5WlkxTG5wSWNSUTcwcGlwaU9oQjhJVnZTSW9FREN3TTlwZjdkSFRWclF5MEZaQXFPYzVnZnY5RWl0MEEtbWhB0gHGAUFVX3lxTE9uNGljSDMtMjc1QXJPVnd4UDRDck16QzJ5NHE2VVdCQ2U4VTFYNkoxVG10djhnd2hoQXdoLW9EbFU2cWFfOUt1a3M3Z0tXTUg0Q3lxemNta3dtejBBQUROdFdKY042TmFnVjdSOTczWE9Tb1FWaktiRFhQTDRCY00tc1g1bmNRbHdDLXNkcWVOcXN0LWJTVzlFNEYxQmZZZG9VdEVrMGFmR1hscUhtRWxOU2paLS1xcDhzNnE1RTloY3E5Z3VSUQ?oc=5",
-    "hora": "15/12 08:41"
+    "hora": "15/12 08:44"
    },
    {
-    "n": 135,
+    "n": 124,
     "medio": "Infobae",
-    "titulo": "Dólar hoy en Colombia: cotización de apertura del 15 de diciembre",
+    "titulo": "Dólar hoy en Colombia: la divisa abrió el martes 15 de diciembre en $3.515, por encima de la TRM, impulsado por factores externos, el salario mínimo y la Ley de Rescate Económico",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd25fa3ZOdkFXdjR0dHNJaHNjVTRNYm5ic3gwcndua0ZHZVhJSGZ5a002TU43YnJQZE5JU0k2RHRLcVVHcnhGbXdEd1JVTGNMcDhoeTZsanFINHdHOFZDSHNTSVh3aGl5V01DU1k3bTVHMGVlczVlUHRXYmxMUmtPQ3hRckZlZVZJdzZNMVpXaFJSbHlmU29hN05rRWUtZlpkemZIRktSZDhaWjdCaUHSAcgBQVVfeXFMTnhFX01qNFRFS1lJUm5CUDhlN3labWc5V0tOblN5ME1pSUhDMTF2bE5Xcjd1Z0F3RDJtMjdmbUY4a1Z4SnozZ1BTSEgxUUtwTU1SWVZFaC10d29sU0NzSUVMVmo5R3A3ZV9JbEZjWW8ycy11TkEtNTFFMEVSbDZGQmdOZ05VN2ozai1qSEwxUERJMGlrQUt1dFpUQXdZQVpkRjBLTC1HMktuTEUxY1pjMllvUlpMNE9tbFE2V1dJVjBvcjRHb1RZQmw?oc=5",
-    "hora": "15/12 08:01"
+    "hora": "15/12 09:33"
    },
    {
-    "n": 136,
+    "n": 126,
     "medio": "Portafolio.co",
     "titulo": "Precio del dólar en Colombia se mantiene sobre los $3.500 y a la espera de ley de rescate y tasa de interés",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTk9CMDR5MUUwcHc5LTFSWGRoZVZ1ektEUHJnd2FHdHg0cmZYUk4zaWYwME0tUUlicDdRVW5JNVZMYzZ6aWhSMjF0bktJSXVJMnVqZ3lWQV85SDFjNVVIcFpfaTVtN1kxYlhybDVYM2ZJVjdDODl5VGdvU0ppV2k4aEY1X0pTZE1YalItb0JqaFg2Qy1xdTFfT1VVQjRSN0kwMEJXbEtQelRsaXlWZVQ3Tk9tVjZ2cmtJdEE3QUJpRlZFNjNBTE9DaERCSFlNVWlZU2xic3pTdHZHUkJLSWF5dnEzN0ZXVDJRNGtSRzlR0gHzAUFVX3lxTE5nTWplLW9kRnU3c3hsQy1KTUc3VFoyYXVIQU1UaTBVMmkybWhxdy1vYmpCQlQtc05wN0JmLW9mbzBBaV9POWtHSjRDZG9iVUtoTjhhMWJ5VVVTdkd6VDF1TkM2UWNYM3dGWmFENFRGYzZBUnJYUGxEQVdKMWJuZHZEb3k2V1RnblRxWUZKYWg2YlpyZ1dRYzB2YmxqUHRTQlZvUkk5bUdfV2dYUU1iRjhQdklxUzNsendZcjdsT3MtWkE4UXU3NV9sWl9EMmxUXzJCWkdVcWNWRVA4TXpWeEVWX29XM2l5SWNHTFByUm80ZlJ2SQ?oc=5",
     "hora": "15/12 08:02"
    },
    {
-    "n": 137,
-    "medio": "El Espectador",
-    "titulo": "Precio del dólar hoy: así abren las negociaciones de la moneda este 15 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSHFTYUpENXh3ZTJRYm85R290SVNpTUxwNF9TbkRFVE40eks0dkM3aEhLbjE2a01rLW5wUGMyM2stSk5OQWttTkpnckI3M1RCZGhGakEyUDZ1UDN2X1piZHR2VThWSnZWazh1WVJlaVRwNEpkTWJJRWF5SFJoLWMwcnc2aGppN294YVdQWEtuU3k3b2k1VUdGT0ZlamhyeWEydl9fS3E4czlLRmM5RDhQMi1ybks0eW0tVE9mZlU3ZjI0enppQzJ1X2VYMU1NYl9ISHcxMW1rRFPSAewBQVVfeXFMTVZHd1d2TWNSZ0JrLU1XZmNpMmZJVjlyc0ZZUEs4ZnR2SVJCT3ZOQmhzbGQ2LXZrZy01cmxQWXhlNDJfeGwwczdnUUVkOEtjQnlUYXFJUWdDa3U5UXFiYUw2TDhVb3E5NjdibC0zTFhSYVFfcko4QTQyVTVIT1RFVnRIb3V0YkJOeW1NaU1CdndpSTFWd3RWT2Exeld5aTJJYjJ6eTFHQ3E1MVBCN1BvWVJFdUNHU1gzTkpXQXR0WE1oNGdXdEM0elk0RFhNdDEtUDZLY3JQbWpCN2RUaHFnMUlGREZ3bW4tWTZleGE?oc=5",
-    "hora": "15/12 08:39"
+    "n": 127,
+    "medio": "Valora Analitik",
+    "titulo": "Dólar en Colombia abre al alza este 15 de diciembre y se cotiza por encima de $3.515",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclpiLXJsUk9Yb3FLZjZ2RnlmekVBS1lqUG9RUGRNbllGeDJvT3gyMjBJYjdoMUxFUUlER3VVdWltdk5xWVZzbGJfZXJLRHhyd2xWazJ6RkM1ZFBpaUQ2RnVRTEhkMnZhSjVXNl9Kc1hDOXYyRzgtdTJESks2X0Y1X9IBhgFBVV95cUxQUm1VUnRyQmdHMkJuVjA4NldZM21nN2UyZUpzNzg5bmp4SzUwWGFjMjl2dGs2WVNPN2NJRlFJR25UeXFEZXFWdTM5eHFIZkxJNGNwMzFSc2hSQ2duTlNhN2I2UXQ0Z3QxYTI5T21CZExPOE9yQXgyU20zekVuSGhuWWJnUlNFUQ?oc=5",
+    "hora": "15/12 08:35"
    },
    {
-    "n": 138,
+    "n": 129,
+    "medio": "ELHERALDO.CO",
+    "titulo": "El dólar en Colombia abre en $3.508, con un aumento de $6 frente a la TRM vigente",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzdfazRkMnRadE8xdXFVc3ZPLUFWV3B3UDNNbi1oUl9zbzl1SWdtYVNxSGU4SnZiWHYwUWtPMlpCR3BFT2RmanFNd2cwbjExSTZsazM5dFhsdDRLS0J2T3ZIdTJEeDBaVW1xYXdmdzdWb3JsVHZsVkxxZkVOODhTdFpCd1pKNzFrOGNvcHBWV2pMUEVtaDFQMld3ak0xeDRJVHFmNGpB?oc=5",
+    "hora": "15/12 10:09"
+   },
+   {
+    "n": 130,
+    "medio": "El Comercio Perú",
+    "titulo": "Precio del Dólar en Colombia hoy, martes 15 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMmlDRE1haVhTd2lTeGIxcFhueFE0TF9hTjc5Z2VYeGJFLW91VWZGYXV4emdSNzlJck1WQmp5Uy1IbHhLNkh5WURPS3h0V1Y4NW5EbFdJQ0FvVUJaRHg3dTJSc0Rpd3EwcTZJaFQ0X1RVdi1iaXl1ZUR2R1BzUjZ3OXRHZTBUOUZaU2lSV3ZTRlg1eTdRdG4wZHlLRzBOOG96NDV1c1BzSTJWY0U1Yl9rSHlEX0pLY2tWVlEtajNaa0ZDcWNnQ25QYnRzOHBoVGxzUDdnYVY5cE1BS0JoWFdaQl9GdkxsZ0ttZHpVYmZybU52dmVXc1E?oc=5",
+    "hora": "15/12 05:15"
+   },
+   {
+    "n": 132,
     "medio": "Revista Semana",
     "titulo": "Dólar al alza; la moneda empieza el día más cara en la mañana del 15 de diciembre",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSGI4cGYydllKYXVDUVNKM0JjMG9CMjF5V3hWaXlCNlFWZXNjWGpLbG9LejEtUC0xdzJfaDlmVkZUdkxva3F4YnVPUm90a1VaUU1MNzNzRmFKdU5FMG5TVWlZaTNLUmVrdXh1YXFwZkIwWElLbWVPZWhvQlo5a1czRGdaQzd1VlNYYjdKSldtYkh0TEJXSjRVSnhaT3l5QlZzUlVCa3YySFJjZnNEbDJqRll4dGVDYlVTLXVYSmNPY3BINmdzS1VzSnZ3RnBOSG5zM3VIbmQyQmNUM1HSAeABQVVfeXFMTlFSdWVvYzZQNGFBLXdpTlVkQ0hhSF9NZEh4azM1MG9PNEIxWEYxTUZkTnVLUDhpWVcybkxfSHE1dnhLS09TV0pTdEdoN01oY1hXVnEyU2ZXT1BqcWRsSkJxaGZtaU13SXExYk5jR2ZhY2RFT2RxdUxEekZwMmJaQXpLMTFTczRVbVh5cnJ0ZTRDU1dRbUNQYTV1ZUJiS0VVb2JHcnJnOEFZamxkR0NGZktRWERPSU44MFBOZUh4dXc2b01zS2Y0Qzc5VDF0V0NsMThMdGFLeXhNOHRBa2lxLXo?oc=5",
     "hora": "15/12 08:13"
    },
    {
-    "n": 139,
-    "medio": "El Nuevo Siglo",
-    "titulo": "EN VIVO: Precio del dólar en Colombia hoy 15 de diciembre de 2026",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEVFNEFLV2I4bE1TcWNkVF8tYk9LOUNQZko3ZnQyQW9PQktpeXhWcVRBUkE1RWRuTnpuaU5XbWZ5LS1pSW00bGlYajdkZDJfM0d4UUdCczlHVlBpYl8yaUhTdXJ3YzBqRE1ubm1nQWtVMTdJNS1wTFJiczRHOXM4TExONjUzdHh4b2Qxc09DZ0xCYVhIeDFJa0tEUjM3UQ?oc=5",
-    "hora": "15/12 08:26"
-   },
-   {
-    "n": 140,
-    "medio": "Noticias RCN",
-    "titulo": "¿Repuntó nuevamente? Así abrió el precio del dólar HOY 15 de diciembre de 2026",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHFUUV9XUzB1VkZhVWZXS0VFSHk0T2dZVmRhQXBRUzMzRTN4TWQ0UWJjdlRxZkdYbWphMkgwa0xKUVNNUXByWnFCU0s0Z0xhQmk5d2MyaHZrYmRvY3VkQ3Z1a3dUV253Yi10LTNMcW1KTGZpUW9EektSaHNRNm9rNS1lenlCRzA2bGpXeDJrRElNQnBWMWFhS015MHptZlNSQUhr0gGjAUFVX3lxTE03SS1IbnhVZTNPRWxSbHNFR3dVOTFJSmFObnpMUzZ1Y0RnMWg3dEN3Z2ZXVkw3U0t4dlpDTEhuOWJzT0g3d3E0TEo0VXhFVE9RMkh6dGxoUmlCOEJEOUc3Nm1EZDhEQTBVSmc4SXhkUnA4U0M4RV9EdTBWOTFERTRpNDJUOWU2VVotaFF2MmJRZUU5ZHVXazc2WjBIZnhiMFVUdGM?oc=5",
-    "hora": "15/12 08:25"
+    "n": 134,
+    "medio": "ABC Economía",
+    "titulo": "Bancolombia recorta crecimiento de Colombia a 2,0 % en 2027 y prevé tasa de interés en 12,75 %",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0pBUDR6cWYwbVRvcXV1SXdOSnRvTVlIVEVJRW1zS3Uzbm9ZWS0zdzBuT1F0dGVpVzFsdjhldFdNQnBUN2ZfeVFibHFGUkVzVFluejdma1NPXzBKNXZuUVBCNUFPVmd0WVhCTmhGREJmX3h4SUd0dWJfUWl3S0J2aTA4UE5ST1BIcHJaalJsaks2Z3d4ZWc?oc=5",
+    "hora": "15/12 08:44"
    }
   ],
   "porque": [
    {
     "id": "usdcop",
-    "texto": "Acompañó al mercado por la expectativa de una posible decisión del Banco de la República.",
-    "chg": -0.23
+    "texto": "Bajó 0,35% por factores externos y expectativas de política monetaria",
+    "chg": -0.35
    },
    {
     "id": "spy",
-    "texto": "Subió por la mejora en el apetito por riesgo en Estados Unidos.",
-    "chg": 0.35
+    "texto": "Cayó 0,32% por presión general en los mercados globales",
+    "chg": -0.32
    },
    {
-    "id": "qqq",
-    "texto": "Subió por la mejora en el apetito por riesgo en Estados Unidos.",
-    "chg": 0.73
+    "id": "brent",
+    "texto": "Bajó 1,21% por presión sobre los precios del petróleo",
+    "chg": -1.21
    },
    {
-    "id": "ezu",
-    "texto": "Cayó por la incertidumbre en la agenda económica europea.",
-    "chg": -0.93
+    "id": "gold",
+    "texto": "Subió 0,66% por demanda de refugio en un contexto de volatilidad",
+    "chg": 0.66
    },
    {
-    "id": "ewj",
-    "texto": "Cayó por la incertidumbre en la agenda económica europea.",
-    "chg": -0.83
+    "id": "dgs10",
+    "texto": "No cambió, pero bajó 15 puntos básicos en los últimos 5 días",
+    "chg": -0.0
    },
    {
-    "id": "emxc",
-    "texto": "Cayó por la incertidumbre en la agenda económica global.",
-    "chg": -0.85
+    "id": "broad",
+    "texto": "Subió 0,03% por fortaleza del dólar estadounidense",
+    "chg": 0.03
    },
    {
     "id": "ilf",
-    "texto": "Cayó por la incertidumbre en la agenda económica global.",
-    "chg": -0.11
+    "texto": "Subió 0,03% por mejoras en los mercados emergentes",
+    "chg": 0.03
    },
    {
     "id": "colo",
-    "texto": "Subió por la mejora en la confianza de los inversionistas en Colombia.",
-    "chg": 0.56
+    "texto": "Subió 0,12% por estabilidad en el mercado local",
+    "chg": 0.12
    }
   ],
-  "locucion": "Esto es El mercado hoy. El dólar en Colombia abrió al alza, superando los $3.515, mientras los mercados globales muestran volatilidad. El S&P 500 subió 0,35 por ciento, mientras que el Nasdaq 100 subió 0,73 por ciento. Por otro lado, el Euro Stoxx 50 cayó 0,93 por ciento y el Nikkei 225 cayó 0,83 por ciento. Los mercados emergentes también mostraron caídas, con el EMXC y el ILF bajando 0,85 y 0,11 por ciento, respectivamente. El petróleo Brent cayó 1,06 por ciento, mientras que el oro subió 0,40 por ciento. La subida del dólar se debe a la expectativa de una posible decisión del Banco de la República sobre la tasa de interés. Los inversionistas estarán atentos a la evolución de los mercados y a la agenda económica, especialmente en Europa, donde se espera la decisión de tasas del BCE el 17 de diciembre. La volatilidad en los mercados globales puede influir en la confianza de los inversionistas en los activos locales. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. El dólar colombiano cerró hoy a $3.501,31, con una baja del 0,35% frente al cierre anterior. El índice S&P 500 cayó un 0,32%, mientras que el Nasdaq 100 subió un 0,14%. El petróleo Brent bajó un 1,21% a $82,29, y el oro subió un 0,66% a $3.714,00. La caída del dólar se debe a factores externos y expectativas sobre la política monetaria. Los titulares mencionan que el dólar abrió por encima de la TRM, impulsado por el salario mínimo y la Ley de Rescate Económico. Además, se espera una decisión de tasas del BCE el 17 de diciembre, lo que podría afectar la volatilidad del mercado. La caída del dólar y la volatilidad en los mercados globales sugieren una incertidumbre sobre la política monetaria y la inflación. La agenda de riesgos incluye la decisión del BCE y la inflación en Estados Unidos, lo que podría impactar la dinámica del dólar y los activos financieros. Vigile la decisión de tasas del BCE, las expectativas de inflación en Estados Unidos y el movimiento del dólar frente a la TRM y la Ley de Rescate Económico.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "colo",
-   "chg": 0.563
+   "chg": 0.12
   },
-  "generado": "2026-12-15T14:52:44Z",
+  "generado": "2026-12-15T15:45:12Z",
   "fuentes_rss": [
    "ABC Economía",
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
-   "Bloomberg.com",
    "CNBC",
    "CNN en Español",
    "Caracol Radio",
    "Clarin.com",
+   "ELHERALDO.CO",
    "El Comercio Perú",
    "El Espectador",
    "El Nuevo Siglo",
@@ -898,10 +955,8 @@
    "Infobae",
    "Investing.com",
    "LaRepublica.co",
-   "MarketScreener España",
-   "Noticias RCN",
+   "Noticiero 90 Minutos",
    "Portafolio.co",
-   "Pulzo",
    "Revista ADVFN",
    "Revista Semana",
    "Secret San Francisco",
@@ -911,27 +966,24 @@
    "Yahoo",
    "es.qz.com"
   ],
-  "seg_audio": 63.5,
-  "seg": 834.2
+  "seg_audio": 64.4,
+  "seg": 870.2
  },
- "generado": "2026-12-15T14:52:44Z",
+ "generado": "2026-12-15T15:45:12Z",
  "fuentes_rss": [
   "36Kr",
   "ABC Economía",
-  "Avi-Go",
+  "AFP.com",
   "Beconet Noticias",
   "BigGo Finance",
   "BitFinanzas",
   "Bloomberg",
   "Bloomberg Línea",
-  "Bloomberg.com",
   "CME Group",
   "CNBC",
   "CNN en Español",
   "CaixaBank Research",
   "Caracol Radio",
-  "Chase Bank",
-  "Cinco Días",
   "Clarin.com",
   "Coinpedia",
   "DW.com",
@@ -940,6 +992,8 @@
   "ECB Publishing, Inc.",
   "EFE - Agencia de noticias",
   "EL CEO",
+  "ELHERALDO.CO",
+  "EUobserver",
   "El Comercio Perú",
   "El Ecosistema Startup",
   "El Espectador",
@@ -948,48 +1002,44 @@
   "Euronext Markets: Real-time Stock Market Data | live",
   "European Central Bank",
   "European Parliament",
-  "Finect",
+  "FXStreet",
   "Finimize",
   "Focus Taiwan",
   "Fortuna y Poder",
   "Gasgoo",
-  "Howl.Link",
+  "HolaNews",
   "IDNFinancials",
   "IndustriaMusical.com",
   "Infobae",
+  "Insurance Journal",
   "Investing.com",
   "Investing.com México - Finanzas, Bolsa y Forex",
   "LaRepublica.co",
-  "Líder Empresarial",
-  "MarketScreener España",
+  "Lexis Ecuador",
   "Morningstar",
   "N+",
   "Nasdaq",
-  "Newsquawk",
-  "Noticias RCN",
-  "PR Newswire",
+  "Noticiero 90 Minutos",
   "Portafolio.co",
-  "Pulzo",
   "RankiaPro",
   "Reuters",
   "Revista ADVFN",
   "Revista Semana",
   "Secret San Francisco",
-  "Securities Finance Times",
+  "Seeking Alpha",
   "South China Morning Post",
   "Sports Betting Dime",
   "The Guardian",
   "TradingPedia",
   "TradingView",
   "Tribuna de Andalucía",
-  "U.S. News & World Report",
   "Valora Analitik",
   "Vietnam.vn",
   "WSJ",
   "Yahoo",
   "Yahoo Finance",
+  "Yahoo Finance UK",
   "Yahoo Finanzas",
-  "Yahoo Sports",
   "Yicai Global",
   "es.qz.com",
   "ing think",
@@ -999,28 +1049,28 @@
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/8ce39ad83835d85dbd2fc892b038036f408b18fe/global.mp3",
-   "seg": 48.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/be864f9b2fc9c3344d1d567a1f89b08cf85d4623/global.mp3",
+   "seg": 60.2
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/8ce39ad83835d85dbd2fc892b038036f408b18fe/us.mp3",
-   "seg": 61.1
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/be864f9b2fc9c3344d1d567a1f89b08cf85d4623/us.mp3",
+   "seg": 61.9
   },
   "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/8ce39ad83835d85dbd2fc892b038036f408b18fe/eu.mp3",
-   "seg": 70.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/be864f9b2fc9c3344d1d567a1f89b08cf85d4623/eu.mp3",
+   "seg": 57.5
   },
   "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/8ce39ad83835d85dbd2fc892b038036f408b18fe/cn.mp3",
-   "seg": 52.9
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/be864f9b2fc9c3344d1d567a1f89b08cf85d4623/cn.mp3",
+   "seg": 57.0
   },
   "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/8ce39ad83835d85dbd2fc892b038036f408b18fe/em.mp3",
-   "seg": 46.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/be864f9b2fc9c3344d1d567a1f89b08cf85d4623/em.mp3",
+   "seg": 65.8
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/8ce39ad83835d85dbd2fc892b038036f408b18fe/colombia.mp3",
-   "seg": 63.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/be864f9b2fc9c3344d1d567a1f89b08cf85d4623/colombia.mp3",
+   "seg": 64.4
   }
  }
 }
