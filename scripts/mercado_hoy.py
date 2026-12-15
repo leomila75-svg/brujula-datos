@@ -342,6 +342,23 @@ def pedir(ambito, mov, agen, heads, nota=""):
 
 
 # ------------------------------------------------------------------ voz (Kokoro)
+# Cómo se dicen en voz alta las siglas y símbolos que el lector de voz pronuncia mal (15-dic: «S&P 500» sonaba
+# «s and persand»; en la jerga de mercados se dice «es and pi»).
+VOZ_REEMPLAZOS = [
+    (r"\bS\s*&\s*P\s*500\b", "es and pi quinientos"), (r"\bS\s*&\s*P\b", "es and pi"), (r"\bSP500\b", "es and pi quinientos"),
+    (r"\bEE\.\s?UU\.(?=\s+[A-ZÁÉÍÓÚÑ¿¡]|\s*$)", "Estados Unidos."), (r"\bEE\.\s?UU\.?", "Estados Unidos"),
+    (r"\bUSD/COP\b", "dólar en pesos"), (r"\bEUR/USD\b", "euro frente al dólar"),
+    (r"\bUS\$\s?(\d[\d.,]*)", r"\1 dólares"), (r"\bUS\$", "dólares"), (r"(\d)\.(\d{1,2})(?!\d)", r"\1,\2"),
+    (r"\bpb\b", "puntos básicos"), (r"\bAI\b", "IA"), (r"&", " y "),
+]
+
+
+def para_voz(texto):
+    for pat, rep_ in VOZ_REEMPLAZOS:
+        texto = re.sub(pat, rep_, texto)
+    return re.sub(r"[ \t]{2,}", " ", texto)
+
+
 def a_voz(textos):
     """textos: {nombre: texto}. Devuelve {nombre: (ruta mp3, segundos)} en una carpeta temporal."""
     from kokoro import KPipeline  # noqa: PLC0415
@@ -357,7 +374,7 @@ def a_voz(textos):
     carpeta = Path("/tmp/voz")
     carpeta.mkdir(exist_ok=True)
     for nombre, (texto, voz) in textos.items():
-        partes = [a for _, _, a in pipe(texto, voice=voz, speed=1.0, split_pattern=r"\n+")]
+        partes = [a for _, _, a in pipe(para_voz(texto), voice=voz, speed=1.0, split_pattern=r"\n+")]
         if not partes:
             continue
         pausa = np.zeros(int(24000 * 0.25), dtype=np.float32)
