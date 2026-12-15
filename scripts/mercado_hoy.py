@@ -63,6 +63,11 @@ def log(*a):
 
 
 # ------------------------------------------------------------------ mercado
+def num(x, d, signo=False):
+    t = f"{abs(x):,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    return (("+" if x > 0 else "−" if x < 0 else "") if signo else ("−" if x < 0 else "")) + t
+
+
 def cotizaciones():
     out = []
     for sym, nombre, tipo in ACTIVOS:
@@ -78,10 +83,11 @@ def cotizaciones():
                 prev = c[-1]  # el último cierre ya es de ayer: hoy va en curso
             wk = c[-6] if len(c) >= 6 else c[0]
             mo = c[0]
+            # Texto ya en formato colombiano (coma decimal, signo explícito) para que el modelo lo copie sin errores.
             if tipo == "tasa":  # rendimiento en %: los cambios van en puntos básicos
-                out.append({"activo": nombre, "nivel": round(last, 3), "dia_pb": round((last - prev) * 100, 1), "semana_pb": round((last - wk) * 100, 1), "mes_pb": round((last - mo) * 100, 1)})
+                out.append(f"{nombre}: {num(last, 2)} %; hoy {num((last - prev) * 100, 0, True)} pb, 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
             else:
-                out.append({"activo": nombre, "nivel": round(last, 2), "dia_%": round((last / prev - 1) * 100, 2), "semana_%": round((last / wk - 1) * 100, 2), "mes_%": round((last / mo - 1) * 100, 2)})
+                out.append(f"{nombre}: {num(last, 2)}; hoy {num((last / prev - 1) * 100, 2, True)} %, 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
         except Exception as e:  # noqa: BLE001
             log("cotización", sym, e)
         time.sleep(0.4)
@@ -152,7 +158,10 @@ def titulares():
 SISTEMA = """Eres el estratega jefe de mercados de una administradora de pensiones en Colombia. Escribes «El mercado hoy» para clientes de pensiones voluntarias e inversionistas: claro, sobrio, en español de Colombia, sin jerga innecesaria, en tercera persona y sin recomendar comprar o vender nada.
 Reglas:
 - Conecta las noticias con los movimientos: qué pasó, por qué pasó (las noticias o datos que lo explican) y qué implica para cada mercado.
-- Usa solo las cifras de MOVIMIENTOS y los hechos de TITULARES y AGENDA. No inventes cifras, fechas ni declaraciones. Si algo no está en los datos, no lo afirmes.
+- Usa solo las cifras de MOVIMIENTOS (cópialas tal como están, con coma decimal) y los hechos de TITULARES y AGENDA. No inventes cifras, fechas, causas ni declaraciones. Si algo no está en los datos, no lo afirmes.
+- Atribuye una causa solo si un titular la explica; si no, di que el movimiento acompaña a otro o que no hay una causa clara.
+- Ignora titulares que no tengan relación con los mercados financieros o la economía.
+- «vigilar» sale de la AGENDA (con su día) o de riesgos concretos de los titulares.
 - Escribe con tus propias palabras: no copies frases de los titulares. Cita las fuentes por su número.
 - Responde SOLO con un objeto JSON válido, sin texto adicional."""
 
@@ -197,7 +206,7 @@ def pedir(ambito, mov, agen, heads):
         for intento in range(2):
             try:
                 cuerpo = {"model": prov["modelo"], "messages": [{"role": "system", "content": SISTEMA}, {"role": "user", "content": prompt}],
-                          "temperature": 0.3, "max_tokens": 2600, "response_format": {"type": "json_object"}}
+                          "temperature": 0.2, "max_tokens": 2600, "response_format": {"type": "json_object"}}
                 r = requests.post(prov["url"], headers={"Content-Type": "application/json", **prov["cab"]}, json=cuerpo, timeout=prov["espera"])
                 if r.status_code == 429:
                     ultimo = f"{prov['nombre']}: límite de uso (429)"
@@ -232,6 +241,11 @@ def a_voz(textos):
     import numpy as np  # noqa: PLC0415
     import soundfile as sf  # noqa: PLC0415
     pipe = KPipeline(lang_code="e")
+    try:  # acento latinoamericano (seseo) en lugar del de España
+        from misaki.espeak import EspeakG2P  # noqa: PLC0415
+        pipe.g2p = EspeakG2P(language="es-419")
+    except Exception as e:  # noqa: BLE001
+        log("es-419 no disponible:", e)
     out = {}
     carpeta = Path("/tmp/voz")
     carpeta.mkdir(exist_ok=True)
@@ -265,7 +279,7 @@ def publicar_audio(archivos):
     if cab:
         subprocess.run(g + ["config", "http.https://github.com/.extraheader", cab], check=True)
     subprocess.run(g + ["add", "-A"], check=True)
-    subprocess.run(g + ["commit", "-q", "-m", "Audio " + dt.datetime.utcnow().strftime("%F %H:%M")], check=True)
+    subprocess.run(g + ["commit", "-q", "-m", "Audio " + dt.datetime.now(dt.timezone.utc).strftime("%F %H:%M")], check=True)
     subprocess.run(g + ["push", "-q", "-f", remoto, "audio"], check=True)
     return subprocess.run(g + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
 
@@ -278,6 +292,8 @@ def main():
     agen = agenda()
     heads = titulares()
     log(f"movimientos {len(mov)} · agenda {len(agen)} · titulares {len(heads)}")
+    for m in mov:
+        log("  ", m)
     if len(mov) < 6 or len(heads) < 6:
         log("datos insuficientes: se conserva el archivo anterior")
         return 0
