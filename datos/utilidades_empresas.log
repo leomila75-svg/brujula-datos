@@ -1,0 +1,12 @@
+/home/runner/work/brujula-datos/brujula-datos/scripts/empresas.py:122: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  q.append({"t": dt.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d") if t else None, "est": est, "act": act,
+/home/runner/work/brujula-datos/brujula-datos/scripts/empresas.py:144: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  out["prox"] = dt.datetime.utcfromtimestamp(min(fechas)).strftime("%Y-%m-%d")
+15:42:16 empresas leídas: 153 de 153 · fallas: 0
+15:42:16 global {'n': 153, 'cap': 51145.0, 'cobertura': 52, 'g_obs': 22.8, 'g0': 30.1, 'g1': 22.2, 'rev1': 1.8, 'superan': 68, 'sorpresa': 0.0}
+15:42:16 us {'n': 40, 'cap': 36460.0, 'cobertura': 58, 'g_obs': 21.7, 'g0': 32.0, 'g1': 23.7, 'rev1': 2.2, 'superan': 82, 'sorpresa': -0.2}
+15:42:16 eu {'n': 34, 'cap': 4558.6, 'cobertura': 65, 'g_obs': 26.0, 'g0': 22.6, 'g1': 14.1, 'rev1': 1.4, 'superan': 70, 'sorpresa': 5.4}
+15:42:16 cn {'n': 31, 'cap': 3682.9, 'cobertura': 165, 'g_obs': 2.9, 'g0': 12.0, 'g1': 10.1, 'rev1': -2.3, 'superan': 56, 'sorpresa': -2.9}
+15:42:16 em {'n': 34, 'cap': 6349.4, 'cobertura': 73, 'g_obs': 40.3, 'g0': 36.4, 'g1': 26.2, 'rev1': 2.1, 'superan': 59, 'sorpresa': -0.0}
+15:42:16 colombia {'n': 14, 'cap': 94.0, 'cobertura': 508, 'g_obs': 10.8, 'g0': 42.5, 'g1': 2.3, 'rev1': 8.3, 'superan': 60, 'sorpresa': 7.5}
+15:42:16 ejemplo: {"s": "NVDA", "n": "NVIDIA Corporation", "sec": "Tecnología", "ind": "Semiconductors", "mon": "USD", "mcap": 2895840018432, "px": 120.66, "eps_tr": 9.31, "eps_fwd": 16.62243, "pe_tr": 12.960258, "pe_fwd": 7.2588663, "g_q": 107.7, "q": [{"t": "2026-01-31", "est": 1.53812, "act": 1.62, "sor": 5.3}, {"t": "2026-04-30", "est": 1.77191, "act": 1.87, "sor": 5.5}, {"t": "2026-07-31", "est": 2.09113, "act": 2.22, "sor": 6.2}, {"t": "2026-10-31", "est": 2.47508, "act": 2.68, "sor": 8.3}], "g0": 102.3, "fy0": "2027", "eps0": 9.64922, "rev0": 3.7, "g1": 72.3, "fy1": "2028", "eps1": 16.62243, "n_an": 56, "rev1": 6.5, "prox": "2027-02-24", "cap": 2895.84, "reg": "us", "fecha": "2026-12-15", "sor_u": 8.3}
