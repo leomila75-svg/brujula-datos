@@ -138,22 +138,36 @@ def factset_parse(text):
 def factset_temporada(text):
     """Temporada de resultados del S&P 500 en un Earnings Insight: % que ya reportó, % que superó lo esperado (y sus
     promedios de 5 y 10 años), sorpresa agregada, crecimiento observado (blended) frente al esperado al cierre del
-    trimestre, crecimiento esperado del trimestre siguiente y de los años calendario, y P/U de los últimos 12 meses."""
-    t = re.sub(r"\s+", " ", text).replace("’", "'")
+    trimestre, crecimiento esperado del trimestre siguiente y de los años calendario, y P/U de los últimos 12 meses.
+    FactSet cambia la redacción entre informes, así que cada dato acepta varias formas."""
+    t = re.sub(r"\s+", " ", text).replace("’", "'").replace("–", "-")
     f = lambda x: float(x.replace(",", "")) if x is not None else None
+    YOY = r"\(?(?:year-over-year\)? ?)?\)?\s?"
     out = {}
-    m = re.search(r"(\d+)% of (?:the )?(?:companies in the )?S&P 500 (?:companies )?have reported (?:actual )?results for Q(\d) (\d{4})", t)
+    def first(*pats):
+        for pat in pats:
+            m = re.search(pat, t)
+            if m:
+                return m
+        return None
+    m = first(r"For Q(?P<q>\d) (?P<y>\d{4}) \(with (?P<p>\d+)% of (?:the )?S&P 500 companies reporting actual results",
+              r"(?P<p>\d+)% of (?:the )?(?:companies in the )?S&P 500 (?:companies )?have reported (?:actual )?results for Q(?P<q>\d) (?P<y>\d{4})")
     if m:
-        out.update(reportado=f(m.group(1)), trimestre=f"Q{m.group(2)} {m.group(3)}")
-    m = re.search(r"(\d+)% (?:of S&P 500 companies )?have reported (?:actual )?EPS above (?:the mean )?(?:EPS )?estimates?,? which is (?:above|below|equal to) the 5-year average of (\d+)% and (?:above|below|equal to) the 10-year average of (\d+)%", t)
+        out.update(reportado=f(m.group("p")), trimestre=f"Q{m.group('q')} {m.group('y')}")
+    m = first(r"(?P<v>\d+)% of (?:the )?S&P 500 companies have reported (?:an )?actual EPS above (?:the )?(?:mean )?(?:EPS )?estimates?[^%]{0,80}?5-year average of (?P<a5>\d+)%[^%]{0,40}?10-year average of (?P<a10>\d+)%",
+              r"(?P<v>\d+)% of (?:the )?S&P 500 companies have reported a positive EPS surprise[^%]{0,80}?5-year average of (?P<a5>\d+)%[^%]{0,40}?10-year average of (?P<a10>\d+)%")
     if m:
-        out.update(superan=f(m.group(1)), superan5=f(m.group(2)), superan10=f(m.group(3)))
-    m = re.search(r"reporting (?:earnings|EPS) that (?:are|is) (-?\d+\.\d)% (above|below) (?:the )?estimates?,? which is (?:above|below|equal to) the 5-year average of (-?\d+\.\d)% and (?:above|below|equal to) the 10-year average of (-?\d+\.\d)%", t)
+        out.update(superan=f(m.group("v")), superan5=f(m.group("a5")), superan10=f(m.group("a10")))
+    else:
+        m = first(r"(\d+)% of (?:the )?S&P 500 companies have reported (?:a positive EPS surprise|(?:an )?actual EPS above)")
+        if m:
+            out["superan"] = f(m.group(1))
+    m = first(r"(?:reporting|reported) (?:earnings|EPS) that (?:are|is|were) (?P<v>-?\d+\.\d)% (?P<d>above|below) (?:the )?(?:mean )?estimates?[^%]{0,60}?5-year average of (?P<a5>-?\d+\.\d)%[^%]{0,40}?10-year average of (?P<a10>-?\d+\.\d)%")
     if m:
-        v = f(m.group(1)) * (1 if m.group(2) == "above" else -1)
-        out.update(sorpresa=v, sorpresa5=f(m.group(3)), sorpresa10=f(m.group(4)))
-    def crec(pat):
-        mm = re.search(pat, t)
+        v = f(m.group("v")) * (1 if m.group("d") == "above" else -1)
+        out.update(sorpresa=v, sorpresa5=f(m.group("a5")), sorpresa10=f(m.group("a10")))
+    def crec(*pats):
+        mm = first(*pats)
         if not mm:
             return None
         g = mm.groupdict()
@@ -161,34 +175,48 @@ def factset_temporada(text):
         if g.get("dir") and "decline" in g["dir"]:
             v = -abs(v)
         return v, g
-    r = crec(r"blended \(?(?:year-over-year\)? )?(?P<dir>earnings growth|earnings decline) (?:rate )?for (?:the S&P 500 )?(?:for )?Q(?P<q>\d) (?P<y>\d{4}) is (?P<v>-?\d+\.\d)%") or \
-        crec(r"S&P 500 is reporting (?:\(?year-over-year\)? )?(?P<dir>earnings growth|earnings decline) of (?P<v>-?\d+\.\d)% for Q(?P<q>\d) (?P<y>\d{4})") or \
-        crec(r"S&P 500 reported (?:\(?year-over-year\)? )?(?P<dir>earnings growth|earnings decline) of (?P<v>-?\d+\.\d)% for Q(?P<q>\d) (?P<y>\d{4})")
+    r = crec(rf"For Q(?P<q>\d) (?P<y>\d{{4}}),? the blended {YOY}(?P<dir>earnings growth|earnings decline) (?:rate )?for the S&P 500 is (?P<v>-?\d+\.\d)%",
+             rf"blended {YOY}(?P<dir>earnings growth|earnings decline) (?:rate )?for (?:the S&P 500 )?(?:for )?Q(?P<q>\d) (?P<y>\d{{4}}) is (?P<v>-?\d+\.\d)%",
+             rf"S&P 500 is reporting {YOY}(?P<dir>earnings growth|earnings decline) of (?P<v>-?\d+\.\d)% for Q(?P<q>\d) (?P<y>\d{{4}})",
+             rf"S&P 500 reported {YOY}(?P<dir>earnings growth|earnings decline) of (?P<v>-?\d+\.\d)% for Q(?P<q>\d) (?P<y>\d{{4}})")
     if r:
         out["crec_obs"] = r[0]
         out.setdefault("trimestre", f"Q{r[1]['q']} {r[1]['y']}")
-    r = crec(r"On (?P<d>[A-Z][a-z]+ \d{1,2}), the estimated \(?(?:year-over-year\)? )?(?P<dir>earnings growth|earnings decline) (?:rate )?for (?:the S&P 500 )?(?:for )?Q(?P<q>\d) (?P<y>\d{4}) was (?P<v>-?\d+\.\d)%")
-    if r:
+    r = crec(rf"On (?P<d>[A-Z][a-z]+ \d{{1,2}}), the estimated {YOY}(?P<dir>earnings growth|earnings decline) (?:rate )?for (?:the S&P 500 )?(?:for )?Q(?P<q>\d) (?P<y>\d{{4}}) was (?P<v>-?\d+\.\d)%")
+    if r and (not out.get("trimestre") or out["trimestre"] == f"Q{r[1]['q']} {r[1]['y']}"):
         out.update(crec_esp=r[0], fecha_esp=r[1]["d"])
-    r = crec(r"For Q(?P<q>\d) (?P<y>\d{4}),? (?:analysts are (?:projecting|calling for|expecting)|the estimated) \(?(?:year-over-year\)? )?(?P<dir>earnings growth|earnings decline) (?:rate )?(?:of|is|for the S&P 500 is) (?P<v>-?\d+\.\d)%")
-    if r:
-        out["siguiente"] = {"trimestre": f"Q{r[1]['q']} {r[1]['y']}", "crec_esp": r[0]}
+    # Trimestre siguiente (o el que viene, entre temporadas): crecimiento esperado hoy.
+    for mm in re.finditer(rf"For Q(?P<q>\d) (?P<y>\d{{4}}),? (?:analysts are (?:projecting|calling for|expecting|predicting)|the estimated) {YOY}(?P<dir>earnings growth|earnings decline) (?:rate )?(?:of|is|for the S&P 500 is) (?P<v>-?\d+\.\d)%", t):
+        q = f"Q{mm.group('q')} {mm.group('y')}"
+        if q != out.get("trimestre"):
+            v = f(mm.group("v")) * (-1 if "decline" in mm.group("dir") else 1)
+            out["siguiente"] = {"trimestre": q, "crec_esp": v}
+            break
     anual = []
-    for mm in re.finditer(r"For CY ?(\d{4}),? analysts are (?:projecting|calling for|expecting) (?:\(?year-over-year\)? )?(earnings growth|earnings decline) (?:rate )?of (-?\d+\.\d)%", t):
+    for mm in re.finditer(rf"For CY ?(\d{{4}}),? analysts are (?:projecting|calling for|expecting|predicting) {YOY}(earnings growth|earnings decline) (?:rate )?of (-?\d+\.\d)%", t):
         v = f(mm.group(3)) * (-1 if "decline" in mm.group(2) else 1)
         if not any(a["anio"] == int(mm.group(1)) for a in anual):
             anual.append({"anio": int(mm.group(1)), "crec_esp": v})
     if anual:
         out["anual"] = anual
-    m = re.search(r"blended \(?(?:year-over-year\)? )?revenue growth (?:rate )?for (?:the S&P 500 )?(?:for )?Q\d \d{4} is (-?\d+\.\d)%", t)
+    m = first(rf"For Q\d \d{{4}},? the blended {YOY}revenue growth (?:rate )?for the S&P 500 is (-?\d+\.\d)%",
+              rf"blended {YOY}revenue growth (?:rate )?for (?:the S&P 500 )?(?:for )?Q\d \d{{4}} is (-?\d+\.\d)%",
+              rf"S&P 500 is reporting {YOY}revenue growth of (-?\d+\.\d)%")
     if m:
         out["ingresos_obs"] = f(m.group(1))
-    m = re.search(r"(\d+)% (?:of S&P 500 companies )?have reported (?:actual )?revenues? above (?:the mean )?(?:revenue )?estimates?", t)
+    m = first(r"(\d+)% of (?:the )?S&P 500 companies have reported (?:a positive revenue surprise|(?:actual )?revenues? above)")
     if m:
         out["ingresos_superan"] = f(m.group(1))
-    m = re.search(r"trailing 12-month P/E ratio (?:for the S&P 500 )?(?:is|was) (\d+\.\d)", t)
+    m = first(r"trailing 12-month P/E ratio (?:for the S&P 500 )?(?:is|was) (\d+\.\d)")
     if m:
         out["pe_tr"] = f(m.group(1))
+    # Entre temporadas (informe de «previa»): no hay % reportado ni crecimiento observado; el crecimiento esperado al
+    # cierre del trimestre anterior es el punto de partida de la previa del que viene.
+    if not out.get("trimestre") and out.get("siguiente"):
+        pv = dict(out["siguiente"])
+        if out.get("crec_esp") is not None:
+            pv.update(inicio=out.pop("crec_esp"), fecha_inicio=out.pop("fecha_esp", None))
+        out["previa"] = pv
     return out
 
 
@@ -203,7 +231,7 @@ def factset_pdf(dia):
             except Exception:
                 continue
             if r.status_code == 200 and r.content[:4] == b"%PDF":
-                return u, pdf_text(r.content, 12)
+                return u, pdf_text(r.content, 24)
     return None, None
 
 

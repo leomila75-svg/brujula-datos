@@ -259,7 +259,32 @@ def coherente(x, mov):
     return True
 
 
-def pedir(ambito, mov, agen, heads):
+# El titular no puede decir que el mercado de la región cae si hoy sube (o al revés): era la queja del 15-dic.
+SUBE_T = re.compile(r"\b(suben?|ganan?|avanzan?|repuntan?|rebotan?|se valorizan?|al alza|alzas?|ganancias)\b")
+BAJA_T = re.compile(r"\b(caen?|caídas?|bajan?|pierden?|retroceden?|se desvalorizan?|se desploman?|ceden?|a la baja|pérdidas)\b")
+NOMBRE_REF = {"spy": "el S&P 500", "ezu": "el Euro Stoxx 50", "mchi": "las acciones chinas (MCHI)", "emxc": "los emergentes sin China (EMXC)"}
+
+
+def titular_coherente(ambito, titular, ref):
+    """False si el titular describe el mercado de la región en sentido contrario a su movimiento de hoy. Colombia no
+    se revisa (su titular suele ser sobre el peso) y Global solo cuando EE.UU., Europa y emergentes van en el mismo
+    sentido (si no, «mixto» es una lectura válida)."""
+    if ambito == "colombia":
+        return True
+    rid = REGIONES[ambito][1]
+    chg = ref.get(rid)
+    if chg is None or abs(chg) < 0.4:
+        return True
+    if ambito == "global":
+        otros = [ref.get(k) for k in ("ezu", "eem")]
+        if any(o is None or (o > 0) != (chg > 0) for o in otros):
+            return True
+    t = titular.lower()
+    sube, baja = bool(SUBE_T.search(t)), bool(BAJA_T.search(t))
+    return not ((chg > 0 and baja and not sube) or (chg < 0 and sube and not baja))
+
+
+def pedir(ambito, mov, agen, heads, nota=""):
     foco = REGIONES[ambito][0]
     propios = [h for h in heads if h["ambito"] == ambito]
     hs = (propios + [h for h in heads if h["ambito"] == "global"])[:16] if ambito != "global" else propios[:16]
@@ -272,7 +297,7 @@ def pedir(ambito, mov, agen, heads):
     }
     prompt = (f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON:\n{ESQUEMA}\n\n"
               "IMPORTANTE: escribe TODOS los textos en español de Colombia. Muchos titulares están en inglés: no los copies, "
-              "explica su contenido en español con tus palabras. Solo los nombres propios y de índices quedan como son.")
+              "explica su contenido en español con tus palabras. Solo los nombres propios y de índices quedan como son." + nota)
     ultimo = None
     for prov in PROVEEDORES:
         for intento in range(2):
@@ -302,6 +327,11 @@ def pedir(ambito, mov, agen, heads):
                 j["porque"] = [{"id": str(x.get("id", "")).strip("[] ").lower(), "texto": str(x.get("texto", "")).strip()}
                                for x in (j.get("porque") or []) if isinstance(x, dict)]
                 j["porque"] = [x for x in j["porque"] if x["id"] in ids and x["texto"] and coherente(x, mov)][:10]
+                for x in j["porque"]:  # signo del movimiento explicado (la app lo descarta si hoy va al revés)
+                    linea = next((m for m in mov if m.startswith(f"[{x['id']}]")), "")
+                    m = re.search(r"(?:hoy|anterior) ([+−-])([\d.,]+)", linea)
+                    if m:
+                        x["chg"] = (-1 if m.group(1) in "−-" else 1) * float(m.group(2).replace(".", "").replace(",", "."))
                 j["modelo"] = prov["nombre"]
                 return j
             except Exception as e:  # noqa: BLE001
@@ -402,6 +432,19 @@ def una_region(ambito):
         log(ambito, "sin síntesis:", e)
         return 0
     rid = REGIONES[ambito][1]
+    if not titular_coherente(ambito, j["titular"], ref):
+        chg = ref[rid]
+        log(ambito, "titular en sentido contrario al mercado:", j["titular"], f"({rid} {chg:+.2f} %); se pide de nuevo")
+        nota = (f"\n\nATENCIÓN: hoy {NOMBRE_REF.get(rid, rid)} {'SUBE' if chg > 0 else 'BAJA'} {abs(chg):.2f} %. El titular y el resumen "
+                f"deben describir ese movimiento; no digas que los mercados {'caen' if chg > 0 else 'suben'}.")
+        try:
+            j2 = pedir(ambito, mov, agen, heads, nota)
+            j = j2 if titular_coherente(ambito, j2["titular"], ref) else dict(j2, incoherente=True)
+        except Exception as e:  # noqa: BLE001
+            log(ambito, "segundo intento:", e)
+            j["incoherente"] = True
+        if j.get("incoherente"):
+            log(ambito, "sigue en sentido contrario: la app mostrará la lectura automática")
     j["ref"] = {"id": rid, "chg": ref.get(rid)}
     j["generado"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     j["fuentes_rss"] = sorted({h["medio"] for h in heads if h["ambito"] in (ambito, "global")})

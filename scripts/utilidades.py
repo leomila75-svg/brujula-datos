@@ -59,24 +59,32 @@ def viernes_cerca(d):
 
 
 def factset_trimestral(cache):
-    """Historia: para cada trimestre, el informe de unas 10 semanas después de su cierre (temporada completa)."""
+    """Historia: para cada trimestre, el último informe de su temporada (entre 5 y 12 semanas después del cierre;
+    después FactSet pasa a la previa del trimestre siguiente)."""
+    hoy = dt.date.today()
     for nombre, fin in trimestres():
-        if nombre in cache and cache[nombre].get("crec_obs") is not None and cache[nombre].get("final"):
+        c = cache.get(nombre)
+        if c and c.get("crec_obs") is not None and c.get("crec_esp") is not None and (c.get("final") or (hoy - fin).days > 100):
             continue
-        for d in viernes_cerca(fin + dt.timedelta(days=75)):
-            if d > dt.date.today():
+        base = fin + dt.timedelta(days=84)
+        base -= dt.timedelta(days=(base.weekday() - 4) % 7)  # viernes en o antes
+        for k in range(0, 8):
+            d = base - dt.timedelta(days=7 * k)
+            if d > hoy or (d - fin).days < 35:
                 continue
+            hecho = False
             for dia in (d, d - dt.timedelta(days=1)):
                 u, txt = F.factset_pdf(dia)
                 if not txt:
                     continue
                 x = F.factset_temporada(txt)
-                if x.get("trimestre") == nombre and x.get("crec_obs") is not None:
+                if x.get("trimestre") == nombre and x.get("crec_obs") is not None and x.get("crec_esp") is not None:
                     x.update(informe=dia.isoformat(), url=u, final=(x.get("reportado") or 0) >= 97)
                     cache[nombre] = x
-                    log("FactSet", nombre, dia, x.get("crec_esp"), "→", x.get("crec_obs"), f"{x.get('superan')}% superan")
-                    break
-            if nombre in cache and cache[nombre].get("informe"):
+                    log("FactSet", nombre, dia, x.get("crec_esp"), "→", x.get("crec_obs"), f"{x.get('superan')}% superan", f"{x.get('reportado')}% reportó")
+                    hecho = True
+                break  # hubo informe ese día: si es de otra etapa, probar una semana antes
+            if hecho:
                 break
     return cache
 
@@ -174,14 +182,26 @@ def main():
     except Exception as e:  # noqa: BLE001
         log("informe actual FactSet:", e)
     sp = {"eps_fwd_hist": eps_hist(fs, pre.get("SPX") or {})}
-    if actual:
-        sp["actual"] = actual
-        log("FactSet actual", actual.get("informe"), {k: actual.get(k) for k in ("trimestre", "reportado", "superan", "crec_esp", "crec_obs", "pe", "pe_tr")})
-    elif previo.get("sp500", {}).get("actual"):
-        sp["actual"] = previo["sp500"]["actual"]
     def qkey(q):
         n, y = q.split()
         return (int(y), int(n[1]))
+    if not actual and previo.get("sp500", {}).get("ultimo"):
+        actual = previo["sp500"]["ultimo"]
+    if actual:
+        sp["ultimo"] = {k: v for k, v in actual.items() if k != "_frases"}
+        log("FactSet último informe", actual.get("informe"), {k: actual.get(k) for k in ("trimestre", "reportado", "superan", "crec_esp", "crec_obs", "previa", "anual", "pe", "pe_tr")})
+        if not actual.get("trimestre") and actual.get("_frases"):
+            log("frases (para revisar el lector):\n  " + "\n  ".join(actual["_frases"][:6]))
+    # Temporada: la que está en curso o, entre temporadas, la última completa (con la previa de la siguiente).
+    if actual and actual.get("trimestre") and actual.get("crec_obs") is not None:
+        sp["temporada"] = {k: v for k, v in actual.items() if k != "_frases"}
+    elif cache:
+        q = max(cache, key=qkey)
+        sp["temporada"] = dict(cache[q], cerrada=True)
+    if actual and actual.get("previa"):
+        sp["previa"] = actual["previa"]
+    if actual and actual.get("anual"):
+        sp["anual"] = actual["anual"]
     sp["trimestres"] = [dict(q=k, **{c: v.get(c) for c in ("crec_esp", "crec_obs", "superan", "sorpresa", "informe", "final")})
                         for k, v in sorted(cache.items(), key=lambda kv: qkey(kv[0]))]
     reg = {}
@@ -209,7 +229,7 @@ def main():
                     ser = [e for e in h if e[0] >= d3][::4]
                     if ser:
                         x["eps_idx"] = [[d, round(v / ser[0][1] * 100, 1)] for d, v in ser]
-            a = sp.get("actual") or {}
+            a = sp.get("ultimo") or {}  # P/U de 12 meses y adelantado del mismo informe
             if x is not None and x.get("crec_esp") is None and a.get("pe_tr") and a.get("pe"):
                 x["crec_esp"] = round((a["pe_tr"] / a["pe"] - 1) * 100, 1)
         if x:
