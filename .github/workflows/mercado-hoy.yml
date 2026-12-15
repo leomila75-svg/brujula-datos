@@ -49,7 +49,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p ~/llama && cd ~/llama
-          gh release download --repo ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.*'
+          TAG=$(gh release list --repo ggml-org/llama.cpp --limit 40 --json tagName -q '.[].tagName' | grep -E '^b[0-9]+$' | head -1)
+          echo "llama.cpp $TAG"
+          gh release download "$TAG" --repo ggml-org/llama.cpp --pattern "llama-$TAG-bin-ubuntu-x64.*"
           for f in *; do case "$f" in *.zip) unzip -q "$f";; *.tar.gz) tar -xzf "$f";; esac; done
           echo "SRV=$(find ~/llama -name llama-server -type f | head -1)" >> "$GITHUB_ENV"
       - uses: actions/cache@v4
