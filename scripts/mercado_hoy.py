@@ -39,13 +39,20 @@ if os.environ.get("LLM_LOCAL"):
     PROVEEDORES.append({"nombre": os.environ.get("LLM_NOMBRE", "modelo abierto"), "modelo": "local",
                         "url": os.environ["LLM_LOCAL"].rstrip("/") + "/v1/chat/completions", "cab": {}, "espera": 1500})
 
-ACTIVOS = [  # (código Yahoo, nombre, tipo, id en la app)
-    ("^GSPC", "S&P 500", "acc", "spy"), ("^NDX", "Nasdaq 100", "acc", "qqq"), ("^STOXX50E", "Euro Stoxx 50", "acc", "ezu"), ("^N225", "Nikkei 225", "acc", "ewj"),
-    ("EEM", "Emergentes (EEM)", "acc", "eem"), ("EMXC", "Emergentes sin China (EMXC)", "acc", "emxc"), ("MCHI", "China (MCHI)", "acc", "mchi"),
-    ("ILF", "Latinoamérica (ILF)", "acc", "ilf"), ("COLO", "Colombia (COLO)", "acc", "colo"),
-    ("^VIX", "VIX", "vix", ""), ("^TNX", "Tesoro EE.UU. 10 años", "tasa", "dgs10"), ("DX-Y.NYB", "Dólar (DXY)", "fx", "broad"), ("COP=X", "Dólar/peso colombiano", "fx", "usdcop"),
-    ("BZ=F", "Petróleo Brent", "cmd", "brent"), ("GC=F", "Oro", "cmd", "gold"), ("HG=F", "Cobre", "cmd", "copper"), ("BTC-USD", "Bitcoin", "cmd", "btc"),
+ACTIVOS = [  # (código Yahoo, nombre, tipo, id en la app, futuro fuera de la sesión de Nueva York)
+    ("^GSPC", "S&P 500", "acc", "spy", "ES=F"), ("^NDX", "Nasdaq 100", "acc", "qqq", "NQ=F"), ("^STOXX50E", "Euro Stoxx 50", "acc", "ezu", None),
+    ("^N225", "Nikkei 225", "acc", "ewj", None), ("EEM", "Emergentes (EEM)", "acc", "eem", None), ("EMXC", "Emergentes sin China (EMXC)", "acc", "emxc", None),
+    ("MCHI", "China (MCHI)", "acc", "mchi", None), ("ILF", "Latinoamérica (ILF)", "acc", "ilf", None), ("COLO", "Colombia (COLO)", "acc", "colo", None),
+    ("^VIX", "VIX", "vix", "", None), ("^TNX", "Tesoro EE.UU. 10 años", "tasa", "dgs10", None), ("DX-Y.NYB", "Dólar (DXY)", "fx", "broad", None),
+    ("COP=X", "Dólar/peso colombiano", "fx", "usdcop", None), ("EURUSD=X", "Euro/dólar", "fx", "eurusd", None), ("CNY=X", "Dólar/yuan", "fx", "usdcny", None),
+    ("BZ=F", "Petróleo Brent", "cmd", "brent", None), ("GC=F", "Oro", "cmd", "gold", None), ("HG=F", "Cobre", "cmd", "copper", None), ("BTC-USD", "Bitcoin", "cmd", "btc", None),
 ]
+def gn(q, es=True):
+    q = requests.utils.quote(q, safe="+():\"")
+    return (f"https://news.google.com/rss/search?q={q}+when:1d&hl=es-419&gl=US&ceid=US:es-419" if es
+            else f"https://news.google.com/rss/search?q={q}+when:1d&hl=en-US&gl=US&ceid=US:en")
+
+
 RSS = [  # (medio, url, ámbito)
     ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "global"),
     ("CNBC", "https://www.cnbc.com/id/20910258/device/rss/rss.html", "global"),
@@ -53,10 +60,26 @@ RSS = [  # (medio, url, ámbito)
     ("Bloomberg", "https://feeds.bloomberg.com/markets/news.rss", "global"),
     ("Investing.com", "https://www.investing.com/rss/news_25.rss", "global"),
     ("Investing.com", "https://www.investing.com/rss/news.rss", "global"),
-    ("Google Noticias", "https://news.google.com/rss/search?q=mercados+OR+bolsa+OR+Fed+OR+Wall+Street+when:1d&hl=es-419&gl=US&ceid=US:es-419", "global"),
+    ("Google Noticias", gn("mercados OR bolsa OR Fed OR \"Wall Street\""), "global"),
+    ("CNBC", "https://www.cnbc.com/id/15839135/device/rss/rss.html", "us"),
+    ("Google Noticias", gn("\"S&P 500\" OR Nasdaq OR \"Wall Street\" OR Fed OR Treasury", es=False), "us"),
+    ("Google Noticias", gn("\"Euro Stoxx\" OR \"European stocks\" OR ECB OR \"euro zone\" OR Bund", es=False), "eu"),
+    ("Google Noticias", gn("BCE OR \"zona euro\" OR \"bolsas europeas\""), "eu"),
+    ("Google Noticias", gn("\"China stocks\" OR yuan OR PBOC OR \"Hang Seng\" OR \"China economy\"", es=False), "cn"),
+    ("Google Noticias", gn("\"emerging markets\" OR Brazil OR India OR Korea OR Taiwan stocks", es=False), "em"),
+    ("Google Noticias", gn("Bovespa OR \"peso mexicano\" OR \"mercados emergentes\" OR Latinoamérica bolsas"), "em"),
     ("Google Noticias", "https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+Colcap+OR+%22Banco+de+la+Rep%C3%BAblica%22+OR+inflaci%C3%B3n)+Colombia+when:1d&hl=es-419&gl=CO&ceid=CO:es-419", "colombia"),
     ("Google Noticias", "https://news.google.com/rss/search?q=site:larepublica.co+OR+site:valoraanalitik.com+OR+site:portafolio.co+when:1d&hl=es-419&gl=CO&ceid=CO:es-419", "colombia"),
 ]
+# Regiones de la app: enfoque del texto y activo de referencia para que la app detecte si el texto quedó viejo.
+REGIONES = {
+    "global": ("GLOBAL: mercados de Estados Unidos, Europa, Asia y emergentes, tasas, dólar y materias primas; menciona Colombia solo si es relevante.", "spy"),
+    "us": ("ESTADOS UNIDOS: S&P 500, Nasdaq 100, Tesoro a 10 años, Reserva Federal, dólar, resultados de empresas y datos económicos de EE.UU.", "spy"),
+    "eu": ("ZONA EURO: Euro Stoxx 50, Banco Central Europeo, bonos europeos, euro/dólar y economía europea; conecta con EE.UU. solo si explica el movimiento.", "ezu"),
+    "cn": ("CHINA: acciones chinas (MCHI), yuan, Banco Popular de China, economía y políticas de China, tensiones comerciales.", "mchi"),
+    "em": ("EMERGENTES SIN CHINA: EMXC, Latinoamérica (ILF), Brasil, México, India, Corea, Taiwán, dólar y materias primas.", "emxc"),
+    "colombia": ("COLOMBIA: peso colombiano (dólar/peso), TES, acciones colombianas (COLCAP, COLO), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.", "colo"),
+}
 
 
 def log(*a):
@@ -69,30 +92,60 @@ def num(x, d, signo=False):
     return (("+" if x > 0 else "−" if x < 0 else "") if signo else ("−" if x < 0 else "")) + t
 
 
+NY = dt.timezone(dt.timedelta(hours=-5))  # diciembre: hora estándar del Este
+
+
+def sesion_ny():
+    n = dt.datetime.now(NY)
+    return n.weekday() < 5 and (n.hour, n.minute) >= (9, 30) and n.hour < 16
+
+
+def chart(sym, **params):
+    r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(sym)}", params=params, headers=UA, timeout=20)
+    return r.json()["chart"]["result"][0]
+
+
+def ultimo(sym):
+    """Último precio con preapertura y posmercado (como la app) y el cierre anterior de referencia."""
+    j = chart(sym, range="1d", interval="5m", includePrePost="true")
+    c = [x for x in (j["indicators"]["quote"][0].get("close") or []) if x is not None]
+    meta = j["meta"]
+    last = c[-1] if c else meta.get("regularMarketPrice")
+    prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+    ts = (j.get("timestamp") or [meta.get("regularMarketTime")])[-1]
+    return last, prev, dt.datetime.fromtimestamp(ts, dt.timezone.utc) if ts else None
+
+
 def cotizaciones():
-    out = []
-    for sym, nombre, tipo, ida in ACTIVOS:
+    """Movimientos con la misma base que la app: índices de EE.UU. en futuros fuera de la sesión de Nueva York,
+    ETF con preapertura, y la fecha del dato para no presentar el cierre de ayer como si fuera de hoy."""
+    out, ref = [], {}
+    hoy = dt.datetime.now(NY).date()
+    en_sesion = sesion_ny()
+    for sym, nombre, tipo, ida, fut in ACTIVOS:
         try:
-            r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(sym)}",
-                             params={"range": "1mo", "interval": "1d"}, headers=UA, timeout=20)
-            j = r.json()["chart"]["result"][0]
-            c = [x for x in j["indicators"]["quote"][0]["close"] if x is not None]
-            meta = j["meta"]
-            last = meta.get("regularMarketPrice") or c[-1]
-            prev = meta.get("chartPreviousClose") if len(c) < 2 else c[-2]
-            if c and abs(c[-1] - last) / max(1e-9, abs(last)) > 1e-6:
-                prev = c[-1]  # el último cierre ya es de ayer: hoy va en curso
+            usa = fut if (fut and not en_sesion) else sym
+            last, prev, ts = ultimo(usa)
+            d = chart(sym, range="1mo", interval="1d")
+            c = [x for x in d["indicators"]["quote"][0]["close"] if x is not None]
             wk = c[-6] if len(c) >= 6 else c[0]
             mo = c[0]
-            # Texto ya en formato colombiano (coma decimal, signo explícito) para que el modelo lo copie sin errores.
+            base = "futuro" if usa != sym else ""
+            viejo = ts is not None and ts.astimezone(NY).date() < hoy and tipo != "cmd"
+            etq = "cierre anterior" if viejo else ("futuro, hoy" if base else "hoy")
+            nm = f"{nombre} ({'futuro' if base else 'índice'})" if fut else nombre
             if tipo == "tasa":  # rendimiento en %: los cambios van en puntos básicos
-                out.append(f"[{ida}] {nombre}: {num(last, 2)} %; hoy {num((last - prev) * 100, 0, True)} pb, 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
+                out.append(f"[{ida}] {nm}: {num(last, 2)} %; {etq} {num((last - prev) * 100, 0, True)} pb, 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
+                ref[ida] = (last - prev) / 100
             else:
-                out.append(f"[{ida or '-'}] {nombre}: {num(last, 2)}; hoy {num((last / prev - 1) * 100, 2, True)} %, 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
+                ch = (last / prev - 1) * 100
+                out.append(f"[{ida or '-'}] {nm}: {num(last, 2)}; {etq} {num(ch, 2, True)} %, 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
+                if ida:
+                    ref[ida] = round(ch, 3)
         except Exception as e:  # noqa: BLE001
             log("cotización", sym, e)
-        time.sleep(0.4)
-    return out
+        time.sleep(0.3)
+    return out, ref
 
 
 def agenda():
@@ -150,7 +203,7 @@ def titulares():
             vistos.add(k)
             out.append({"id": len(out) + 1, "medio": fuente, "titulo": t, "resumen": desc if desc and desc.lower() != t.lower() else "", "hora": hora, "url": link, "ambito": ambito})
             n += 1
-            if n >= (14 if ambito == "global" else 12):
+            if n >= 12:
                 break
     return out
 
@@ -163,6 +216,8 @@ Reglas:
 - Atribuye una causa solo si un titular la explica; si no, di que el movimiento acompaña a otro o que no hay una causa clara.
 - Ignora titulares que no tengan relación con los mercados financieros o la economía.
 - «vigilar» sale de la AGENDA (con su día) o de riesgos concretos de los titulares.
+- «hoy» es la sesión en curso. Si una cifra de MOVIMIENTOS dice «cierre anterior», preséntala como el cierre de la sesión anterior, no como hoy. Las cifras «futuro, hoy» son los futuros en la preapertura de hoy.
+- No opines sobre si los mercados están baratos o caros, ni sobre el apetito por riesgo, la tendencia o el nivel de riesgo: la app los muestra con sus propios indicadores y horizontes.
 - Escribe con tus propias palabras: no copies frases de los titulares. Cita las fuentes por su número.
 - Responde SOLO con un objeto JSON válido, sin texto adicional."""
 
@@ -173,7 +228,7 @@ ESQUEMA = """{
  "implicaciones": [{"mercado": "nombre corto", "texto": "una o dos frases"}],
  "vigilar": ["evento o riesgo concreto de los próximos días (máximo 3)"],
  "fuentes": [números de los titulares usados],
- "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras, respetando el signo de su variación de hoy (si es + subió, si es − bajó); si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 6 a 8 activos con movimientos más notables; solo en el enfoque GLOBAL; en COLOMBIA deja la lista vacía),
+ "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras, respetando el signo de su variación (si es + subió, si es − bajó); si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 4 a 8 activos del enfoque con movimientos más notables),
  "locucion": "el mismo análisis escrito para ser escuchado en unos 90 segundos (220 a 260 palabras): frases cortas, sin abreviaturas ni siglas difíciles (di «Estados Unidos», «puntos básicos», «el índice S and P quinientos»), cifras redondeadas a un decimal y escritas como se dicen (por ejemplo, «uno coma cinco por ciento»), sin listas ni paréntesis, con una apertura del tipo «Esto es El mercado hoy» y un cierre breve"
 }"""
 
@@ -190,7 +245,7 @@ def ingles(t):
 def coherente(x, mov):
     """Descarta un «por qué se movió» que contradice el signo del movimiento del día (p. ej., «cayó» si subió)."""
     linea = next((m for m in mov if m.startswith(f"[{x['id']}]")), "")
-    m = re.search(r"hoy ([+−-])", linea)
+    m = re.search(r"(?:hoy|anterior) ([+−-])", linea)
     if not m:
         return True
     sube = m.group(1) == "+"
@@ -205,11 +260,9 @@ def coherente(x, mov):
 
 
 def pedir(ambito, mov, agen, heads):
-    foco = ("GLOBAL: mercados de Estados Unidos, Europa, Asia y emergentes, tasas, dólar y materias primas; menciona Colombia solo si es relevante."
-            if ambito == "global" else
-            "COLOMBIA: peso colombiano (dólar/peso), TES, acciones colombianas (COLCAP, GXG), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.")
-    hs = [h for h in heads if h["ambito"] == ambito] + ([h for h in heads if h["ambito"] == "global"][:8] if ambito == "colombia" else [])
-    hs = hs[:16]
+    foco = REGIONES[ambito][0]
+    propios = [h for h in heads if h["ambito"] == ambito]
+    hs = (propios + [h for h in heads if h["ambito"] == "global"])[:16] if ambito != "global" else propios[:16]
     datos = {
         "fecha_hora_colombia": dt.datetime.now(COT).strftime("%A %d de %B de %Y, %H:%M"),
         "enfoque": foco,
@@ -311,47 +364,108 @@ def publicar_audio(archivos):
 
 
 # ------------------------------------------------------------------ principal
-def main():
+# El flujo de GitHub corre una tarea por región en paralelo (--region) y luego las une (--unir), para que las seis
+# regiones tengan su texto y su audio en unos 15 minutos. --revisar decide si hace falta correr (texto de menos de
+# 50 minutos: no), porque GitHub no garantiza las corridas programadas y por eso se programan varias.
+PARCIAL = Path("/tmp/parcial")
+
+
+def revisar():
+    try:
+        j = json.loads(SALIDA.read_text())
+        age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(j["generado"].replace("Z", "+00:00"))).total_seconds() / 60
+    except Exception:  # noqa: BLE001
+        age = 1e9
+    forzar = os.environ.get("FORZAR") == "1"
+    correr = forzar or age > 50
+    log(f"último texto hace {age:.0f} min · correr: {correr}")
+    with open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a") as f:
+        f.write(f"correr={'true' if correr else 'false'}\n")
+    return 0
+
+
+def una_region(ambito):
     t0 = time.time()
-    previo = json.loads(SALIDA.read_text()) if SALIDA.exists() else {}
-    mov = cotizaciones()
+    mov, ref = cotizaciones()
     agen = agenda()
     heads = titulares()
-    log(f"movimientos {len(mov)} · agenda {len(agen)} · titulares {len(heads)}")
+    log(f"{ambito}: movimientos {len(mov)} · agenda {len(agen)} · titulares {len(heads)}")
     for m in mov:
         log("  ", m)
-    if len(mov) < 6 or len(heads) < 6:
-        log("datos insuficientes: se conserva el archivo anterior")
-        return 0
-    res = {"v": 1, "generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "fuentes_rss": sorted({h["medio"] for h in heads})}
-    for ambito in ("global", "colombia"):
-        try:
-            res[ambito] = pedir(ambito, mov, agen, heads)
-            log(ambito, "·", res[ambito]["modelo"], "·", res[ambito]["titular"])
-        except Exception as e:  # noqa: BLE001
-            log(ambito, "sin síntesis:", e)
-            if previo.get(ambito):
-                res[ambito] = previo[ambito]
-                res[ambito]["viejo"] = True
-    if not res.get("global") and not res.get("colombia"):
+    PARCIAL.mkdir(exist_ok=True)
+    if len(mov) < 6 or len([h for h in heads if h["ambito"] in (ambito, "global")]) < 6:
+        log("datos insuficientes")
         return 0
     try:
-        textos = {k: (res[k]["locucion"], VOZ) for k in ("global", "colombia") if res.get(k) and not res[k].get("viejo")}
-        if os.environ.get("MUESTRAS") == "1" and res.get("global"):
-            for v in ("ef_dora", "em_alex", "em_santa"):
-                textos[f"muestra_{v}"] = (res["global"]["locucion"], v)
-        if textos:
-            arch = a_voz(textos)
-            sha = publicar_audio(arch)
-            res["audio"] = {k: {"url": f"https://raw.githubusercontent.com/leomila75-svg/brujula-datos/{sha}/{k}.mp3", "seg": s} for k, (_, s) in arch.items()}
-            res["voz"] = VOZ
+        j = pedir(ambito, mov, agen, heads)
+    except Exception as e:  # noqa: BLE001
+        log(ambito, "sin síntesis:", e)
+        return 0
+    rid = REGIONES[ambito][1]
+    j["ref"] = {"id": rid, "chg": ref.get(rid)}
+    j["generado"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    j["fuentes_rss"] = sorted({h["medio"] for h in heads if h["ambito"] in (ambito, "global")})
+    log(ambito, "·", j["modelo"], "·", j["titular"])
+    try:
+        arch = a_voz({ambito: (j["locucion"], VOZ)})
+        if ambito in arch:
+            Path(arch[ambito][0]).replace(PARCIAL / f"{ambito}.mp3")
+            j["seg_audio"] = arch[ambito][1]
     except Exception as e:  # noqa: BLE001
         log("audio no disponible:", e)
-    res["seg"] = round(time.time() - t0, 1)
+    j["seg"] = round(time.time() - t0, 1)
+    (PARCIAL / f"{ambito}.json").write_text(json.dumps(j, ensure_ascii=False))
+    return 0
+
+
+def unir(carpeta):
+    """Une los resultados de las regiones con el archivo anterior y publica todos los audios en la rama «audio»."""
+    carpeta = Path(carpeta)
+    previo = json.loads(SALIDA.read_text()) if SALIDA.exists() else {}
+    res = {"v": 2, "voz": VOZ}
+    nuevos = 0
+    for k in REGIONES:
+        f = next(carpeta.rglob(f"{k}.json"), None)
+        if f:
+            res[k] = json.loads(f.read_text()); nuevos += 1
+        elif previo.get(k):
+            res[k] = {**previo[k], "viejo": True}
+    if not nuevos:
+        log("ninguna región nueva: se conserva el archivo anterior")
+        return 0
+    res["generado"] = max(res[k]["generado"] for k in REGIONES if res.get(k) and res[k].get("generado")) if any(res.get(k, {}).get("generado") for k in REGIONES) else dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    res["fuentes_rss"] = sorted({m for k in REGIONES if res.get(k) for m in res[k].get("fuentes_rss", [])})
+    # Audios: los nuevos y, para las regiones sin texto nuevo, los de la corrida anterior (la rama se reemplaza).
+    arch = {}
+    for k in REGIONES:
+        f = next(carpeta.rglob(f"{k}.mp3"), None)
+        if f and res.get(k) and not res[k].get("viejo"):
+            arch[k] = (f, res[k].get("seg_audio"))
+        elif (previo.get("audio") or {}).get(k):
+            try:
+                r = requests.get(previo["audio"][k]["url"], timeout=30)
+                if r.ok and len(r.content) > 1000:
+                    tmp = Path(f"/tmp/prev_{k}.mp3"); tmp.write_bytes(r.content)
+                    arch[k] = (tmp, previo["audio"][k].get("seg"))
+            except Exception as e:  # noqa: BLE001
+                log("audio previo", k, e)
+    if arch:
+        try:
+            sha = publicar_audio(arch)
+            res["audio"] = {k: {"url": f"https://raw.githubusercontent.com/leomila75-svg/brujula-datos/{sha}/{k}.mp3", "seg": s} for k, (_, s) in arch.items()}
+        except Exception as e:  # noqa: BLE001
+            log("no se pudo publicar el audio:", e)
+            res["audio"] = previo.get("audio")
     SALIDA.write_text(json.dumps(res, ensure_ascii=False, indent=1))
-    log("listo en", res["seg"], "s")
+    log("regiones nuevas:", nuevos, "· audios:", sorted(arch))
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    if "--revisar" in sys.argv:
+        sys.exit(revisar())
+    if "--region" in sys.argv:
+        sys.exit(una_region(sys.argv[sys.argv.index("--region") + 1]))
+    if "--unir" in sys.argv:
+        sys.exit(unir(sys.argv[sys.argv.index("--unir") + 1]))
+    print("uso: --revisar | --region R | --unir CARPETA")

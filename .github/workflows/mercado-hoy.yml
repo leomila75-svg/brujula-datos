@@ -1,17 +1,17 @@
 name: El mercado hoy (síntesis con IA y voz)
+# Un texto y un audio por región (Global, EE.UU., Zona euro, China, Emergentes sin China y Colombia), escritos en
+# paralelo. GitHub no garantiza las corridas programadas, por eso se programa cada hora: la primera tarea revisa si el
+# último texto tiene más de 50 minutos y, si no, no corre nada más.
 on:
   schedule:
-    - cron: "41 11 * * 1-5"   # 6:41 a. m. Bogotá: antes de la apertura, con Asia y Europa
-    - cron: "12 14 * * 1-5"   # 9:12 a. m. Bogotá: primera hora de Wall Street
-    - cron: "13 17 * * 1-5"   # 12:13 p. m. Bogotá: mediodía
-    - cron: "38 21 * * 1-5"   # 4:38 p. m. Bogotá: cierre de EE.UU.
-    - cron: "21 14 * * 6"     # sábado 9:21 a. m.: balance de la semana
+    - cron: "41 10-21 * * 1-5"   # cada hora de 5:41 a. m. a 4:41 p. m. de Bogotá, de lunes a viernes
+    - cron: "21 14 * * 6"        # sábado 9:21 a. m.: balance de la semana
   workflow_dispatch:
     inputs:
-      muestras:
-        description: "Generar también muestras de las tres voces (Dora, Álex, Santa)"
+      forzar:
+        description: "Escribir de nuevo aunque el último texto sea reciente"
         type: boolean
-        default: false
+        default: true
   push:
     branches: [main]
     paths: [scripts/mercado_hoy.py, .github/workflows/mercado-hoy.yml]
@@ -20,15 +20,34 @@ permissions:
 concurrency:
   group: mercado-hoy
   cancel-in-progress: false
+env:
+  LLM_ARCHIVO: Qwen_Qwen3-8B-Q4_K_M.gguf
+  LLM_REPO: bartowski/Qwen_Qwen3-8B-GGUF
+  LLM_NOMBRE: Qwen3-8B
 jobs:
-  sintesis:
+  revisar:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 5
+    outputs:
+      correr: ${{ steps.r.outputs.correr }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        env:
+          FORZAR: ${{ (github.event_name != 'schedule' && (github.event_name == 'push' || inputs.forzar)) && '1' || '0' }}
+        run: pip install -q requests && python -u scripts/mercado_hoy.py --revisar
+
+  region:
+    needs: revisar
+    if: needs.revisar.outputs.correr == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [global, us, eu, cn, em, colombia]
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      LLM_ARCHIVO: Qwen_Qwen3-8B-Q4_K_M.gguf
-      LLM_REPO: bartowski/Qwen_Qwen3-8B-GGUF
-      LLM_NOMBRE: Qwen3-8B
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,7 +65,7 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: kokoro-82m-v1
-      # Modelo abierto que escribe la síntesis sin cuentas (Qwen3 8B con llama.cpp ; respaldo si hay clave de Gemini).
+      # Modelo abierto que escribe la síntesis sin cuentas (Qwen3 8B con llama.cpp; respaldo si hay clave de Gemini).
       - name: llama.cpp
         env:
           GH_TOKEN: ${{ github.token }}
@@ -65,20 +84,43 @@ jobs:
         run: |
           mkdir -p ~/modelos
           [ -s ~/modelos/$LLM_ARCHIVO ] || curl -sSL --retry 3 -o ~/modelos/$LLM_ARCHIVO https://huggingface.co/$LLM_REPO/resolve/main/$LLM_ARCHIVO
-          ls -la ~/modelos
           chmod +x "$SRV"
           LD_LIBRARY_PATH="$(dirname "$SRV")" nohup "$SRV" -m ~/modelos/$LLM_ARCHIVO -c 8192 -t 4 --port 8080 > /tmp/llama.log 2>&1 &
           for i in $(seq 1 90); do curl -sf http://127.0.0.1:8080/health > /dev/null && break; sleep 2; done
-          curl -s http://127.0.0.1:8080/health; tail -3 /tmp/llama.log
+          curl -s http://127.0.0.1:8080/health; tail -2 /tmp/llama.log
       - name: Síntesis y audio
         env:
           LLM_LOCAL: http://127.0.0.1:8080
-          MUESTRAS: ${{ inputs.muestras && '1' || '0' }}
-        run: python -u scripts/mercado_hoy.py 2>&1 | tee /tmp/mercado_hoy.log
+        run: |
+          mkdir -p /tmp/parcial
+          python -u scripts/mercado_hoy.py --region ${{ matrix.region }} 2>&1 | tee /tmp/parcial/log-${{ matrix.region }}.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: parcial-${{ matrix.region }}
+          path: /tmp/parcial
+          if-no-files-found: ignore
+          retention-days: 2
+
+  unir:
+    needs: [revisar, region]
+    if: always() && needs.revisar.outputs.correr == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: parcial-*
+          path: /tmp/todos
+      - name: Unir y publicar audios
+        run: |
+          pip install -q requests
+          python -u scripts/mercado_hoy.py --unir /tmp/todos 2>&1 | tee /tmp/unir.txt
+          cat /tmp/todos/*/log-*.txt /tmp/unir.txt > datos/mercado_hoy.log 2>/dev/null || cp /tmp/unir.txt datos/mercado_hoy.log
       - name: Guardar
         if: always()
         run: |
-          cp /tmp/mercado_hoy.log datos/mercado_hoy.log 2>/dev/null || true
           git config user.name "brujula-bot"
           git config user.email "brujula-bot@users.noreply.github.com"
           for f in datos/mercado_hoy.json datos/mercado_hoy.log; do [ -f "$f" ] && git add "$f"; done
