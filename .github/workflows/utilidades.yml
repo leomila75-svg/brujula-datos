@@ -29,9 +29,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests pypdf pandas openpyxl
-      - name: Historia MSCI (P/U de 12 meses)
-        if: ${{ inputs.historia_msci }}
-        run: python -u scripts/actualizar.py --msci-pe
+      - name: Historia MSCI (P/U de 12 meses; una vez, o si se pide)
+        run: |
+          if [ "${{ inputs.historia_msci }}" = "true" ] || ! python -c "import json,sys; sys.exit(0 if '_capturas_pe' in json.load(open('datos/crudos/pe_msci.json')) else 1)"; then
+            python -u scripts/actualizar.py --msci-pe
+          fi
       - name: Utilidades
         run: python -u scripts/utilidades.py 2>&1 | tee /tmp/utilidades.log
       - name: Guardar
