@@ -173,7 +173,7 @@ ESQUEMA = """{
  "implicaciones": [{"mercado": "nombre corto", "texto": "una o dos frases"}],
  "vigilar": ["evento o riesgo concreto de los próximos días (máximo 3)"],
  "fuentes": [números de los titulares usados],
- "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras; si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 6 a 8 activos con movimientos más notables; solo en el enfoque GLOBAL; en COLOMBIA deja la lista vacía),
+ "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras, respetando el signo de su variación de hoy (si es + subió, si es − bajó); si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 6 a 8 activos con movimientos más notables; solo en el enfoque GLOBAL; en COLOMBIA deja la lista vacía),
  "locucion": "el mismo análisis escrito para ser escuchado en unos 90 segundos (220 a 260 palabras): frases cortas, sin abreviaturas ni siglas difíciles (di «Estados Unidos», «puntos básicos», «el índice S and P quinientos»), cifras redondeadas a un decimal y escritas como se dicen (por ejemplo, «uno coma cinco por ciento»), sin listas ni paréntesis, con una apertura del tipo «Esto es El mercado hoy» y un cierre breve"
 }"""
 
@@ -185,6 +185,23 @@ ES = set("el la los las de del y en que por con para se una un su al es como má
 def ingles(t):
     w = re.findall(r"[a-záéíóúñ]+", t.lower())
     return sum(x in EN for x in w) > sum(x in ES for x in w)
+
+
+def coherente(x, mov):
+    """Descarta un «por qué se movió» que contradice el signo del movimiento del día (p. ej., «cayó» si subió)."""
+    linea = next((m for m in mov if m.startswith(f"[{x['id']}]")), "")
+    m = re.search(r"hoy ([+−-])", linea)
+    if not m:
+        return True
+    sube = m.group(1) == "+"
+    t = x["texto"].lower()
+    baja_txt = re.search(r"\b(cay|baj|perdi|cae|retroced|se desvaloriz|se debilit)", t)
+    sube_txt = re.search(r"\b(subi|sube|gan[oó]|avanz|repunt|se valoriz|se fortalec)", t)
+    if sube and baja_txt and not sube_txt:
+        return False
+    if not sube and sube_txt and not baja_txt:
+        return False
+    return True
 
 
 def pedir(ambito, mov, agen, heads):
@@ -231,7 +248,7 @@ def pedir(ambito, mov, agen, heads):
                 ids = {a[3] for a in ACTIVOS if a[3]}
                 j["porque"] = [{"id": str(x.get("id", "")).strip("[] ").lower(), "texto": str(x.get("texto", "")).strip()}
                                for x in (j.get("porque") or []) if isinstance(x, dict)]
-                j["porque"] = [x for x in j["porque"] if x["id"] in ids and x["texto"]][:10]
+                j["porque"] = [x for x in j["porque"] if x["id"] in ids and x["texto"] and coherente(x, mov)][:10]
                 j["modelo"] = prov["nombre"]
                 return j
             except Exception as e:  # noqa: BLE001
