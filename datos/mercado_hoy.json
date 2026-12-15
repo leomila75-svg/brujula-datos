@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-15T00:10:30Z",
+ "generado": "2026-12-15T00:26:35Z",
  "fuentes_rss": [
   "Bloomberg",
   "Bloomberg Línea",
@@ -9,11 +9,11 @@
   "Clarin.com",
   "Diario del Cauca",
   "EL CEO",
+  "El Colombiano",
   "El Comercio Perú",
   "El Espectador",
   "El Nuevo Siglo",
   "El Tiempo Latino",
-  "ElOriente.com",
   "Expansión",
   "FXStreet",
   "HolaNews",
@@ -28,34 +28,27 @@
   "Revista Semana",
   "TradingView",
   "Valora Analitik",
+  "Yahoo",
   "Yahoo Finanzas"
  ],
  "global": {
-  "titular": "Earnings beat and AI developments weigh on tech, inflation concerns push dollar higher",
-  "resumen": "Oracle superó sus ganancias y pronósticos, mientras que avances en IA afectaron a las tecnológicas. El dólar subió en respuesta a preocupaciones inflacionarias.",
+  "titular": "Earnings report de Oracle impacta al mercado de acciones",
+  "resumen": "Oracle superó las expectativas en su informe trimestral, lo que impulsó a las acciones tecnológicas, pero el mercado de acciones globales mostró debilidad.",
   "parrafos": [
-   "El S&P 500 cayó un 1,15% y el Nasdaq 100 un 1,37%, afectados por resultados corporativos y avances en IA. El dólar subió un 0,4% y el petróleo Brent bajó un 0,41%. La inflación persiste y el BCE podría subir las tasas en diciembre.",
-   "Oracle superó sus ganancias y pronósticos, impulsado por un aumento del 80% en las ventas de nube. Google renovó su agente de IA Gemini para competir mejor. Trump Media aprobó una fusión con una empresa de fusión nuclear. Estos avances en IA afectaron a las tecnológicas, que sufrieron caídas en sus valores.",
-   "La persistente inflación y las expectativas de subidas de tasas por parte del BCE impulsaron el dólar, que subió un 2,3% en lo que va de mes. La volatilidad en el mercado petrolero y la incertidumbre en el Strait of Hormuz mantuvieron a los precios del petróleo bajos. El oro cayó un 1,58%, afectado por la fortaleza del dólar y expectativas de subidas de tasas en Estados Unidos."
+   "El S&P 500 cayó 1.15% y el Nasdaq 100 1.37%, mientras que el Euro Stoxx 50 se mantuvo estable.",
+   "Oracle reportó un aumento de 80% en sus ingresos de nube, superando las expectativas de los analistas. Sin embargo, el mercado global mostró debilidad debido a preocupaciones sobre tasas de interés y la economía global.",
+   "La debilidad en el mercado global podría afectar la confianza de los inversores y la inversión en activos de riesgo."
   ],
   "implicaciones": [
    {
-    "mercado": "Acciones",
-    "texto": "Las tecnológicas sufrieron caídas en sus valores debido a resultados corporativos y avances en IA."
-   },
-   {
-    "mercado": "Dólar",
-    "texto": "El dólar subió en respuesta a preocupaciones inflacionarias, lo que podría afectar a las inversiones en mercados emergentes."
-   },
-   {
-    "mercado": "Petrolero",
-    "texto": "La volatilidad en el mercado petrolero y la incertidumbre en el Strait of Hormuz mantuvieron a los precios del petróleo bajos."
+    "mercado": "mercado de acciones globales",
+    "texto": "La debilidad en el mercado de acciones globales podría afectar la confianza de los inversores y la inversión en activos de riesgo."
    }
   ],
   "vigilar": [
    "Decisión de tasas del BCE",
-   "PMI manufacturero y de servicios de Francia y Alemania",
-   "Fusión nuclear de Trump Media"
+   "Rueda de prensa del BCE",
+   "PMI manufacturero y de servicios en Francia y Alemania"
   ],
   "fuentes": [
    {
@@ -115,27 +108,35 @@
     "hora": "14/12 15:12"
    }
   ],
-  "locucion": "Esto es El mercado hoy. Oracle superó sus ganancias y pronósticos, impulsado por un aumento del 80% en las ventas de nube. Google renovó su agente de IA Gemini para competir mejor. Trump Media aprobó una fusión con una empresa de fusión nuclear. Estos avances en IA afectaron a las tecnológicas, que sufrieron caídas en sus valores. El S&P 500 cayó un 1,15% y el Nasdaq 100 un 1,37%. El dólar subió un 2,3% en lo que va de mes en respuesta a preocupaciones inflacionarias. La volatilidad en el mercado petrolero y la incertidumbre en el Strait of Hormuz mantuvieron a los precios del petróleo bajos. La persistente inflación y las expectativas de subidas de tasas por parte del BCE impulsaron el dólar. La decisión de tasas del BCE, los PMI manufacturero y de servicios de Francia y Alemania, y la fusión nuclear de Trump Media son eventos a vigilar en los próximos días. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. Oracle superó las expectativas en su informe trimestral, lo que impulsó a las acciones tecnológicas, pero el mercado de acciones globales mostró debilidad. El S&P 500 cayó 1.15%, el Nasdaq 100 1.37%, y el Euro Stoxx 50 se mantuvo estable. Oracle reportó un aumento de 80% en sus ingresos de nube, superando las expectativas de los analistas. Sin embargo, el mercado global mostró debilidad debido a preocupaciones sobre tasas de interés y la economía global. La debilidad en el mercado global podría afectar la confianza de los inversores y la inversión en activos de riesgo. El BCE tomará una decisión sobre las tasas de interés el 17 de diciembre, y se espera que suba a 2.90%. Además, se publicarán PMI manufacturero y de servicios en Francia y Alemania. Esto es El mercado hoy.",
   "modelo": "Qwen2.5-7B-Instruct"
  },
  "colombia": {
-  "titular": "Dólar sube en Colombia, inflación y reforma tributaria generan incertidumbre",
-  "resumen": "El dólar en Colombia cerró subiendo 2.73% a 3.513.49 pesos, influenciado por expectativas de reforma tributaria y inflación. La tasa de interés y la decisión del BCE también son factores clave.",
+  "titular": "Dólar sube en Colombia por reforma tributaria, inflación baja en el mundo",
+  "resumen": "El dólar en Colombia subió a $3.513,49, impulsado por expectativas de reforma tributaria. La inflación global sigue bajando, afectando a activos como el petróleo.",
   "parrafos": [
-   "El dólar en Colombia cerró subiendo 2.73% a 3.513.49 pesos, su nivel más alto en un mes.",
-   "Esta subida se debe a la incertidumbre generada por la reforma tributaria y la inflación, que ha elevado las expectativas de ajustes monetarios. Además, la decisión de tasas del BCE y el comportamiento de la inflación internacional también influyen.",
-   "Estas fluctuaciones pueden afectar la estabilidad de la moneda y la rentabilidad de inversiones en pesos."
+   "El dólar en Colombia cerró en $3.513,49, subiendo 2,73 por ciento. La reforma tributaria genera expectativas de mejoras en la economía, impulsando la divisa. La inflación global sigue en declive, con el Brent bajando 6,06 por ciento en la semana.",
+   "La inflación global sigue en declive, con el Brent bajando 6,06 por ciento en la semana. La decisión de tasas del BCE el 17 de diciembre podría ser crucial. La inflación en el mundo afecta a activos como el petróleo, que bajó 8,65 por ciento en el mes.",
+   "Estos movimientos reflejan la volatilidad en el mercado global, con el petróleo y la inflación como factores clave. La reforma tributaria en Colombia podría impulsar la economía y el dólar, mientras que la decisión del BCE podría influir en tasas y activos globales."
   ],
   "implicaciones": [
    {
     "mercado": "peso colombiano",
-    "texto": "Las subidas del dólar podrían afectar la estabilidad del peso y la rentabilidad de inversiones en pesos."
+    "texto": "El dólar subiendo puede presionar al peso colombiano, afectando la estabilidad monetaria."
+   },
+   {
+    "mercado": "acciones colombianas",
+    "texto": "La reforma tributaria podría impulsar las acciones colombianas, pero la volatilidad global podría generar incertidumbre."
+   },
+   {
+    "mercado": "inflación",
+    "texto": "La inflación global bajando podría beneficiar a Colombia, reduciendo la presión inflacionaria."
    }
   ],
   "vigilar": [
-   "Decisión de tasas del BCE",
-   "PMI manufacturero y de servicios de Francia y Alemania",
-   "Reforma tributaria en Colombia"
+   "Decisión de tasas del BCE el 17 de diciembre",
+   "PMI manufacturero y servicios en Francia y Alemania el 16 de diciembre",
+   "Reformas tributarias en Colombia"
   ],
   "fuentes": [
    {
@@ -161,65 +162,65 @@
    },
    {
     "n": 68,
-    "medio": "Caracol Radio",
-    "titulo": "Precio del dólar HOY, 14 de diciembre 2026 en Colombia: ¿Cómo abre la divisa esta semana?",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFJ5VWVnbTIwczhlVC1lZEo0amVqd1RjVEdzRkctRy1nMUdNbWJsb1V4d2lXcTZ6bkpkWTRETEF5RVhqMUw1Vm5lWmxXUmxkSER3Rm5iWS1lQmdfMU8xdzJmQXlLRkNadEJpZWthOUVEd19pUV91OUtoTjFiWVZydDh0UmpKZTBMZ3JUUFZCZktfZE1mV09fZWJ4RF8xUVJPY0ZoXzdCSGRjbWxsOWtLY3JmbVJ4Q213MlY2QtIB0AFBVV95cUxQVF9FVzc1aENIZ2wzZzJETk1ETWF4M0xyR1lXUTJuYjBqR3Y4bnlhRG40LWtGOG12UUpjZzMtYzZEeHc2WjE2RmNVRDVUR2ZyNW9PLUREdmZoX3Z6NzNOMGhaRVBnNE82V2NOekV4ZjVQT29FU3drS2JSRTlwa3FZY2VuVG5rR292Z1Z6V1o2MndJbS1zdmlaQUYzTTdZOE9wTExsYTNHaUswUm96ZmxHcF9uWG9uc2tzQ1FhY2xxTEh0b0pHNkt1Tk9qWGVXTVJ1?oc=5",
-    "hora": "14/12 09:06"
-   },
-   {
-    "n": 69,
     "medio": "Revista Semana",
     "titulo": "Precio del dólar hoy en Colombia: así se mueve la divisa y cuánto pagan las casas de cambio",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR05EVTBHYlFYRnVBUmhkdGEzTUdqYjNkejNKMjRZWkdBa3NQOXBBUWl1RzNBekFzV1JDRWJJMDdOVUZ3aVBzQ21MZHBYVEU4aGx6MlVDVHdxcFBzSHZxTDBOQ3V5TWRxV0xjRW1SeDJrbmkzR0JlMi11MVdUNVo2bFlMN3ctRzdoSk1Pb1ZDZXRnWWhDUFJCdHZ5dFpNMG9nQ3dXZ3g2eWpYaG9iV3NKdHJxblQxZlZSaGxZZ0R5dkprTHFWWlRlUUJNZmxXVng3Nlh6cjUzeTFoYUlPd1liRGxjZVZYeE940gHuAUFVX3lxTE1HdGR5cWFXYVdGamxMNEVGcDNIbUhxYmQyQ1Q0ZmM1cEV0VVY2U0NfNUhEZXpWajRPNm5zem8wVE9MeEhIRjhTR2Z6QUZFTGNQcUtheWZFell3cFNPZTAzYzFJY002bDZfRXc5SXdQc282cmpuWXpDaVdfLUMzNmZHMjVXeVE1c1E1U0dCZUk4cVctNXA0bjNrNzFwc2VMd0lKckxfS2lzMHc2OWJRQk0wVGNsVUlkUFhMRVprTVJTQ1ltX0NXYjJLbExsa3FyTFhmWHdvU292b0lkUkhOWS16Nlhab21RZ0dGaFlwbmc?oc=5",
     "hora": "14/12 10:50"
    },
    {
-    "n": 70,
+    "n": 69,
     "medio": "El Comercio Perú",
     "titulo": "Precio del Dólar en Colombia hoy, lunes 14 de diciembre 2026: TRM, compra y venta, tipo de cambio USD a COP",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNE5wdUV3VHcwX01oY0pvbUpEanpGM0NpdjkzUHlUSUtia2JGb2NOYVNyUWo0cEw3ZXdyRklfTC1jYll1cy1oQW9aeFJXbW0yYjQ4NTNCb01hTjZPd2FTdFN0TlE1bUVNR214dkk4Sm13amJ0aTRhMlBleEFWYl9uVFlLbXlzWG13Ul9Dbzh0ZEVPdWtDaDFnRUhyQmNhUGhNV2EwQy0ybVhYRHF0N0VRaThscTVWbW5wdzVYYU1oaXVtVUVWb3B4ME9kcFlPcTFpMW5uekoyZ0IxSGdVWDgtaUJub1Y5UHBTbGw0ck5KRnJwOGJl?oc=5",
     "hora": "14/12 17:15"
    },
    {
-    "n": 72,
+    "n": 70,
     "medio": "Metropolitano",
     "titulo": "Dólar en Colombia vuelve a subir y supera los $3.500: reforma tributaria genera expectativa en los mercados",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHVyc2dYNk5rOVdpRjlGM3gwLWFwM0IwbHlCbFUxT1BsQ0FjRnBWT3hDM3c1TmdrV0dZSlpkNlNVaEZTM2FOeTJ3M1VxdWVGYmZwbk5yNzdFTzZnNVo1c1dBSC1mMEFFZEwyWE50NFU1LVc5dXZlSTU3RXZDdDRqcUFwZVM4OWhYRERR?oc=5",
     "hora": "14/12 11:30"
    },
    {
-    "n": 73,
+    "n": 71,
+    "medio": "FXStreet",
+    "titulo": "Precio del Dólar en Colombia hoy 14 de diciembre: El Peso colombiano se deprecia al inicio de la semana de la decisión de tasas del Banco de la República",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWTBEbE1CaWFXYmRSNGpub3M1QmtJX0ZUcTVuOGhxNE50SmUxZnVCcVpIV05RSmZLdjlTRkNobERHbkdQNVlpWjhZaV9WYnZrZTVhUENNV1g4YUw2d2JHcE1uOG9TMEVNaEtCd2lHWm5ZTEtvMmRpbnVfSUU1bXZJWHVQemoxSDFhZHlQSWZ5WkRVaUhPMlRlUlN6d1lRT29BNWZCWXFjY2pQSzA3emllRVJodENTeHZVOEFraUNLMEZGOV9BZXBURGk2ajl4aktNbWNtNFJsS2drZW9yWVBNZGtXNVpLbk00U3NKVHltVEZQZ0o5cTZrQ21LUXJ1RmZiTDB0T3gxVk5hYlRqazktdkdURHRKeUItcGVmRjVPQQ?oc=5",
+    "hora": "14/12 09:50"
+   },
+   {
+    "n": 72,
     "medio": "Portafolio.co",
     "titulo": "Ley de Rescate y tasa de interés pondrá a prueba al dólar: así podría reaccionar la divisa esta semana en Colombia",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUGRBVGNLNERyNzd1MDdpYVZieTlyYlJtMXNBSVZBdVNuWjFORXhGNzFsOGc4ZW9TX3Q2c0VZbDNwM2ItTmZkUEwxenRzLWhQcDRqekZYazM0dUc5Q3I3T0xuYVBTYUxRNVhYNUtmZHQ4SC1vMWtsNlRvTHdWbmtIbi1iN0ZhSjNVOUpUd2U0ZWJkejVaZDBLVTYxLXZ5ckFMR0Q3SzZ0VThkWlFnSFNJSm1kdU5zXzZkSlZLTFl2R0MxV1ZxZmp1YllwU09wMXB4Zkw1SkxJS2VCaGlxaE9fYmJpeXhRdTk3azZwaDBCdGFhWFV4eU5N0gH8AUFVX3lxTE9BQjluTHM1SWFKNGVmZVdUd1lpekNrMFB5X09xR2RJclNmM0szdG83ZDBOYUxnSG5RSDNjc3hQc083LTFpaXJyYmZUZm9tWEJTUFltcTJFVUEtT3hRVUVFbm5CMGNXRHNiRl9IX25TRGo1OG13VENuZWhuOUhiUXlEVjM5My1KOGg1OHBfd0dpMk0wWUlKYlZGR1JQYkluTDFxaU1Sb0lFbHZLNm85eFNXb3lVSnlnSXlha0xuM3NjMlFEb0drbGFQN09lNG96eUVwcFdlLU1ObTBjUV85Y2pCdUhiclF5a2tXV3lHOHFOS3dkQjlzLURXSGFpaA?oc=5",
     "hora": "14/12 09:49"
    }
   ],
-  "locucion": "Esto es El mercado hoy. El dólar en Colombia cerró subiendo 2.73% a 3.513.49 pesos, su nivel más alto en un mes. Esto se debe a la incertidumbre generada por la reforma tributaria y la inflación, que ha elevado las expectativas de ajustes monetarios. Además, la decisión de tasas del BCE y el comportamiento de la inflación internacional también influyen. Esto podría afectar la estabilidad del peso y la rentabilidad de inversiones en pesos. A vigilar: la decisión de tasas del BCE, el PMI manufacturero y de servicios de Francia y Alemania, y la reforma tributaria en Colombia. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. El dólar en Colombia subió a $3.513,49, impulsado por expectativas de reforma tributaria. La inflación global sigue bajando, afectando a activos como el petróleo. La reforma tributaria en Colombia podría impulsar la economía y el dólar, mientras que la decisión del BCE el 17 de diciembre podría influir en tasas y activos globales. La volatilidad global afecta al peso colombiano y a las acciones colombianas. La inflación en el mundo bajando podría beneficiar a Colombia, reduciendo la presión inflacionaria. Vigilen la decisión de tasas del BCE, los PMI en Francia y Alemania, y las reformas tributarias en Colombia. Esto es El mercado hoy.",
   "modelo": "Qwen2.5-7B-Instruct"
  },
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6f898717c21dcac0caffff668f3af26a4e3ee4a5/global.mp3",
-   "seg": 55.1
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/global.mp3",
+   "seg": 51.6
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6f898717c21dcac0caffff668f3af26a4e3ee4a5/colombia.mp3",
-   "seg": 37.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/colombia.mp3",
+   "seg": 40.5
   },
   "muestra_ef_dora": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6f898717c21dcac0caffff668f3af26a4e3ee4a5/muestra_ef_dora.mp3",
-   "seg": 54.9
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/muestra_ef_dora.mp3",
+   "seg": 51.5
   },
   "muestra_em_alex": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6f898717c21dcac0caffff668f3af26a4e3ee4a5/muestra_em_alex.mp3",
-   "seg": 55.1
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/muestra_em_alex.mp3",
+   "seg": 51.6
   },
   "muestra_em_santa": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6f898717c21dcac0caffff668f3af26a4e3ee4a5/muestra_em_santa.mp3",
-   "seg": 54.7
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e301c5bf87cb28e947a5b02a6e0a765f315fafe8/muestra_em_santa.mp3",
+   "seg": 51.4
   }
  },
  "voz": "em_alex",
- "seg": 797.0
+ "seg": 591.7
 }
