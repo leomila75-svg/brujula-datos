@@ -136,22 +136,26 @@ def region(ms, pre, clave, precio):
         filas.append({"d": d, "fwd": px / x["pef"], "tr": px / x["pe"] if x.get("pe") else None, "pe": x.get("pe"), "pef": x["pef"]})
     if not filas:
         return None
+    # El dato más reciente con P/U de 12 meses (las fichas del mes en curso a veces aún no lo tienen).
     ult = filas[-1]
-    def hace(meses, campo):
-        lim = (dt.date.fromisoformat(ult["d"]) - dt.timedelta(days=int(30.44 * meses) + 20)).isoformat()
-        cand = [f for f in filas if f["d"] <= (dt.date.fromisoformat(ult["d"]) - dt.timedelta(days=int(30.44 * meses) - 20)).isoformat() and f["d"] >= lim and f.get(campo)]
-        return cand[-1] if cand else None
+    def hace(meses, campo, base=None, tol=45):
+        """Ficha más cercana a «meses» antes de la base (las fichas archivadas tienen huecos)."""
+        b = dt.date.fromisoformat((base or ult)["d"]) - dt.timedelta(days=int(30.44 * meses))
+        cand = [f for f in filas if f.get(campo) and abs((dt.date.fromisoformat(f["d"]) - b).days) <= tol]
+        return min(cand, key=lambda f: abs((dt.date.fromisoformat(f["d"]) - b).days)) if cand else None
     r = {"fecha": ult["d"], "pe_fwd": ult["pef"], "pe_tr": ult["pe"]}
-    for m, nom in ((3, "rev3m"), (12, "rev12m")):
-        h = hace(m, "fwd")
+    for m, nom, tol in ((3, "rev3m", 25), (12, "rev12m", 40)):
+        h = hace(m, "fwd", None, tol)
         r[nom] = round((ult["fwd"] / h["fwd"] - 1) * 100, 1) if h else None
-    if ult.get("pe"):
-        r["crec_esp"] = round((ult["pe"] / ult["pef"] - 1) * 100, 1)
-    h12 = hace(12, "tr")
-    if ult.get("tr") and h12:
-        r["crec_obs"] = round((ult["tr"] / h12["tr"] - 1) * 100, 1)
-        r["esp_hace12"] = round((h12["pe"] / h12["pef"] - 1) * 100, 1)
-        r["fecha_hace12"] = h12["d"]
+    ut = next((f for f in reversed(filas) if f.get("tr")), None)
+    if ut and (dt.date.fromisoformat(ult["d"]) - dt.date.fromisoformat(ut["d"])).days <= 70:
+        if ut is ult:
+            r["crec_esp"] = round((ult["pe"] / ult["pef"] - 1) * 100, 1)
+        h12 = hace(12, "tr", ut)
+        if h12:
+            r["crec_obs"] = round((ut["tr"] / h12["tr"] - 1) * 100, 1)
+            r["esp_hace12"] = round((h12["pe"] / h12["pef"] - 1) * 100, 1)
+            r["fecha_hace12"], r["fecha_obs"] = h12["d"], ut["d"]
     # utilidades esperadas a 12 meses, mensual, base 100 hace 3 años (o el primer dato)
     d3 = (dt.date.fromisoformat(ult["d"]) - dt.timedelta(days=365 * 3)).isoformat()
     serie = [f for f in filas if f["d"] >= d3]
@@ -232,6 +236,21 @@ def main():
             a = sp.get("ultimo") or {}  # P/U de 12 meses y adelantado del mismo informe
             if x is not None and x.get("crec_esp") is None and a.get("pe_tr") and a.get("pe"):
                 x["crec_esp"] = round((a["pe_tr"] / a["pe"] - 1) * 100, 1)
+            # Observado: utilidades de 12 meses (S&P 500 ÷ P/U de 12 meses de FactSet) hoy frente a hace un año.
+            spx = pre.get("SPX") or {}
+            tr = sorted([(v["informe"], v["pe_tr"]) for v in cache.values() if v.get("pe_tr") and v.get("informe")] +
+                        ([(a["informe"], a["pe_tr"])] if a.get("pe_tr") and a.get("informe") else []))
+            if x is not None and x.get("crec_obs") is None and len(tr) >= 2:
+                d1, p1 = tr[-1]
+                b = dt.date.fromisoformat(d1) - dt.timedelta(days=365)
+                c0 = [t for t in tr if abs((dt.date.fromisoformat(t[0]) - b).days) <= 60]
+                if c0 and asof(spx, d1) and asof(spx, c0[0][0]):
+                    d0, p0 = min(c0, key=lambda t: abs((dt.date.fromisoformat(t[0]) - b).days))
+                    x["crec_obs"] = round(((asof(spx, d1) / p1) / (asof(spx, d0) / p0) - 1) * 100, 1)
+                    f0 = asof(fs, d0) or {}
+                    if f0.get("pe"):
+                        x["esp_hace12"] = round((p0 / f0["pe"] - 1) * 100, 1)
+                    x["fecha_hace12"], x["fecha_obs"] = d0, d1
         if x:
             x.update(nombre=nombre, moneda=mon)
             reg[app] = x

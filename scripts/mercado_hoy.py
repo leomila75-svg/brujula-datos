@@ -273,12 +273,10 @@ def titular_coherente(ambito, titular, ref):
         return True
     rid = REGIONES[ambito][1]
     chg = ref.get(rid)
+    if ambito == "global" and all(ref.get(k) is not None for k in ("spy", "ezu", "eem")):
+        chg = 0.65 * ref["spy"] + 0.2 * ref["ezu"] + 0.15 * ref["eem"]  # pesos aproximados del MSCI ACWI
     if chg is None or abs(chg) < 0.4:
         return True
-    if ambito == "global":
-        otros = [ref.get(k) for k in ("ezu", "eem")]
-        if any(o is None or (o > 0) != (chg > 0) for o in otros):
-            return True
     t = titular.lower()
     sube, baja = bool(SUBE_T.search(t)), bool(BAJA_T.search(t))
     return not ((chg > 0 and baja and not sube) or (chg < 0 and sube and not baja))
@@ -433,7 +431,7 @@ def una_region(ambito):
         return 0
     rid = REGIONES[ambito][1]
     if not titular_coherente(ambito, j["titular"], ref):
-        chg = ref[rid]
+        chg = ref[rid]  # (en Global, el S&P 500 como referencia del texto)
         log(ambito, "titular en sentido contrario al mercado:", j["titular"], f"({rid} {chg:+.2f} %); se pide de nuevo")
         nota = (f"\n\nATENCIÓN: hoy {NOMBRE_REF.get(rid, rid)} {'SUBE' if chg > 0 else 'BAJA'} {abs(chg):.2f} %. El titular y el resumen "
                 f"deben describir ese movimiento; no digas que los mercados {'caen' if chg > 0 else 'suben'}.")
