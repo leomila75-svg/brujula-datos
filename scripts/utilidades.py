@@ -21,7 +21,7 @@ import os
 SALIDA = os.path.join(RAIZ, "datos", "utilidades.json")
 REGIONES = [  # (clave en la app, clave MSCI, nombre, precio en datos/crudos/precios.json, moneda)
     ("global", "acwi", "Global (MSCI ACWI)", "ACWI", "USD"),
-    ("us", "us", "EE.UU. (MSCI USA)", "SPX", "USD"),
+    ("us", "us", "EE.UU. (MSCI USA)", "SPX", "USD"),  # precio: S&P 500 como aproximación del MSCI USA
     ("eu", "ez", "Zona euro (MSCI EMU)", "EZU", "USD"),
     ("cn", "cn", "China (MSCI China)", "MCHI", "USD"),
     ("em", "emx", "EM sin China (MSCI)", "EMXC", "USD"),

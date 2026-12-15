@@ -244,7 +244,8 @@ MSCI_ACTUAL = {
     "co": ["6386f1c9-ab47-4185-8196-4f0d0ab3d3cc"],
     "acwi": ["255599/msci-acwi-net.pdf", "a71b65b5-d0ea-4b5c-a709-24b1213bc3c5"],
     "emx": ["b2a52d3e-fda2-a11a-4be6-c92fbf1f74c0", "255599/msci-emerging-markets-ex-china-index-usd-net.pdf"],
-    "us": ["255599/msci-usa-index-usd-net.pdf", "255599/msci-usa-net.pdf"],
+    "us": ["67a768a1-71d0-4bd0-8d7e-f7b53e8d0d9f", "543ede35-09f9-4fa7-84ad-74e6750b2a42",
+           "1e6851ab-03b8-4504-b9f3-b8cb91509ede", "255599/msci-usa-index-gross.pdf"],
 }
 ALIAS = {
     "ez": {"MSCI EMU", "MSCI EMU (USD)", "MSCI EMU (Local)", "MSCI EMU (EUR)"},
@@ -311,13 +312,15 @@ def kid(uid):
     return uid.split("/")[-1][:30] if "/" in uid else uid[:8]
 
 
-def msci_archivo(ms, clave="_capturas", desde=None):
+def msci_archivo(ms, clave="_capturas", desde=None, grupos=None):
     """Recorre las capturas mensuales del Internet Archive de cada ficha y guarda todos los P/U
     adelantados que encuentre (del índice propio y de los comparadores). Con clave="_capturas_pe" vuelve a leer las
     capturas (desde el año indicado) para completar el P/U de los últimos 12 meses."""
     hechos = set(ms.get(clave, []))
     tareas = []
     for grupo, uids in MSCI_ARCHIVO.items():
+        if grupos and grupo not in grupos:
+            continue
         for uid in uids:
             for host in ("msci.com", "support.msci.com"):
                 q = ("http://web.archive.org/cdx/search/cdx?url=" + host + "/documents/10199/" + uid +
@@ -446,5 +449,10 @@ if __name__ == "__main__":
         n = msci_archivo(ms, clave="_capturas_pe", desde="2022")
         guardar("pe_msci.json", ms)
         log("P/U de 12 meses completados:", n)
+    elif "--msci-usa" in sys.argv:       # una vez: historia de las fichas MSCI USA (encontradas el 15-dic-2026)
+        ms = leer("pe_msci.json", {})
+        n = msci_archivo(ms, clave="_capturas", desde="2019", grupos=["USA"])
+        guardar("pe_msci.json", ms)
+        log("MSCI USA: datos nuevos", n, "· fechas", len(ms.get("us", {})))
     else:
         main()

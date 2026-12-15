@@ -28,6 +28,10 @@ MSCI_ARCHIVO = {
              "34f89baa-1359-8410-9404-6d58980c16b5", "c60781d4-da4c-81c9-d38b-b63c0f8b1f95",
              "fd96ca76-d1c9-5248-a672-08894129e927", "ac4f75e7-2e57-6057-9e79-15d69eb57d8d"],
     "Colombia": ["6386f1c9-ab47-4185-8196-4f0d0ab3d3cc", "3be2c686-0fc9-445e-bd6a-ca2f1fa581a0"],
+    # MSCI USA Index (USD), versiones bruta, neta y de precio, y en CAD (encontradas el 15-dic-2026; todas traen
+    # P/U y P/U adelantado de MSCI USA, World y ACWI).
+    "USA": ["67a768a1-71d0-4bd0-8d7e-f7b53e8d0d9f", "543ede35-09f9-4fa7-84ad-74e6750b2a42",
+            "1e6851ab-03b8-4504-b9f3-b8cb91509ede", "471d55eb-ca0b-43c8-882c-ee161de1c422", "255599/msci-usa-index-gross.pdf"],
     # Fichas con dirección fija (módulo Utilidades, dic-2026): EE.UU. y las de cada región por nombre.
     "Nombres": ["255599/msci-usa-index-usd-net.pdf", "255599/msci-usa-net.pdf", "255599/msci-acwi-net.pdf",
                 "255599/msci-emu-index-net.pdf", "255599/msci-china-index-usd-net.pdf",

@@ -34,6 +34,11 @@ jobs:
           if [ "${{ inputs.historia_msci }}" = "true" ] || ! python -c "import json,sys; sys.exit(0 if '_capturas_pe' in json.load(open('datos/crudos/pe_msci.json')) else 1)"; then
             python -u scripts/actualizar.py --msci-pe
           fi
+      - name: Historia MSCI USA (una vez)
+        run: |
+          if ! python -c "import json,sys; m=json.load(open('datos/crudos/pe_msci.json')); sys.exit(0 if len(m.get('us', {})) > 24 else 1)"; then
+            python -u scripts/actualizar.py --msci-usa
+          fi
       - name: Utilidades
         run: python -u scripts/utilidades.py 2>&1 | tee /tmp/utilidades.log
       - name: Guardar
