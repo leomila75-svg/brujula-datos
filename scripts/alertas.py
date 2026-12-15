@@ -9,6 +9,7 @@ Salida pública (sin datos personales): datos/alertas.json. Si existen los secre
 además envía una notificación al teléfono cuando aparece una alerta nueva (no repite la misma alerta el mismo día).
 """
 import json, math, os, datetime as dt
+import requests
 from comun import get, leer, guardar, log, RAIZ
 import fuentes as F
 
@@ -57,21 +58,77 @@ def clave_ok(priv):
         return False
 
 
+NETLIFY_API = "https://api.netlify.com/api/v1"
+
+
+def suscripciones():
+    """Suscripciones a notificaciones: las del secreto PUSH_SUB (registro manual) y las que llegan al formulario privado
+    «alertas» del sitio en Netlify (registro automático desde Ajustes) con el código de invitación correcto (secreto
+    INVITE_CODE). Para leer el formulario se usa un token personal de Netlify (secreto NETLIFY_TOKEN)."""
+    subs = []
+    raw = (os.environ.get("PUSH_SUB") or "").strip()
+    if raw:
+        try:
+            j = json.loads(raw)
+            subs += [(s, None) for s in (j if isinstance(j, list) else [j])]
+        except Exception as e:  # noqa
+            log("PUSH_SUB no es un JSON válido:", e)
+    tok, inv = os.environ.get("NETLIFY_TOKEN", "").strip(), os.environ.get("INVITE_CODE", "").strip().upper()
+    sitio = os.environ.get("NETLIFY_SITE", "fastidious-kleicha-ca92d1.netlify.app").strip()
+    if tok and inv:
+        try:
+            h = {"Authorization": f"Bearer {tok}"}
+            forms = requests.get(f"{NETLIFY_API}/sites/{sitio}/forms", headers=h, timeout=30).json()
+            fid = next((f["id"] for f in forms if f.get("name") == "alertas"), None)
+            if fid:
+                envios = requests.get(f"{NETLIFY_API}/forms/{fid}/submissions?per_page=100", headers=h, timeout=30).json()
+                ok = 0
+                for e in envios:
+                    d = e.get("data") or {}
+                    if str(d.get("codigo", "")).strip().upper() != inv:
+                        continue
+                    try:
+                        subs.append((json.loads(d.get("suscripcion") or ""), e.get("id")))
+                        ok += 1
+                    except Exception:  # noqa
+                        pass
+                log(f"formulario de Netlify: {len(envios)} envíos, {ok} con el código de invitación correcto")
+            else:
+                log("formulario «alertas» no encontrado en Netlify (¿falta activar la detección de formularios?)")
+        except Exception as e:  # noqa
+            log("no se pudo leer el formulario de Netlify:", e)
+    vistos, out = set(), []
+    for s, sid in subs:
+        ep = (s or {}).get("endpoint")
+        if ep and ep not in vistos:
+            vistos.add(ep)
+            out.append((s, sid))
+    return out
+
+
 def enviar(titulo, cuerpo):
-    priv, sub = os.environ.get("VAPID_PRIVATE"), os.environ.get("PUSH_SUB")
-    if not priv or not sub:
-        return "sin suscripción (faltan los secretos VAPID_PRIVATE y PUSH_SUB)"
-    from pywebpush import webpush
-    priv, sub = priv.strip().strip('"').strip("'"), sub.strip()
+    priv = os.environ.get("VAPID_PRIVATE")
+    subs = suscripciones()
+    if not priv or not subs:
+        return "sin suscripción (faltan VAPID_PRIVATE o suscriptores)"
+    from pywebpush import webpush, WebPushException
+    priv = priv.strip().strip('"').strip("'")
     log(f"clave privada: {len(priv)} caracteres; corresponde a la clave pública de la app: {'sí' if clave_ok(priv) else 'NO'}")
-    subs = json.loads(sub)
-    subs = subs if isinstance(subs, list) else [subs]
     res = []
-    for s in subs:
+    tok = os.environ.get("NETLIFY_TOKEN", "").strip()
+    for s, sid in subs:
         try:
             webpush(subscription_info=s, data=json.dumps({"title": titulo, "body": cuerpo, "url": "./#riesgo"}),
                     vapid_private_key=priv, vapid_claims={"sub": CONTACTO}, ttl=6 * 3600)
             res.append("ok")
+        except WebPushException as e:  # noqa
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            res.append(f"error {code}")
+            if code in (404, 410) and sid and tok:  # suscripción vencida: se borra del formulario
+                try:
+                    requests.delete(f"{NETLIFY_API}/submissions/{sid}", headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+                except Exception:  # noqa
+                    pass
         except Exception as e:  # noqa
             res.append(f"error: {e}"[:120])
     return res

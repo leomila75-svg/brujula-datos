@@ -27,6 +27,8 @@ jobs:
         env:
           VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
           PUSH_SUB: ${{ secrets.PUSH_SUB }}
+          NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
+          INVITE_CODE: ${{ secrets.INVITE_CODE }}
           PRUEBA: ${{ inputs.prueba && 'true' || 'false' }}
         run: python -u scripts/alertas.py
       - name: Guardar
