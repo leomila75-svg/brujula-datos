@@ -27,7 +27,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "datos" / "mercado_hoy.json"
 UA = {"User-Agent": "Mozilla/5.0 (brujula-de-mercado; +https://github.com/leomila75-svg/brujula-datos)"}
 COT = dt.timezone(dt.timedelta(hours=-5))
-VOZ = os.environ.get("VOZ", "em_alex")
+VOZ = os.environ.get("VOZ", "ef_dora")  # Dora: voz femenina (elegida el 14-dic)
 # Quién escribe: Gemini (gratis con una clave de Google AI Studio, si se guarda como secreto GEMINI_API_KEY) y, si no
 # hay clave o falla, un modelo abierto (Qwen3 de 8.000 millones de parámetros) que corre dentro del mismo proceso de
 # GitHub con llama.cpp, sin cuentas ni costo. GitHub Models, la opción gratuita prevista, fue retirado por GitHub.
@@ -39,11 +39,12 @@ if os.environ.get("LLM_LOCAL"):
     PROVEEDORES.append({"nombre": os.environ.get("LLM_NOMBRE", "modelo abierto"), "modelo": "local",
                         "url": os.environ["LLM_LOCAL"].rstrip("/") + "/v1/chat/completions", "cab": {}, "espera": 1500})
 
-ACTIVOS = [  # (código Yahoo, nombre, tipo)
-    ("^GSPC", "S&P 500", "acc"), ("^NDX", "Nasdaq 100", "acc"), ("^STOXX50E", "Euro Stoxx 50", "acc"), ("^N225", "Nikkei 225", "acc"),
-    ("EEM", "Emergentes (EEM)", "acc"), ("MCHI", "China (MCHI)", "acc"), ("ILF", "Latinoamérica (ILF)", "acc"), ("GXG", "Colombia (GXG)", "acc"),
-    ("^VIX", "VIX", "vix"), ("^TNX", "Tesoro EE.UU. 10 años", "tasa"), ("DX-Y.NYB", "Dólar (DXY)", "fx"), ("COP=X", "Dólar/peso colombiano", "fx"),
-    ("BZ=F", "Petróleo Brent", "cmd"), ("GC=F", "Oro", "cmd"), ("BTC-USD", "Bitcoin", "cmd"),
+ACTIVOS = [  # (código Yahoo, nombre, tipo, id en la app)
+    ("^GSPC", "S&P 500", "acc", "spy"), ("^NDX", "Nasdaq 100", "acc", "qqq"), ("^STOXX50E", "Euro Stoxx 50", "acc", "ezu"), ("^N225", "Nikkei 225", "acc", "ewj"),
+    ("EEM", "Emergentes (EEM)", "acc", "eem"), ("EMXC", "Emergentes sin China (EMXC)", "acc", "emxc"), ("MCHI", "China (MCHI)", "acc", "mchi"),
+    ("ILF", "Latinoamérica (ILF)", "acc", "ilf"), ("COLO", "Colombia (COLO)", "acc", "colo"),
+    ("^VIX", "VIX", "vix", ""), ("^TNX", "Tesoro EE.UU. 10 años", "tasa", "dgs10"), ("DX-Y.NYB", "Dólar (DXY)", "fx", "broad"), ("COP=X", "Dólar/peso colombiano", "fx", "usdcop"),
+    ("BZ=F", "Petróleo Brent", "cmd", "brent"), ("GC=F", "Oro", "cmd", "gold"), ("HG=F", "Cobre", "cmd", "copper"), ("BTC-USD", "Bitcoin", "cmd", "btc"),
 ]
 RSS = [  # (medio, url, ámbito)
     ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "global"),
@@ -70,7 +71,7 @@ def num(x, d, signo=False):
 
 def cotizaciones():
     out = []
-    for sym, nombre, tipo in ACTIVOS:
+    for sym, nombre, tipo, ida in ACTIVOS:
         try:
             r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(sym)}",
                              params={"range": "1mo", "interval": "1d"}, headers=UA, timeout=20)
@@ -85,9 +86,9 @@ def cotizaciones():
             mo = c[0]
             # Texto ya en formato colombiano (coma decimal, signo explícito) para que el modelo lo copie sin errores.
             if tipo == "tasa":  # rendimiento en %: los cambios van en puntos básicos
-                out.append(f"{nombre}: {num(last, 2)} %; hoy {num((last - prev) * 100, 0, True)} pb, 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
+                out.append(f"[{ida}] {nombre}: {num(last, 2)} %; hoy {num((last - prev) * 100, 0, True)} pb, 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
             else:
-                out.append(f"{nombre}: {num(last, 2)}; hoy {num((last / prev - 1) * 100, 2, True)} %, 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
+                out.append(f"[{ida or '-'}] {nombre}: {num(last, 2)}; hoy {num((last / prev - 1) * 100, 2, True)} %, 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
         except Exception as e:  # noqa: BLE001
             log("cotización", sym, e)
         time.sleep(0.4)
@@ -172,6 +173,7 @@ ESQUEMA = """{
  "implicaciones": [{"mercado": "nombre corto", "texto": "una o dos frases"}],
  "vigilar": ["evento o riesgo concreto de los próximos días (máximo 3)"],
  "fuentes": [números de los titulares usados],
+ "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras; si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 6 a 8 activos con movimientos más notables; solo en el enfoque GLOBAL; en COLOMBIA deja la lista vacía),
  "locucion": "el mismo análisis escrito para ser escuchado en unos 90 segundos (220 a 260 palabras): frases cortas, sin abreviaturas ni siglas difíciles (di «Estados Unidos», «puntos básicos», «el índice S and P quinientos»), cifras redondeadas a un decimal y escritas como se dicen (por ejemplo, «uno coma cinco por ciento»), sin listas ni paréntesis, con una apertura del tipo «Esto es El mercado hoy» y un cierre breve"
 }"""
 
@@ -206,7 +208,7 @@ def pedir(ambito, mov, agen, heads):
         for intento in range(2):
             try:
                 cuerpo = {"model": prov["modelo"], "messages": [{"role": "system", "content": SISTEMA}, {"role": "user", "content": prompt}],
-                          "temperature": 0.2, "max_tokens": 2600, "response_format": {"type": "json_object"}}
+                          "temperature": 0.2, "max_tokens": 3000, "response_format": {"type": "json_object"}}
                 if prov["modelo"] == "local":
                     cuerpo["chat_template_kwargs"] = {"enable_thinking": False}  # Qwen3: responde sin «pensar» en voz alta
                 r = requests.post(prov["url"], headers={"Content-Type": "application/json", **prov["cab"]}, json=cuerpo, timeout=prov["espera"])
@@ -226,6 +228,10 @@ def pedir(ambito, mov, agen, heads):
                     raise ValueError("respondió en inglés: " + j["titular"][:80])
                 usados = {int(x) for x in j.get("fuentes", []) if str(x).isdigit()}
                 j["fuentes"] = [{"n": h["id"], "medio": h["medio"], "titulo": h["titulo"], "url": h["url"], "hora": h["hora"]} for h in hs if h["id"] in usados][:8]
+                ids = {a[3] for a in ACTIVOS if a[3]}
+                j["porque"] = [{"id": str(x.get("id", "")).strip("[] ").lower(), "texto": str(x.get("texto", "")).strip()}
+                               for x in (j.get("porque") or []) if isinstance(x, dict)]
+                j["porque"] = [x for x in j["porque"] if x["id"] in ids and x["texto"]][:10]
                 j["modelo"] = prov["nombre"]
                 return j
             except Exception as e:  # noqa: BLE001

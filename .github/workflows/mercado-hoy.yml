@@ -73,7 +73,7 @@ jobs:
       - name: Síntesis y audio
         env:
           LLM_LOCAL: http://127.0.0.1:8080
-          MUESTRAS: ${{ (github.event_name == 'push' || inputs.muestras) && '1' || '0' }}
+          MUESTRAS: ${{ inputs.muestras && '1' || '0' }}
         run: python -u scripts/mercado_hoy.py 2>&1 | tee /tmp/mercado_hoy.log
       - name: Guardar
         if: always()
