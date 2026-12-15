@@ -244,6 +244,7 @@ MSCI_ACTUAL = {
     "co": ["6386f1c9-ab47-4185-8196-4f0d0ab3d3cc"],
     "acwi": ["255599/msci-acwi-net.pdf", "a71b65b5-d0ea-4b5c-a709-24b1213bc3c5"],
     "emx": ["b2a52d3e-fda2-a11a-4be6-c92fbf1f74c0", "255599/msci-emerging-markets-ex-china-index-usd-net.pdf"],
+    "us": ["255599/msci-usa-index-usd-net.pdf", "255599/msci-usa-net.pdf"],
 }
 ALIAS = {
     "ez": {"MSCI EMU", "MSCI EMU (USD)", "MSCI EMU (Local)", "MSCI EMU (EUR)"},
@@ -252,20 +253,28 @@ ALIAS = {
     "co": {"MSCI Colombia"},
     "acwi": {"MSCI ACWI"},
     "emx": {"MSCI Emerging Markets ex China", "MSCI Emerging Markets Ex China", "MSCI EM ex China"},
+    "us": {"MSCI USA"},
 }
 from fuentes_msci import MSCI_ARCHIVO  # noqa: E402  (UUID de fichas que traen cada índice)
 
 
 def registrar(ms, parsed, fuente):
+    """Guarda el P/U adelantado («pef») y, desde dic-2026, también el P/U de los últimos 12 meses («pe»), que con el
+    precio da las utilidades observadas (módulo Utilidades)."""
     nuevos = 0
     for r, alias in ALIAS.items():
-        v = F.msci_valor(parsed, alias)
+        fila = F.msci_fila(parsed, alias)
+        v = fila and fila.get("pef")
         if v:
+            pe = fila.get("pe")
             cur = ms.setdefault(r, {}).get(parsed["fecha"])
             if cur is None:
-                ms[r][parsed["fecha"]] = {"pef": v, "fuente": fuente}; nuevos += 1
-            elif abs(cur["pef"] - v) > 0.02:
-                ms.setdefault("_conflictos", []).append([r, parsed["fecha"], cur["pef"], v, fuente])
+                ms[r][parsed["fecha"]] = {"pef": v, "pe": pe, "fuente": fuente}; nuevos += 1
+            else:
+                if cur.get("pe") is None and pe:
+                    cur["pe"] = pe; nuevos += 1
+                if abs(cur["pef"] - v) > 0.02:
+                    ms.setdefault("_conflictos", []).append([r, parsed["fecha"], cur["pef"], v, fuente])
     return nuevos
 
 
@@ -297,10 +306,16 @@ def msci():
     return {r: (max(ms[r]), len(ms[r])) for r in ALIAS if ms.get(r)} | {"nuevos": nuevos, "meta": ms.get("_meta")}
 
 
-def msci_archivo(ms):
+def kid(uid):
+    """Identificador corto de una ficha: el UUID (8 caracteres) o el nombre del archivo si la dirección es por nombre."""
+    return uid.split("/")[-1][:30] if "/" in uid else uid[:8]
+
+
+def msci_archivo(ms, clave="_capturas", desde=None):
     """Recorre las capturas mensuales del Internet Archive de cada ficha y guarda todos los P/U
-    adelantados que encuentre (del índice propio y de los comparadores)."""
-    hechos = set(ms.get("_capturas", []))
+    adelantados que encuentre (del índice propio y de los comparadores). Con clave="_capturas_pe" vuelve a leer las
+    capturas (desde el año indicado) para completar el P/U de los últimos 12 meses."""
+    hechos = set(ms.get(clave, []))
     tareas = []
     for grupo, uids in MSCI_ARCHIVO.items():
         for uid in uids:
@@ -312,7 +327,9 @@ def msci_archivo(ms):
                 except Exception as e:  # noqa
                     log("CDX", uid, e); rows = []
                 for ts, orig, mime in rows:
-                    key = uid[:8] + ":" + ts[:6]
+                    key = kid(uid) + ":" + ts[:6]
+                    if desde and ts[:4] < desde:
+                        continue
                     if key not in hechos and ("pdf" in mime or mime in ("unk", "application/octet-stream")):
                         tareas.append((ts, orig, uid))
                 time.sleep(1)
@@ -332,13 +349,13 @@ def msci_archivo(ms):
             except Exception as e:  # noqa
                 continue
             if res and res[0]:
-                nuevos += registrar(ms, res[0], "wb:" + res[1][:8])
-                hechos.add(res[1][:8] + ":" + res[2][:6])
+                nuevos += registrar(ms, res[0], "wb:" + kid(res[1]))
+                hechos.add(kid(res[1]) + ":" + res[2][:6])
             if i % 40 == 0:
                 log(f"  {i}/{len(tareas)} capturas, {nuevos} datos nuevos")
-                ms["_capturas"] = sorted(hechos)
+                ms[clave] = sorted(hechos)
                 guardar("pe_msci.json", ms)          # avance parcial por si el proceso se corta
-    ms["_capturas"] = sorted(hechos)
+    ms[clave] = sorted(hechos)
     return nuevos
 
 
@@ -424,4 +441,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--msci-pe" in sys.argv:          # una vez: P/U de los últimos 12 meses en las capturas desde 2022 (Utilidades)
+        ms = leer("pe_msci.json", {})
+        n = msci_archivo(ms, clave="_capturas_pe", desde="2022")
+        guardar("pe_msci.json", ms)
+        log("P/U de 12 meses completados:", n)
+    else:
+        main()

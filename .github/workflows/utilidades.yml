@@ -1,0 +1,49 @@
+name: Utilidades de las empresas
+# Módulo Utilidades de la app: temporada de resultados del S&P 500 (FactSet) y utilidades esperadas y observadas por
+# región (fichas MSCI). Corre después de la actualización diaria de datos; los informes de FactSet salen los viernes.
+on:
+  schedule:
+    - cron: "23 13 * * *"     # 8:23 a. m. Bogotá
+    - cron: "53 22 * * 5"     # viernes 5:53 p. m. Bogotá: informe nuevo de FactSet
+  workflow_dispatch:
+    inputs:
+      historia_msci:
+        description: "Completar el P/U de 12 meses en las fichas MSCI desde 2022 (lento, una vez)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [scripts/utilidades.py, .github/workflows/utilidades.yml]
+permissions:
+  contents: write
+concurrency:
+  group: datos
+  cancel-in-progress: false
+jobs:
+  utilidades:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pypdf pandas openpyxl
+      - name: Historia MSCI (P/U de 12 meses)
+        if: ${{ inputs.historia_msci }}
+        run: python -u scripts/actualizar.py --msci-pe
+      - name: Utilidades
+        run: python -u scripts/utilidades.py 2>&1 | tee /tmp/utilidades.log
+      - name: Guardar
+        if: always()
+        run: |
+          cp /tmp/utilidades.log datos/utilidades.log 2>/dev/null || true
+          git config user.name "brujula-bot"
+          git config user.email "brujula-bot@users.noreply.github.com"
+          for f in datos/utilidades.json datos/utilidades.log datos/crudos/utilidades_factset.json datos/crudos/pe_msci.json; do [ -f "$f" ] && git add "$f"; done
+          git commit -q -m "Utilidades $(date -u +%F\ %H:%M)" || echo "sin cambios"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs -q && git push -q && break
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
