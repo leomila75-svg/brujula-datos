@@ -2,71 +2,39 @@
  "v": 2,
  "voz": "ef_dora",
  "global": {
-  "titular": "Bajada del dólar y alza en bolsas globales por expectativas de ajustes monetarios",
-  "resumen": "El dólar cayó mientras los mercados globales subían tras expectativas de ajustes monetarios. Las bolsas de Estados Unidos y Asia lideraron las ganancias, mientras los emergentes mostraron fuertes alzas.",
+  "titular": "BCE eleva tasas, impulsa al euro y presiona a emergentes",
+  "resumen": "El BCE subió las tasas a 2,90%, impulsando al Euro Stoxx 50 y presionando a los mercados emergentes. El dólar se debilita ligeramente, mientras el oro y el petróleo caen.",
   "parrafos": [
-   "El dólar bajó un 0,53% a 106,05, mientras los índices de Estados Unidos subían más del 3% en el futuro. El S&P 500 subió 3,26% y el Nasdaq 100 4,09%, mientras el Euro Stoxx 50 subió 1,72% y el Nikkei 225 2,99%.",
-   "La alza en los mercados globales se debe a expectativas de ajustes monetarios, especialmente en Europa, donde el BCE anunciará una decisión de tasas. La caída del dólar refleja expectativas de una posible reducción de tasas en Estados Unidos.",
-   "La alza en los mercados emergentes, especialmente en Colombia, se debe a una combinación de expectativas de ajustes monetarios y una mejora en la demanda global. Sin embargo, la incertidumbre sobre la inflación y la estabilidad política sigue vigente."
+   "El Euro Stoxx 50 subió 1,72% tras la decisión del BCE, que elevó las tasas a 2,90%, mientras el índice de emergentes (EEM) subió 2,58% y el de emergentes sin China (EMXC) 3,59%.",
+   "El BCE ajustó las tasas tras una inflación en Alemania que superó las expectativas, lo que generó expectativas de más ajustes. En Estados Unidos, las tasas del Tesoro 10 años subieron 8 puntos básicos, mientras el dólar se debilitó ligeramente.",
+   "La subida de tasas en Europa podría presionar a los mercados emergentes, especialmente en América Latina, donde el índice ILF subió 5,49% en la sesión. Sin embargo, la volatilidad sigue elevada, con el VIX en 20,38."
   ],
   "implicaciones": [
    {
     "mercado": "Estados Unidos",
-    "texto": "La alza en los índices sugiere optimismo sobre la economía, pero la incertidumbre sobre la inflación sigue presente."
+    "texto": "Las tasas del Tesoro subieron, lo que podría presionar a la bolsa y al dólar en la próxima semana."
    },
    {
     "mercado": "Europa",
-    "texto": "La expectativa de un ajuste monetario podría impulsar la confianza, pero la inflación sigue por encima del objetivo del BCE."
-   },
-   {
-    "mercado": "Asia",
-    "texto": "La alza en el Nikkei 225 refleja una mejora en la confianza de los inversores, aunque la incertidumbre sobre la política monetaria sigue vigente."
+    "texto": "La subida de tasas del BCE podría mantener presión sobre el euro y los mercados europeos en los próximos días."
    },
    {
     "mercado": "Emergentes",
-    "texto": "La alza en los mercados emergentes se debe a expectativas de ajustes monetarios y una mejora en la demanda global."
+    "texto": "Los mercados emergentes se recuperaron, pero la volatilidad sigue alta, especialmente en América Latina."
    }
   ],
   "vigilar": [
-   "La decisión de tasas del BCE el día de hoy, que podría afectar a los mercados europeos.",
-   "La decisión de tasas del Banco de la República en Colombia el 18 de diciembre.",
-   "El impacto de los ciberataques en el sistema financiero, que podría afectar a los mercados globales."
+   "Decisión de tasas del Banco de la República en Colombia el 18 de diciembre",
+   "Expectativas de inflación en Estados Unidos el 18 de diciembre",
+   "Posible ajuste de tasas en Europa tras la decisión del BCE"
   ],
   "fuentes": [
    {
     "n": 1,
     "medio": "CNBC",
-    "titulo": "Micron beats on earnings as revenue more than quadruples",
-    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    "hora": "17/12 16:29"
-   },
-   {
-    "n": 2,
-    "medio": "CNBC",
-    "titulo": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-    "hora": "17/12 16:23"
-   },
-   {
-    "n": 3,
-    "medio": "CNBC",
-    "titulo": "NYC Council passes delivery bill that targets Amazon’s package network",
-    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "hora": "17/12 16:23"
-   },
-   {
-    "n": 7,
-    "medio": "CNBC",
-    "titulo": "Nvidia options did something interesting during Lutnick's testimony",
-    "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-    "hora": "17/12 14:19"
-   },
-   {
-    "n": 12,
-    "medio": "CNBC",
-    "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "hora": "17/12 14:40"
+    "titulo": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "hora": "17/12 16:15"
    },
    {
     "n": 13,
@@ -76,14 +44,7 @@
     "hora": "17/12 10:09"
    },
    {
-    "n": 14,
-    "medio": "CNBC",
-    "titulo": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-    "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-    "hora": "17/12 03:56"
-   },
-   {
-    "n": 16,
+    "n": 15,
     "medio": "CNBC",
     "titulo": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
     "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
@@ -92,237 +53,226 @@
   ],
   "porque": [
    {
-    "id": "spy",
-    "texto": "Subió por expectativas de ajustes monetarios en Estados Unidos y Europa.",
-    "chg": 3.26
-   },
-   {
-    "id": "qqq",
-    "texto": "Subió por expectativas de ajustes monetarios y una mejora en la demanda global.",
-    "chg": 4.09
-   },
-   {
-    "id": "ewj",
-    "texto": "Subió por expectativas de ajustes monetarios y una mejora en la demanda global.",
-    "chg": 2.99
+    "id": "ezu",
+    "texto": "Subió por la subida de tasas del BCE, que elevó las tasas a 2,90%",
+    "chg": 1.72
    },
    {
     "id": "eem",
-    "texto": "Subió por expectativas de ajustes monetarios y una mejora en la demanda global.",
-    "chg": 2.81
+    "texto": "Subió por la recuperación de los mercados emergentes tras la subida de tasas en Europa",
+    "chg": 2.58
    },
    {
     "id": "emxc",
-    "texto": "Subió por expectativas de ajustes monetarios y una mejora en la demanda global.",
+    "texto": "Subió por la recuperación de los mercados emergentes tras la subida de tasas en Europa",
     "chg": 3.59
    },
    {
     "id": "ilf",
-    "texto": "Subió por expectativas de ajustes monetarios y una mejora en la demanda global.",
-    "chg": 2.11
-   },
-   {
-    "id": "colo",
-    "texto": "Subió por expectativas de ajustes monetarios y una mejora en la demanda global.",
-    "chg": 0.84
-   },
-   {
-    "id": "broad",
-    "texto": "Bajó por expectativas de ajustes monetarios y una mejora en la demanda global.",
-    "chg": -0.53
+    "texto": "Subió por la recuperación de los mercados emergentes tras la subida de tasas en Europa",
+    "chg": 5.49
    }
   ],
-  "locucion": "Esto es El mercado hoy. El dólar bajó un 0,5 por ciento a 106,05, mientras los mercados globales subían tras expectativas de ajustes monetarios. El índice S&P 500 subió 3,26 por ciento, mientras el Nasdaq 100 subió 4,09 por ciento. El Euro Stoxx 50 subió 1,72 por ciento y el Nikkei 225 subió 2,99 por ciento. Los mercados emergentes también subieron, con el índice de Colombia subiendo 0,84 por ciento. La alza en los mercados globales se debe a expectativas de ajustes monetarios, especialmente en Europa, donde el BCE anunciará una decisión de tasas. La caída del dólar refleja expectativas de una posible reducción de tasas en Estados Unidos. La alza en los mercados emergentes se debe a una combinación de expectativas de ajustes monetarios y una mejora en la demanda global. Sin embargo, la incertidumbre sobre la inflación y la estabilidad política sigue vigente. Vigile la decisión de tasas del BCE el día de hoy, la decisión de tasas del Banco de la República en Colombia el 18 de diciembre y el impacto de los ciberataques en el sistema financiero.",
+  "locucion": "Esto es El mercado hoy. El Banco Central Europeo subió las tasas a 2,90%, lo que impulsó al Euro Stoxx 50 y presionó a los mercados emergentes. El índice de emergentes (EEM) subió 2,58%, mientras el de emergentes sin China (EMXC) subió 3,59%. El dólar se debilitó ligeramente, pero las tasas del Tesoro 10 años subieron 8 puntos básicos. El oro y el petróleo caen, mientras el VIX se reduce. En Estados Unidos, la expectativa de inflación podría afectar a las tasas. En Europa, la subida de tasas podría presionar a los mercados. En América Latina, el índice ILF subió 5,49%. Vigile la decisión de tasas del Banco de la República en Colombia el 18 de diciembre, las expectativas de inflación en Estados Unidos y el ajuste de tasas en Europa. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "spy",
-   "chg": 3.256
+   "chg": -0.331
   },
-  "generado": "2026-12-17T21:42:48Z",
+  "generado": "2026-12-18T01:09:00Z",
   "fuentes_rss": [
    "Bloomberg",
-   "Bloomberg Línea",
-   "Bloomberg.com",
    "CNBC",
-   "Comercio TV",
-   "Howl.Link",
-   "Inspenet",
-   "Investing.com",
-   "Quartz",
-   "Revista ADVFN",
-   "TradingView",
-   "Yahoo",
-   "investingLive"
+   "Investing.com"
   ],
-  "seg_audio": 68.5,
-  "seg": 752.2
+  "seg_audio": 48.2,
+  "seg": 484.8
  },
  "us": {
-  "titular": "Micron lidera alzas en EE.UU. por demanda de AI y precios",
-  "resumen": "El S&P 500 y Nasdaq 100 subieron más del 3% en la preapertura. Micron y otros resultados empresariales impulsaron el mercado. El dólar bajó frente al peso y el euro.",
+  "titular": "Mercados globales suben por fortaleza tecnológica y expectativas de política monetaria",
+  "resumen": "El Nasdaq 100 subió más del 4% impulsado por ganancias en tecnología. El dólar bajó ligeramente. El BCE decide tasas hoy.",
   "parrafos": [
-   "El índice S&P 500 (futuro) subió 3,26% a 7.261,75, mientras que el Nasdaq 100 (futuro) subió 4,08% a 27.602,75. El oro y el cobre también subieron más del 3%, mientras que el dólar bajó frente al peso y el euro.",
-   "Micron superó las expectativas en sus ganancias, impulsado por la demanda de AI y aumentos de precios. El BCE también anunció un alza de tasas, lo que influyó en el euro. La Reserva Federal sigue con su política de tasa.",
-   "La subida del Nasdaq 100 refleja optimismo en tecnología, mientras que el dólar sigue en caída frente al peso. El BCE y el Banco de la República tienen decisiones clave en los próximos días."
+   "El Nasdaq 100 (futuro) subió 0,66% a 27.486,00, mientras que el S&P 500 (futuro) cayó 0,31% a 7.238,50. El dólar (DXY) bajó 0,01% a 106,04, y el dólar/peso colombiano se mantuvo sin cambios en 3.443,29.",
+   "El repunte tecnológico se debe a fortaleza en chips y al optimismo sobre inteligencia artificial. El BCE también impactó con alzas en bonos europeos tras su decisión de tasas.",
+   "La decisión del BCE hoy podría influir en la volatilidad del euro y en la política monetaria global. Los mercados emergentes mostraron ganancias, pero con volatilidad."
   ],
   "implicaciones": [
    {
     "mercado": "Estados Unidos",
-    "texto": "La subida del Nasdaq 100 refleja optimismo en tecnología y demanda de AI."
+    "texto": "El Nasdaq 100 lideró el repunte tecnológico, impulsado por ganancias en empresas de tecnología."
+   },
+   {
+    "mercado": "Europa",
+    "texto": "El BCE impactó con alzas en bonos europeos tras su decisión de tasas, lo que afectó al euro."
    },
    {
     "mercado": "Emergentes",
-    "texto": "El índice de emergentes subió 2,81%, impulsado por la demanda global."
-   },
-   {
-    "mercado": "Latinoamérica",
-    "texto": "El índice de Latinoamérica subió 2,11%, con apoyo de la demanda regional."
+    "texto": "Los mercados emergentes subieron, pero con volatilidad, especialmente en América Latina y Colombia."
    }
   ],
   "vigilar": [
-   "Decisión de tasas del BCE el 17 de diciembre",
-   "Decisión de tasas del Banco de la República el 18 de diciembre",
-   "Expectativas de inflación en EE.UU. el 18 de diciembre"
+   "Decisión de tasas del BCE en la preapertura de hoy",
+   "Expectativas de inflación en Estados Unidos el 18 de diciembre",
+   "Decisión de tasas del Banco de la República en Colombia el 18 de diciembre"
   ],
   "fuentes": [
    {
-    "n": 64,
-    "medio": "CNBC",
-    "titulo": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-    "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
-    "hora": "16/12 14:42"
-   },
-   {
     "n": 65,
-    "medio": "CNBC",
-    "titulo": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-    "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-    "hora": "16/12 08:52"
+    "medio": "Nasdaq",
+    "titulo": "Stocks Rally on Strength in Chipmakers",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZ280NG4wTzlONzl6VlN3RXZyRXV5NVJENVA0LWhCSHdSMk1DU2dZWHlWZ05xbm01WVZ0eEIxbXJmcTZ0dUlKZFhxbVgwaE9OR0NYU0RqX08wN3N5cElIUFFzdm9kTVhVNEFKNy01WkZFQQ?oc=5",
+    "hora": "17/12 17:53"
    },
    {
-    "n": 1,
-    "medio": "CNBC",
-    "titulo": "Micron beats on earnings as revenue more than quadruples",
-    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    "hora": "17/12 16:29"
+    "n": 66,
+    "medio": "Reuters",
+    "titulo": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+    "hora": "17/12 16:44"
    },
    {
-    "n": 13,
+    "n": 67,
+    "medio": "Reuters",
+    "titulo": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+    "hora": "17/12 17:29"
+   },
+   {
+    "n": 69,
+    "medio": "WSJ",
+    "titulo": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
+    "hora": "17/12 16:19"
+   },
+   {
+    "n": 71,
     "medio": "CNBC",
-    "titulo": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "hora": "17/12 10:09"
+    "titulo": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWdnbXptNkNlTTh4T3NBUWRVajBVU2NNcWxLa3ZSbm93OHdDWDJxWTIzV3ZCYW1TWkpYS2oyQkVybGl3ZzFwRldDTGtKNU9fdF96OFFOWkZvTUZXc2N4SG9HWFg1T1YyNk0wRWd1elV5Y0JXQU5JY1kzaFZ2QUNrRWl1empvYmtVZURPX2J1aGRoUlVHMjRlQU9WY2NULWlF0gGmAUFVX3lxTE1yVDgxNzdmN3NxX3pJY0Jveno4Nm9nbkhGS3d6UTQ4NW9ZYU12T3BZQXhSeG90NkZxb2E2WUVTakh6akFiMVUxSUxvb3E3cU1qSVVra0dzM1R0YzlNV0ZHZ3ljbEZqa2N1NUQtR3FPUUFtRkQ1LUEtamFlY3ZlcV82NVczamhPSUpHei0xaU5WZkpNRGltdUdEUDVOeXBhNVFUVll5NWc?oc=5",
+    "hora": "17/12 18:15"
+   },
+   {
+    "n": 73,
+    "medio": "Nasdaq",
+    "titulo": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdFlhN0lZVHY2MDFTbG9NLWwxU1lZSjJBMEpwQjBRQTBuQmVkVlNVM1gwZlZKZ2cyZlVyLTZWTjBib3FEZzUxRlJsNDFCTmNITWxGRlI5eEgwc0JQVzMxaVhtNkZCdWFsYXRjcWNYUFB3Z0pJRTh5QVRRdlNpZDRUQkIxMmRzc1lMUF9hc1JLbDRad2NUQllKZU9JUmJqZF9YNDlJVUNHYTRZN2tnR2M4YlpuRkltbVl5MEE?oc=5",
+    "hora": "17/12 10:57"
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "Subió 3,26% por buenos resultados de empresas como Micron.",
-    "chg": 3.26
+    "texto": "Cayó 0,31% acompañando al Nasdaq 100, sin causa clara",
+    "chg": -0.31
    },
    {
-    "id": "qqq",
-    "texto": "Subió 4,08% por optimismo en tecnología y demanda de AI.",
-    "chg": 4.08
-   },
-   {
-    "id": "eem",
-    "texto": "Subió 2,81% por demanda global y apertura de mercados.",
-    "chg": 2.81
+    "id": "ewj",
+    "texto": "Subió 1,77% por fortaleza en Japón, sin causa clara",
+    "chg": 1.77
    },
    {
     "id": "ilf",
-    "texto": "Subió 2,11% por apoyo regional y recuperación de sectores.",
-    "chg": 2.11
+    "texto": "Subió 5,49% por fortaleza en América Latina, sin causa clara",
+    "chg": 5.49
+   },
+   {
+    "id": "colo",
+    "texto": "Subió 0,84% por fortaleza en Colombia, sin causa clara",
+    "chg": 0.84
+   },
+   {
+    "id": "dgs10",
+    "texto": "Subió 8 puntos básicos por alzas en bonos europeos tras decisión del BCE",
+    "chg": 8.0
+   },
+   {
+    "id": "broad",
+    "texto": "Bajó 0,01% por fortaleza en tecnología y expectativas de política monetaria",
+    "chg": -0.01
+   },
+   {
+    "id": "brent",
+    "texto": "Cayó 0,40% por caída en precios del petróleo, sin causa clara",
+    "chg": -0.4
    }
   ],
-  "locucion": "Esto es El mercado hoy. El índice S&P 500 subió 3,26% en la preapertura, mientras que el Nasdaq 100 subió 4,08%. Micron lideró el alza por demanda de AI y precios. El oro y el cobre también subieron más del 3%. El dólar bajó frente al peso y el euro. El BCE anunció un alza de tasas, lo que influyó en el euro. La Reserva Federal sigue con su política de tasa. El índice de emergentes subió 2,81%, impulsado por la demanda global. El índice de Latinoamérica subió 2,11%, con apoyo de la demanda regional. La subida del Nasdaq 100 refleja optimismo en tecnología y demanda de AI. El dólar sigue en caída frente al peso. El BCE y el Banco de la República tienen decisiones clave en los próximos días. Vigile la decisión de tasas del BCE el 17 de diciembre, la decisión de tasas del Banco de la República el 18 de diciembre y las expectativas de inflación en EE.UU. el 18 de diciembre.",
+  "locucion": "Esto es El mercado hoy. Hoy el Nasdaq 100 subió más del 4% por fortaleza en tecnología y optimismo sobre inteligencia artificial. El S&P 500 bajó un poco, acompañando al Nasdaq. El dólar bajó ligeramente, pero el dólar/peso colombiano se mantuvo sin cambios. El BCE impactó con alzas en bonos europeos tras su decisión de tasas. Los mercados emergentes mostraron ganancias, pero con volatilidad. El oro y el cobre bajaron, mientras que el petróleo también cayó. Hoy se vigila la decisión del BCE, las expectativas de inflación en Estados Unidos y la decisión de tasas del Banco de la República. El Nasdaq 100 lideró el repunte tecnológico, impulsado por ganancias en empresas de tecnología. El dólar bajó ligeramente, pero el dólar/peso colombiano se mantuvo sin cambios. El BCE impactó con alzas en bonos europeos tras su decisión de tasas. Los mercados emergentes mostraron ganancias, pero con volatilidad. El oro y el cobre bajaron, mientras que el petróleo también cayó. Hoy se vigila la decisión del BCE, las expectativas de inflación en Estados Unidos y la decisión de tasas del Banco de la República.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "spy",
-   "chg": 3.256
+   "chg": -0.306
   },
-  "generado": "2026-12-17T21:40:51Z",
+  "generado": "2026-12-18T01:11:22Z",
   "fuentes_rss": [
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
-   "Comercio TV",
-   "Howl.Link",
+   "EL CEO",
+   "IMDb",
    "Inspenet",
    "Investing.com",
+   "Nasdaq",
    "Quartz",
+   "Reuters",
    "Revista ADVFN",
    "TradingView",
+   "WSJ",
    "Yahoo",
+   "Yahoo Finanzas",
    "investingLive"
   ],
-  "seg_audio": 57.5,
-  "seg": 636.7
+  "seg_audio": 67.3,
+  "seg": 679.8
  },
  "eu": {
-  "titular": "BCE sube tipos y eleva inflación, impulsando bonos y acciones europeas",
-  "resumen": "El Banco Central Europeo (BCE) subió los tipos en 25 puntos básicos, llevando la tasa a 2.75%. Esto impulsó los bonos europeos y acciones como el Euro Stoxx 50, que subió 1.72%. Los mercados globales también reaccionaron con alzas significativas en EE.UU. y emergentes.",
+  "titular": "BCE sube tasas por inflación, impulsa bolsas europeas y apoya divisas",
+  "resumen": "El Banco Central Europeo (BCE) subió las tasas en 25 puntos básicos, impulsando el Euro Stoxx 50 un 1,72%. El dólar estadounidense y el euro/dólar se mantuvieron estables. El mercado de emergentes y latinoamérica subieron por la expectativa de apertura de tasas en Colombia.",
   "parrafos": [
-   "El Euro Stoxx 50 subió 1.72% a 6.051,28, mientras que los futuros del S&P 500 y Nasdaq 100 subieron 3.23% y 4.03%, respectivamente. Los bonos europeos también ganaron terreno, y el dólar/peso colombiano bajó 0.70%.",
-   "El BCE subió los tipos en 25 puntos básicos, llevando la tasa a 2.75%, y elevó las previsiones de inflación, lo que reforzó la expectativa de más alzas en 2027. Esta decisión fue respaldada por un aumento en la inflación, en parte debido a la guerra en Irán y el impacto en los precios energéticos.",
-   "La subida de tasas y la expectativa de más ajustes en el BCE reforzaron la demanda por bonos europeos y acciones, mientras que los mercados emergentes y latinoamericanos también mostraron alzas. Sin embargo, el Banco de la República de Colombia tiene una decisión de tasas programada para el próximo día."
+   "El Euro Stoxx 50 subió un 1,72% a 6.051,28, mientras que el Nasdaq 100 cayó un 0,66% a 27.486,00. El índice de emergentes (EEM) subió un 2,58% a 57,29, y el de Latinoamérica (ILF) subió un 5,49% a 30,00.",
+   "El BCE subió las tasas en 25 puntos básicos a 2,75% por la inflación persistente y el choque energético, según titulares 79, 80, 81, 83, 84, 85, 89 y 90. Esta decisión apoya la moneda europea y presiona al dólar estadounidense.",
+   "La subida de tasas en Europa podría presionar a los mercados emergentes y afectar la liquidez. En Colombia, la decisión de tasas del Banco de la República el 18 de diciembre será clave para la estabilidad cambiaria."
   ],
   "implicaciones": [
    {
     "mercado": "Euro Stoxx 50",
-    "texto": "La subida de tasas del BCE impulsó el índice, reflejando confianza en la política monetaria."
-   },
-   {
-    "mercado": "Bonos europeos",
-    "texto": "Los bonos europeos ganaron terreno, ya que los tipos más altos aumentan su atractivo para inversores."
+    "texto": "La subida de tasas del BCE impulsa el índice, pero su rendimiento a corto plazo depende de la inflación y la economía europea."
    },
    {
     "mercado": "Emergentes",
-    "texto": "Los mercados emergentes, incluido Colombia, mostraron alzas, posiblemente por la demanda de activos seguros tras la decisión del BCE."
+    "texto": "El mercado de emergentes subió por la expectativa de apertura de tasas en Colombia y la estabilidad del BCE."
+   },
+   {
+    "mercado": "Dólar",
+    "texto": "El dólar estadounidense se mantuvo estable, pero la decisión del BCE podría presionar su valor frente al euro y al peso colombiano."
    }
   ],
   "vigilar": [
-   "La decisión del Banco de la República de Colombia el 18 de diciembre.",
-   "Las expectativas de inflación en Estados Unidos, que se conocerán el 18 de diciembre.",
-   "La rueda de prensa del BCE, que podría aclarar la postura sobre futuras alzas de tasas."
+   "Decisión de tasas del BCE el 17 de diciembre",
+   "Expectativas de inflación en Estados Unidos el 18 de diciembre",
+   "Decisión de tasas del Banco de la República el 18 de diciembre"
   ],
   "fuentes": [
    {
-    "n": 78,
-    "medio": "European Central Bank",
-    "titulo": "Monetary policy decisions",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGRjZHRrMzd4bmo4WXh5SVk3bzJWeFFVVTE0ajNFY3dxdXNwSkVDLUdkdXN5YWFWT2JkM3AyY3NGUFFjSDNIZjhRZ2dKUVR5eWgzSnZBV2ZsSHRTRk1HZ0YyWGRyY2paMjRWaFVkWm80T0wteHdUTmlSM0pXRk4xdUwtRDJuMVFG?oc=5",
-    "hora": "17/12 08:16"
-   },
-   {
     "n": 79,
-    "medio": "Reuters",
-    "titulo": "ECB raises rates and opens door to further hike as inflation rises",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
-    "hora": "17/12 12:36"
+    "medio": "Global Finance Magazine",
+    "titulo": "ECB Hikes Rates as BoE Remains Firm",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlJWdGg3QUt6MmxtbEE4MXZSY3hmTi1oSjJ6QUVEZnU4V3NvbTZDYVNmNkUxTVNGTUZxRGNDR2ZQVTRZZjJwNDE0cDhjMlN1Yktia0pxblRXWkJXd210N1RXSVo4dGFGVUF6WEdzWG4ySDJTcF9JWlpCMHpBeENTWjhCSFVoTW1MY0E?oc=5",
+    "hora": "17/12 16:56"
    },
    {
     "n": 80,
-    "medio": "Morningstar",
-    "titulo": "ECB Rate Decision: What to Expect on Dec. 17",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNekRSQ2dkd21xY0d3SXp4YzRQbVBpS1hQY0FVMk9SYmdyUlJIT05JYVhWRE5lOThQUFowNjNJTk5OMFVibmJ5akgzbXJ5X3R4eklkMHBMOUFTUjVlejZndjgzX0FnZU5jS1pQZkhEYUZvM29NbHUwbV9uVHJ2QjdhNXlwbUtBdEJv?oc=5",
-    "hora": "17/12 10:04"
-   },
-   {
-    "n": 81,
     "medio": "DW.com",
     "titulo": "ECB raises interest rates for third time in 2026 amid Iran war energy inflation",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMV9NV29YTjBBcXJZVHNpeVYtLUtsSVBfOEc0alp6TkYyWGZNNGk3QmJVZUg2Wk1DMmZwbFBkUktDZzhsdGtXbTdydmh6dEtHdHRoZWhoVGlNdnYxTXktZWF6YlRkcnZLeWJSdHVCLTR6aF9iTmhKWkw5Y1c5UGFUUTl2WS1mcmMzMlhRUGFJQTRGYmx3ZVljSjdBZ9IBmwFBVV95cUxQbEdJREhYa1FxTzZRYzFwZnFZZlRhSE9aMHlIQ0VkRUVJRTQxeWo0cWpHblgyTDdKdno1VVpzVEttUTB4V19VYXFnTExvOVVlTE1ITXJxTnNjY0dET21RMV9RdkQwcm1IeDc3OVBYTW5KN3ljdDM2dUtlTDgyRGVwd0loNUFzQmxrYU5tNUdKbnEzY1YtblE2UkFTbw?oc=5",
-    "hora": "17/12 10:08"
+    "hora": "17/12 10:12"
    },
    {
-    "n": 82,
-    "medio": "WSJ",
-    "titulo": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
-    "hora": "17/12 09:34"
+    "n": 81,
+    "medio": "AFP.com",
+    "titulo": "ECB lifts interest rates again amid 'persistent' energy shock",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mQmRDUm5yeHk5MnppZzgxSUhGOG5fa1ZvM2Vob3VzdHpWUmFOUlpyRmRIQ2NGdlo1cEg3bFZKdkppQ3ZQUWNoQk5nVQ?oc=5",
+    "hora": "17/12 18:08"
    },
    {
     "n": 83,
@@ -340,73 +290,71 @@
    },
    {
     "n": 85,
-    "medio": "Bloomberg.com",
-    "titulo": "ECB Officials Weigh Further Tightening on Sticky Inflation",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDBzeVk4cDcyRi1PMUhLbWRLU3F1LXVCY2hkaU5kdVA1R2h0dGNoeGM1U2tDVkdzSVNkeU10aGVkNFVkTk9aS3dFX05rNEN1YmFLRVJUeVh2MlpyZFVNLWpHdWlnSTg1eXVVd2tLbzdrY012bHFyZmpZVzlqVlBaZ3ZvMGhuRjdkNWZXV013NkRDQVllQ2pzaXNlWVlsTDh6cjdCLVZYTk9JM2tRWnc?oc=5",
-    "hora": "17/12 10:46"
+    "medio": "Reuters",
+    "titulo": "ECB raises rates and opens door to further hike as inflation rises",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
+    "hora": "17/12 12:36"
+   },
+   {
+    "n": 89,
+    "medio": "Yahoo Finanzas",
+    "titulo": "El BCE vuelve a subir las tasas al 2,75% por el persistente choque energético que empuja la inflación",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGRMUUs1ZkZ4cEpUckFsU2RYX3I4aTlJQU5ncjBUT1FyLVRDQzk1QTViMmlMdVh1dlNlOUVlZ2E1emliekNuRDR2OEVhS0hraVFveVVyT2szN04wOVR4QWYycGxoYjJHVUFRZjRtT2ljUEg0bGt2a2lkSm5hcDAyTFAzbnRMQlJn?oc=5",
+    "hora": "17/12 17:28"
+   },
+   {
+    "n": 90,
+    "medio": "Morningstar",
+    "titulo": "El BCE sube tipos y aumenta las previsiones de inflación",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0NCSkV5ZG9DdC10MEszckJCQzRxNjc0Y2xzUFVlQ2FWU2lDS0RSNmRvU3JKUktMeW5Rb1BBMW5ERWlFSjM4SEJZYjZxSFgyMFlIMnA2SFRXOUM1QzBTRklYMlZ1dElCX25MYWFKX1JTS3lMN0lMSWpSOVFiTXhPX0IxUGM5eTgtQmNBbmg1S0d6UVhDbWo4b2EyM1ZhRC1rbHdZ?oc=5",
+    "hora": "17/12 11:40"
    }
   ],
   "porque": [
    {
     "id": "ezu",
-    "texto": "Subió 1.72% por la subida de tasas del BCE y expectativas de más ajustes.",
+    "texto": "Subió por la subida de tasas del BCE y el apoyo a la moneda europea",
     "chg": 1.72
    },
    {
-    "id": "spy",
-    "texto": "Subió 3.23% por la expectativa de más alzas en EE.UU. y Europa.",
-    "chg": 3.23
-   },
-   {
-    "id": "qqq",
-    "texto": "Subió 4.03% por la expectativa de más alzas en EE.UU. y Europa.",
-    "chg": 4.03
-   },
-   {
     "id": "emxc",
-    "texto": "Subió 3.59% por la demanda de activos seguros tras la decisión del BCE.",
+    "texto": "Subió por la expectativa de apertura de tasas en Colombia y estabilidad global",
     "chg": 3.59
    },
    {
     "id": "ilf",
-    "texto": "Subió 2.11% por la demanda de activos seguros tras la decisión del BCE.",
-    "chg": 2.11
+    "texto": "Subió por la expectativa de apertura de tasas en Colombia y estabilidad global",
+    "chg": 5.49
    },
    {
     "id": "colo",
-    "texto": "Subió 0.84% por la demanda de activos seguros tras la decisión del BCE.",
+    "texto": "Subió por la expectativa de apertura de tasas en Colombia y estabilidad global",
     "chg": 0.84
-   },
-   {
-    "id": "dgs10",
-    "texto": "Subió 8 puntos básicos por la subida de tasas del BCE y expectativas de más ajustes.",
-    "chg": 8.0
-   },
-   {
-    "id": "broad",
-    "texto": "Bajó 0.53% por la subida de tasas del BCE y expectativas de más ajustes.",
-    "chg": -0.53
    }
   ],
-  "locucion": "Esto es El mercado hoy. El Banco Central Europeo subió los tipos en 25 puntos básicos, llevando la tasa a 2.75%. Esto impulsó los bonos europeos y acciones como el Euro Stoxx 50, que subió 1.72%. Los futuros del S&P 500 y Nasdaq 100 también subieron 3.23% y 4.03%, respectivamente. Los mercados emergentes, incluido Colombia, mostraron alzas, posiblemente por la demanda de activos seguros tras la decisión del BCE. Los bonos europeos ganaron terreno, ya que los tipos más altos aumentan su atractivo para inversores. El dólar/peso colombiano bajó 0.70%, mientras que el dólar estadounidense bajó 0.53% frente al euro. La subida de tasas y la expectativa de más ajustes en el BCE reforzaron la demanda por bonos europeos y acciones. Sin embargo, el Banco de la República de Colombia tiene una decisión de tasas programada para el próximo día. Vigile la decisión del Banco de la República el 18 de diciembre, las expectativas de inflación en Estados Unidos y la rueda de prensa del BCE, que podría aclarar la postura sobre futuras alzas de tasas.",
+  "locucion": "Esto es El mercado hoy. El Banco Central Europeo subió las tasas en 25 puntos básicos a 2,75% por la inflación y el choque energético. Esto impulsó el Euro Stoxx 50, que subió un 1,72% a 6.051,28. El Nasdaq 100 cayó un 0,66% a 27.486,00. El mercado de emergentes subió por la expectativa de apertura de tasas en Colombia. El dólar estadounidense se mantuvo estable, pero el euro/dólar subió un 0,03%. El Banco de la República tiene una decisión de tasas el 18 de diciembre, que será clave para la estabilidad cambiaria. Vigile la decisión del BCE, las expectativas de inflación en Estados Unidos y la apertura de tasas en Colombia.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "ezu",
    "chg": 1.724
   },
-  "generado": "2026-12-17T21:42:43Z",
+  "generado": "2026-12-18T01:05:43Z",
   "fuentes_rss": [
+   "AFP.com",
    "BBVA Research",
+   "BNP Paribas Economic Research",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
-   "Comercio TV",
    "DW.com",
+   "EL CEO",
    "Euronews.com",
    "European Central Bank",
+   "FXStreet",
+   "Global Finance Magazine",
    "HolaNews",
-   "Howl.Link",
+   "IMDb",
    "Inspenet",
    "Investing.com",
    "Morningstar",
@@ -416,149 +364,152 @@
    "Reuters",
    "Revista ADVFN",
    "TradingView",
-   "WSJ",
    "Yahoo",
    "Yahoo Finanzas",
    "ing think",
    "investingLive"
   ],
-  "seg_audio": 71.0,
-  "seg": 681.4
+  "seg_audio": 38.8,
+  "seg": 339.7
  },
  "cn": {
-  "titular": "El yuan se fortalece por políticas del PBOC, mientras emergentes suben",
-  "resumen": "El yuan se fortalece por políticas del PBOC, mientras emergentes suben. El índice de acciones chinas sube 0,81%, pero el mercado de emergentes sin China gana 3,59%. El dólar/peso cae 0,70%.",
+  "titular": "China impulsa el yuan, pero los mercados muestran volatilidad",
+  "resumen": "Los mercados globales muestran variaciones mixtas, con ganancias en emergentes y latinoamérica. El yuan se fortalece, pero el petróleo y el oro caen. El BCE y el Banco de la República tienen reuniones clave.",
   "parrafos": [
-   "El índice de acciones chinas (MCHI) subió 0,81%, mientras que el índice de emergentes sin China (EMXC) ganó 3,59%. El dólar/peso colombiano cayó 0,70%.",
-   "El Banco Popular de China (PBOC) fijó el tipo de cambio del yuan más fuerte de lo esperado, lo que impulsó el mercado local. Además, el índice de acciones chinas se dividió tras el apoyo del Senado estadounidense a un boicot automotriz.",
-   "La fortaleza del yuan podría beneficiar a los mercados emergentes, pero la incertidumbre sobre las políticas comerciales sigue vigente. El Banco de la República tiene una decisión de tasas el 18 de diciembre."
+   "El índice S&P 500 bajó un 0,29% y el Nasdaq 100 cayó un 0,64%, mientras que el Euro Stoxx 50 subió un 1,72% y el Nikkei 225 subió un 1,79%. Los mercados emergentes, incluido el índice MCHI de China, ganaron entre un 2,58% y un 3,59%. El dólar estadounidense bajó un 0,01%, pero el dólar/peso colombiano se mantuvo sin cambios.",
+   "China intensificó su esfuerzo por fortalecer el yuan, con nuevas medidas para promover su uso global. Sin embargo, el Banco Popular de China fijó el yuan más fuerte de lo esperado, lo que generó cierta incertidumbre. El petróleo y el oro cayeron debido a presiones de precios y expectativas de menor demanda.",
+   "La fortaleza del yuan y las medidas chinas podrían influir en la demanda de divisas, pero la volatilidad en los mercados emergentes sugiere que aún hay incertidumbre. La decisión del BCE y el Banco de la República en los próximos días será clave para la dirección de los mercados."
   ],
   "implicaciones": [
    {
-    "mercado": "China",
-    "texto": "El mercado local subió 0,81% tras el ajuste del PBOC, pero sigue con presión de corto plazo."
+    "mercado": "Acciones estadounidenses",
+    "texto": "El S&P 500 y el Nasdaq 100 mostraron caídas moderadas, pero el mercado sigue con una tendencia alcista a corto plazo."
    },
    {
-    "mercado": "Emergentes",
-    "texto": "El índice de emergentes sin China subió 3,59%, mientras que el índice general de emergentes ganó 2,81%."
+    "mercado": "Acciones europeas",
+    "texto": "El Euro Stoxx 50 subió por la fortaleza del euro, mientras que el dólar se debilitó frente a la moneda europea."
    },
    {
-    "mercado": "Colombia",
-    "texto": "El dólar/peso cayó 0,70%, lo que podría beneficiar a la economía local en el corto plazo."
+    "mercado": "Acciones emergentes",
+    "texto": "Los mercados emergentes, especialmente en Asia y Latinoamérica, ganaron terreno, impulsados por la fortaleza del yuan y la demanda de activos seguros."
+   },
+   {
+    "mercado": "Divisas",
+    "texto": "El dólar estadounidense se debilitó, mientras que el peso colombiano se mantuvo estable, aunque con presión de corto plazo."
    }
   ],
   "vigilar": [
-   "Decisión de tasas del Banco de la República el 18 de diciembre",
-   "Rueda de prensa del BCE el 17 de diciembre",
-   "Expectativas de inflación en Estados Unidos el 18 de diciembre"
+   "La decisión del Banco Central Europeo sobre tasas el día de hoy, que podría influir en el euro y los mercados europeos.",
+   "La reunión del Banco de la República en Colombia el día de mañana, que podría afectar el peso y la política monetaria local.",
+   "La expectativa de inflación en Estados Unidos, que se conocerá el día de mañana y podría impactar en los mercados financieros."
   ],
   "fuentes": [
    {
-    "n": 91,
-    "medio": "Bloomberg.com",
-    "titulo": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFLYjZmQ0M2MUZSWDJtYzFobmh5Q2tORHpvSlFqYzlVLW52UnZmUTA2QnpkQ2kzM0JRTlVhYTRUOXhlOEsyY2p6VXRkbnZoMG9TWXhHVDUwY3otc19ORjVzZ3NVYkluX1hLMUk5YVFSR21waGtlNnV5bmRjSWdDY3NkSnotUEo1ZXEwTnlPVnFwOHNnWk9ETUxyZVZwX0JWcEtBSVFILXVKd0Y4Y1RKV3JhSQ?oc=5",
-    "hora": "16/12 22:58"
-   },
-   {
-    "n": 95,
-    "medio": "Finimize",
-    "titulo": "China Stocks Split After US Senate Backs 15-Year Auto Ban",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDRKREZBV2txYjRjMkVnMnNtamtfcFRHM1VKaE1wWFlHcDFxVTBCSG02dzZBcTNYRVVyaFl1dkFiRkIzeTJjQzlrTDNsLWJVZmUwS1pXWDZfYkhUM3B1SHpVcVpfSTQ0UXVzZ3NndHU2MUVDQUNFTmVDYWlqYUlfdnBueUxtUHZxYTh1dG5jWQ?oc=5",
-    "hora": "17/12 03:56"
-   },
-   {
-    "n": 97,
-    "medio": "TradingPedia",
-    "titulo": "PBOC Fixes USD/CNY at 6.7087, Stronger Than Expected",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmhfXzFVakVPOUQtNVl2aldUcGtFSGZhZHBBR0xjTFMzb05sWG9ZZG9NZkhqdUphSXcxT0lKOG9NUVY4QTlqb1Z3cUF5SmxHamhMRGJxaDhYd0RmbFdLUVA0OEs1R0hXSDllRDJsM2QzbU1WbERGNklmZE5xaXpKbDBBMzdQQUp1cGNTeE5wdkxlYkZoSzFJ?oc=5",
-    "hora": "17/12 02:00"
-   },
-   {
-    "n": 98,
-    "medio": "36Kr",
-    "titulo": "Unitree Robotics Raised 6 Billion Yuan with 3.5 Billion Allocated to Wealth Management: Is the Humanoid Robot Giant Really Short of Funds?",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WVG9ORkdRZ0prbmR1RlVPMlNGRWlkTkNhTnNqcmNqZUJpMTV1V0FDZE9yQlZmbGJKaks3V3A5TUN5dmo3bEowYkZmcWNaLWliYVVJ?oc=5",
-    "hora": "17/12 03:33"
-   },
-   {
     "n": 101,
-    "medio": "REFORM.news",
-    "titulo": "Dollar and Yuan Rise on the BCSE on December 17",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhc0pmNmFXUTMwZ3J0eHM3T1JTcG9pcDZPMENPVVctMFhUV1NiRFVkYUhOTW12elFuQThNT2U4U2k2X3pCSUxPUmVZUjk3UDVZT2ZHTlhtNHVud0d4NkdXMnFUbXFrSjk2azZqUVhRbnZCb3RzWG11STFWZ9IBgAFBVV95cUxQLTBCamZKWmVDNmxFSUFWS3RIcTUxSU8tQzhOWjhEMldtQnpPeVFaMW8zSEo5dFphWFhjVUl4cnlQd0tWbG12dHM0dHZ1NktocnA5OGFyMzZRRnd1WFJjWmpVdkFDOXpnNWRKNktRQTlMZEtUSWduYU93VEUxTGtvUw?oc=5",
-    "hora": "17/12 05:16"
+    "medio": "Reuters",
+    "titulo": "Behind China's renewed push to turn geopolitical turmoil into yuan gains",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+    "hora": "17/12 18:44"
    },
    {
-    "n": 1,
-    "medio": "CNBC",
-    "titulo": "Micron beats on earnings as revenue more than quadruples",
-    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    "hora": "17/12 16:29"
+    "n": 102,
+    "medio": "Bloomberg",
+    "titulo": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjVJakJCcnZacmVKcTl0Q05hMFlrZ1ZsS3U1djdxN3pOeXBYLTVnMnBVUHNqNXpmdzJsVGpYR2hlemhfLVoyT094QlNMTkxzR1h5YkY3bUlvNGR3UUV2SVZybDZWMndBS2d1Ti1qWWVTekhPckpqSXNIOUthYjQ5OXN0NE1hckxsVjVoRjhwb2lpMFRrM2M4OExTakJyNkoydnRDdzZRTmNzeUN2T1g0?oc=5",
+    "hora": "17/12 18:00"
    },
    {
-    "n": 2,
-    "medio": "CNBC",
-    "titulo": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-    "hora": "17/12 16:23"
+    "n": 103,
+    "medio": "Reuters",
+    "titulo": "China's new measures to promote global yuan use",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEpkcDA3UVB3LTdmSjhUZ0YyRkRRQmNzS2kxbG9MN294VEsxRkVHeDZXcGZsRVo5TjdrajZMd0VwWTlEM1VobU5SRzUwbEQxVjEwR3VhMTFUT2xrX2hmQ1JNUzRKbnZ3V0pKVGNTQ3dhYVpYUkItTTNhbFdKZFc1T2k1bDlGZ0JBS0RQMGxfRVN0ankxV0NXZDk5ekwyOU1zSkh3M0ViYTc2bUFManZ4TEpwenpkQlFhWFJR?oc=5",
+    "hora": "17/12 19:00"
    },
    {
-    "n": 3,
-    "medio": "CNBC",
-    "titulo": "NYC Council passes delivery bill that targets Amazon’s package network",
-    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "hora": "17/12 16:23"
+    "n": 104,
+    "medio": "Nikkei Asia",
+    "titulo": "The yuan is chasing borrowers; the yen kept its investors",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzZEQmt2ZkhlOTdwTkxUTWd6MkNtRVNja0NZRkJia1dTeFRJWUhPQUxhbmQwM24xQ2ZMMEtzV0piczNCa1pidzZhcDZnSGhNb2Rsc29GUHJ4LTRPYVZzQ1lSM0FXSU9uX1REcWl6cFREeW0zZ0ZlZkc4OUV3RGxDZ0JTOGFidXk5QXh5Y0VRVkQ5UQ?oc=5",
+    "hora": "17/12 15:05"
+   },
+   {
+    "n": 105,
+    "medio": "36Kr",
+    "titulo": "Unitree Robotics Expands Domestic \"Circle of Friends\" Amid 3.5 Billion Yuan Wealth Management Turmoil",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aRUc3VEFlV3RqXzJFeFJhRGpUZlhFd0hXcHFfMHBYbGxOSEJzWFQtUGZFeWFfVnUwckVVdW1XbU5acmdLMVIwR2dmVng4TnFhcGFF?oc=5",
+    "hora": "17/12 19:34"
+   },
+   {
+    "n": 106,
+    "medio": "South China Morning Post",
+    "titulo": "Will safety concerns and subsidy cutbacks clip Chinese drone makers’ wings?",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUDBDcWpjcnhsdE51azVwLUNyaWhhd1pMVkV6QmZPc3VoLWYtUm9McHZZcDJfRmZxRTgwOEZyMzREQnZyREhNWllmNnhfbE50WkRoblpyQUxHanhOOGJaODNmNG1zdXdGUG52Z0dOMzZUWjVDRDg0NlRZdXhYc25mdzZTSi1zWEVWMkNBNVZBRXgtbHVaaXpLVm9ndXlYX3F6OGVjUVpGcjlPRllWZmlYcWhyaGJyMFNzMUU0SXpXUnNDaWpRQmRiX3VDTdIBywFBVV95cUxOX0FCS3lGcThMZUp3UFhXUVB2S3hGbG9TVmNpbkQ4NlUxYkJRbTBTMVp5ekVpUmJmd1hFaDVIZUVsOXRMbUk1YzNqRi0xM2RDUk50Y3d3am52WF82VldmNEtxbjltajNHZWdlT2d3OXNWMjhkbmpWTVVGVGdENHNkWUdDXzZaTHg1aWN0UUJsZFVZVU5vZGdVSHlQUzV2NlBQZnNMVlJlVUsycmEyWVgybkZ4N1cyQ19kYTFNMS1Sbk04TVplUGlOMWVtTQ?oc=5",
+    "hora": "17/12 17:00"
+   },
+   {
+    "n": 107,
+    "medio": "China Labour Bulletin",
+    "titulo": "Hang Seng Index falls 0.4 per cent; Z.AI shares jump 7.9 per cent",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkl6bEFkaDNOWU9JLVBiZTJqeWhaZHNDNHcxY0NsUkkwbkxyNnVwcG5Bd19laVEyb2pvNjFERXRjZy1qX0ItVTV0dVhEdEVweDRjemc0TUZGU242Nkw1SHVRWFdrX3pNd1AyRUVhOUxLaDVTbmhWaUxKX3QtdUxETXlINVBRSVFPZ3lfY19fR3hfZmwtTWdjcTI1Z1hGUW8?oc=5",
+    "hora": "17/12 03:26"
+   },
+   {
+    "n": 108,
+    "medio": "Позірк",
+    "titulo": "Rubel weakens against US dollar, yuan on December 17",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vZm83c0RhUUtnakNHZUt2d21sYXBSM1VYcVYzZmJMdllrQXNoRUdLelA3Mm92d1owalh2aDZGYVdNQ2c0UnJGNUJIekNKdw?oc=5",
+    "hora": "17/12 06:54"
    }
   ],
   "porque": [
    {
-    "id": "mchi",
-    "texto": "Subió 0,81% por ajuste del PBOC que fijó el yuan más fuerte de lo esperado",
-    "chg": 0.81
-   },
-   {
-    "id": "emxc",
-    "texto": "Subió 3,59% por fortaleza del yuan y apoyo a empresas tecnológicas",
-    "chg": 3.59
-   },
-   {
-    "id": "usdcop",
-    "texto": "Cayó 0,70% por fortaleza del peso frente al dólar",
-    "chg": -0.7
-   },
-   {
     "id": "spy",
-    "texto": "Subió 3,26% por optimismo en tecnología y recuperación de sectores",
-    "chg": 3.26
+    "texto": "El S&P 500 bajó un 0,29%, acompañó al Nasdaq 100 y no hay una causa clara.",
+    "chg": -0.29
    },
    {
     "id": "qqq",
-    "texto": "Subió 4,08% por ganancias en tecnología y apoyo a innovación",
-    "chg": 4.08
+    "texto": "El Nasdaq 100 cayó un 0,64%, acompañó al S&P 500 y no hay una causa clara.",
+    "chg": -0.64
    },
    {
-    "id": "brent",
-    "texto": "Subió 3,45% por demanda global y estabilización del mercado",
-    "chg": 3.45
+    "id": "ezu",
+    "texto": "El Euro Stoxx 50 subió un 1,72%, acompañó al Nikkei 225 y no hay una causa clara.",
+    "chg": 1.72
    },
    {
-    "id": "gold",
-    "texto": "Subió 2,25% por incertidumbre y demanda de refugio",
-    "chg": 2.25
+    "id": "ewj",
+    "texto": "El Nikkei 225 subió un 1,79%, acompañó al Euro Stoxx 50 y no hay una causa clara.",
+    "chg": 1.79
    },
    {
-    "id": "btc",
-    "texto": "Subió 4,45% por optimismo en tecnología y apoyo a criptomonedas",
-    "chg": 4.45
+    "id": "eem",
+    "texto": "El índice de emergentes subió un 2,58%, acompañó al EMXC y no hay una causa clara.",
+    "chg": 2.58
+   },
+   {
+    "id": "emxc",
+    "texto": "El EMXC subió un 3,59%, acompañó al EEM y no hay una causa clara.",
+    "chg": 3.59
+   },
+   {
+    "id": "mchi",
+    "texto": "El MCHI subió un 0,81%, acompañó al ILF y no hay una causa clara.",
+    "chg": 0.81
+   },
+   {
+    "id": "ilf",
+    "texto": "El ILF subió un 5,49%, acompañó al EEM y no hay una causa clara.",
+    "chg": 5.49
    }
   ],
-  "locucion": "Esto es El mercado hoy. El yuan se fortalece por políticas del PBOC, mientras emergentes suben. El índice de acciones chinas subió 0,81%, pero el mercado de emergentes sin China ganó 3,59%. El dólar/peso cae 0,70%. El Banco Popular de China fijó el tipo de cambio del yuan más fuerte de lo esperado, lo que impulsó el mercado local. Además, el índice de acciones chinas se dividió tras el apoyo del Senado estadounidense a un boicot automotriz. La fortaleza del yuan podría beneficiar a los mercados emergentes, pero la incertidumbre sobre las políticas comerciales sigue vigente. El Banco de la República tiene una decisión de tasas el 18 de diciembre. Vigile la decisión de tasas del Banco de la República el 18 de diciembre, la rueda de prensa del BCE el 17 de diciembre y las expectativas de inflación en Estados Unidos el 18 de diciembre.",
+  "locucion": "Esto es El mercado hoy. Hoy los mercados muestran variaciones mixtas. El índice S&P 500 bajó un 0,29%, mientras que el Nasdaq 100 cayó un 0,64%. El Euro Stoxx 50 subió un 1,72%, y el Nikkei 225 ganó un 1,79%. Los mercados emergentes, incluido el índice MCHI de China, subieron entre un 2,58% y un 3,59%. El dólar estadounidense se debilitó un 0,01%, pero el peso colombiano se mantuvo sin cambios. China intensificó su esfuerzo por fortalecer el yuan, con nuevas medidas para promover su uso global. Sin embargo, el Banco Popular de China fijó el yuan más fuerte de lo esperado, lo que generó cierta incertidumbre. El petróleo y el oro cayeron debido a presiones de precios y expectativas de menor demanda. La decisión del Banco Central Europeo sobre tasas hoy y la reunión del Banco de la República en Colombia el día de mañana serán eventos clave. La expectativa de inflación en Estados Unidos también será importante. Vigile estos eventos y la volatilidad en los mercados emergentes.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "mchi",
    "chg": 0.806
   },
-  "generado": "2026-12-17T21:40:30Z",
+  "generado": "2026-12-18T01:11:47Z",
   "fuentes_rss": [
    "36Kr",
    "Bloomberg",
@@ -566,156 +517,160 @@
    "Bloomberg.com",
    "CNBC",
    "China Labour Bulletin",
-   "Comercio TV",
    "Dealroom",
+   "EL CEO",
    "Finimize",
    "Global Times",
-   "Howl.Link",
+   "IMDb",
    "Inspenet",
    "Investing.com",
    "Nikkei Asia",
    "Quartz",
-   "REFORM.news",
-   "Revista ADVFN",
+   "Reuters",
    "South China Morning Post",
-   "TradingPedia",
    "TradingView",
    "Yahoo",
+   "Yahoo Finanzas",
    "investingLive",
    "Позірк"
   ],
-  "seg_audio": 53.9,
-  "seg": 597.5
+  "seg_audio": 64.3,
+  "seg": 722.8
  },
  "em": {
-  "titular": "Mercados emergentes suben por optimismo en tecnología y China",
-  "resumen": "Los mercados emergentes subieron hoy, liderados por Taiwán y Brasil, tras una mejora en la confianza sobre la tecnología y el comercio. El dólar y las materias primas mostraron variaciones mixtas.",
+  "titular": "Mercados emergentes suben por optimismo en tecnología y apoyo de EE.UU.",
+  "resumen": "Los mercados emergentes subieron hoy, liderados por Taiwán y Brasil, tras un optimismo en tecnología y apoyo de EE.UU. El dólar y materias primas mostraron fluctuaciones. El BCE y el Banco de la República tienen reuniones clave próximas.",
   "parrafos": [
-   "El índice EMXC subió 3,59%, mientras que el ILF y el COLO ganaron 2,11% y 0,84%, respectivamente. El oro y el cobre también subieron, pero el petróleo Brent registró una caída.",
-   "Los movimientos se vinculan con noticias sobre el optimismo en tecnología, especialmente en Taiwán, y con la expectativa de mejoras en el comercio internacional. Además, el Banco de la República tiene una decisión de tasas en la agenda.",
-   "Esto refleja una recuperación parcial en los mercados emergentes, pero la incertidumbre sobre la economía global sigue presente."
+   "Los mercados emergentes subieron hoy, con el índice EMXC subiendo 3,59% y el índice ILF subiendo 5,49%. El dólar colombiano se mantuvo estable frente al peso, mientras que el oro y el petróleo bajaron.",
+   "El optimismo en tecnología y el apoyo de EE.UU. impulsaron los mercados emergentes, especialmente en Taiwán y Brasil. La decisión de tasas del Banco de la República y el BCE son eventos clave en la agenda.",
+   "La subida de los mercados emergentes refleja confianza en la economía global, aunque la volatilidad sigue presente. Los inversores deben vigilar las decisiones de tasas y la evolución de los mercados financieros."
   ],
   "implicaciones": [
    {
     "mercado": "Emergentes",
-    "texto": "La subida refleja una mejora en la confianza sobre el comercio y la tecnología, pero la volatilidad sigue presente."
+    "texto": "La subida refleja confianza en la tecnología y apoyo de EE.UU., pero la volatilidad persiste."
    },
    {
-    "mercado": "Dólar",
-    "texto": "El dólar mostró una caída, lo que sugiere una posible apreciación del peso colombiano en los próximos días."
+    "mercado": "Brasil",
+    "texto": "La subida del Bovespa muestra optimismo en la economía local, pero se necesita más claridad en políticas fiscales."
    },
    {
-    "mercado": "Materias primas",
-    "texto": "El oro y el cobre subieron, pero el petróleo Brent registró una caída, lo que indica una desaceleración en la demanda global."
+    "mercado": "Taiwán",
+    "texto": "La subida del índice Taiwán Weighted refleja confianza en la tecnología, pero se vigila la evolución de las relaciones comerciales con EE.UU."
    }
   ],
   "vigilar": [
-   "La decisión de tasas del Banco de la República el 18 de diciembre",
-   "La reunión del BCE el 17 de diciembre",
-   "Las expectativas de inflación en Estados Unidos el 18 de diciembre"
+   "Decisión de tasas del BCE el 17 de diciembre",
+   "Decisión de tasas del Banco de la República el 18 de diciembre",
+   "Expectativas de inflación en EE.UU. el 18 de diciembre"
   ],
   "fuentes": [
    {
-    "n": 102,
+    "n": 113,
+    "medio": "Yahoo Finance",
+    "titulo": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQem5QNkw4UGpmS0FEZzJoSUhJTmNWZWRaOGt5eHFTTjZoNTk0U2p0ZjNZRElFeFJvLWtXWGpCbF8tREdmdTVoRWNtS0wyRVVQYkdjRW9kT0JhLVZyYVRvWEJOdFpCemtNT183Z1pKOTdaN2xyUDMzREliU1otU0xyNkhxb2w4bmVTTWItelVhYXFndWp4MDByMHJPczBlckZCUFczQ1ZrRHZMU0I1Ymc?oc=5",
+    "hora": "17/12 15:30"
+   },
+   {
+    "n": 114,
+    "medio": "The Korea Herald",
+    "titulo": "Foreigners offload Korean stocks for 3rd month in Nov.",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12T0pGQ0JpRWkzVnhIOHpBTXYwZzMzTjZVQ1Z4V3p3UUdsM2EwTm41UGdfTHF6NGFUUXBaZlNFelJCOXFleG93eDBuaDNSN0kwbXJLQ1IyWQ?oc=5",
+    "hora": "17/12 19:31"
+   },
+   {
+    "n": 115,
     "medio": "Investing.com",
     "titulo": "Taiwan stocks higher at close of trade; Taiwan Weighted up 4.07%",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbElqWGtLNFZpampsUGkwZXp2dHVmUmlhUVFmUG9oYUtubHJpVlFZWjBaaERkUG9rUGY3QnNma2Y5bDlYUGRmRnlJYXM5VkRFNm1XLW5QNmVLWE0yVkdnb0ZCUkxPV1NCWGJjN1AwZzRsZ19ZdXJIekNPQzkxU3VEd3MzNTd5QmxpczBnSVkwQjA4MVc1NkxHNmxXUm1kS3ZJTG83R2JoU2FFRkgxS3ZhdVppb0FNNUdRTVE?oc=5",
     "hora": "17/12 12:19"
    },
    {
-    "n": 103,
+    "n": 116,
     "medio": "Reuters",
     "titulo": "Emerging markets lose their shine as Fed tests two-year rally",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLThSTzBmNUJQSEV1SDhyRHU5VHR6MkR2ZEtLOXdMVHJybGJLX3ZxMm9mdzJCQ3lSeDRZMFl6S0RZSUdCOWFWVjNpbE9yaF9FTU9QMFp4VzZUcGxmRW94NV9MMDJJUlpmdng4UFhEV19ETUx2WTRNb3ZXcDJCRnFsR2pVbkszS2FJUF9sWHNYWU5JUU1NWjlFQmpRakxCNmhCZFAzakVYYS1KNVR5VW1rV2ZxSQ?oc=5",
     "hora": "17/12 04:33"
    },
    {
-    "n": 104,
+    "n": 117,
     "medio": "Seeking Alpha",
     "titulo": "ClearBridge Emerging Markets Fund Q3 2026 Commentary",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDRwRTRaZTJFeXl6OUZpcEZqRVljWDh6NUNfSzFrS0JVQ3VWZmdQOUFXR3EwVVBWV1l1eFZxb29GZE1EZ1NzbFU2QUhQaVJnRkMwbzlBbGpJeWN5TFoyQnpNeWtTMDFRc2RCVzBxT0R5dnVpM1RXZjdNMlpRbzExMDlpbFJ4bnZMY0RKbG95MXJPd3hoeUxWaQ?oc=5",
     "hora": "17/12 13:37"
    },
    {
-    "n": 105,
-    "medio": "The Motley Fool",
-    "titulo": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXg5QW1PWUFWNDVEdWJnU0NFcGZMYkZYeVVMbS11ZDJxRTd5TEJCZFp0Ukk5b2IwemJGT2hhSmVMd3VQNHFaX3VRN0ZhVnJBUV9TcS1NNk1URElkZFJELUxUcmpUQW1zNmhyTUtiTmV4enRqYmlwa2txX3ZZQkpTM25sTXAxaFJJQnVUTUZja0FFX09WMzJiWTVjaTNBMFZWSlhlTGdObmtiWXZIb2JhSUNHM3g?oc=5",
-    "hora": "17/12 15:10"
-   },
-   {
-    "n": 106,
-    "medio": "Yahoo Finance",
-    "titulo": "India Export Stocks That Could Benefit Most From New Trade Deals",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3VLcDAtbkY2THhpRnhqUENWQjFSbUU5TWxuVU9ob2w0T1VPcF9tYzdLZU9VbDNTcHRJM3JUU0FyV29JWm81LXIxWWRrNXQ1TFR2Y1JXbzRmM1lWaGJadFhqMHZXUFNTQ2hCLWwzanJUdzk5dHhRM3I2YllsX3ZjdlotcjVHVXhmSGd2QnAtbVVKUEtxcE9BeTBVLXlsOGM?oc=5",
-    "hora": "17/12 08:13"
-   },
-   {
-    "n": 107,
+    "n": 118,
     "medio": "Focus Taiwan",
     "titulo": "Taiwan shares rise 1,400 points, led by tech stocks after U.S. rally",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OMjd3elpPTUJiMmRvR3ZsQkE3eFItZm5iazNKQ1RpVFQ2OVVQZDhmeW04VFZQcTF1SU9LVFNubV82YXRaenNGZXRCci1mcVIzUjNhSk9Kdw?oc=5",
     "hora": "17/12 04:03"
    },
    {
-    "n": 108,
+    "n": 119,
     "medio": "Private Banker International",
     "titulo": "India weighs private lending deals to unlock stock shorting – report",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcm1BdEw0VVhSem8yZEVzWVNjbUYtM2dxbFEzU0RmUVZ0bDNma1E2cmR6Sy1TU2R1MktncURxeEEwb09FWnl3Zl82WHZRalFHWjJWNnN6bTBXMWFvX3RJWm9OUHlEeVMyXy1zdUd2SV93Z19UQkFISHVaUXJvZS1vQzdpSmJsSWxoVWx5ekU4anhKazc3blNQYzR5aFhfVFppQ2dGa1VzQUV6OVdvNWp6a2EyaFYwQQ?oc=5",
     "hora": "17/12 05:19"
    },
    {
-    "n": 109,
-    "medio": "24/7 Wall St.",
-    "titulo": "Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXBtUi1hLUVSLWRORGVTR29IczZFMDlhT1ljSnM0VVNFcFpQUlBMXzA4TXBUaVNzMkxQYm04cFhEX1dMUXpqSGNmRllzQjFLVC1HTjk4dkNkWFBZeHhweWNfUlhUSF9SekJiUU0tak9nck96UGE3VzA1cF9iQlp0bGNyb0QxZ1JPRGVQTklhYWw3OGlPSXB4TVVBOHpNZjdRMzhKZzFoY3Z1bmxsbFIwYW9peWdmUlJMNUk4ajBuTnFaOHc2blRqVENQaTE3eVFRSWJlQnhqc2Y0cFFUT1dLZFNvMXBqZzdSMDlVNktCUlpZdVZvT0xwV0Rn?oc=5",
-    "hora": "17/12 12:52"
+    "n": 120,
+    "medio": "Bloomberg.com",
+    "titulo": "Taiwan Defies Stock Selloff With First Rate Hike Since 2024",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkN2ZllMcXpZX0JJeEtsVGRrYlpoS0pIU0FHaXg4b1J1YmNnVWlxb0VyUG9UN0hHVU81NEYySVBxMGZvWXRiZzRzM3h0X2JvQlY5MHA3QXJSUDFoQkRtaEs4dm9QSG00Nng4N2FBUlc1VUdscm4yMGVUeEJBZjhxbUlzTEc1M2VuX0xyX0dqaVZmYkhLbjZUTThKVF8zUXdVaXZxUDJlcWRad05wXzVIMnBWdXhWUQ?oc=5",
+    "hora": "17/12 05:21"
    }
   ],
   "porque": [
    {
     "id": "emxc",
-    "texto": "Subió 3,59% por optimismo en tecnología y mejoras en el comercio internacional.",
+    "texto": "Subió 3,59% por optimismo en tecnología y apoyo de EE.UU.",
     "chg": 3.59
    },
    {
     "id": "ilf",
-    "texto": "Aumentó 2,11% por mejoras en la confianza sobre el comercio regional.",
-    "chg": 2.11
+    "texto": "Subió 5,49% por mejoras en Brasil y optimismo regional.",
+    "chg": 5.49
    },
    {
-    "id": "colo",
-    "texto": "Subió 0,84% tras una decisión del Banco de México que fortaleció el peso.",
-    "chg": 0.84
+    "id": "eem",
+    "texto": "Subió 2,58% acompañando a otros mercados emergentes.",
+    "chg": 2.58
+   },
+   {
+    "id": "brent",
+    "texto": "Bajó 0,40% por presión de precios globales.",
+    "chg": -0.4
    },
    {
     "id": "gold",
-    "texto": "Subió 2,24% por una mejora en la demanda de activos seguros.",
-    "chg": 2.24
+    "texto": "Bajó 0,63% acompañando a otros activos de riesgo.",
+    "chg": -0.63
    },
    {
-    "id": "copper",
-    "texto": "Aumentó 3,72% por una mejora en la demanda industrial.",
-    "chg": 3.72
-   },
-   {
-    "id": "btc",
-    "texto": "Subió 4,44% por un optimismo en la tecnología y el comercio internacional.",
-    "chg": 4.44
+    "id": "usdcop",
+    "texto": "Se mantuvo estable acompañando a la volatilidad del dólar.",
+    "chg": 0.0
    },
    {
     "id": "dgs10",
-    "texto": "Subió 8 puntos básicos por una expectativa de apertura monetaria en Estados Unidos.",
+    "texto": "Subió 8 pb por expectativas de políticas monetarias.",
     "chg": 8.0
+   },
+   {
+    "id": "broad",
+    "texto": "Bajó 0,01% por estabilidad en el dólar global.",
+    "chg": -0.01
    }
   ],
-  "locucion": "Esto es El mercado hoy. Hoy los mercados emergentes subieron, liderados por Taiwán y Brasil, tras una mejora en la confianza sobre la tecnología y el comercio. El índice EMXC subió 3,59%, mientras que el ILF y el COLO ganaron 2,11% y 0,84%, respectivamente. El oro y el cobre también subieron, pero el petróleo Brent registró una caída. Los movimientos se vinculan con noticias sobre el optimismo en tecnología, especialmente en Taiwán, y con la expectativa de mejoras en el comercio internacional. Además, el Banco de la República tiene una decisión de tasas en la agenda. Esto refleja una recuperación parcial en los mercados emergentes, pero la incertidumbre sobre la economía global sigue presente. Vigile la decisión de tasas del Banco de la República el 18 de diciembre, la reunión del BCE el 17 de diciembre y las expectativas de inflación en Estados Unidos el 18 de diciembre.",
+  "locucion": "Esto es El mercado hoy. Hoy los mercados emergentes subieron, liderados por Taiwán y Brasil, tras un optimismo en tecnología y apoyo de EE.UU. El índice EMXC subió 3,59%, mientras que el ILF subió 5,49%. El dólar colombiano se mantuvo estable, pero el oro y el petróleo bajaron. El optimismo en tecnología y el apoyo de EE.UU. impulsaron los mercados emergentes, especialmente en Taiwán y Brasil. La decisión de tasas del BCE y el Banco de la República son eventos clave en la agenda. Los inversores deben vigilar las decisiones de tasas y la evolución de los mercados financieros. El oro bajó 0,63%, mientras que el petróleo cayó 0,40%. La subida de los mercados emergentes refleja confianza en la economía global, aunque la volatilidad sigue presente.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "emxc",
    "chg": 3.592
   },
-  "generado": "2026-12-17T21:40:34Z",
+  "generado": "2026-12-18T01:10:38Z",
   "fuentes_rss": [
    "24/7 Wall St.",
    "Al Jazeera",
@@ -723,82 +678,110 @@
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
-   "Comercio TV",
-   "El Comentario",
+   "EL CEO",
    "Focus Taiwan",
-   "Howl.Link",
+   "IMDb",
    "Infobae",
    "Inspenet",
    "Investing.com",
    "Investing.com México - Finanzas, Bolsa y Forex",
    "Lexis Ecuador",
    "MarketScreener España",
+   "Notimérica",
    "Private Banker International",
    "Quartz",
    "Reuters",
    "Revista ADVFN",
-   "Revista GENTE",
    "Seeking Alpha",
-   "The Motley Fool",
+   "The Korea Herald",
    "TradingView",
    "Yahoo",
    "Yahoo Finance",
+   "Yahoo Finanzas",
    "investingLive"
   ],
-  "seg_audio": 55.6,
-  "seg": 566.8
+  "seg_audio": 50.3,
+  "seg": 636.0
  },
  "colombia": {
-  "titular": "El peso colombiano se aprecia tras acuerdo con EE.UU., mientras los mercados globales suben",
-  "resumen": "El dólar/peso subió 0,70% en Colombia, impulsado por un acuerdo arancelario con Estados Unidos. Los mercados globales cerraron con fuertes alzas, mientras el petróleo y el oro repuntaron. El Banco de la República tiene una decisión clave el viernes.",
+  "titular": "El acuerdo comercial con EE.UU. apoya al peso colombiano y baja el dólar",
+  "resumen": "El dólar en Colombia cerró a $3.458, con una baja del 0,00% en la sesión. El acuerdo comercial con EE.UU. fue clave para la apreciación del peso. El petróleo y las expectativas del BCE también influyeron en los mercados.",
   "parrafos": [
-   "El dólar/peso colombiano cerró a 3.447,49, con una baja del 0,70% en la sesión. El petróleo Brent subió 3,45% a 87,52, mientras el oro aumentó 2,25% a 3.720,60. Los índices globales como el S&P 500 y el Nasdaq 100 subieron más del 3%.",
-   "El acuerdo arancelario entre Colombia y Estados Unidos explicó la apreciación del peso. Además, el petróleo repuntó tras señales de estabilización en el mercado energético. Los índices estadounidenses subieron tras una semana de volatilidad, mientras el VIX cayó 14,26%.",
-   "La decisión del Banco de la República el viernes podría influir en la tasa de interés y la inflación. Los mercados latinoamericanos, como el índice COLO, subieron 0,84%, pero el índice ILF cayó 2,07%."
+   "El dólar en Colombia cerró a $3.458, con una baja del 0,00% en la sesión. El índice COLO subió 0,84%, mientras que el VIX cayó 14,26%.",
+   "El acuerdo comercial con EE.UU. fue el factor principal que impulsó la apreciación del peso. Además, el petróleo Brent bajó 0,40%, lo que afectó la dinámica de los mercados emergentes.",
+   "La decisión del BCE y la reunión del Banco de la República en diciembre son eventos clave que podrían influir en la política monetaria local."
   ],
   "implicaciones": [
    {
     "mercado": "Colombia",
-    "texto": "La apreciación del peso podría beneficiar a las exportaciones, pero presiona a las importaciones."
+    "texto": "El peso colombiano se fortalece tras el acuerdo comercial con EE.UU., lo que apoya la moneda local."
    },
    {
     "mercado": "Emergentes",
-    "texto": "Los mercados emergentes subieron, pero la China (MCHI) cerró con ligera alza."
+    "texto": "Los mercados emergentes subieron, pero el petróleo y la inflación continúan siendo factores de incertidumbre."
    },
    {
-    "mercado": "Energético",
-    "texto": "El petróleo repuntó, lo que podría afectar a los precios internacionales y a la inflación en Colombia."
+    "mercado": "Acciones",
+    "texto": "El índice COLO subió 0,84%, pero la volatilidad del VIX muestra preocupación por riesgos globales."
    }
   ],
   "vigilar": [
-   "Decisión de tasas del Banco de la República el viernes 18 de diciembre",
-   "Expectativas de inflación en Estados Unidos el viernes 18 de diciembre",
-   "Rueda de prensa del BCE el lunes 17 de diciembre"
+   "La decisión del Banco de la República el 18 de diciembre sobre las tasas de interés.",
+   "La reunión del BCE el 17 de diciembre, donde se espera una decisión sobre las tasas.",
+   "Las expectativas de inflación en Estados Unidos, que se conocerán el 18 de diciembre."
   ],
   "fuentes": [
    {
-    "n": 142,
-    "medio": "El Nuevo Siglo",
-    "titulo": "Precio del dólar en Colombia hoy 17 de diciembre de 2026",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHExMnlKdWF3Mjhpc2lpOVpNX2VWMHVuSEd6RDN4YXUtXzI0c0ZoVnpUdWJRWXV1QkhNakV6T05RazM4THhjUW1EbnRJemhXSVRUd2h1Q0NsRU51ZGl4dEVNR2N6VFc3QkZOMGRzNmNXZUdndWRyVVpnWTBrNFQyWW9BdG5vMGRmLVkxZU1sNkU3dXU4c0YwUlc3c3J4dw?oc=5",
-    "hora": "17/12 12:47"
+    "n": 120,
+    "medio": "Infobae",
+    "titulo": "Dólar hoy en Colombia: bajó de precio el 17 de diciembre y así está la compra y venta en las casas de cambio luego del acuerdo comercial con EE. UU.",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQazhCYWNnX2Frb0hiT0c2RTl2bjBleTFvMkY3NFRycDdRZWxIYl9BejduNmNadXFGOFBjOHNlVU1weVlkU3pORzRtbnNlNUxyb0E0OHFXeU5ZMXQzQmFzZ3FsMkZkUHhWX09rWVg5UjAydDlyMlRhM3I4TEo1amx0b3phaTFuaDF3SUVKSU5uaVNuN0RTc3ZXb29qdjhVX0pFeFBUbWlxY19ONDjSAcYBQVVfeXFMTmVkOHlma2FNSzgzT1ItSU5oS1NOOFB6LXZVa2pTc21JWHIyeV8tLTVfUi14TUV5U0RoMW9Ob1liM2lZSVVGMU1hTWNYNzk0ZElENVd2c09YWlcyN0MzOER3Yk1qS29kVlNCR3hSdXIxOUtydDBQd2R1Ql9IZ2FwVUhhUnFZcmtMQUg1MkdiVkdwOUNSTHM5RTdJUHl0TDRKOEpDMEtRb2dZQmUtLXF6aHlnQ0ZNQllxcHRfZEZEMXdZYjJvam5R?oc=5",
+    "hora": "17/12 19:27"
    },
    {
-    "n": 144,
-    "medio": "FXStreet",
-    "titulo": "Precio del Dólar en Colombia hoy 17 de diciembre: El Peso colombiano vuelve a apreciarse tras el acuerdo que pone fin a los aranceles impuestos por EE.UU.",
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbEx1RnZ5V3pmT3FBV3VqV1p5NHNjWUM1ZUdUdmxBMmNuODNkM0ZjQnEwUDlRMEZXZHZHeFpIbEdXcExRNk1qRWdOZGVpRU8tLXc0QXpkaW5iSXl2V09VTWRaRmJIWm9SSlh2YzFINF9EaXdMb09QdzZJZXFrV2Iwd3NfMXk5SEt6T1B6LXBCSV9mMEM4VnBKb19NLUd2Z3hwVktVczRCTjdGZDZLNHpRQUczZ09yYVRCRzhUdlN6djd1MGdjclVSNXVrdi1PVWk2VDhoUXhqV1o1ci1HNWQtQ1hMMU1URldiQlFTT29jc0VqdmRxZXBjaVVIRXJVQWVzVmw4bk1fWFpUenZzdUpUWGtZLVl5U2l6QmFYLVRB?oc=5",
-    "hora": "17/12 10:08"
+    "n": 121,
+    "medio": "Bloomberg Línea",
+    "titulo": "Dólar en Colombia promediaría COP$3.400 en 2027, pero después vendría una subida: a cuánto llegaría en 2030",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWlZEYzE2MlBEUFVmYlRuRmVZZzlpb0FEdmpLTHhnTVZkR1lkbGNGR0dOc2w5SmxuR3VxVGRPM25BQjNVZ2VXcmFyS0EwYXU4NTdPWWdnYnQtdjJGOFVUZEZZUUg3aE1IeEo4WlBxU0tKSVZuVEM4YnAycVROZVBBYy11N2E5OG1ZcGlCYkpTYTd0SzFoUUtLODdLbW42b2laMWxPR2haclNFLXNOSlU2SlN5OVpCLUlQTHQ1Wk9sd0twcTFwUGcwS1Q2YXhkOUFZanRTSlREVlk5X05BSXpoNmE3aUx4SG1XNHNibFgtZ9IBgwJBVV95cUxOVmlzcDY4MHpleld3bEl4WnZ2cUN6M01VdHFZLU15MXN5UG5UcTZhRHFkVjhrWnFmd1Mxb0EteE0wWTVsSm9lYkVsS1UzTmU0TTk4d3J0SmRNZEZhOURSdzhjU1FzNVB2MTk4bnFxTUFiYmFpaWxIV1ZFeXJCaEtKUE9iNlRRdllvQWxyajNjQUZESUs4QU9rbG1EWkczTUlBSzMxQTRfeXhjMTY4emJSTDl1X2hQWWt0akVaZWlIS3JiVlN5eFBtNDZjVFJoU2JwVEtrT0JCM01JWkduclFxTjN4bnBXSWV0MUNSN1JxVGl1Xy1JdDh2WUpUU201SnBUcFNz?oc=5",
+    "hora": "17/12 17:10"
    },
    {
-    "n": 148,
+    "n": 123,
     "medio": "Valora Analitik",
     "titulo": "Dólar en Colombia cierra a la baja en $3.458 mientras el petróleo repunta",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWVHMmpPQy1adWZHNWRMT2pjS0tCLXRESzRhRmwydGt3LVVZbWN5cnlxSllSZHhNNHM4amJIVy1lWmhNNm9oVzFvTDNkV29MN3RMZzB6Y1lZQ2RfTDlLVUEzOWduT1lmMEtVc1M5aHowLVBDZVJpQk1GUDhFXzJ5aGpXVHFvTkN6SnQ2aFNESFZFQnpQNTJHRDgyMVVOMERJOWMtbmdrONIBrAFBVV95cUxQMkhtRVpWZlhHTTh4SlFDT1hOS3VfTXJKWXgzcU00bl9fcnJKOUcxUHEyWjE2OEtfdGswY0NMcjJvNnF1VkpDNEs5dFZMcW9GVUtEUWlDZng5bXBEV3I3NGU0bTduLTNLXzBsbmhlaTVWTWVQVDFCOWZJMEdDV21zd21WSE9YYzZfWGFOMGJyRzR4TEI4RlZMS1hXMWZZaVp1em9IVkxyYzlDZFpQ?oc=5",
     "hora": "17/12 14:00"
    },
    {
-    "n": 152,
+    "n": 125,
+    "medio": "Caracol Radio",
+    "titulo": "Proyección del Banco de la República para IPC 2026 en Colombia: análisis y expectativas de expertos",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckFHb2NmS3FEcVB1Z05ROFMwcTNUMHVlVVp2dExsWjBTVnNQRGcyUEpqRjc4N21BUktuSTNTZGRlWkxVNUlfeER6UEtUdjRVZ3hIWlJkSy1ENGNlLThGU09fdHFtTk9ub2pkRW94N3RwUHlLRlpMOUxrLUp5TEVIQk00TnJqVnh1U0VnTkt0TjA1R2VQb1VrLXdKb3lmZUgtUDJxSm5sNFU2MVk3Z0Noa2VfVUk0Rkt6dHYxOE5BM0hsZjFfVDJFX3FVVW5Sd9IB4gFBVV95cUxNRFNOOHpNMnZ6OUYzaTIwWTBDR3hiajdGdDFYTlVrYW8xWUhPb1IzcEZ3UmxxcjlIVFhQN0NGS19fcjRmZ1hoNW9tNm8yUXU2NG03TUMxLURYclJLZ1NMTmJ4QTZxRktia0Z5cnhyaHdLNm5EUVZOQVZ3Mm81WUZnNkRGckUwcmp4Vl85c1VFOFBwV1I0cXB2VFpVelg1MXl0VnJON1VEODdoTUdKOEFUTEJNdm5zb053c3Y5cjlRakl4Vm5fWEh6VFZRdTV2T01xTU1OWmdkQXF0TUVYV09sTkV3?oc=5",
+    "hora": "17/12 13:45"
+   },
+   {
+    "n": 127,
+    "medio": "FXStreet",
+    "titulo": "Precio del Dólar en Colombia hoy 17 de diciembre: El Peso colombiano vuelve a apreciarse tras el acuerdo que pone fin a los aranceles impuestos por EE.UU.",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbEx1RnZ5V3pmT3FBV3VqV1p5NHNjWUM1ZUdUdmxBMmNuODNkM0ZjQnEwUDlRMEZXZHZHeFpIbEdXcExRNk1qRWdOZGVpRU8tLXc0QXpkaW5iSXl2V09VTWRaRmJIWm9SSlh2YzFINF9EaXdMb09QdzZJZXFrV2Iwd3NfMXk5SEt6T1B6LXBCSV9mMEM4VnBKb19NLUd2Z3hwVktVczRCTjdGZDZLNHpRQUczZ09yYVRCRzhUdlN6djd1MGdjclVSNXVrdi1PVWk2VDhoUXhqV1o1ci1HNWQtQ1hMMU1URldiQlFTT29jc0VqdmRxZXBjaVVIRXJVQWVzVmw4bk1fWFpUenZzdUpUWGtZLVl5U2l6QmFYLVRB?oc=5",
+    "hora": "17/12 10:08"
+   },
+   {
+    "n": 129,
+    "medio": "El Nuevo Siglo",
+    "titulo": "Precio del dólar en Colombia hoy 17 de diciembre de 2026",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHExMnlKdWF3Mjhpc2lpOVpNX2VWMHVuSEd6RDN4YXUtXzI0c0ZoVnpUdWJRWXV1QkhNakV6T05RazM4THhjUW1EbnRJemhXSVRUd2h1Q0NsRU51ZGl4dEVNR2N6VFc3QkZOMGRzNmNXZUdndWRyVVpnWTBrNFQyWW9BdG5vMGRmLVkxZU1sNkU3dXU4c0YwUlc3c3J4dw?oc=5",
+    "hora": "17/12 12:47"
+   },
+   {
+    "n": 131,
+    "medio": "La FM",
+    "titulo": "Analistas esperan que el Banco de la República mantenga las tasas de interés en 12,25 % en diciembre",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU15Rmd5SWZ3aDVKZTB6eDZ4UkUwTmJmdVRzanI1UXNRZ1BlbkYtSzBCeklVbmVlWUNNaUdUZzdBcXN6d19jMW9fQlQ2bzFfb3l2YUdnQi11cnZlRmRrcFFYRC1fWVZ5TlpFcjM3aURUVjVLTi1Md0RZVERtaTltSVBLYVo2RUFndUQtNUNDNVItQldBYXdjYUxiLUVoN1Yw?oc=5",
+    "hora": "17/12 13:50"
+   },
+   {
+    "n": 135,
     "medio": "LaRepublica.co",
     "titulo": "Colombia y EE.UU. sellan acuerdo arancelario para impulsar exportaciones nacionales",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3ljUjhpZExzandfZk9BSUNxcDNrcWZ5ZTR1NGl0VGt3akhBMDhjOUkyZy1zejY4eVdPRV9acUc5eXVzZzRFSnc2aGl0ZlZsc3ZtY2R2RG5SelZDM3Y2VnhmbnRSc2FxM3gwbm5PUTEyYUFQNE5pWXFVT0R4YS1jZWFldlY0MUlVamhuRjdEcHNXTDZSbjdNaVFFY0ZRRVBqNlRtTGtmSk9NbGxyYktGaGlIVTUzdG9Ib0VkYkpOOTRlQTRrMVVBRGhWb9IBywFBVV95cUxOVFZPOEdpTVc2RFZ0T2JTYVRHZHUzQm8ycUxwVC15U3JLdXZ3bmJLYlB6RFpGZ09OZTJYNXc2ck1LYzN1WV90ejlfWWYzTHlXN2V3WW5va3d4OFpVSkN5cS1fVm9PcWxtZ3JkZm5jX1A4YTJSMEZUQ0FmRkhHeE5tNkJVdTBYUVpHZlA4eUhIU2NDeWZ1d3EwdjI4UHpWX2FsNERJTVBRRmJwVDhlQzdELU1UZFFiMDdxSFVmdHhBM3NXazBYTFhNTjEtSQ?oc=5",
@@ -808,53 +791,29 @@
   "porque": [
    {
     "id": "usdcop",
-    "texto": "Acompañó al mercado tras acuerdo arancelario entre Colombia y EE.UU.",
-    "chg": -0.7
+    "texto": "El peso colombiano subió 0,00% tras el acuerdo comercial con EE.UU.",
+    "chg": 0.0
+   },
+   {
+    "id": "colo",
+    "texto": "El índice COLO subió 0,84% por la fortaleza del peso colombiano.",
+    "chg": 0.84
    },
    {
     "id": "brent",
-    "texto": "Subió 3,45% por señales de estabilización en el mercado energético.",
-    "chg": 3.45
-   },
-   {
-    "id": "gold",
-    "texto": "Aumentó 2,25% por demanda de refugio en un contexto de volatilidad.",
-    "chg": 2.25
-   },
-   {
-    "id": "spy",
-    "texto": "Subió 3,25% tras una semana de alzas en los mercados globales.",
-    "chg": 3.25
-   },
-   {
-    "id": "qqq",
-    "texto": "Subió 4,09% por optimismo en tecnologías y recuperación de la confianza.",
-    "chg": 4.09
-   },
-   {
-    "id": "ewj",
-    "texto": "Subió 2,99% por mejoras en el contexto global y apetito por riesgo.",
-    "chg": 2.99
-   },
-   {
-    "id": "emxc",
-    "texto": "Subió 3,59% por fortaleza de los mercados emergentes sin China.",
-    "chg": 3.59
-   },
-   {
-    "id": "dgs10",
-    "texto": "Subió 8 puntos básicos por expectativas de estabilidad en EE.UU.",
-    "chg": 8.0
+    "texto": "El petróleo Brent bajó 0,40%, lo que afectó a los mercados emergentes.",
+    "chg": -0.4
    }
   ],
-  "locucion": "Esto es El mercado hoy. El dólar/peso colombiano cerró a 3.447,49, con una baja del 0,70% en la sesión. El petróleo Brent subió 3,45% a 87,52, mientras el oro aumentó 2,25% a 3.720,60. Los índices globales como el S&P 500 y el Nasdaq 100 subieron más del 3%. El acuerdo arancelario entre Colombia y Estados Unidos explicó la apreciación del peso. Además, el petróleo repuntó tras señales de estabilización en el mercado energético. Los índices estadounidenses subieron tras una semana de volatilidad, mientras el VIX cayó 14,26%. La decisión del Banco de la República el viernes podría influir en la tasa de interés y la inflación. Los mercados latinoamericanos, como el índice COLO, subieron 0,84%, pero el índice ILF cayó 2,07%. Vigila la decisión del Banco de la República el viernes, las expectativas de inflación en Estados Unidos y la rueda de prensa del BCE el lunes.",
+  "locucion": "Esto es El mercado hoy. El dólar en Colombia cerró a $3.458, con una baja del 0,00% en la sesión. El acuerdo comercial con EE.UU. fue clave para la apreciación del peso. El índice COLO subió 0,84%, mientras que el VIX cayó 14,26%. El petróleo Brent bajó 0,40%, lo que afectó a los mercados emergentes. El BCE se reunirá el 17 de diciembre para decidir sobre las tasas. El Banco de la República también tiene una reunión el 18 de diciembre. Las expectativas de inflación en Estados Unidos se conocerán el 18 de diciembre. Los mercados emergentes subieron, pero la volatilidad sigue siendo un factor a vigilar. El peso colombiano se fortalece tras el acuerdo comercial con EE.UU., lo que apoya la moneda local. La decisión del BCE y la reunión del Banco de la República son eventos clave que podrían influir en la política monetaria local. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "colo",
    "chg": 0.835
   },
-  "generado": "2026-12-17T21:36:36Z",
+  "generado": "2026-12-18T01:09:53Z",
   "fuentes_rss": [
+   "Banrepcultural",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
@@ -865,42 +824,43 @@
    "El Espectador",
    "El Nuevo Siglo",
    "FXStreet",
-   "Howl.Link",
+   "IMDb",
    "Infobae",
    "Inspenet",
    "Investing.com",
+   "La FM",
    "LaRepublica.co",
    "Noticias RCN",
-   "Noticiero 90 Minutos",
    "Quartz",
    "Revista ADVFN",
    "Revista Semana",
-   "Teleantioquia",
    "TradingView",
    "Valora Analitik",
    "Yahoo",
+   "Yahoo Finanzas",
    "investingLive"
   ],
-  "seg_audio": 57.0,
-  "seg": 379.1
+  "seg_audio": 54.5,
+  "seg": 540.4
  },
- "generado": "2026-12-17T21:42:48Z",
+ "generado": "2026-12-18T01:11:47Z",
  "fuentes_rss": [
   "24/7 Wall St.",
   "36Kr",
+  "AFP.com",
   "Al Jazeera",
   "BBVA Research",
+  "BNP Paribas Economic Research",
+  "Banrepcultural",
   "Bloomberg",
   "Bloomberg Línea",
   "Bloomberg.com",
   "CNBC",
   "Caracol Radio",
   "China Labour Bulletin",
-  "Comercio TV",
   "DW.com",
   "Dealroom",
   "EL CEO",
-  "El Comentario",
   "El Comercio Perú",
   "El Espectador",
   "El Nuevo Siglo",
@@ -909,34 +869,33 @@
   "FXStreet",
   "Finimize",
   "Focus Taiwan",
+  "Global Finance Magazine",
   "Global Times",
   "HolaNews",
-  "Howl.Link",
+  "IMDb",
   "Infobae",
   "Inspenet",
   "Investing.com",
   "Investing.com México - Finanzas, Bolsa y Forex",
+  "La FM",
   "LaRepublica.co",
   "Lexis Ecuador",
   "MarketScreener España",
   "Morningstar",
+  "Nasdaq",
   "Nikkei Asia",
   "Noticias RCN",
-  "Noticiero 90 Minutos",
+  "Notimérica",
   "ORAIN",
   "Private Banker International",
   "Quartz",
-  "REFORM.news",
   "RTVE.es",
   "Reuters",
   "Revista ADVFN",
-  "Revista GENTE",
   "Revista Semana",
   "Seeking Alpha",
   "South China Morning Post",
-  "Teleantioquia",
-  "The Motley Fool",
-  "TradingPedia",
+  "The Korea Herald",
   "TradingView",
   "Valora Analitik",
   "WSJ",
@@ -949,28 +908,28 @@
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6308463d4593c9abcbc31022a7d0d0f106329323/global.mp3",
-   "seg": 68.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/63ef244dfe74d8bbda485ea6cde21dab41f9b475/global.mp3",
+   "seg": 48.2
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6308463d4593c9abcbc31022a7d0d0f106329323/us.mp3",
-   "seg": 57.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/63ef244dfe74d8bbda485ea6cde21dab41f9b475/us.mp3",
+   "seg": 67.3
   },
   "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6308463d4593c9abcbc31022a7d0d0f106329323/eu.mp3",
-   "seg": 71.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/63ef244dfe74d8bbda485ea6cde21dab41f9b475/eu.mp3",
+   "seg": 38.8
   },
   "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6308463d4593c9abcbc31022a7d0d0f106329323/cn.mp3",
-   "seg": 53.9
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/63ef244dfe74d8bbda485ea6cde21dab41f9b475/cn.mp3",
+   "seg": 64.3
   },
   "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6308463d4593c9abcbc31022a7d0d0f106329323/em.mp3",
-   "seg": 55.6
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/63ef244dfe74d8bbda485ea6cde21dab41f9b475/em.mp3",
+   "seg": 50.3
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/6308463d4593c9abcbc31022a7d0d0f106329323/colombia.mp3",
-   "seg": 57.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/63ef244dfe74d8bbda485ea6cde21dab41f9b475/colombia.mp3",
+   "seg": 54.5
   }
  }
 }
