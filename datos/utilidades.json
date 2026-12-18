@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-17T18:30:34Z",
+ "generado": "2026-12-18T18:12:01Z",
  "sp500": {
   "eps_fwd_hist": [
    [
@@ -670,37 +670,41 @@
    [
     "2026-12-11",
     425.67
+   ],
+   [
+    "2026-12-18",
+    431.48
    ]
   ],
   "ultimo": {
    "siguiente": {
     "trimestre": "Q4 2026",
-    "crec_esp": 29.4
+    "crec_esp": 29.1
    },
    "anual": [
     {
      "anio": 2026,
-     "crec_esp": 34.4
+     "crec_esp": 34.3
     },
     {
      "anio": 2027,
-     "crec_esp": 16.3
+     "crec_esp": 16.4
     }
    ],
    "pe_tr": 22.6,
    "previa": {
     "trimestre": "Q4 2026",
-    "crec_esp": 29.4,
+    "crec_esp": 29.1,
     "inicio": 27.6,
     "fecha_inicio": "September 30"
    },
-   "pe": 16.6,
+   "pe": 16.9,
    "p10": 19.1,
    "p5": 19.7,
    "eps": null,
    "px": null,
-   "informe": "2026-12-11",
-   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+   "informe": "2026-12-18",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf"
   },
   "temporada": {
    "reportado": 91.0,
@@ -738,18 +742,18 @@
   },
   "previa": {
    "trimestre": "Q4 2026",
-   "crec_esp": 29.4,
+   "crec_esp": 29.1,
    "inicio": 27.6,
    "fecha_inicio": "September 30"
   },
   "anual": [
    {
     "anio": 2026,
-    "crec_esp": 34.4
+    "crec_esp": 34.3
    },
    {
     "anio": 2027,
-    "crec_esp": 16.3
+    "crec_esp": 16.4
    }
   ],
   "trimestres": [
