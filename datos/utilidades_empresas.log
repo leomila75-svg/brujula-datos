@@ -1,8 +1,8 @@
-17:52:04 empresas leídas: 153 de 153 · fallas: 0
-17:52:04 global {'n': 153, 'cap': 54005.9, 'cobertura': 55, 'g_obs': 24.1, 'g0': 31.1, 'g1': 22.8, 'rev1': 1.8, 'superan': 68, 'sorpresa': 0.0}
-17:52:04 us {'n': 40, 'cap': 38489.7, 'cobertura': 61, 'g_obs': 23.4, 'g0': 33.4, 'g1': 24.6, 'rev1': 2.0, 'superan': 82, 'sorpresa': -0.2}
-17:52:04 eu {'n': 34, 'cap': 4586.6, 'cobertura': 66, 'g_obs': 27.3, 'g0': 23.1, 'g1': 14.3, 'rev1': 1.6, 'superan': 70, 'sorpresa': 5.4}
-17:52:04 cn {'n': 31, 'cap': 3980.9, 'cobertura': 179, 'g_obs': 3.1, 'g0': 11.1, 'g1': 9.6, 'rev1': -2.3, 'superan': 56, 'sorpresa': -2.3}
-17:52:04 em {'n': 34, 'cap': 6855.4, 'cobertura': 78, 'g_obs': 40.2, 'g0': 35.7, 'g1': 25.8, 'rev1': 2.8, 'superan': 59, 'sorpresa': 0.0}
-17:52:04 colombia {'n': 14, 'cap': 93.3, 'cobertura': 504, 'g_obs': 10.7, 'g0': 45.9, 'g1': 1.3, 'rev1': 8.4, 'superan': 60, 'sorpresa': 7.2}
-17:52:04 ejemplo: {"s": "NVDA", "n": "NVIDIA Corporation", "sec": "Tecnología", "ind": "Semiconductors", "mon": "USD", "mcap": 3389279961088, "px": 141.22, "eps_tr": 9.54, "eps_fwd": 16.62243, "pe_tr": 14.802936, "pe_fwd": 8.495749, "g_q": 107.7, "q": [{"t": "2026-01-31", "est": 1.53812, "act": 1.62, "sor": 5.3}, {"t": "2026-04-30", "est": 1.77191, "act": 1.87, "sor": 5.5}, {"t": "2026-07-31", "est": 2.09113, "act": 2.22, "sor": 6.2}, {"t": "2026-10-31", "est": 2.47508, "act": 2.68, "sor": 8.3}], "g0": 102.3, "fy0": "2027", "eps0": 9.64922, "rev0": 3.7, "g1": 72.3, "fy1": "2028", "eps1": 16.62243, "n_an": 56, "rev1": 6.0, "prox": "2027-02-24", "cap": 3389.28, "reg": "us", "fecha": "2026-12-20", "sor_u": 8.3}
+21:44:46 empresas leídas: 153 de 153 · fallas: 0
+21:44:46 global {'n': 153, 'cap': 54597.4, 'cobertura': 56, 'g_obs': 24.0, 'g0': 31.0, 'g1': 22.8, 'rev1': 1.8, 'superan': 68, 'sorpresa': -0.1}
+21:44:46 us {'n': 40, 'cap': 38867.2, 'cobertura': 62, 'g_obs': 23.3, 'g0': 33.3, 'g1': 24.6, 'rev1': 2.0, 'superan': 82, 'sorpresa': -0.3}
+21:44:46 eu {'n': 34, 'cap': 4630.2, 'cobertura': 66, 'g_obs': 26.9, 'g0': 23.0, 'g1': 14.2, 'rev1': 1.6, 'superan': 70, 'sorpresa': 5.4}
+21:44:46 cn {'n': 31, 'cap': 4016.1, 'cobertura': 180, 'g_obs': 3.1, 'g0': 11.2, 'g1': 9.7, 'rev1': -2.4, 'superan': 56, 'sorpresa': -2.3}
+21:44:46 em {'n': 34, 'cap': 6990.0, 'cobertura': 80, 'g_obs': 40.3, 'g0': 36.0, 'g1': 26.2, 'rev1': 2.9, 'superan': 59, 'sorpresa': -0.1}
+21:44:46 colombia {'n': 14, 'cap': 94.0, 'cobertura': 508, 'g_obs': 10.4, 'g0': 45.1, 'g1': 1.6, 'rev1': 8.3, 'superan': 60, 'sorpresa': 7.1}
+21:44:46 ejemplo: {"s": "NVDA", "n": "NVIDIA Corporation", "sec": "Tecnología", "ind": "Semiconductors", "mon": "USD", "mcap": 3394560065536, "px": 141.44, "eps_tr": 9.54, "eps_fwd": 16.62243, "pe_tr": 14.825996, "pe_fwd": 8.508985, "g_q": 107.7, "q": [{"t": "2026-01-31", "est": 1.53812, "act": 1.62, "sor": 5.3}, {"t": "2026-04-30", "est": 1.77191, "act": 1.87, "sor": 5.5}, {"t": "2026-07-31", "est": 2.09113, "act": 2.22, "sor": 6.2}, {"t": "2026-10-31", "est": 2.47508, "act": 2.68, "sor": 8.3}], "g0": 102.3, "fy0": "2027", "eps0": 9.64922, "rev0": 3.7, "g1": 72.3, "fy1": "2028", "eps1": 16.62243, "n_an": 56, "rev1": 6.0, "prox": "2027-02-24", "cap": 3394.56, "reg": "us", "fecha": "2026-12-21", "sor_u": 8.3}
