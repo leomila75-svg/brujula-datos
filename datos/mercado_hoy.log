@@ -1,160 +1,160 @@
-cn: movimientos 19 · agenda 3 · titulares 138
-   [spy] S&P 500 (índice): 7.337,39; hoy +0,49 %, 5 días +5,1 %, 1 mes +1,4 %
-   [qqq] Nasdaq 100 (índice): 27.809,27; hoy −0,06 %, 5 días +7,2 %, 1 mes +4,0 %
+cn: movimientos 19 · agenda 3 · titulares 154
+   [spy] S&P 500 (futuro): 7.423,00; futuro, hoy +0,11 %, 5 días +6,3 %, 1 mes +2,6 %
+   [qqq] Nasdaq 100 (futuro): 28.181,50; futuro, hoy +0,01 %, 5 días +8,6 %, 1 mes +5,4 %
    [ezu] Euro Stoxx 50: 6.160,26; hoy +0,65 %, 5 días +1,4 %, 1 mes +1,4 %
-   [ewj] Nikkei 225: 61.438,76; hoy +1,58 %, 5 días +6,7 %, 1 mes +4,8 %
-   [eem] Emergentes (EEM): 57,46; hoy +0,71 %, 5 días +1,8 %, 1 mes −0,6 %
-   [emxc] Emergentes sin China (EMXC): 84,05; hoy +0,61 %, 5 días +2,2 %, 1 mes −0,4 %
-   [mchi] China (MCHI): 46,78; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,6 %
-   [ilf] Latinoamérica (ILF): 29,62; hoy +1,42 %, 5 días +0,9 %, 1 mes +0,2 %
-   [colo] Colombia (COLO): 42,40; hoy +0,36 %, 5 días +1,4 %, 1 mes +3,0 %
-   [-] VIX: 17,11; hoy −1,61 %, 5 días −30,5 %, 1 mes −35,7 %
+   [ewj] Nikkei 225: 61.565,70; hoy +0,21 %, 5 días +5,8 %, 1 mes +5,0 %
+   [eem] Emergentes (EEM): 57,54; hoy +0,86 %, 5 días +1,9 %, 1 mes −0,5 %
+   [emxc] Emergentes sin China (EMXC): 84,25; hoy +0,85 %, 5 días +2,5 %, 1 mes −0,2 %
+   [mchi] China (MCHI): 46,76; hoy +0,75 %, 5 días −0,1 %, 1 mes −0,6 %
+   [ilf] Latinoamérica (ILF): 29,59; hoy +1,30 %, 5 días +0,7 %, 1 mes +0,0 %
+   [colo] Colombia (COLO): 42,50; hoy +0,59 %, 5 días +1,7 %, 1 mes +3,2 %
+   [-] VIX: 17,00; hoy −2,24 %, 5 días −30,9 %, 1 mes −36,1 %
    [dgs10] Tesoro EE.UU. 10 años: 5,01 %; hoy +3 pb, 5 días +15 pb, 1 mes +9 pb
-   [broad] Dólar (DXY): 106,17; hoy −0,11 %, 5 días +0,2 %, 1 mes +1,8 %
-   [usdcop] Dólar/peso colombiano: 3.441,25; hoy +0,40 %, 5 días +0,6 %, 1 mes +4,0 %
-   [eurusd] Euro/dólar: 1,07; hoy +0,32 %, 5 días −0,7 %, 1 mes −2,4 %
-   [usdcny] Dólar/yuan: 6,71; hoy +0,04 %, 5 días +0,4 %, 1 mes +0,4 %
-   [brent] Petróleo Brent: 88,54; hoy +0,84 %, 5 días +4,4 %, 1 mes −0,9 %
-   [gold] Oro: 3.636,20; hoy −1,13 %, 5 días −1,4 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,76 %, 5 días +4,9 %, 1 mes −2,4 %
-   [btc] Bitcoin: 44.799,56; hoy −3,46 %, 5 días +1,8 %, 1 mes −25,5 %
-cn · Qwen3-8B · China avanza en integración financiera, impulsa yuan y afecta mercados emergentes
+   [broad] Dólar (DXY): 106,25; hoy +0,09 %, 5 días +0,5 %, 1 mes +1,8 %
+   [usdcop] Dólar/peso colombiano: 3.433,19; hoy −0,00 %, 5 días −2,4 %, 1 mes +3,7 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,16 %, 5 días −0,5 %, 1 mes −2,5 %
+   [usdcny] Dólar/yuan: 6,71; hoy +0,15 %, 5 días +0,4 %, 1 mes +0,4 %
+   [brent] Petróleo Brent: 88,41; hoy −0,20 %, 5 días +4,3 %, 1 mes −1,1 %
+   [gold] Oro: 3.630,20; hoy −0,16 %, 5 días −1,6 %, 1 mes −0,6 %
+   [copper] Cobre: 5,50; hoy +0,39 %, 5 días +5,1 %, 1 mes −2,2 %
+   [btc] Bitcoin: 45.301,75; hoy +0,71 %, 5 días +3,0 %, 1 mes −25,9 %
+cn · Qwen3-8B · China apoya al yuan, impulsando acciones locales y emergentes
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-colombia: movimientos 19 · agenda 3 · titulares 138
-   [spy] S&P 500 (índice): 7.338,03; hoy +0,50 %, 5 días +5,1 %, 1 mes +1,4 %
-   [qqq] Nasdaq 100 (índice): 27.810,48; hoy −0,06 %, 5 días +7,2 %, 1 mes +4,0 %
+colombia: movimientos 19 · agenda 3 · titulares 154
+   [spy] S&P 500 (futuro): 7.422,75; futuro, hoy +0,11 %, 5 días +6,3 %, 1 mes +2,6 %
+   [qqq] Nasdaq 100 (futuro): 28.182,00; futuro, hoy +0,02 %, 5 días +8,6 %, 1 mes +5,4 %
    [ezu] Euro Stoxx 50: 6.160,26; hoy +0,65 %, 5 días +1,4 %, 1 mes +1,4 %
-   [ewj] Nikkei 225: 61.438,76; hoy +1,58 %, 5 días +6,7 %, 1 mes +4,8 %
-   [eem] Emergentes (EEM): 57,45; hoy +0,70 %, 5 días +1,8 %, 1 mes −0,7 %
-   [emxc] Emergentes sin China (EMXC): 84,05; hoy +0,61 %, 5 días +2,2 %, 1 mes −0,4 %
-   [mchi] China (MCHI): 46,78; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,6 %
-   [ilf] Latinoamérica (ILF): 29,62; hoy +1,42 %, 5 días +0,9 %, 1 mes +0,2 %
-   [colo] Colombia (COLO): 42,40; hoy +0,36 %, 5 días +1,4 %, 1 mes +3,0 %
-   [-] VIX: 17,11; hoy −1,61 %, 5 días −30,5 %, 1 mes −35,7 %
+   [ewj] Nikkei 225: 61.590,06; hoy +0,25 %, 5 días +5,8 %, 1 mes +5,0 %
+   [eem] Emergentes (EEM): 57,54; hoy +0,86 %, 5 días +1,9 %, 1 mes −0,5 %
+   [emxc] Emergentes sin China (EMXC): 84,25; hoy +0,85 %, 5 días +2,5 %, 1 mes −0,2 %
+   [mchi] China (MCHI): 46,76; hoy +0,75 %, 5 días −0,1 %, 1 mes −0,6 %
+   [ilf] Latinoamérica (ILF): 29,59; hoy +1,30 %, 5 días +0,7 %, 1 mes +0,0 %
+   [colo] Colombia (COLO): 42,50; hoy +0,59 %, 5 días +1,7 %, 1 mes +3,2 %
+   [-] VIX: 17,00; hoy −2,24 %, 5 días −30,9 %, 1 mes −36,1 %
    [dgs10] Tesoro EE.UU. 10 años: 5,01 %; hoy +3 pb, 5 días +15 pb, 1 mes +9 pb
-   [broad] Dólar (DXY): 106,17; hoy −0,11 %, 5 días +0,2 %, 1 mes +1,8 %
-   [usdcop] Dólar/peso colombiano: 3.441,25; hoy +0,40 %, 5 días +0,6 %, 1 mes +4,0 %
-   [eurusd] Euro/dólar: 1,07; hoy +0,32 %, 5 días −0,7 %, 1 mes −2,4 %
-   [usdcny] Dólar/yuan: 6,71; hoy +0,04 %, 5 días +0,4 %, 1 mes +0,4 %
-   [brent] Petróleo Brent: 88,56; hoy +0,87 %, 5 días +4,5 %, 1 mes −0,9 %
-   [gold] Oro: 3.636,10; hoy −1,14 %, 5 días −1,5 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,76 %, 5 días +4,9 %, 1 mes −2,4 %
-   [btc] Bitcoin: 44.799,61; hoy −3,46 %, 5 días +1,8 %, 1 mes −25,5 %
-colombia · Qwen3-8B · El dólar sube tras alza de tasas del BanRep y tributaria, impacta a Colombia
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-em: movimientos 19 · agenda 3 · titulares 138
-   [spy] S&P 500 (índice): 7.337,64; hoy +0,50 %, 5 días +5,1 %, 1 mes +1,4 %
-   [qqq] Nasdaq 100 (índice): 27.809,11; hoy −0,06 %, 5 días +7,2 %, 1 mes +4,0 %
-   [ezu] Euro Stoxx 50: 6.160,26; hoy +0,65 %, 5 días +1,4 %, 1 mes +1,4 %
-   [ewj] Nikkei 225: 61.438,76; hoy +1,58 %, 5 días +6,7 %, 1 mes +4,8 %
-   [eem] Emergentes (EEM): 57,45; hoy +0,70 %, 5 días +1,8 %, 1 mes −0,7 %
-   [emxc] Emergentes sin China (EMXC): 84,05; hoy +0,61 %, 5 días +2,2 %, 1 mes −0,4 %
-   [mchi] China (MCHI): 46,78; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,6 %
-   [ilf] Latinoamérica (ILF): 29,62; hoy +1,42 %, 5 días +0,9 %, 1 mes +0,2 %
-   [colo] Colombia (COLO): 42,40; hoy +0,36 %, 5 días +1,4 %, 1 mes +3,0 %
-   [-] VIX: 17,12; hoy −1,55 %, 5 días −30,4 %, 1 mes −35,7 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,01 %; hoy +3 pb, 5 días +15 pb, 1 mes +9 pb
-   [broad] Dólar (DXY): 106,17; hoy −0,11 %, 5 días +0,2 %, 1 mes +1,8 %
-   [usdcop] Dólar/peso colombiano: 3.441,25; hoy +0,40 %, 5 días +0,6 %, 1 mes +4,0 %
-   [eurusd] Euro/dólar: 1,07; hoy +0,32 %, 5 días −0,7 %, 1 mes −2,4 %
-   [usdcny] Dólar/yuan: 6,71; hoy +0,04 %, 5 días +0,4 %, 1 mes +0,4 %
-   [brent] Petróleo Brent: 88,56; hoy +0,87 %, 5 días +4,5 %, 1 mes −0,9 %
-   [gold] Oro: 3.636,20; hoy −1,13 %, 5 días −1,4 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,76 %, 5 días +4,9 %, 1 mes −2,4 %
-   [btc] Bitcoin: 44.798,16; hoy −3,46 %, 5 días +1,8 %, 1 mes −25,5 %
-em · Qwen3-8B · Bolsas emergentes suben, pero India cae; el dólar y el oro muestran variaciones
+   [broad] Dólar (DXY): 106,25; hoy +0,09 %, 5 días +0,5 %, 1 mes +1,8 %
+   [usdcop] Dólar/peso colombiano: 3.433,19; hoy −0,00 %, 5 días −2,4 %, 1 mes +3,7 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,16 %, 5 días −0,5 %, 1 mes −2,5 %
+   [usdcny] Dólar/yuan: 6,71; hoy +0,15 %, 5 días +0,4 %, 1 mes +0,4 %
+   [brent] Petróleo Brent: 88,43; hoy −0,18 %, 5 días +4,3 %, 1 mes −1,1 %
+   [gold] Oro: 3.630,30; hoy −0,15 %, 5 días −1,6 %, 1 mes −0,6 %
+   [copper] Cobre: 5,50; hoy +0,39 %, 5 días +5,1 %, 1 mes −2,2 %
+   [btc] Bitcoin: 45.234,35; hoy +0,56 %, 5 días +2,8 %, 1 mes −26,0 %
+colombia · Qwen3-8B · El dólar colombiano se estabiliza tras ajustes de tasas y tributaria
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-eu: movimientos 19 · agenda 3 · titulares 138
-   [spy] S&P 500 (índice): 7.337,54; hoy +0,50 %, 5 días +5,1 %, 1 mes +1,4 %
-   [qqq] Nasdaq 100 (índice): 27.809,10; hoy −0,06 %, 5 días +7,2 %, 1 mes +4,0 %
+em: movimientos 19 · agenda 3 · titulares 154
+   [spy] S&P 500 (futuro): 7.423,75; futuro, hoy +0,12 %, 5 días +6,3 %, 1 mes +2,6 %
+   [qqq] Nasdaq 100 (futuro): 28.179,75; futuro, hoy +0,01 %, 5 días +8,6 %, 1 mes +5,4 %
    [ezu] Euro Stoxx 50: 6.160,26; hoy +0,65 %, 5 días +1,4 %, 1 mes +1,4 %
-   [ewj] Nikkei 225: 61.438,76; hoy +1,58 %, 5 días +6,7 %, 1 mes +4,8 %
-   [eem] Emergentes (EEM): 57,45; hoy +0,70 %, 5 días +1,8 %, 1 mes −0,7 %
-   [emxc] Emergentes sin China (EMXC): 84,05; hoy +0,61 %, 5 días +2,2 %, 1 mes −0,4 %
-   [mchi] China (MCHI): 46,78; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,6 %
-   [ilf] Latinoamérica (ILF): 29,62; hoy +1,42 %, 5 días +0,9 %, 1 mes +0,2 %
-   [colo] Colombia (COLO): 42,40; hoy +0,36 %, 5 días +1,4 %, 1 mes +3,0 %
-   [-] VIX: 17,11; hoy −1,61 %, 5 días −30,5 %, 1 mes −35,7 %
+   [ewj] Nikkei 225: 61.582,90; hoy +0,23 %, 5 días +5,8 %, 1 mes +5,0 %
+   [eem] Emergentes (EEM): 57,54; hoy +0,86 %, 5 días +1,9 %, 1 mes −0,5 %
+   [emxc] Emergentes sin China (EMXC): 84,25; hoy +0,85 %, 5 días +2,5 %, 1 mes −0,2 %
+   [mchi] China (MCHI): 46,76; hoy +0,75 %, 5 días −0,1 %, 1 mes −0,6 %
+   [ilf] Latinoamérica (ILF): 29,59; hoy +1,30 %, 5 días +0,7 %, 1 mes +0,0 %
+   [colo] Colombia (COLO): 42,50; hoy +0,59 %, 5 días +1,7 %, 1 mes +3,2 %
+   [-] VIX: 17,00; hoy −2,24 %, 5 días −30,9 %, 1 mes −36,1 %
    [dgs10] Tesoro EE.UU. 10 años: 5,01 %; hoy +3 pb, 5 días +15 pb, 1 mes +9 pb
-   [broad] Dólar (DXY): 106,17; hoy −0,11 %, 5 días +0,2 %, 1 mes +1,8 %
-   [usdcop] Dólar/peso colombiano: 3.441,25; hoy +0,40 %, 5 días +0,6 %, 1 mes +4,0 %
-   [eurusd] Euro/dólar: 1,07; hoy +0,32 %, 5 días −0,7 %, 1 mes −2,4 %
-   [usdcny] Dólar/yuan: 6,71; hoy +0,04 %, 5 días +0,4 %, 1 mes +0,4 %
-   [brent] Petróleo Brent: 88,54; hoy +0,84 %, 5 días +4,4 %, 1 mes −0,9 %
-   [gold] Oro: 3.635,80; hoy −1,14 %, 5 días −1,5 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,76 %, 5 días +4,9 %, 1 mes −2,4 %
-   [btc] Bitcoin: 44.799,55; hoy −3,46 %, 5 días +1,8 %, 1 mes −25,5 %
-eu · Qwen3-8B · Ciberataques impulsan recomendación del BCE y apoyo a activos europeos
+   [broad] Dólar (DXY): 106,25; hoy +0,09 %, 5 días +0,5 %, 1 mes +1,8 %
+   [usdcop] Dólar/peso colombiano: 3.433,19; hoy −0,00 %, 5 días −2,4 %, 1 mes +3,7 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,16 %, 5 días −0,5 %, 1 mes −2,5 %
+   [usdcny] Dólar/yuan: 6,71; hoy +0,15 %, 5 días +0,4 %, 1 mes +0,4 %
+   [brent] Petróleo Brent: 88,43; hoy −0,18 %, 5 días +4,3 %, 1 mes −1,1 %
+   [gold] Oro: 3.630,30; hoy −0,15 %, 5 días −1,6 %, 1 mes −0,6 %
+   [copper] Cobre: 5,50; hoy +0,39 %, 5 días +5,1 %, 1 mes −2,2 %
+   [btc] Bitcoin: 45.266,02; hoy +0,63 %, 5 días +2,9 %, 1 mes −26,0 %
+em · Qwen3-8B · Mercados emergentes suben por demanda tecnológica y apreciación del peso mexicano
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-global: movimientos 19 · agenda 3 · titulares 138
-   [spy] S&P 500 (índice): 7.337,90; hoy +0,50 %, 5 días +5,1 %, 1 mes +1,4 %
-   [qqq] Nasdaq 100 (índice): 27.812,00; hoy −0,05 %, 5 días +7,2 %, 1 mes +4,0 %
+eu: movimientos 19 · agenda 3 · titulares 154
+   [spy] S&P 500 (futuro): 7.423,00; futuro, hoy +0,11 %, 5 días +6,3 %, 1 mes +2,6 %
+   [qqq] Nasdaq 100 (futuro): 28.181,50; futuro, hoy +0,01 %, 5 días +8,6 %, 1 mes +5,4 %
    [ezu] Euro Stoxx 50: 6.160,26; hoy +0,65 %, 5 días +1,4 %, 1 mes +1,4 %
-   [ewj] Nikkei 225: 61.438,76; hoy +1,58 %, 5 días +6,7 %, 1 mes +4,8 %
-   [eem] Emergentes (EEM): 57,46; hoy +0,71 %, 5 días +1,8 %, 1 mes −0,6 %
-   [emxc] Emergentes sin China (EMXC): 84,05; hoy +0,61 %, 5 días +2,2 %, 1 mes −0,4 %
-   [mchi] China (MCHI): 46,78; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,6 %
-   [ilf] Latinoamérica (ILF): 29,62; hoy +1,42 %, 5 días +0,9 %, 1 mes +0,2 %
-   [colo] Colombia (COLO): 42,40; hoy +0,36 %, 5 días +1,4 %, 1 mes +3,0 %
-   [-] VIX: 17,11; hoy −1,61 %, 5 días −30,5 %, 1 mes −35,7 %
+   [ewj] Nikkei 225: 61.572,38; hoy +0,22 %, 5 días +5,8 %, 1 mes +5,0 %
+   [eem] Emergentes (EEM): 57,54; hoy +0,86 %, 5 días +1,9 %, 1 mes −0,5 %
+   [emxc] Emergentes sin China (EMXC): 84,25; hoy +0,85 %, 5 días +2,5 %, 1 mes −0,2 %
+   [mchi] China (MCHI): 46,76; hoy +0,75 %, 5 días −0,1 %, 1 mes −0,6 %
+   [ilf] Latinoamérica (ILF): 29,59; hoy +1,30 %, 5 días +0,7 %, 1 mes +0,0 %
+   [colo] Colombia (COLO): 42,50; hoy +0,59 %, 5 días +1,7 %, 1 mes +3,2 %
+   [-] VIX: 17,00; hoy −2,24 %, 5 días −30,9 %, 1 mes −36,1 %
    [dgs10] Tesoro EE.UU. 10 años: 5,01 %; hoy +3 pb, 5 días +15 pb, 1 mes +9 pb
-   [broad] Dólar (DXY): 106,17; hoy −0,11 %, 5 días +0,2 %, 1 mes +1,8 %
-   [usdcop] Dólar/peso colombiano: 3.441,25; hoy +0,40 %, 5 días +0,6 %, 1 mes +4,0 %
-   [eurusd] Euro/dólar: 1,07; hoy +0,32 %, 5 días −0,7 %, 1 mes −2,4 %
-   [usdcny] Dólar/yuan: 6,71; hoy +0,04 %, 5 días +0,4 %, 1 mes +0,4 %
-   [brent] Petróleo Brent: 88,54; hoy +0,84 %, 5 días +4,4 %, 1 mes −0,9 %
-   [gold] Oro: 3.636,20; hoy −1,13 %, 5 días −1,4 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,76 %, 5 días +4,9 %, 1 mes −2,4 %
-   [btc] Bitcoin: 44.797,75; hoy −3,46 %, 5 días +1,8 %, 1 mes −25,5 %
-global titular en sentido contrario al mercado: Rendimiento de bonos y volatilidad baja marcan jornada de ajuste (spy +0.50 %); se pide de nuevo
-global · Qwen3-8B · El S&P 500 sube 0.50 % por optimismo en datos macroeconómicos
+   [broad] Dólar (DXY): 106,25; hoy +0,09 %, 5 días +0,5 %, 1 mes +1,8 %
+   [usdcop] Dólar/peso colombiano: 3.433,19; hoy −0,00 %, 5 días −2,4 %, 1 mes +3,7 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,16 %, 5 días −0,5 %, 1 mes −2,5 %
+   [usdcny] Dólar/yuan: 6,71; hoy +0,15 %, 5 días +0,4 %, 1 mes +0,4 %
+   [brent] Petróleo Brent: 88,41; hoy −0,20 %, 5 días +4,3 %, 1 mes −1,1 %
+   [gold] Oro: 3.630,20; hoy −0,16 %, 5 días −1,6 %, 1 mes −0,6 %
+   [copper] Cobre: 5,50; hoy +0,39 %, 5 días +5,1 %, 1 mes −2,2 %
+   [btc] Bitcoin: 45.297,16; hoy +0,70 %, 5 días +3,0 %, 1 mes −25,9 %
+eu · Qwen3-8B · Ciberataques impulsan precaución en Europa, mientras mercados suben
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-us: movimientos 19 · agenda 3 · titulares 138
-   [spy] S&P 500 (índice): 7.337,48; hoy +0,50 %, 5 días +5,1 %, 1 mes +1,4 %
-   [qqq] Nasdaq 100 (índice): 27.809,10; hoy −0,06 %, 5 días +7,2 %, 1 mes +4,0 %
+rss Google Noticias https://news.google.com/rss/search?q=BCE%20OR%20"zona%20euro 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=BCE%20OR%20%22zona%20euro%22%20OR%20%22bolsas%20europeas%22+when:1d&hl=es-419&gl=US&ceid=US:es-419
+global: movimientos 19 · agenda 3 · titulares 142
+   [spy] S&P 500 (futuro): 7.422,75; futuro, hoy +0,11 %, 5 días +6,3 %, 1 mes +2,6 %
+   [qqq] Nasdaq 100 (futuro): 28.183,75; futuro, hoy +0,02 %, 5 días +8,6 %, 1 mes +5,4 %
    [ezu] Euro Stoxx 50: 6.160,26; hoy +0,65 %, 5 días +1,4 %, 1 mes +1,4 %
-   [ewj] Nikkei 225: 61.438,76; hoy +1,58 %, 5 días +6,7 %, 1 mes +4,8 %
-   [eem] Emergentes (EEM): 57,46; hoy +0,71 %, 5 días +1,8 %, 1 mes −0,6 %
-   [emxc] Emergentes sin China (EMXC): 84,05; hoy +0,61 %, 5 días +2,2 %, 1 mes −0,4 %
-   [mchi] China (MCHI): 46,78; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,6 %
-   [ilf] Latinoamérica (ILF): 29,62; hoy +1,42 %, 5 días +0,9 %, 1 mes +0,2 %
-   [colo] Colombia (COLO): 42,40; hoy +0,36 %, 5 días +1,4 %, 1 mes +3,0 %
-   [-] VIX: 17,11; hoy −1,61 %, 5 días −30,5 %, 1 mes −35,7 %
+   [ewj] Nikkei 225: 61.590,06; hoy +0,25 %, 5 días +5,8 %, 1 mes +5,0 %
+   [eem] Emergentes (EEM): 57,54; hoy +0,86 %, 5 días +1,9 %, 1 mes −0,5 %
+   [emxc] Emergentes sin China (EMXC): 84,25; hoy +0,85 %, 5 días +2,5 %, 1 mes −0,2 %
+   [mchi] China (MCHI): 46,76; hoy +0,75 %, 5 días −0,1 %, 1 mes −0,6 %
+   [ilf] Latinoamérica (ILF): 29,59; hoy +1,30 %, 5 días +0,7 %, 1 mes +0,0 %
+   [colo] Colombia (COLO): 42,50; hoy +0,59 %, 5 días +1,7 %, 1 mes +3,2 %
+   [-] VIX: 17,00; hoy −2,24 %, 5 días −30,9 %, 1 mes −36,1 %
    [dgs10] Tesoro EE.UU. 10 años: 5,01 %; hoy +3 pb, 5 días +15 pb, 1 mes +9 pb
-   [broad] Dólar (DXY): 106,17; hoy −0,11 %, 5 días +0,2 %, 1 mes +1,8 %
-   [usdcop] Dólar/peso colombiano: 3.441,25; hoy +0,40 %, 5 días +0,6 %, 1 mes +4,0 %
-   [eurusd] Euro/dólar: 1,07; hoy +0,32 %, 5 días −0,7 %, 1 mes −2,4 %
-   [usdcny] Dólar/yuan: 6,71; hoy +0,04 %, 5 días +0,4 %, 1 mes +0,4 %
-   [brent] Petróleo Brent: 88,54; hoy +0,84 %, 5 días +4,4 %, 1 mes −0,9 %
-   [gold] Oro: 3.635,80; hoy −1,14 %, 5 días −1,5 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,76 %, 5 días +4,9 %, 1 mes −2,4 %
-   [btc] Bitcoin: 44.799,55; hoy −3,46 %, 5 días +1,8 %, 1 mes −25,5 %
-us · Qwen3-8B · El mercado muestra ganancias, pero persisten inquietudes por la inteligencia artificial
+   [broad] Dólar (DXY): 106,25; hoy +0,09 %, 5 días +0,5 %, 1 mes +1,8 %
+   [usdcop] Dólar/peso colombiano: 3.433,19; hoy −0,00 %, 5 días −2,4 %, 1 mes +3,7 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,16 %, 5 días −0,5 %, 1 mes −2,5 %
+   [usdcny] Dólar/yuan: 6,71; hoy +0,15 %, 5 días +0,4 %, 1 mes +0,4 %
+   [brent] Petróleo Brent: 88,43; hoy −0,18 %, 5 días +4,3 %, 1 mes −1,1 %
+   [gold] Oro: 3.630,30; hoy −0,15 %, 5 días −1,6 %, 1 mes −0,6 %
+   [copper] Cobre: 5,50; hoy +0,39 %, 5 días +5,1 %, 1 mes −2,2 %
+   [btc] Bitcoin: 45.234,35; hoy +0,56 %, 5 días +2,8 %, 1 mes −26,0 %
+global · Qwen3-8B · Riesgos geopolíticos y expectativas inflacionarias impulsan volatilidad
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+us: movimientos 19 · agenda 3 · titulares 154
+   [spy] S&P 500 (futuro): 7.422,75; futuro, hoy +0,11 %, 5 días +6,3 %, 1 mes +2,6 %
+   [qqq] Nasdaq 100 (futuro): 28.179,50; futuro, hoy +0,01 %, 5 días +8,6 %, 1 mes +5,4 %
+   [ezu] Euro Stoxx 50: 6.160,26; hoy +0,65 %, 5 días +1,4 %, 1 mes +1,4 %
+   [ewj] Nikkei 225: 61.596,97; hoy +0,26 %, 5 días +5,8 %, 1 mes +5,0 %
+   [eem] Emergentes (EEM): 57,54; hoy +0,86 %, 5 días +1,9 %, 1 mes −0,5 %
+   [emxc] Emergentes sin China (EMXC): 84,25; hoy +0,85 %, 5 días +2,5 %, 1 mes −0,2 %
+   [mchi] China (MCHI): 46,76; hoy +0,75 %, 5 días −0,1 %, 1 mes −0,6 %
+   [ilf] Latinoamérica (ILF): 29,59; hoy +1,30 %, 5 días +0,7 %, 1 mes +0,0 %
+   [colo] Colombia (COLO): 42,50; hoy +0,59 %, 5 días +1,7 %, 1 mes +3,2 %
+   [-] VIX: 17,00; hoy −2,24 %, 5 días −30,9 %, 1 mes −36,1 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,01 %; hoy +3 pb, 5 días +15 pb, 1 mes +9 pb
+   [broad] Dólar (DXY): 106,25; hoy +0,09 %, 5 días +0,5 %, 1 mes +1,8 %
+   [usdcop] Dólar/peso colombiano: 3.433,19; hoy −0,00 %, 5 días −2,4 %, 1 mes +3,7 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,16 %, 5 días −0,5 %, 1 mes −2,5 %
+   [usdcny] Dólar/yuan: 6,71; hoy +0,15 %, 5 días +0,4 %, 1 mes +0,4 %
+   [brent] Petróleo Brent: 88,43; hoy −0,18 %, 5 días +4,3 %, 1 mes −1,1 %
+   [gold] Oro: 3.630,30; hoy −0,15 %, 5 días −1,6 %, 1 mes −0,6 %
+   [copper] Cobre: 5,50; hoy +0,39 %, 5 días +5,1 %, 1 mes −2,2 %
+   [btc] Bitcoin: 45.261,82; hoy +0,62 %, 5 días +2,9 %, 1 mes −26,0 %
+us · Qwen3-8B · Expectativas sobre la Fed impulsan bolsas estadounidenses y presionan al oro
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
