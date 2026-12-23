@@ -255,7 +255,12 @@ FEST_ES = {"Christmas Day": "Navidad", "Christmas Holiday": "Navidad", "Christma
            "Good Friday": "Viernes Santo", "Easter Monday": "Lunes de Pascua", "Memorial Day": "Día de los Caídos",
            "Juneteenth National Independence Day": "Juneteenth", "Independence Day": "Día de la Independencia", "Labor Day": "Día del Trabajo",
            "Labour Day": "Día del Trabajo", "Thanksgiving Day": "Acción de Gracias", "Chinese New Year (Spring Festival)": "Año Nuevo chino",
-           "Chinese New Year's Eve": "Víspera del Año Nuevo chino", "National Day": "Día Nacional", "Carnival": "Carnaval"}
+           "Chinese New Year's Eve": "Víspera del Año Nuevo chino", "National Day": "Día Nacional", "Carnival": "Carnaval",
+           "Christmas Eve Day": "Nochebuena", "Second Day of Christmas": "San Esteban", "Boxing Day": "San Esteban", "St. Stephen's Day": "San Esteban",
+           "New Year's Eve Day": "Fin de año", "Heiligabend": "Nochebuena", "Erster Weihnachtstag": "Navidad", "Zweiter Weihnachtstag": "San Esteban",
+           "Silvester": "Fin de año", "Neujahr": "Año Nuevo", "Karfreitag": "Viernes Santo", "Ostermontag": "Lunes de Pascua", "Tag der Arbeit": "Día del Trabajo",
+           "Dragon Boat Festival": "Festival del Bote del Dragón", "Mid-Autumn Festival": "Festival de Medio Otoño", "Tomb-Sweeping Day": "Día de los Difuntos (Qingming)",
+           "Last Business Day of the Year": "Último día hábil del año", "Universal Fraternization Day": "Año Nuevo"}
 
 
 def festivos():
@@ -265,9 +270,14 @@ def festivos():
     yrs = sorted({hoy.year, fin.year})
     out = []
     for reg, cod, mercado in MERCADOS:
-        try:
-            h = holidays.financial_holidays(cod, years=yrs, language="es")
-        except Exception:  # noqa: BLE001
+        h = None
+        for lang in (("es",) if cod == "XBOG" else ("en_US", "en_GB", "es")):
+            try:
+                h = holidays.financial_holidays(cod, years=yrs, language=lang)
+                break
+            except Exception:  # noqa: BLE001
+                continue
+        if h is None:
             h = holidays.financial_holidays(cod, years=yrs)
         for d, n in sorted(h.items()):
             if hoy - dt.timedelta(days=1) <= d <= fin and d.weekday() < 5:
