@@ -338,6 +338,9 @@ def msci_valor(parsed, alias):
 # ================================================================== TES (Banco de la República, SUAMECA)
 SUAMECA = "https://suameca.banrep.gov.co/estadisticas-economicas-back/rest/estadisticaEconomicaRestService/"
 TES_ID = None          # se descubre por nombre la primera vez y queda guardado en datos/crudos/bonos.json
+# Curva cero cupón (SUAMECA, buscador de series, 23-dic-2026): pesos 1 y 5 años; UVR 1, 5 y 10 años (el de 10 años en
+# pesos, 15274, lo trae tes_10y).
+TES_CURVA = {"co1": 15272, "co5": 15273, "uvr1": 15275, "uvr5": 15276, "uvr10": 15277}
 
 
 def suameca_serie(id_serie):

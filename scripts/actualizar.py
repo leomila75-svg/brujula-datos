@@ -69,7 +69,7 @@ def precios():
 
 # ================================================================== bonos
 EM_BONOS = {"CN": "CN10Y-CN", "IN": "IN10Y-IN", "KR": "KR10Y-KR", "BR": "BR10Y-BR", "ZA": "ZA10Y-ZA",
-            "MX": "MX10Y-MX", "ID": "ID10Y-ID", "TW": "TW10Y-TW"}
+            "MX": "MX10Y-MX", "ID": "ID10Y-ID", "TW": "TW10Y-TW", "CL": "CL10Y-CL", "TH": "TH10Y-TH"}
 
 
 @tarea("bonos")
@@ -115,6 +115,16 @@ def tes():
         guardar("bonos.json", bon)
     else:
         raise RuntimeError("TES: SUAMECA no devolvió la serie")
+    # v5.3 (23-dic-2026): resto de la curva cero cupón del BanRep. TES en pesos a 1 y 5 años y en UVR (tasa real) a
+    # 1, 5 y 10 años; con pesos − UVR se obtiene la inflación implícita (breakeven) de Colombia.
+    for k, sid in F.TES_CURVA.items():
+        try:
+            c = F.suameca_serie(sid)
+            if len(c) > 100:
+                bon[k] = fusionar(bon.get(k), {d: v for d, v in c.items() if d >= F.INICIO})
+        except Exception as e:  # noqa
+            log("TES curva", k, sid, e)
+    guardar("bonos.json", bon)
     try:
         t, j = F.tpm(bon.get("_tpm_id"))
         if t:
@@ -126,7 +136,7 @@ def tes():
 
 
 # ================================================================== monedas e IPC
-ECB_MONEDAS = ["USD", "CNY", "JPY", "GBP", "CAD", "SEK", "CHF", "INR", "KRW", "BRL", "ZAR", "MXN", "IDR"]
+ECB_MONEDAS = ["USD", "CNY", "JPY", "GBP", "CAD", "SEK", "CHF", "INR", "KRW", "BRL", "ZAR", "MXN", "IDR", "THB", "MYR", "PLN", "TRY", "HUF", "CZK"]
 
 
 @tarea("monedas")
@@ -136,6 +146,12 @@ def monedas():
     ini = INICIO if (HISTORIA or vacio) else (dt.date.today() - dt.timedelta(days=40)).isoformat()
     nuevo = F.ecb(ECB_MONEDAS, ini)
     fx.setdefault("ecb", {})
+    faltan = [m for m in ECB_MONEDAS if m not in fx["ecb"]]          # monedas nuevas: con toda su historia
+    if faltan and not vacio:
+        try:
+            nuevo.update(F.ecb(faltan, INICIO))
+        except Exception as e:  # noqa
+            log("BCE monedas nuevas", faltan, e)
     for m, s in nuevo.items():
         fx["ecb"][m] = fusionar(fx["ecb"].get(m), s)
     fx["trm"] = fusionar(fx.get("trm"), F.trm(INICIO if (HISTORIA or not fx.get("trm")) else ini))
@@ -244,6 +260,9 @@ MSCI_ACTUAL = {
     "co": ["6386f1c9-ab47-4185-8196-4f0d0ab3d3cc"],
     "acwi": ["255599/msci-acwi-net.pdf", "a71b65b5-d0ea-4b5c-a709-24b1213bc3c5"],
     "emx": ["b2a52d3e-fda2-a11a-4be6-c92fbf1f74c0", "255599/msci-emerging-markets-ex-china-index-usd-net.pdf"],
+    # v5.3 (23-dic-2026): Latinoamérica y Asia sin China (regiones nuevas de la app y bloques de Portafolio)
+    "la": ["255599/msci-emerging-markets-latin-america-index-usd-net.pdf"],
+    "as": ["255599/msci-emerging-markets-asia-ex-china-index-usd-net.pdf"],
     "us": ["67a768a1-71d0-4bd0-8d7e-f7b53e8d0d9f", "543ede35-09f9-4fa7-84ad-74e6750b2a42",
            "1e6851ab-03b8-4504-b9f3-b8cb91509ede", "255599/msci-usa-index-gross.pdf"],
 }
@@ -255,6 +274,8 @@ ALIAS = {
     "acwi": {"MSCI ACWI"},
     "emx": {"MSCI Emerging Markets ex China", "MSCI Emerging Markets Ex China", "MSCI EM ex China"},
     "us": {"MSCI USA"},
+    "la": {"MSCI EM Latin America", "MSCI Emerging Markets Latin America"},
+    "as": {"MSCI EM Asia ex China", "MSCI Emerging Markets Asia ex China"},
 }
 from fuentes_msci import MSCI_ARCHIVO  # noqa: E402  (UUID de fichas que traen cada índice)
 
@@ -449,6 +470,12 @@ if __name__ == "__main__":
         n = msci_archivo(ms, clave="_capturas_pe", desde="2022")
         guardar("pe_msci.json", ms)
         log("P/U de 12 meses completados:", n)
+    elif "--msci-em-reg" in sys.argv:    # una vez: historia de las fichas de Latam y Asia sin China (23-dic-2026)
+        ms = leer("pe_msci.json", {})
+        n = msci_archivo(ms, clave="_capturas", desde="2016", grupos=["EM_REG"])
+        guardar("pe_msci.json", ms)
+        log("Latam / Asia sin China: datos nuevos", n, "· fechas", len(ms.get("la", {})), len(ms.get("as", {})))
+        main()
     elif "--msci-usa" in sys.argv:       # una vez: historia de las fichas MSCI USA (encontradas el 15-dic-2026)
         ms = leer("pe_msci.json", {})
         n = msci_archivo(ms, clave="_capturas", desde="2019", grupos=["USA"])

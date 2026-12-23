@@ -404,6 +404,29 @@ def construir():
                                 nota="Ajustada por inflación relativa frente a EE.UU., a precios de hoy", dec=5)},
         }
     out["extra"] = {"tpm": comp("Tasa de política monetaria (BanRep)", bon.get("tpm", {}), -1, "%", "Banco de la República", dec=2)}
+    # v5.3 (23-dic-2026): curva de TES en pesos a 1, 5 y 10 años (oficial + SEN interpolado a cada plazo), tasas reales
+    # (TES UVR) e inflación implícita (pesos − UVR) a 5 y 10 años.
+    curva, emp_c = {"10": tes_co}, {}
+    for pl in ("1", "5"):
+        sp, _ = sen_10y(sen, plazo=float(pl))
+        curva[pl], emp_c[pl] = empalme_tes(bon.get("co" + pl, {}), sp)
+    FU = "Banco de la República: curva cero cupón y, después de su último dato, cierres diarios del SEN interpolados al plazo"
+    out["extra"]["tes"] = {pl: comp(f"TES {pl} {'año' if pl == '1' else 'años'}", curva[pl], -1, "%", FU, dec=3,
+                                    extra=({"empalme": emp_c[pl]} if emp_c.get(pl) else None)) for pl in ("1", "5", "10")}
+    uvr = {pl: bon.get("uvr" + pl, {}) for pl in ("1", "5", "10")}
+    out["extra"]["tes_uvr"] = {pl: comp(f"TES UVR {pl} {'año' if pl == '1' else 'años'} (tasa real)", uvr[pl], -1, "%",
+                                        "Banco de la República: curva cero cupón en UVR", dec=3) for pl in ("1", "5", "10") if uvr[pl]}
+    be = {}
+    for pl in ("5", "10"):
+        nom = bon.get("co" + pl if pl != "10" else "co", {})
+        be[pl] = {d: round(nom[d] - uvr[pl][d], 3) for d in uvr[pl] if d in nom}
+    out["extra"]["inflacion_implicita"] = {pl: comp(f"Inflación implícita {pl} años (TES pesos − TES UVR)", be[pl], -1, "%",
+                                                    "Banco de la República: curvas cero cupón en pesos y en UVR", dec=3) for pl in be if be[pl]}
+    # v5.3 (23-dic-2026): Latinoamérica y Asia sin China, aparte de «regiones» para no cambiar la app publicada.
+    try:
+        out["regiones_em"] = regiones_em(ms, bon, ecb, usd, twd, trm, tes_co, cpi, limpio)
+    except Exception as e:  # noqa
+        log("regiones_em", e)
     p = os.path.join(RAIZ, "datos", "valoracion.json")
     with open(p, "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
@@ -413,3 +436,106 @@ def construir():
 
 if __name__ == "__main__":
     construir()
+
+
+# ---------------------------------------------------------------- v5.3: Latinoamérica y Asia sin China
+REG_EM = {
+    "la": {"nombre": "Latinoamérica", "msci": "MSCI EM Latin America", "idx": "MSCI_LA",
+           "mon": {"BR": 59.58, "MX": 26.09, "CL": 6.34, "PE": 5.55, "CO": 2.45},
+           "bono": {"BR": 59.58, "MX": 26.09, "CL": 6.34, "CO": 2.45}},
+    "as": {"nombre": "Asia sin China", "msci": "MSCI EM Asia ex China", "idx": None,
+           "mon": {"TW": 43.97, "KR": 29.33, "IN": 22.43, "TH": 1.55, "MY": 1.54},
+           "bono": {"KR": 29.33, "IN": 22.43, "ID": 1.0, "TH": 1.55}},
+}
+MON_EXTRA = {"TH": "THB", "MY": "MYR"}
+
+
+def regiones_em(ms, bon, ecb, usd, twd, trm, tes_co, cpi, limpio):
+    """P/U adelantado (fichas MSCI escaladas con el precio diario en monedas locales), bono a 10 años (promedio
+    ponderado) y canasta de monedas (nominal y real) de Latinoamérica y Asia sin China."""
+    import regiones_em as RE
+    L = leer("largos.json", {})
+    meta = ms.get("_meta", {})
+    A = RE.anclas(meta)
+    out = {}
+    for r, cfg in REG_EM.items():
+        pesos_m = dict(cfg["mon"])
+        pa = (meta.get(r) or {}).get("paises") or {}
+        if pa:                                           # pesos de la ficha más reciente cuando existan
+            cod = {"Brazil": "BR", "Mexico": "MX", "Chile": "CL", "Peru": "PE", "Colombia": "CO", "Taiwan": "TW",
+                   "South Korea": "KR", "Korea": "KR", "India": "IN", "Thailand": "TH", "Malaysia": "MY", "Indonesia": "ID"}
+            nuevos = {cod[k]: v for k, v in pa.items() if k in cod}
+            if len(nuevos) >= 3:
+                pesos_m = nuevos
+
+        def usd_por(c, d):
+            if c == "TW":
+                x = twd.get(d)
+                return 1 / x if x else None
+            if c == "CO":
+                x = trm.get(d)
+                return 1 / x if x else None
+            m = EM_MONEDA.get(c) or MON_EXTRA.get(c)
+            x = ecb.get(m or "", {}).get(d)
+            return usd[d] / x if x and d in usd else None
+        disp = {c: w for c, w in pesos_m.items() if c not in ("CL", "PE")}     # sin tasa diaria en el BCE
+        fxn, base = {}, None
+        for d in sorted(usd):
+            vals = {c: usd_por(c, d) for c in disp}
+            if any(v is None for v in vals.values()):
+                continue
+            if base is None:
+                base = vals
+            fxn[d] = 100 * math.exp(sum(disp[c] * math.log(vals[c] / base[c]) for c in vals) / sum(disp.values()))
+
+        def fac(d):
+            tot = den = 0.0
+            for c, w in disp.items():
+                a, b = cpi.get(c), cpi.get("US")
+                if not a or not b or a(d) is None or b(d) is None:
+                    continue
+                tot += w * math.log(a(d) / b(d)); den += w
+            return math.exp(tot / den) if den else None
+        fxr = real_desde_nominal(fxn, fac) if fxn else {}
+        # precio en dólares → en monedas locales (para escalar el P/U)
+        if cfg["idx"]:
+            px_usd = {d: v for d, v in L.get(cfg["idx"], {}).items()}
+        else:                                            # Asia sin China: índice sintético por diferencia de capitalización
+            eje = sorted(set(L.get("MSCI_AS", {})) & set(L.get("MSCI_CN", {})))
+            ra = RE.sin_parte(eje, [L["MSCI_AS"][d] for d in eje], [L["MSCI_CN"][d] for d in eje], A["cn_en_asia"], A["fecha"])
+            px_usd, nivel = {}, 100.0
+            for d, x in zip(eje, ra):
+                if x is not None:
+                    nivel *= math.exp(x)
+                px_usd[d] = nivel
+        ff = asof_factory(fxn, 5)
+        px_loc = {d: v / ff(d) * 100 for d, v in px_usd.items() if ff(d)}
+        obs = {d: x["pef"] for d, x in ms.get(r, {}).items()}
+        pe_d = pe_diario(obs, px_loc)
+        # bono a 10 años: promedio ponderado de los países con datos (Colombia: TES 10 años)
+        ser = {c: limpio(bon.get("em_" + c, {})) for c in cfg["bono"] if c != "CO" and bon.get("em_" + c)}
+        if "CO" in cfg["bono"]:
+            ser["CO"] = dict(tes_co)
+        ser = {c: v for c, v in ser.items() if len(v) > 200}          # India: sin historia todavía
+        arr = {c: asof_factory(v, 5) for c, v in ser.items()}
+        b10 = {}
+        for d in sorted(set().union(*[set(v) for v in ser.values()])) if ser else []:
+            ys = {c: arr[c](d) for c in ser}
+            if any(y is None for y in ys.values()):
+                continue
+            w = sum(cfg["bono"][c] for c in ys)
+            b10[d] = round(sum(cfg["bono"][c] * ys[c] for c in ys) / w, 4)
+        nb = f"Bonos 10 años {cfg['nombre']} (promedio ponderado: " + ", ".join(sorted(ser)) + ")"
+        out[r] = {
+            "nombre": cfg["nombre"],
+            "rv": comp(cfg["msci"] + " · P/U adelantado 12m", pe_d, +1, "x",
+                       f"Fichas MSCI {cfg['msci']} y precio diario del índice en monedas locales", dec=2,
+                       extra={"obs": [[d, v] for d, v in sorted(obs.items())][-160:], "n_obs": len(obs),
+                              **({"en_construccion": True} if len(obs) < 12 else {})}),
+            "bono": comp(nb, b10, -1, "%", "CNBC" + (" y Banco de la República (TES)" if "CO" in ser else ""), dec=3),
+            "fx": {"nominal": comp(f"Monedas {cfg['nombre']} vs USD (índice)", fxn, +1, "", "BCE, CNBC y TRM (canasta con pesos MSCI)", dec=5),
+                   "real": comp(f"Monedas {cfg['nombre']} vs USD real", fxr, +1, "", "BCE, CNBC e IPC del BIS",
+                                nota="Ajustada por inflación relativa frente a EE.UU., a precios de hoy", dec=5)},
+            "pesos_monedas": disp, "pesos_bono": {c: cfg["bono"][c] for c in ser},
+        }
+    return out

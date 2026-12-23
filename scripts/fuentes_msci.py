@@ -32,6 +32,9 @@ MSCI_ARCHIVO = {
     # P/U y P/U adelantado de MSCI USA, World y ACWI).
     "USA": ["67a768a1-71d0-4bd0-8d7e-f7b53e8d0d9f", "543ede35-09f9-4fa7-84ad-74e6750b2a42",
             "1e6851ab-03b8-4504-b9f3-b8cb91509ede", "471d55eb-ca0b-43c8-882c-ee161de1c422", "255599/msci-usa-index-gross.pdf"],
+    # v5.3 (23-dic-2026): Latinoamérica y Asia sin China, por nombre (capturas del Internet Archive).
+    "EM_REG": ["255599/msci-emerging-markets-latin-america-index-usd-net.pdf",
+               "255599/msci-emerging-markets-asia-ex-china-index-usd-net.pdf"],
     # Fichas con dirección fija (módulo Utilidades, dic-2026): EE.UU. y las de cada región por nombre.
     "Nombres": ["255599/msci-usa-index-usd-net.pdf", "255599/msci-usa-net.pdf", "255599/msci-acwi-net.pdf",
                 "255599/msci-emu-index-net.pdf", "255599/msci-china-index-usd-net.pdf",

@@ -24,6 +24,9 @@ ACCIONES = {
     "MSCI_EM": ("cnbc", ".dMIEF00000NUS"),        # MSCI Emergentes con dividendos netos (USD)
     "EMXC": ("cnbc", "EMXC"),                     # ETF EM sin China (USD, desde jul-2017)
     "COLCAP": ("cnbc", ".COLCAP"),                # COLCAP (precios, COP, desde ene-2008)
+    # v5.3: regiones de Emergentes sin China (índices MSCI netos en USD, ver regiones_em.py)
+    "MSCI_AS": ("cnbc", ".dMIMS00000NUS"), "MSCI_LA": ("cnbc", ".dMILA00000NUS"),
+    "MSCI_EMEA": ("cnbc", ".dMIEE00000NUS"), "MSCI_CO": ("cnbc", ".dMICO00000NUS"),
 }
 # Rendimiento por dividendo anual aproximado que se suma a las series sin dividendos (aproximación declarada en la app).
 DIV = {"EMXC": 2.6, "COLCAP": 4.5}
@@ -31,8 +34,9 @@ DIV = {"EMXC": 2.6, "COLCAP": 4.5}
 PESO_CHINA_EM = [("2007-01-01", 0.15), ("2010-01-01", 0.18), ("2014-01-01", 0.20), ("2016-01-01", 0.27), ("2017-07-01", 0.30)]
 BONOS = {"us": "US10Y", "de": "DE10Y-DE", "cn": "CN10Y-CN", "BR": "BR10Y-BR", "KR": "KR10Y-KR", "ZA": "ZA10Y-ZA",
          "MX": "MX10Y-MX", "ID": "ID10Y-ID"}
-ECB = ["USD", "CNY", "KRW", "INR", "BRL", "ZAR", "MXN", "IDR"]
-EM_MON = {"BR": "BRL", "KR": "KRW", "IN": "INR", "ZA": "ZAR", "MX": "MXN", "ID": "IDR", "TW": "TWD"}
+ECB = ["USD", "CNY", "KRW", "INR", "BRL", "ZAR", "MXN", "IDR", "THB", "MYR", "PLN", "TRY", "HUF", "CZK"]
+EM_MON = {"BR": "BRL", "KR": "KRW", "IN": "INR", "ZA": "ZAR", "MX": "MXN", "ID": "IDR", "TW": "TWD",
+          "TH": "THB", "MY": "MYR", "PL": "PLN", "TR": "TRY", "HU": "HUF", "CZ": "CZK", "GR": "EUR"}
 
 ESTRES = [
     ("2008", "Crisis financiera global", "2007-10-09", "2009-03-09"),
@@ -78,7 +82,7 @@ def descargar(historia=False):
         poner("trm", F.trm(beg))
     except Exception as e:  # noqa
         log("largos TRM", e)
-    for k, i in (("tes", 15274), ("ibr", 15324), ("tpm", 59)):
+    for k, i in (("tes", 15274), ("tes1", 15272), ("tes5", 15273), ("ibr", 15324), ("tpm", 59)):
         try:
             poner(k, {d: v for d, v in F.suameca_serie(i).items() if d >= INI_LARGO})
         except Exception as e:  # noqa
@@ -140,8 +144,8 @@ def empalmar(*rs):
     return [next((r[i] for r in rs if r[i] is not None), None) for i in range(len(rs[0]))]
 
 
-def bono_tr(y, eje):
-    """Retorno total diario de un bono a 10 años de plazo constante, a partir de su rendimiento (%):
+def bono_tr(y, eje, n=10):
+    """Retorno total diario de un bono de plazo constante (10 años por defecto), a partir de su rendimiento (%):
     causación del día más el efecto precio por duración y convexidad (bono a la par, cupón anual)."""
     out = [None]
     for i in range(1, len(eje)):
@@ -150,7 +154,6 @@ def bono_tr(y, eje):
             out.append(None)
             continue
         ya, dy = a / 100, (b - a) / 100
-        n = 10
         if ya > 1e-6:
             dmac = (1 + ya) / ya * (1 - 1 / (1 + ya) ** n)
         else:
@@ -203,6 +206,9 @@ def bloques(L, eje, pesos_emx):
     f_eur, f_cny, f_cop = dlog(usd_eur), dlog(usd_por("CNY")), dlog(usd_cop)
     # Canastas de Emergentes sin China (pesos MSCI por país)
     em_fx = {c: dlog(usd_por(m)) for c, m in EM_MON.items()}
+    em_fx["CO"] = f_cop
+    for c in ("SA", "AE", "QA", "KW"):                       # monedas atadas al dólar
+        em_fx[c] = [0.0] * len(eje)
     f_em_rv = ponderar({c: em_fx[c] for c in pesos_emx}, pesos_emx)
     paises_rf = [c for c in ("BR", "KR", "ZA", "MX", "ID") if L.get("b_" + c)]
     pesos_rf = {c: pesos_emx.get(c, 0) or 2.0 for c in paises_rf}       # MX e ID no están en la ficha: peso menor
@@ -223,6 +229,19 @@ def bloques(L, eje, pesos_emx):
     r_emu = empalmar(r_emxc, sint)
     r_em = [a - b if a is not None and b is not None else a for a, b in zip(r_emu, f_em_rv)]
     r_co = con_dividendo(dlog(al("COLCAP")), DIV["COLCAP"])
+    # v5.3: Asia sin China, Latam sin Colombia y Otros emergentes (EMEA), en dólares y luego en moneda de origen
+    import regiones_em as RE
+    A = RE.anclas(leer("pe_msci.json", {}).get("_meta", {}))
+    r_as_u = RE.sin_parte(eje, al("MSCI_AS"), al("MSCI_CN"), A["cn_en_asia"], A["fecha"])
+    r_la_u = RE.sin_parte(eje, al("MSCI_LA"), al("MSCI_CO"), A["co_en_latam"], A["fecha"])
+    r_ot_u = dlog(al("MSCI_EMEA"))
+    canasta = lambda w: ponderar({c: em_fx[c] for c in w if c in em_fx}, {c: v for c, v in w.items() if c in em_fx})  # noqa
+    f_as = canasta(RE.MON_AS)
+    f_la = canasta({c: v for c, v in RE.MON_LA.items() if c != "CO"})
+    f_ot = canasta(RE.MON_OT)
+    loc = lambda r, f: [a - b if a is not None and b is not None else a for a, b in zip(r, f)]  # noqa
+    REG_EM = {"as": loc(r_as_u, f_as), "la": loc(r_la_u, f_la), "ot": loc(r_ot_u, f_ot), "anclas": A,
+              "f": {"as": f_as, "la": f_la, "ot": f_ot}}
     # Bonos a 10 años (retorno total en moneda local)
     b = {k: bono_tr(al("b_" + k), eje) for k in ("us", "de", "cn")}
     # TES: curva cero cupón oficial y, después de su último dato, cierres diarios del SEN (mismo empalme de Valoración)
@@ -235,6 +254,15 @@ def bloques(L, eje, pesos_emx):
         tes_s = L.get("tes", {})
     tes = alinear(tes_s, eje)
     b["co"] = bono_tr(tes, eje)
+    # v5.3: TES a 1 y 5 años (misma curva oficial + SEN interpolado a cada plazo)
+    for pl in (1, 5):
+        try:
+            sp, _ = C.sen_10y(leer("sen.json", {}), plazo=float(pl))
+            ts, _ = C.empalme_tes(L.get(f"tes{pl}", {}), sp)
+        except Exception as e:  # noqa
+            log(f"rendimientos: empalme TES {pl}", e)
+            ts = L.get(f"tes{pl}", {})
+        b[f"co{pl}"] = bono_tr(alinear(ts, eje), eje, pl)
     rf_em = ponderar({c: bono_tr(al("b_" + c), eje) for c in paises_rf}, pesos_rf)
     # Caja
     ibr = empalmar(al("ibr"), al("tpm"))
@@ -249,12 +277,21 @@ def bloques(L, eje, pesos_emx):
         "cn_rv": ("Acciones China", "cn", "rv", "HKD", r_cn, cero, "MSCI China con dividendos netos (CNBC), en dólares; el dólar de Hong Kong está atado al dólar"),
         "cn_rf": ("Bonos China 10 años", "cn", "rf", "CNY", b["cn"], f_cny, "Bono del gobierno chino a 10 años (CNBC): retorno total estimado"),
         "em_rv": ("Acciones EM sin China", "em", "rv", "Canasta", r_em, f_em_rv, f"ETF EMXC + dividendo aprox. {DIV['EMXC']} % (antes de jul-2017, MSCI Emergentes con dividendos menos China); en canasta de monedas"),
+        "as_rv": ("Acciones Asia sin China", "em", "rv", "Canasta", REG_EM["as"], REG_EM["f"]["as"],
+                  "MSCI EM Asia menos China (diferencia de capitalización con el peso de la ficha MSCI), dividendos netos; canasta de monedas de Taiwán, Corea, India y Sudeste Asiático"),
+        "la_rv": ("Acciones Latam sin Colombia", "em", "rv", "Canasta", REG_EM["la"], REG_EM["f"]["la"],
+                  "MSCI EM Latin America menos Colombia (diferencia de capitalización), dividendos netos; canasta de monedas de Brasil y México"),
+        "ot_rv": ("Acciones Otros emergentes (EMEA)", "em", "rv", "Canasta", REG_EM["ot"], REG_EM["f"]["ot"],
+                  "MSCI EM EMEA (Europa emergente, Medio Oriente y África), dividendos netos; canasta de monedas (rand, zloty, lira; Golfo atado al dólar)"),
         "em_rf": ("Bonos EM sin China 10 años", "em", "rf", "Canasta", rf_em, f_em_rf, "Bonos a 10 años de " + ", ".join(paises_rf) + " (CNBC), ponderados"),
         "co_rv": ("Acciones Colombia", "co", "rv", "COP", r_co, f_cop, f"COLCAP + dividendo aprox. {DIV['COLCAP']} %"),
+        "co_rf1": ("TES 1 año", "co", "rf", "COP", b["co1"], f_cop, "TES cero cupón a 1 año (Banco de la República) y SEN: retorno total estimado"),
+        "co_rf5": ("TES 5 años", "co", "rf", "COP", b["co5"], f_cop, "TES cero cupón a 5 años (Banco de la República) y SEN: retorno total estimado"),
         "co_rf": ("TES 10 años", "co", "rf", "COP", b["co"], f_cop, "TES cero cupón a 10 años (Banco de la República): retorno total estimado"),
         "co_caja": ("Efectivo en pesos (IBR)", "co", "caja", "COP", c_cop, f_cop, "IBR overnight (TPM antes de 2008)"),
         "usd_caja": ("Dólar (efectivo en dólares)", "us", "caja", "USD", c_usd, cero, "Tasa efectiva de los fondos federales (Fed de Nueva York)"),
     }
+    B["_anclas"] = A
     return B, f_cop
 
 
@@ -272,6 +309,7 @@ def construir_rendimientos(pesos_emx):
     fin = min(fin, (dt.date.today() - dt.timedelta(days=0)).isoformat())
     eje = dias_habiles("2007-01-02", fin)
     B, f_cop = bloques(L, eje, pesos_emx)
+    anclas = B.pop("_anclas", None)
     i0 = eje.index(next(d for d in eje if d >= INI_SALIDA))
     out_b = {}
     for k, (nom, reg, cls, mon, r, f, fuente) in B.items():
@@ -296,7 +334,7 @@ def construir_rendimientos(pesos_emx):
         "nota": "Retornos logarítmicos diarios en días hábiles (lunes a viernes). r: en la moneda de origen del bloque; "
                 "fx: movimiento de esa moneda frente al dólar (positivo = se aprecia). usdcop: movimiento del dólar en pesos.",
         "usdcop": enteros([-x if x is not None else None for x in f_cop[i0:]]),
-        "bloques": out_b, "estres": estres, "pesos_emx": pesos_emx,
+        "bloques": out_b, "estres": estres, "pesos_emx": pesos_emx, "pesos_emx_regiones": anclas,
     }
     with open(os.path.join(RAIZ, "datos", "rendimientos.json"), "w") as fh:
         json.dump(js, fh, ensure_ascii=False, separators=(",", ":"))
