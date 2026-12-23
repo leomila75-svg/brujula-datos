@@ -117,7 +117,7 @@ ORDEN = {
     "asia": ["Acciones: Taiwán (TSMC y tecnológicas), Corea (Kospi) e India (Sensex/Nifty), y el Sudeste Asiático si hace noticia.",
              "Renta fija: bonos de Corea e India y sus bancos centrales (Banco de Corea, RBI).",
              "Monedas: dólar taiwanés, won y rupia frente al dólar."],
-    "colombia": ["TES: deuda pública (y privada si hay noticia): tasas y por qué.", "Dólar/peso colombiano y por qué.",
+    "colombia": ["TES: deuda pública (y privada si hay noticia): tasas, la forma de la curva (corto, 5 y 10 años) cuando cambie, y por qué.", "Dólar/peso colombiano y por qué.",
                  "Acciones colombianas (COLCAP, COLO) y empresas con noticia."],
 }
 
@@ -192,11 +192,24 @@ def tes():
     """TES para el párrafo de Colombia: tasa del TES a 10 años (BanRep) y los más negociados del día en el SEN."""
     out = []
     try:
-        b = json.loads((RAIZ / "datos" / "crudos" / "bonos.json").read_text()).get("co", {})
+        bb = json.loads((RAIZ / "datos" / "crudos" / "bonos.json").read_text())
+        b = bb.get("co", {})
         ks = sorted(b)
         if len(ks) > 22:
             u, a, w, m = b[ks[-1]], b[ks[-2]], b[ks[-6]], b[ks[-22]]
             out.append(f"[tes10] TES 10 años (BanRep, {ks[-1]}): {num(u, 2)} %; día {num((u - a) * 100, 0, True)} pb, 5 días {num((u - w) * 100, 0, True)} pb, 1 mes {num((u - m) * 100, 0, True)} pb")
+        # v5.3: curva cero cupón 1-5-10 años, pendiente e inflación implícita (pesos menos UVR).
+        c1, c5, u5, u10 = bb.get("co1") or {}, bb.get("co5") or {}, (bb.get("uvr5") or {}), (bb.get("uvr10") or {})
+        if c1 and c5 and len(ks) > 22:
+            f = ks[-1]
+            y1, y5, y10 = c1.get(f), c5.get(f), b[f]
+            if None not in (y1, y5, y10):
+                pend, pend_m = (y10 - y1) * 100, None
+                if c1.get(ks[-22]) is not None:
+                    pend_m = pend - (b[ks[-22]] - c1[ks[-22]]) * 100
+                infl = f"; inflación implícita (pesos menos UVR) 5 años {num(y5 - u5[f], 2)} %, 10 años {num(y10 - u10[f], 2)} %" if f in u5 and f in u10 else ""
+                out.append(f"[tescurva] Curva TES cero cupón (BanRep, {f}): 1 año {num(y1, 2)} %, 5 años {num(y5, 2)} %, 10 años {num(y10, 2)} %; "
+                           f"pendiente 10 menos 1 año {num(pend, 0)} pb" + (f" ({num(pend_m, 0, True)} pb en 1 mes)" if pend_m is not None else "") + infl)
     except Exception as e:  # noqa: BLE001
         log("tes 10 años", e)
     try:
