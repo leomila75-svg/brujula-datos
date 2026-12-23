@@ -1,0 +1,988 @@
+{
+ "suameca_busqueda": {
+  "cero cupón": [
+   [
+    15282,
+    "Tasa de interés Beta TES UVR - B0"
+   ],
+   [
+    15283,
+    "Tasa de interés Beta TES UVR - B1"
+   ],
+   [
+    15284,
+    "Tasa de interés Beta TES UVR - B2"
+   ],
+   [
+    15285,
+    "Tasa de interés Beta TES UVR - Tau"
+   ],
+   [
+    15278,
+    "Tasa de interés Beta TES pesos - B0"
+   ],
+   [
+    15279,
+    "Tasa de interés Beta TES pesos - B1"
+   ],
+   [
+    15280,
+    "Tasa de interés Beta TES pesos - B2"
+   ],
+   [
+    15281,
+    "Tasa de interés Beta TES pesos - Tau"
+   ],
+   [
+    15275,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 1 año"
+   ],
+   [
+    15277,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 10 años"
+   ],
+   [
+    15276,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 5 años"
+   ],
+   [
+    15272,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 1 año"
+   ],
+   [
+    15274,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 10 años"
+   ],
+   [
+    15273,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 5 años"
+   ]
+  ],
+  "TES pesos": [
+   [
+    16720,
+    "BID-ASK Spread TES Pesos"
+   ],
+   [
+    16721,
+    "BID-ASK Spread TES UVR"
+   ],
+   [
+    15282,
+    "Tasa de interés Beta TES UVR - B0"
+   ],
+   [
+    15283,
+    "Tasa de interés Beta TES UVR - B1"
+   ],
+   [
+    15284,
+    "Tasa de interés Beta TES UVR - B2"
+   ],
+   [
+    15285,
+    "Tasa de interés Beta TES UVR - Tau"
+   ],
+   [
+    15278,
+    "Tasa de interés Beta TES pesos - B0"
+   ],
+   [
+    15279,
+    "Tasa de interés Beta TES pesos - B1"
+   ],
+   [
+    15280,
+    "Tasa de interés Beta TES pesos - B2"
+   ],
+   [
+    15281,
+    "Tasa de interés Beta TES pesos - Tau"
+   ],
+   [
+    15275,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 1 año"
+   ],
+   [
+    15277,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 10 años"
+   ],
+   [
+    15276,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 5 años"
+   ],
+   [
+    15272,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 1 año"
+   ],
+   [
+    15274,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 10 años"
+   ],
+   [
+    15273,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 5 años"
+   ],
+   [
+    17284,
+    "Tasa de interés de colocación sin Tesorería, mensual"
+   ]
+  ],
+  "curva cero cupón TES": [
+   [
+    16720,
+    "BID-ASK Spread TES Pesos"
+   ],
+   [
+    16721,
+    "BID-ASK Spread TES UVR"
+   ],
+   [
+    15282,
+    "Tasa de interés Beta TES UVR - B0"
+   ],
+   [
+    15283,
+    "Tasa de interés Beta TES UVR - B1"
+   ],
+   [
+    15284,
+    "Tasa de interés Beta TES UVR - B2"
+   ],
+   [
+    15285,
+    "Tasa de interés Beta TES UVR - Tau"
+   ],
+   [
+    15278,
+    "Tasa de interés Beta TES pesos - B0"
+   ],
+   [
+    15279,
+    "Tasa de interés Beta TES pesos - B1"
+   ],
+   [
+    15280,
+    "Tasa de interés Beta TES pesos - B2"
+   ],
+   [
+    15281,
+    "Tasa de interés Beta TES pesos - Tau"
+   ],
+   [
+    15275,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 1 año"
+   ],
+   [
+    15277,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 10 años"
+   ],
+   [
+    15276,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 5 años"
+   ],
+   [
+    15272,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 1 año"
+   ],
+   [
+    15274,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 10 años"
+   ],
+   [
+    15273,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 5 años"
+   ]
+  ],
+  "tasa cero cupón": [
+   [
+    15282,
+    "Tasa de interés Beta TES UVR - B0"
+   ],
+   [
+    15283,
+    "Tasa de interés Beta TES UVR - B1"
+   ],
+   [
+    15284,
+    "Tasa de interés Beta TES UVR - B2"
+   ],
+   [
+    15285,
+    "Tasa de interés Beta TES UVR - Tau"
+   ],
+   [
+    15278,
+    "Tasa de interés Beta TES pesos - B0"
+   ],
+   [
+    15279,
+    "Tasa de interés Beta TES pesos - B1"
+   ],
+   [
+    15280,
+    "Tasa de interés Beta TES pesos - B2"
+   ],
+   [
+    15281,
+    "Tasa de interés Beta TES pesos - Tau"
+   ],
+   [
+    15275,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 1 año"
+   ],
+   [
+    15277,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 10 años"
+   ],
+   [
+    15276,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), UVR - 5 años"
+   ],
+   [
+    15272,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 1 año"
+   ],
+   [
+    15274,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 10 años"
+   ],
+   [
+    15273,
+    "Tasa de interés Cero Cupón, Títulos de Tesorería (TES), pesos - 5 años"
+   ]
+  ]
+ },
+ "suameca_series": {
+  "15272": {
+   "n": 5829,
+   "desde": "2003-01-02",
+   "hasta": "2026-12-18",
+   "ultimo": 12.6
+  },
+  "15273": {
+   "n": 5829,
+   "desde": "2003-01-02",
+   "hasta": "2026-12-18",
+   "ultimo": 12.76
+  },
+  "15274": {
+   "n": 5829,
+   "desde": "2003-01-02",
+   "hasta": "2026-12-18",
+   "ultimo": 13.06
+  }
+ },
+ "cnbc_lookup": {
+  "MSCI EM Latin": [
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    "DBX3-FF",
+    "Xtrackers MSCI EM Latin America Swap UCITS ETF 1C",
+    "ETF"
+   ],
+   [
+    "XMLA-GB",
+    "Xtrackers MSCI EM Latin America Swap UCITS ETF 1C",
+    "ETF"
+   ],
+   [
+    "XMLD-GB",
+    "Xtrackers MSCI EM Latin America Swap UCITS ETF 1C",
+    "ETF"
+   ],
+   [
+    "DBX3-DE",
+    "Xtrackers MSCI EM Latin America Swap UCITS ETF 1C",
+    "ETF"
+   ],
+   [
+    "HMLD-GB",
+    "HSBC MSCI EM Latin America UCITS ETF",
+    "ETF"
+   ],
+   [
+    "HMLA-GB",
+    "HSBC MSCI EM Latin America UCITS ETF",
+    "ETF"
+   ],
+   [
+    "H4ZW-FF",
+    "HSBC MSCI EM Latin America UCITS ETF USD",
+    "ETF"
+   ],
+   [
+    "LTAM^-NL",
+    "iShares MSCI EM Latin America UCITS ETF USD (Dist)",
+    "ETF"
+   ],
+   [
+    "AINDF",
+    "Amundi MSCI Em Latin America UCITS ETF - EUR (C)",
+    "ETF"
+   ],
+   [
+    "AMNDF",
+    "Amundi MSCI Em Latin America UCITS ETF - EUR (C)",
+    "ETF"
+   ]
+  ],
+  "MSCI Emerging Markets Latin": [
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "MSCI EM Asia": [
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    "LCAS-GB",
+    "Amundi MSCI EM Asia ESG Broad Transition UCITS ETF Acc",
+    "ETF"
+   ],
+   [
+    "LCAL-GB",
+    "Amundi MSCI EM Asia ESG Broad Transition UCITS ETF Acc",
+    "ETF"
+   ],
+   [
+    "LCUA-FF",
+    "Amundi MSCI EM Asia ESG Broad Transition UCITS ETF Acc",
+    "ETF"
+   ],
+   [
+    "LCUA-DE",
+    "Amundi MSCI EM Asia ESG Broad Transition UCITS ETF Acc",
+    "ETF"
+   ],
+   [
+    "LCAS^-IT",
+    "Amundi MSCI EM Asia ESG Broad Transition UCITS ETF Acc",
+    "ETF"
+   ],
+   [
+    "ETFEMA-ZA",
+    "1NVEST MSCI EM Asia Index STANLIB Feeder ETF",
+    "ETF"
+   ],
+   [
+    "XMAS-FF",
+    "Xtrackers MSCI EM Asia Screened Swap UCITS ETF 1C",
+    "ETF"
+   ],
+   [
+    "XMAS-GB",
+    "Xtrackers MSCI EM Asia Screened Swap UCITS ETF 1C",
+    "ETF"
+   ],
+   [
+    "XMAD-GB",
+    "Xtrackers MSCI EM Asia Screened Swap UCITS ETF 1C",
+    "ETF"
+   ],
+   [
+    "XMAS-DE",
+    "Xtrackers MSCI EM Asia Screened Swap UCITS ETF 1C",
+    "ETF"
+   ]
+  ],
+  "MSCI Emerging Markets Asia": [
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    "EEMA",
+    "iShares MSCI Emerging Markets Asia ETF",
+    "ETF"
+   ]
+  ],
+  "MSCI EM EMEA": [
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "MSCI Emerging Markets EMEA": [
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "MSCI EM ex China": [
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    "AW1J-DE",
+    "UBS MSCI EM ex China Socially Responsible UCITS ETF USD acc",
+    "ETF"
+   ],
+   [
+    "AW1J-FF",
+    "UBS MSCI EM ex China Socially Responsible UCITS ETF USD acc",
+    "ETF"
+   ],
+   [
+    "EXCS^-IT",
+    "UBS MSCI EM ex China Socially Responsible UCITS ETF USD acc",
+    "ETF"
+   ],
+   [
+    "EMXCNS-CH",
+    "UBS MSCI EM ex China Socially Responsible UCITS ETF USD acc",
+    "ETF"
+   ],
+   [
+    "EXCH^-NL",
+    "iShares MSCI EM ex China UCITS ETF USD Acc",
+    "ETF"
+   ],
+   [
+    "84X0-DE",
+    "iShares MSCI EM ex China UCITS ETF USD Acc",
+    "ETF"
+   ],
+   [
+    "EXCS-GB",
+    "iShares MSCI EM ex China UCITS ETF USD Acc",
+    "ETF"
+   ],
+   [
+    "84X0-FF",
+    "iShares MSCI EM ex China UCITS ETF USD Acc",
+    "ETF"
+   ],
+   [
+    "EXCH^-IT",
+    "iShares MSCI EM ex China UCITS ETF USD Acc",
+    "ETF"
+   ],
+   [
+    "4UBL-FF",
+    "UBS MSCI EM ex China UCITS ETF USD acc",
+    "ETF"
+   ]
+  ],
+  "MSCI Latin America": [
+   [
+    null,
+    null,
+    null
+   ],
+   [
+    "ZLAT-CA",
+    "BMO MSCI Latin America GDP Weighted Index ETF",
+    "ETF"
+   ]
+  ]
+ },
+ "cnbc_bars": {
+  ".dMIEL00000NUS": {
+   "n": 2213,
+   "desde": "2017-04-19",
+   "hasta": "2026-12-22",
+   "ultimo": 10917.4075
+  },
+  ".dMILA00000NUS": {
+   "n": 5191,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 733.645
+  },
+  ".dMIEM0LA0NUS": {
+   "n": 0
+  },
+  ".dMIAS00000NUS": {
+   "n": 5177,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 430.2
+  },
+  ".dMIEA00000NUS": {
+   "n": 5192,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 11144.657
+  },
+  ".dMIEE00000NUS": {
+   "n": 5190,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 418.026
+  },
+  ".dMIEMEA000NUS": {
+   "n": 0
+  },
+  ".dMIAXCN000NUS": {
+   "n": 0
+  },
+  ".dMIEF00000NUS": {
+   "n": 5202,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 812.4
+  },
+  ".dMICN00000NUS": {
+   "n": 5185,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 526.864
+  },
+  ".dMIEFXCN00NUS": {
+   "n": 0
+  },
+  ".dMIEU00000NUS": {
+   "n": 5191,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 12691.997
+  },
+  ".MIEF00000PUS": {
+   "n": 5186,
+   "desde": "2007-01-01",
+   "hasta": "2026-12-22",
+   "ultimo": 1459.28
+  },
+  ".MILA00000PUS": {
+   "n": 5191,
+   "desde": "2007-01-02",
+   "hasta": "2026-12-22",
+   "ultimo": 2639.19
+  },
+  "ILF": {
+   "n": 5023,
+   "desde": "2007-01-03",
+   "hasta": "2026-12-22",
+   "ultimo": 29.61
+  },
+  "EWT": {
+   "n": 5024,
+   "desde": "2007-01-03",
+   "hasta": "2026-12-22",
+   "ultimo": 75.91
+  },
+  "EWY": {
+   "n": 5024,
+   "desde": "2007-01-03",
+   "hasta": "2026-12-22",
+   "ultimo": 124.61
+  },
+  "INDA": {
+   "n": 3713,
+   "desde": "2012-02-03",
+   "hasta": "2026-12-22",
+   "ultimo": 52.29
+  },
+  "EPI": {
+   "n": 4738,
+   "desde": "2008-02-22",
+   "hasta": "2026-12-22",
+   "ultimo": 43.45
+  },
+  "PIN": {
+   "n": 0
+  },
+  "EIDO": {
+   "n": 4179,
+   "desde": "2010-05-07",
+   "hasta": "2026-12-22",
+   "ultimo": 10.09
+  },
+  "THD": {
+   "n": 4713,
+   "desde": "2008-03-28",
+   "hasta": "2026-12-22",
+   "ultimo": 64.97
+  },
+  "EWM": {
+   "n": 5024,
+   "desde": "2007-01-03",
+   "hasta": "2026-12-22",
+   "ultimo": 24.45
+  },
+  "EPHE": {
+   "n": 4082,
+   "desde": "2010-09-29",
+   "hasta": "2026-12-22",
+   "ultimo": 21.41
+  },
+  "EZA": {
+   "n": 5023,
+   "desde": "2007-01-03",
+   "hasta": "2026-12-22",
+   "ultimo": 59.91
+  },
+  "KSA": {
+   "n": 2744,
+   "desde": "2015-09-17",
+   "hasta": "2026-12-22",
+   "ultimo": 34.03
+  },
+  "TUR": {
+   "n": 4712,
+   "desde": "2008-03-28",
+   "hasta": "2026-12-22",
+   "ultimo": 27.53
+  },
+  "EPOL": {
+   "n": 4167,
+   "desde": "2010-05-26",
+   "hasta": "2026-12-22",
+   "ultimo": 39.67
+  },
+  "UAE": {
+   "n": 3105,
+   "desde": "2014-05-05",
+   "hasta": "2026-12-22",
+   "ultimo": 22.85
+  },
+  "QAT": {
+   "n": 3009,
+   "desde": "2014-05-05",
+   "hasta": "2026-12-22",
+   "ultimo": 18.5973
+  },
+  "EWZ": {
+   "n": 5024,
+   "desde": "2007-01-03",
+   "hasta": "2026-12-22",
+   "ultimo": 29.94
+  },
+  "EWW": {
+   "n": 5024,
+   "desde": "2007-01-03",
+   "hasta": "2026-12-22",
+   "ultimo": 70.65
+  },
+  "ECH": {
+   "n": 4796,
+   "desde": "2007-11-16",
+   "hasta": "2026-12-22",
+   "ultimo": 34.16
+  },
+  "EPU": {
+   "n": 4402,
+   "desde": "2009-06-22",
+   "hasta": "2026-12-22",
+   "ultimo": 72.88
+  },
+  "GXG": {
+   "n": 0
+  },
+  "EMXC": {
+   "n": 2266,
+   "desde": "2017-07-26",
+   "hasta": "2026-12-22",
+   "ultimo": 82.6
+  },
+  "FRDM": {
+   "n": 1900,
+   "desde": "2019-05-22",
+   "hasta": "2026-12-22",
+   "ultimo": 56.88
+  },
+  "AAXJ": {
+   "n": 4613,
+   "desde": "2008-08-15",
+   "hasta": "2026-12-22",
+   "ultimo": 97.72
+  },
+  "EEMA": {
+   "n": 3683,
+   "desde": "2012-02-09",
+   "hasta": "2026-12-22",
+   "ultimo": 84.14
+  },
+  "EMEM": {
+   "n": 0
+  },
+  "TW10Y-TW": {
+   "n": 0
+  },
+  "CL10Y-CL": {
+   "n": 3443,
+   "desde": "2011-09-20",
+   "hasta": "2026-12-22",
+   "ultimo": 6.06
+  },
+  "PE10Y-PE": {
+   "n": 0
+  },
+  "IN10Y-IN": {
+   "n": 0
+  },
+  "TH10Y-TH": {
+   "n": 2926,
+   "desde": "2011-09-20",
+   "hasta": "2026-12-21",
+   "ultimo": 1.907
+  },
+  "MY10Y-MY": {
+   "n": 0
+  },
+  "PH10Y-PH": {
+   "n": 0
+  },
+  "CO10Y-CO": {
+   "n": 0
+  },
+  "ZA10Y-ZA": {
+   "n": 4903,
+   "desde": "2007-01-02",
+   "hasta": "2026-12-21",
+   "ultimo": 8.61
+  },
+  "BR10Y-BR": {
+   "n": 5216,
+   "desde": "2007-01-02",
+   "hasta": "2026-12-22",
+   "ultimo": 14.105
+  },
+  "MX10Y-MX": {
+   "n": 5274,
+   "desde": "2007-01-02",
+   "hasta": "2026-12-22",
+   "ultimo": 9.26
+  },
+  "KR10Y-KR": {
+   "n": 4967,
+   "desde": "2007-01-02",
+   "hasta": "2026-12-23",
+   "ultimo": 3.639
+  },
+  "ID10Y-ID": {
+   "n": 3486,
+   "desde": "2011-09-20",
+   "hasta": "2026-12-22",
+   "ultimo": 8.129
+  },
+  "SA10Y-SA": {
+   "n": 0
+  },
+  "PL10Y-PL": {
+   "n": 0
+  },
+  "TR10Y-TR": {
+   "n": 4143,
+   "desde": "2010-01-27",
+   "hasta": "2026-12-22",
+   "ultimo": 34.66
+  }
+ },
+ "msci_fichas": {
+  "msci-em-latin-america-index-usd-net.pdf": {
+   "status": 404,
+   "tipo": "text/html;charset=UTF-8",
+   "bytes": 61101
+  },
+  "msci-emerging-markets-latin-america-index-usd-net.pdf": {
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 182691,
+   "parse": {
+    "fecha": "2026-11-30",
+    "titulo": "MSCI Emerging Markets Latin America",
+    "nombres": [
+     "MSCI EM Latin America",
+     "MSCI Emerging Markets",
+     "MSCI ACWI"
+    ],
+    "filas": [
+     {
+      "dy": 4.82,
+      "pe": 10.29,
+      "pef": 9.12,
+      "pb": 1.95
+     },
+     {
+      "dy": 2.3,
+      "pe": 12.05,
+      "pef": 8.06,
+      "pb": 2.09
+     },
+     {
+      "dy": 1.66,
+      "pe": 19.52,
+      "pef": 14.8,
+      "pb": 3.56
+     }
+    ],
+    "paises": {
+     "Brazil": 59.58,
+     "Mexico": 26.09,
+     "Chile": 6.34,
+     "Peru": 5.55,
+     "Colombia": 2.45
+    }
+   }
+  },
+  "msci-em-latin-america-index.pdf": {
+   "status": 404,
+   "tipo": "text/html;charset=UTF-8",
+   "bytes": 61037
+  },
+  "msci-em-asia-ex-china-index-usd-net.pdf": {
+   "status": 404,
+   "tipo": "text/html;charset=UTF-8",
+   "bytes": 61101
+  },
+  "msci-emerging-markets-asia-ex-china-index-usd-net.pdf": {
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 160674,
+   "parse": {
+    "fecha": "2026-11-30",
+    "titulo": "MSCI Emerging Markets Asia ex China",
+    "nombres": [
+     "MSCI EM Asia ex China",
+     "MSCI Emerging Markets Asia",
+     "MSCI Emerging Markets"
+    ],
+    "filas": [
+     {
+      "dy": 1.58,
+      "pe": 12.46,
+      "pef": 7.38,
+      "pb": 2.75
+     },
+     {
+      "dy": 1.85,
+      "pe": 12.26,
+      "pef": 7.79,
+      "pb": 2.13
+     },
+     {
+      "dy": 2.3,
+      "pe": 12.05,
+      "pef": 8.06,
+      "pb": 2.09
+     }
+    ],
+    "paises": {
+     "Taiwan": 43.97,
+     "South Korea": 29.33,
+     "India": 22.43,
+     "Thailand": 1.55,
+     "Malaysia": 1.54,
+     "Other": 1.18
+    }
+   }
+  },
+  "msci-em-asia-index-usd-net.pdf": {
+   "status": 404,
+   "tipo": "text/html;charset=UTF-8",
+   "bytes": 61029
+  },
+  "msci-emerging-markets-asia-index-usd-net.pdf": {
+   "status": 404,
+   "tipo": "text/html;charset=UTF-8",
+   "bytes": 61141
+  },
+  "msci-em-emea-index-usd-net.pdf": {
+   "status": 404,
+   "tipo": "text/html;charset=UTF-8",
+   "bytes": 61029
+  },
+  "msci-emerging-markets-emea-index-usd-net.pdf": {
+   "status": 404,
+   "tipo": "text/html;charset=UTF-8",
+   "bytes": 61141
+  },
+  "msci-emerging-markets-ex-china-index-usd-net.pdf": {
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 161070,
+   "parse": {
+    "fecha": "2026-11-30",
+    "titulo": "MSCI Emerging Markets ex China",
+    "nombres": [
+     "MSCI EM IMI ex China",
+     "MSCI Emerging Markets",
+     "MSCI ACWI"
+    ],
+    "filas": [
+     {
+      "dy": 2.2,
+      "pe": 12.14,
+      "pef": 7.79,
+      "pb": 2.51
+     },
+     {
+      "dy": 2.3,
+      "pe": 12.05,
+      "pef": 8.06,
+      "pb": 2.09
+     },
+     {
+      "dy": 1.66,
+      "pe": 19.52,
+      "pef": 14.8,
+      "pb": 3.56
+     }
+    ],
+    "paises": {
+     "Taiwan": 34.12,
+     "South Korea": 22.75,
+     "India": 17.4,
+     "Brazil": 5.13,
+     "South Africa": 3.86,
+     "Other": 16.74
+    }
+   }
+  }
+ },
+ "pv": {
+  "status": 403,
+  "bytes": 520,
+  "ids": [],
+  "opciones": [],
+  "muestra": "<html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> ",
+  "113_11": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  },
+  "113_10": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  },
+  "9_11": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  },
+  "9_10": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  },
+  "60_11": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  },
+  "60_10": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  },
+  "8_11": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  },
+  "8_10": {
+   "status": 403,
+   "txt": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friend"
+  }
+ }
+}
