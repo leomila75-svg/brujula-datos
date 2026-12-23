@@ -43,7 +43,7 @@ jobs:
     needs: revisar
     if: needs.revisar.outputs.correr == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55   # el modelo local puede pedir dos veces el texto (control de coherencia)
     strategy:
       fail-fast: false
       matrix:

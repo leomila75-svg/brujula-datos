@@ -368,11 +368,11 @@ def titulares():
 SISTEMA = """Eres el estratega jefe de mercados de una administradora de pensiones en Colombia. Escribes «El mercado hoy» para clientes de pensiones voluntarias e inversionistas: claro, sobrio, en español de Colombia, sin jerga innecesaria, en tercera persona y sin recomendar comprar o vender nada.
 Reglas:
 - Conecta las noticias con los movimientos: qué pasó, por qué pasó (las noticias o datos que lo explican) y qué implica para cada mercado.
-- Usa solo las cifras de MOVIMIENTOS (cópialas tal como están, con coma decimal) y los hechos de TITULARES y AGENDA. No inventes cifras, fechas, causas ni declaraciones. Si algo no está en los datos, no lo afirmes.
+- Usa solo las cifras de MOVIMIENTOS (cópialas tal como están, con coma decimal) y los hechos de TITULARES, DATOS_PUBLICADOS y AGENDA. No inventes cifras, fechas, causas ni declaraciones. Si algo no está en los datos, no lo afirmes.
 - Atribuye una causa solo si un titular la explica; si no, di que el movimiento acompaña a otro o que no hay una causa clara.
 - Ignora titulares que no tengan relación con los mercados financieros o la economía.
 - Orden de arriba hacia abajo: escribe los párrafos EXACTAMENTE en el orden de «parrafos» del esquema (primero acciones, luego renta fija y luego monedas; en Global, al final Colombia: TES, luego dólar/peso y por último acciones). La locución y las implicaciones siguen el mismo orden.
-- Si en AGENDA un dato ya tiene «observado», dilo frente a lo «esperado» y con su sorpresa (positiva o negativa, leve, moderada o fuerte).
+- DATOS_PUBLICADOS son los datos que ya salieron: si tienen «observado», dilo frente a lo «esperado» y con su sorpresa (positiva o negativa, leve, moderada o fuerte).
 - Cada párrafo empieza directo con el contenido: no copies el nombre de la sección ni la instrucción («Acciones de Estados Unidos:», «La región que hace noticia hoy:»).
 - Cada mercado va solo en su párrafo: el dólar/peso colombiano y los TES van en el párrafo de Colombia, no en el de monedas globales.
 - Tasas y bonos: si la tasa sube, el precio de los bonos baja (se desvalorizan); si la tasa baja, los bonos se valorizan. Un dólar/peso que baja es un peso que se fortalece.
@@ -467,7 +467,8 @@ def pedir(ambito, mov, agen, heads, nota=""):
         "MOMENTO": momento()["texto"],
         "enfoque": foco,
         "MOVIMIENTOS": mov,
-        "AGENDA": agen,
+        "AGENDA": [x for x in agen if x.get("estado") != "ya publicado"],
+        "DATOS_PUBLICADOS": [x for x in agen if x.get("estado") == "ya publicado"],
         "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
     }
     esq = ESQUEMA.replace("__PARRAFOS__", json.dumps(ORDEN[ambito], ensure_ascii=False))
@@ -625,6 +626,22 @@ def revisar():
     return 0
 
 
+def _coma(t):
+    return re.sub(r"(\d)\.(\d{1,2})(?=\s*(?:%|pb|puntos))", r"\1,\2", t) if isinstance(t, str) else t
+
+
+def pulir(j):
+    """Correcciones seguras que el modelo pequeño a veces omite: coma decimal, cierre con «Atentos a…» y sin eventos
+    ya publicados en «vigilar»."""
+    for k in ("titular", "resumen", "locucion"):
+        j[k] = _coma(j.get(k))
+    j["parrafos"] = [_coma(p) for p in (j.get("parrafos") or [])]
+    loc = re.sub(r"\b(?:Vigila|Vigile|Vigilemos|Vigilen)\s+(?:a\s+)?", "Atentos a ", j.get("locucion") or "")
+    j["locucion"] = re.sub(r"\ba el\b", "al", loc)
+    vig = [v for v in (j.get("vigilar") or []) if not re.search(r"\bpublicad[oa]s?\b|ya sali", v, re.I)]
+    j["vigilar"] = [_coma(v) for v in vig]
+
+
 def una_region(ambito):
     t0 = time.time()
     mov, ref = cotizaciones()
@@ -644,7 +661,6 @@ def una_region(ambito):
         log(ambito, "sin síntesis:", e)
         return 0
     rid = REGIONES[ambito][1]
-    j["momento"] = momento()["fase"]  # la app lo muestra junto a la hora: preapertura, apertura, sesión o cierre
     if not titular_coherente(ambito, j["titular"], ref):
         chg = ref[rid]  # (en Global, el S&P 500 como referencia del texto)
         log(ambito, "titular en sentido contrario al mercado:", j["titular"], f"({rid} {chg:+.2f} %); se pide de nuevo")
@@ -658,6 +674,8 @@ def una_region(ambito):
             j["incoherente"] = True
         if j.get("incoherente"):
             log(ambito, "sigue en sentido contrario: la app mostrará la lectura automática")
+    j["momento"] = momento()["fase"]  # la app lo muestra junto a la hora: preapertura, apertura, sesión o cierre
+    pulir(j)
     j["ref"] = {"id": rid, "chg": ref.get(rid)}
     j["generado"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     j["fuentes_rss"] = sorted({h["medio"] for h in heads if h["ambito"] in (ambito, "global")})
