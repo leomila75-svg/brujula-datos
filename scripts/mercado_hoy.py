@@ -132,12 +132,37 @@ def num(x, d, signo=False):
     return (("+" if x > 0 else "−" if x < 0 else "") if signo else ("−" if x < 0 else "")) + t
 
 
-NY = dt.timezone(dt.timedelta(hours=-5))  # diciembre: hora estándar del Este
+try:  # hora de Nueva York y de Fráncfort con su horario de verano
+    from zoneinfo import ZoneInfo  # noqa: PLC0415
+    NY, FRA = ZoneInfo("America/New_York"), ZoneInfo("Europe/Berlin")
+except Exception:  # noqa: BLE001
+    NY, FRA = dt.timezone(dt.timedelta(hours=-5)), dt.timezone(dt.timedelta(hours=1))
 
 
 def sesion_ny():
     n = dt.datetime.now(NY)
     return n.weekday() < 5 and (n.hour, n.minute) >= (9, 30) and n.hour < 16
+
+
+def momento():
+    """En qué parte del día está cada mercado cuando se escribe el texto (pedido de Leonardo el 23-dic-2026: decir si
+    es la preapertura, la apertura, cómo va el día o el cierre)."""
+    ny, fr, co = dt.datetime.now(NY), dt.datetime.now(FRA), dt.datetime.now(COT)
+    h, hf, hc = ny.hour + ny.minute / 60, fr.hour + fr.minute / 60, co.hour + co.minute / 60
+    if ny.weekday() >= 5:
+        return {"fase": "fin de semana", "texto": "Fin de semana: los mercados están cerrados; todas las cifras son del cierre del viernes (habla en pasado: «cerró», «terminó la semana»)."}
+    abre_co = (dt.datetime.combine(ny.date(), dt.time(9, 30), NY)).astimezone(COT).strftime("%H:%M")
+    if h < 9.5:
+        fase, us = "preapertura", f"Nueva York todavía no abre (abre a las {abre_co} de Colombia): las cifras de los índices de EE.UU. son futuros; di «antes de la apertura, los futuros del S&P 500 suben/bajan…»."
+    elif h < 10.5:
+        fase, us = "apertura", "Nueva York acaba de abrir (menos de una hora): di cómo abrió Wall Street («abre al alza», «abre a la baja», «abre estable») con la variación de hoy."
+    elif h < 16:
+        fase, us = "sesión", "Nueva York está en plena sesión: di cómo va el día «a esta hora» y cómo abrió (con la «apertura» de MOVIMIENTOS: al alza, a la baja o estable)."
+    else:
+        fase, us = "cierre", "Nueva York ya cerró: las cifras de EE.UU. son del cierre del día; di «cerró» y da el nivel de cierre del S&P 500."
+    eu = "Europa está abierta (cierra a las 11:30 de Colombia): di cómo va." if 9 <= hf < 17.5 else ("Europa ya cerró: sus cifras son del cierre de hoy." if hf >= 17.5 else "Europa todavía no abre.")
+    co_t = "la Bolsa de Colombia todavía no abre (abre a las 9:30)" if hc < 9.5 else ("la Bolsa de Colombia está abierta" if hc < 16 else "la Bolsa de Colombia ya cerró")
+    return {"fase": fase, "texto": f"{us} {eu} Asia ya cerró su sesión de hoy: sus cifras son de su cierre. En Colombia, {co_t}."}
 
 
 def chart(sym, **params):
@@ -152,8 +177,17 @@ def ultimo(sym):
     meta = j["meta"]
     last = c[-1] if c else meta.get("regularMarketPrice")
     prev = meta.get("chartPreviousClose") or meta.get("previousClose")
-    ts = (j.get("timestamp") or [meta.get("regularMarketTime")])[-1]
-    return last, prev, dt.datetime.fromtimestamp(ts, dt.timezone.utc) if ts else None
+    tss = j.get("timestamp") or []
+    ts = (tss or [meta.get("regularMarketTime")])[-1]
+    # Apertura de la sesión regular de hoy: el primer precio desde el inicio de la sesión.
+    apertura = None
+    try:
+        ini = meta["currentTradingPeriod"]["regular"]["start"]
+        ops = j["indicators"]["quote"][0].get("open") or []
+        apertura = next((o for t, o in zip(tss, ops) if t >= ini and o is not None), None)
+    except Exception:  # noqa: BLE001
+        apertura = None
+    return last, prev, dt.datetime.fromtimestamp(ts, dt.timezone.utc) if ts else None, apertura
 
 
 def cotizaciones():
@@ -165,7 +199,7 @@ def cotizaciones():
     for sym, nombre, tipo, ida, fut in ACTIVOS:
         try:
             usa = fut if (fut and not en_sesion) else sym
-            last, prev, ts = ultimo(usa)
+            last, prev, ts, ape = ultimo(usa)
             d = chart(sym, range="1mo", interval="1d")
             c = [x for x in d["indicators"]["quote"][0]["close"] if x is not None]
             wk = c[-6] if len(c) >= 6 else c[0]
@@ -174,12 +208,15 @@ def cotizaciones():
             viejo = ts is not None and ts.astimezone(NY).date() < hoy and tipo != "cmd"
             etq = "cierre anterior" if viejo else ("futuro, hoy" if base else "hoy")
             nm = f"{nombre} ({'futuro' if base else 'índice'})" if fut else nombre
+            ap = ape is not None and not base and not viejo and tipo in ("acc", "tasa") and prev
             if tipo == "tasa":  # rendimiento en %: los cambios van en puntos básicos
-                out.append(f"[{ida}] {nm}: {num(last, 2)} %; {etq} {num((last - prev) * 100, 0, True)} pb, 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
+                out.append(f"[{ida}] {nm}: {num(last, 2)} %; {etq} {num((last - prev) * 100, 0, True)} pb" + (f" (apertura {num((ape - prev) * 100, 0, True)} pb)" if ap else "")
+                           + f", 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
                 ref[ida] = (last - prev) / 100
             else:
                 ch = (last / prev - 1) * 100
-                out.append(f"[{ida or '-'}] {nm}: {num(last, 2)}; {etq} {num(ch, 2, True)} %, 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
+                out.append(f"[{ida or '-'}] {nm}: {num(last, 2)}; {etq} {num(ch, 2, True)} %" + (f" (apertura {num((ape / prev - 1) * 100, 2, True)} %)" if ap else "")
+                           + f", 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
                 if ida:
                     ref[ida] = round(ch, 3)
         except Exception as e:  # noqa: BLE001
@@ -317,6 +354,8 @@ Reglas:
 - Si un dato salió «en línea» con lo esperado, no lo presentes como causa de un movimiento.
 - Si hoy es viernes, sábado o domingo, «vigilar» destaca los eventos más importantes de la SEMANA SIGUIENTE (con su día), empezando por los de mayor impacto.
 - «vigilar»: lo más útil para los próximos días: los eventos de mayor impacto de la AGENDA que aún no salen (con día, hora de Colombia y dato esperado) y riesgos concretos de los titulares. No menciones el VIX: la app lo muestra en vivo.
+- MOMENTO dice en qué parte del día estás (preapertura, apertura, sesión, cierre o fin de semana). Dilo siempre en el titular o en la primera frase, y en la locución: antes de la apertura («antes de la apertura, los futuros del S&P 500…»), en la primera hora («Wall Street abre al alza…»), en la sesión («a esta hora, el S&P 500 sube 0,6 %, tras abrir al alza…»), después del cierre («el S&P 500 cerró en 6.840 puntos, con un alza de 0,6 %»). Para Europa y Asia, di si la cifra es de su cierre o de su sesión en curso.
+- Cifras: habla de cambios porcentuales (en puntos básicos para las tasas). Da el nivel solo del S&P 500 (una vez); el de otro activo solo si es noticia (máximo histórico, cifra redonda o el mayor o menor nivel en meses); de una tasa (Tesoro, TES, Bund) puedes dar el nivel cuando aporte. No enumeres cifras: elige las que cuentan la historia.
 - «hoy» es la sesión en curso. Si una cifra de MOVIMIENTOS dice «cierre anterior», preséntala como el cierre de la sesión anterior, no como hoy. Las cifras «futuro, hoy» son los futuros en la preapertura de hoy.
 - No opines sobre si los mercados están baratos o caros, ni sobre el apetito por riesgo, la tendencia o el nivel de riesgo: la app los muestra con sus propios indicadores y horizontes.
 - Escribe con tus propias palabras: no copies frases de los titulares. Cita las fuentes por su número.
@@ -330,7 +369,7 @@ ESQUEMA = """{
  "vigilar": ["evento de la AGENDA con día, hora y dato esperado, o riesgo concreto de los titulares (máximo 3)"],
  "fuentes": [números de los titulares usados],
  "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras, respetando el signo de su variación (si es + subió, si es − bajó); si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 4 a 8 activos del enfoque con movimientos más notables),
- "locucion": "el mismo análisis escrito para ser escuchado en unos 90 segundos (220 a 260 palabras): frases cortas, sin abreviaturas ni siglas difíciles (di «Estados Unidos», «puntos básicos», «el índice S and P quinientos»), cifras redondeadas a un decimal y escritas como se dicen (por ejemplo, «uno coma cinco por ciento»), sin listas ni paréntesis, con una apertura del tipo «Esto es El mercado hoy» y un cierre breve"
+ "locucion": "el mismo análisis contado en voz alta, como lo haría una presentadora de noticias económicas en Colombia, en unos 80 segundos (190 a 230 palabras). Conversacional y fluido, con conectores («mientras tanto», «por su parte», «en Colombia», «la razón»), frases de 10 a 20 palabras. Máximo una o dos cifras por frase y unas 8 en total, redondeadas a un decimal; escribe «por ciento» y «puntos básicos» (nunca % ni pb), sin signos + o −, sin siglas, barras ni paréntesis (di «Estados Unidos», «el dólar frente al peso», «el índice del dólar», «el S and P quinientos»). Empieza con «Esto es El mercado hoy» y el momento del día («al cierre de este martes…», «a esta hora…», «antes de la apertura…») y termina con lo que hay que vigilar, en una frase"
 }"""
 
 
@@ -389,6 +428,7 @@ def pedir(ambito, mov, agen, heads, nota=""):
     hs = (propios + [h for h in heads if h["ambito"] == "global"])[:16] if ambito != "global" else propios[:16]
     datos = {
         "fecha_hora_colombia": dt.datetime.now(COT).strftime("%A %d de %B de %Y, %H:%M"),
+        "MOMENTO": momento()["texto"],
         "enfoque": foco,
         "MOVIMIENTOS": mov,
         "AGENDA": agen,
@@ -453,10 +493,26 @@ VOZ_REEMPLAZOS = [
     (r"\bUSD/COP\b", "dólar en pesos"), (r"\bEUR/USD\b", "euro frente al dólar"),
     (r"\bUS\$\s?(\d[\d.,]*)", r"\1 dólares"), (r"\bUS\$", "dólares"), (r"(\d)\.(\d{1,2})(?!\d)", r"\1,\2"),
     (r"\bpb\b", "puntos básicos"), (r"\bAI\b", "IA"), (r"&", " y "),
+    # v5.3 (23-dic): lectura más natural: sin símbolos, siglas entre paréntesis ni barras, y decimales cortos.
+    (r"\s*\((?:[A-Z][A-Za-z0-9.&]{1,7}|[^)]{0,4})\)", ""), (r"\bDXY\b", "índice del dólar"),
+    (r"\b(dólar|euro|libra|yuan|yen)/(peso|dólar|yen|yuan|real|won|rupia)", r"\1 frente al \2"), (r"(?<=[a-záéíóú])/(?=[a-záéíóúA-Z])", " y "),
+    (r"\b((?:sub|baj|ca[yí]|retroced|perd|gan|avanz|cerr)\w*\s+(?:un\s+|una\s+)?)[+−–-](?=\d)", r"\1"),
+    (r"(?<!\w)\+(?=\d)", ""), (r"(?<!\w)[−–-](?=\d)", "menos "), (r"(\d),0+(?!\d)", r"\1"), (r"\s*%", " por ciento"),
 ]
 
 
+def _decimal_corto(m):
+    # Solo variaciones: los niveles («a 5,03 %», «en 12,93 %») se dejan como están.
+    if re.search(r"\b(a|en|de|del|al)\s+$", m.string[max(0, m.start() - 5):m.start()]):
+        return m.group(0)
+    from decimal import ROUND_HALF_UP, Decimal  # noqa: PLC0415
+    t = str(Decimal(m.group(1) + "." + m.group(2)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)).replace(".", ",")
+    return t[:-2] if t.endswith(",0") else t
+
+
 def para_voz(texto):
+    # Porcentajes con dos decimales: a uno (0,63 % → 0,6 %), como se dicen en voz alta.
+    texto = re.sub(r"(\d+),(\d{2})(?=\s*(?:%|por ciento))", _decimal_corto, texto)
     for pat, rep_ in VOZ_REEMPLAZOS:
         texto = re.sub(pat, rep_, texto)
     return re.sub(r"[ \t]{2,}", " ", texto)
@@ -477,10 +533,11 @@ def a_voz(textos):
     carpeta = Path("/tmp/voz")
     carpeta.mkdir(exist_ok=True)
     for nombre, (texto, voz) in textos.items():
-        partes = [a for _, _, a in pipe(para_voz(texto), voice=voz, speed=1.0, split_pattern=r"\n+")]
+        # Frase por frase (v5.3): la entonación no se corta a mitad de frase y cada frase cierra con una pausa breve.
+        partes = [a for _, _, a in pipe(para_voz(texto), voice=voz, speed=1.0, split_pattern=r"\n+|(?<=[.!?])\s+")]
         if not partes:
             continue
-        pausa = np.zeros(int(24000 * 0.25), dtype=np.float32)
+        pausa = np.zeros(int(24000 * 0.18), dtype=np.float32)
         audio = np.concatenate([np.concatenate([np.asarray(p, dtype=np.float32), pausa]) for p in partes])
         wav, mp3 = carpeta / f"{nombre}.wav", carpeta / f"{nombre}.mp3"
         sf.write(wav, audio, 24000)
