@@ -1,325 +1,302 @@
-rss Google Noticias https://news.google.com/rss/search?q=mercados%20OR%20bolsa%2 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=mercados%20OR%20bolsa%20OR%20Fed%20OR%20%22Wall%20Street%22+when:1d&hl=es-419&gl=US&ceid=US:es-419
-rss Google Noticias https://news.google.com/rss/search?q=site:larepublica.co+OR+ 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:larepublica.co+OR+site:valoraanalitik.com+OR+site:portafolio.co+when:1d&hl=es-419&gl=CO&ceid=CO:es-419
-asia: movimientos 30 · agenda 8 · titulares 158
-   [spy] S&P 500 (futuro): 7.436,50; futuro, hoy +0,72 %, 5 días +7,9 %, 1 mes +3,3 %
-   [qqq] Nasdaq 100 (futuro): 28.093,00; futuro, hoy +1,00 %, 5 días +9,2 %, 1 mes +7,2 %
-   [dji] Dow Jones (futuro): 50.483,00; futuro, hoy +0,62 %, 5 días +5,8 %, 1 mes +0,9 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
+asia: movimientos 30 · agenda 8 · titulares 189
+   [spy] S&P 500 (futuro): 7.445,25; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.165,75; futuro, hoy +1,26 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.506,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
    [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,94; hoy +0,44 %, 5 días +3,9 %, 1 mes +0,4 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,71 %, 5 días +4,9 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,06; hoy −1,12 %, 5 días +5,8 %, 1 mes −11,2 %
-   [ewy] Corea (EWY): 127,33; hoy +2,19 %, 5 días +6,7 %, 1 mes −2,6 %
-   [inda] India (INDA): 52,22; hoy −0,12 %, 5 días −1,9 %, 1 mes −1,0 %
-   [colo] Colombia (COLO): 42,97; hoy +1,43 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,84; hoy −8,70 %, 5 días −37,6 %, 1 mes −40,5 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
-   [broad] Dólar (DXY): 106,33; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.413,99; hoy −1,62 %, 5 días −2,7 %, 1 mes +3,2 %
-   [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,70; hoy −9,51 %, 5 días −38,2 %, 1 mes −41,0 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
+   [broad] Dólar (DXY): 106,34; hoy +0,22 %, 5 días +0,6 %, 1 mes +1,9 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,23 %, 5 días −0,7 %, 1 mes −2,7 %
    [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
-   [usdjpy] Dólar/yen: 161,82; hoy +0,14 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
-   [usdmxn] Dólar/peso mexicano: 19,88; hoy −0,27 %, 5 días −0,2 %, 1 mes +4,2 %
-   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,10 %, 5 días −2,3 %, 1 mes −5,0 %
-   [brent] Petróleo Brent: 88,52; hoy −3,09 %, 5 días +2,7 %, 1 mes −1,0 %
-   [gold] Oro: 3.635,00; hoy +0,77 %, 5 días −0,1 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,65 %, 5 días +5,1 %, 1 mes −2,4 %
-   [btc] Bitcoin: 47.078,18; hoy −1,87 %, 5 días +3,0 %, 1 mes −23,1 %
+   [usdjpy] Dólar/yen: 161,81; hoy +0,13 %, 5 días +0,0 %, 1 mes +1,8 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,29 %, 5 días −0,7 %, 1 mes −2,6 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy −0,22 %, 5 días −0,1 %, 1 mes +4,3 %
+   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,06 %, 5 días −2,3 %, 1 mes −5,1 %
+   [brent] Petróleo Brent: 88,39; hoy −3,23 %, 5 días +2,6 %, 1 mes −1,1 %
+   [gold] Oro: 3.635,60; hoy +0,78 %, 5 días −0,1 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,69 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.885,01; hoy −2,27 %, 5 días +2,6 %, 1 mes −23,4 %
    [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-asia · Qwen3-8B · TSMC y tecnología taiwanesa caen por preocupación por regulación de chips
+asia · Qwen3-8B · El dólar taiwanés y el won caen por temor a restricciones de exportación de chips en EE.UU.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-cn: movimientos 30 · agenda 8 · titulares 185
-   [spy] S&P 500 (futuro): 7.445,50; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
-   [qqq] Nasdaq 100 (futuro): 28.162,00; futuro, hoy +1,25 %, 5 días +9,5 %, 1 mes +7,4 %
-   [dji] Dow Jones (futuro): 50.511,00; futuro, hoy +0,67 %, 5 días +5,9 %, 1 mes +1,0 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+cn: movimientos 30 · agenda 8 · titulares 188
+   [spy] S&P 500 (futuro): 7.445,25; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.163,50; futuro, hoy +1,25 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.507,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
    [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,97; hoy +0,49 %, 5 días +4,0 %, 1 mes +0,5 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 %, 5 días +4,8 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,00; hoy −1,20 %, 5 días +5,8 %, 1 mes −11,3 %
-   [ewy] Corea (EWY): 127,54; hoy +2,35 %, 5 días +6,9 %, 1 mes −2,4 %
-   [inda] India (INDA): 52,26; hoy −0,05 %, 5 días −1,8 %, 1 mes −0,9 %
-   [colo] Colombia (COLO): 42,98; hoy +1,44 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,77; hoy −9,11 %, 5 días −37,9 %, 1 mes −40,8 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,70; hoy −9,51 %, 5 días −38,2 %, 1 mes −41,0 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
    [broad] Dólar (DXY): 106,34; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.411,87; hoy −1,68 %, 5 días −2,7 %, 1 mes +3,1 %
-   [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,23 %, 5 días −0,7 %, 1 mes −2,7 %
    [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
    [usdjpy] Dólar/yen: 161,81; hoy +0,14 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,29 %, 5 días −0,7 %, 1 mes −2,6 %
    [usdmxn] Dólar/peso mexicano: 19,89; hoy −0,23 %, 5 días −0,1 %, 1 mes +4,3 %
    [usdbrl] Dólar/real brasileño: 5,65; hoy +0,05 %, 5 días −2,4 %, 1 mes −5,1 %
    [brent] Petróleo Brent: 88,39; hoy −3,23 %, 5 días +2,6 %, 1 mes −1,1 %
-   [gold] Oro: 3.638,30; hoy +0,86 %, 5 días −0,0 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,75 %, 5 días +5,2 %, 1 mes −2,3 %
-   [btc] Bitcoin: 46.878,28; hoy −2,28 %, 5 días +2,6 %, 1 mes −23,4 %
+   [gold] Oro: 3.636,50; hoy +0,81 %, 5 días −0,1 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,69 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.854,76; hoy −2,33 %, 5 días +2,5 %, 1 mes −23,5 %
    [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-cn · Qwen3-8B · China impulsa innovación tecnológica y fortalece su moneda
+cn · Qwen3-8B · China y Estados Unidos extienden el acuerdo comercial, impulsando acciones y bonos locales
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+colombia: movimientos 30 · agenda 8 · titulares 189
+   [spy] S&P 500 (futuro): 7.445,50; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.165,75; futuro, hoy +1,26 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.506,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
+   [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,71; hoy −9,45 %, 5 días −38,1 %, 1 mes −41,0 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
+   [broad] Dólar (DXY): 106,34; hoy +0,22 %, 5 días +0,6 %, 1 mes +1,9 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,23 %, 5 días −0,7 %, 1 mes −2,7 %
+   [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
+   [usdjpy] Dólar/yen: 161,82; hoy +0,14 %, 5 días +0,0 %, 1 mes +1,8 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
+   [usdmxn] Dólar/peso mexicano: 19,90; hoy −0,21 %, 5 días −0,1 %, 1 mes +4,3 %
+   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,06 %, 5 días −2,3 %, 1 mes −5,1 %
+   [brent] Petróleo Brent: 88,39; hoy −3,23 %, 5 días +2,6 %, 1 mes −1,1 %
+   [gold] Oro: 3.635,90; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,69 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.870,78; hoy −2,30 %, 5 días +2,6 %, 1 mes −23,4 %
+   [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
+   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
+   [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
+colombia · Qwen3-8B · El dólar se fortalece en Colombia pese a inflación estadounidense
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-rss Google Noticias https://news.google.com/rss/search?q="emerging%20markets"%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22emerging%20markets%22%20OR%20Brazil%20OR%20India%20OR%20Korea%20OR%20Taiwan%20stocks+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20"peso%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bovespa%20OR%20%22peso%20mexicano%22%20OR%20%22mercados%20emergentes%22%20OR%20Latinoam%C3%A9rica%20bolsas+when:1d&hl=es-419&gl=US&ceid=US:es-419
-rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa%20OR%20%22peso%20mexicano%22%20OR%20Banxico%20OR%20%22Banco%20Central%20de%20Chile%22%20OR%20%22Copom%22%20OR%20Latinoam%C3%A9rica%20mercados+when:1d&hl=es-419&gl=US&ceid=US:es-419
-rss Google Noticias https://news.google.com/rss/search?q=Brazil%20stocks%20OR%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Brazil%20stocks%20OR%20Mexico%20peso%20OR%20Banxico%20OR%20Copom%20OR%20%22Latin%20America%22%20markets+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+C 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+Colcap+OR+%22Banco+de+la+Rep%C3%BAblica%22+OR+inflaci%C3%B3n)+Colombia+when:1d&hl=es-419&gl=CO&ceid=CO:es-419
-rss Google Noticias https://news.google.com/rss/search?q=site:larepublica.co+OR+ 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:larepublica.co+OR+site:valoraanalitik.com+OR+site:portafolio.co+when:1d&hl=es-419&gl=CO&ceid=CO:es-419
-colombia: movimientos 30 · agenda 8 · titulares 113
-   [spy] S&P 500 (futuro): 7.436,25; futuro, hoy +0,71 %, 5 días +7,9 %, 1 mes +3,3 %
-   [qqq] Nasdaq 100 (futuro): 28.090,75; futuro, hoy +0,99 %, 5 días +9,2 %, 1 mes +7,2 %
-   [dji] Dow Jones (futuro): 50.486,00; futuro, hoy +0,62 %, 5 días +5,8 %, 1 mes +0,9 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
+em: movimientos 30 · agenda 8 · titulares 189
+   [spy] S&P 500 (futuro): 7.445,25; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.161,00; futuro, hoy +1,25 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.507,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
    [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,94; hoy +0,44 %, 5 días +3,9 %, 1 mes +0,4 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,71 %, 5 días +4,9 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,06; hoy −1,12 %, 5 días +5,8 %, 1 mes −11,2 %
-   [ewy] Corea (EWY): 127,33; hoy +2,19 %, 5 días +6,7 %, 1 mes −2,6 %
-   [inda] India (INDA): 52,22; hoy −0,12 %, 5 días −1,9 %, 1 mes −1,0 %
-   [colo] Colombia (COLO): 42,97; hoy +1,43 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,84; hoy −8,70 %, 5 días −37,6 %, 1 mes −40,5 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,68; hoy −9,63 %, 5 días −38,3 %, 1 mes −41,1 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
    [broad] Dólar (DXY): 106,33; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.413,99; hoy −1,62 %, 5 días −2,7 %, 1 mes +3,2 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
    [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
+   [usdcny] Dólar/yuan: 6,70; hoy −0,01 %, 5 días −0,1 %, 1 mes +0,3 %
+   [usdjpy] Dólar/yen: 161,82; hoy +0,14 %, 5 días +0,0 %, 1 mes +1,8 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,29 %, 5 días −0,7 %, 1 mes −2,6 %
+   [usdmxn] Dólar/peso mexicano: 19,90; hoy −0,16 %, 5 días −0,0 %, 1 mes +4,3 %
+   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,05 %, 5 días −2,4 %, 1 mes −5,1 %
+   [brent] Petróleo Brent: 88,26; hoy −3,37 %, 5 días +2,4 %, 1 mes −1,2 %
+   [gold] Oro: 3.638,60; hoy +0,87 %, 5 días −0,0 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,73 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.922,38; hoy −2,19 %, 5 días +2,7 %, 1 mes −23,3 %
+   [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
+   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
+   [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
+em · Qwen3-8B · El mercado global se mueve con tensiones en tecnología y ajustes en América Latina
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+eu: movimientos 30 · agenda 8 · titulares 188
+   [spy] S&P 500 (futuro): 7.445,50; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.165,00; futuro, hoy +1,26 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.506,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
+   [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,70; hoy −9,51 %, 5 días −38,2 %, 1 mes −41,0 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
+   [broad] Dólar (DXY): 106,34; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,23 %, 5 días −0,7 %, 1 mes −2,7 %
+   [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
+   [usdjpy] Dólar/yen: 161,80; hoy +0,13 %, 5 días +0,0 %, 1 mes +1,8 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,29 %, 5 días −0,7 %, 1 mes −2,6 %
+   [usdmxn] Dólar/peso mexicano: 19,90; hoy −0,20 %, 5 días −0,1 %, 1 mes +4,3 %
+   [usdbrl] Dólar/real brasileño: 5,64; hoy +0,05 %, 5 días −2,4 %, 1 mes −5,1 %
+   [brent] Petróleo Brent: 88,39; hoy −3,23 %, 5 días +2,6 %, 1 mes −1,1 %
+   [gold] Oro: 3.636,50; hoy +0,81 %, 5 días −0,1 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,70 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.863,98; hoy −2,31 %, 5 días +2,5 %, 1 mes −23,4 %
+   [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
+   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
+   [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
+eu · Qwen3-8B · Bajón en el oro y el cobre por presiones de oferta y demanda
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+global: movimientos 30 · agenda 8 · titulares 188
+   [spy] S&P 500 (futuro): 7.445,25; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.162,75; futuro, hoy +1,25 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.507,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
+   [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,70; hoy −9,51 %, 5 días −38,2 %, 1 mes −41,0 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
+   [broad] Dólar (DXY): 106,34; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,23 %, 5 días −0,7 %, 1 mes −2,7 %
    [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
    [usdjpy] Dólar/yen: 161,81; hoy +0,14 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
-   [usdmxn] Dólar/peso mexicano: 19,88; hoy −0,27 %, 5 días −0,2 %, 1 mes +4,2 %
-   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,10 %, 5 días −2,3 %, 1 mes −5,0 %
-   [brent] Petróleo Brent: 88,52; hoy −3,09 %, 5 días +2,7 %, 1 mes −1,0 %
-   [gold] Oro: 3.635,00; hoy +0,77 %, 5 días −0,1 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,65 %, 5 días +5,1 %, 1 mes −2,4 %
-   [btc] Bitcoin: 47.078,18; hoy −1,87 %, 5 días +3,0 %, 1 mes −23,1 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,29 %, 5 días −0,7 %, 1 mes −2,6 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy −0,23 %, 5 días −0,1 %, 1 mes +4,3 %
+   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,05 %, 5 días −2,4 %, 1 mes −5,1 %
+   [brent] Petróleo Brent: 88,39; hoy −3,23 %, 5 días +2,6 %, 1 mes −1,1 %
+   [gold] Oro: 3.636,20; hoy +0,80 %, 5 días −0,1 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,69 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.854,76; hoy −2,33 %, 5 días +2,5 %, 1 mes −23,5 %
    [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-colombia · Qwen3-8B · El mercado global se fortalece con datos macroestables y ajustes en bonos
+global · Qwen3-8B · Estados Unidos cierra con alzas en acciones y bonos, mientras el dólar se fortalece
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-rss Google Noticias https://news.google.com/rss/search?q="Euro%20Stoxx"%20OR%20" 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Euro%20Stoxx%22%20OR%20%22European%20stocks%22%20OR%20ECB%20OR%20%22euro%20zone%22%20OR%20Bund+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q="China%20stocks"%20OR%2 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22China%20stocks%22%20OR%20yuan%20OR%20PBOC%20OR%20%22Hang%20Seng%22%20OR%20%22China%20economy%22+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20TSMC%20OR%20Kospi%20OR%20%22Korean%20won%22%20OR%20Sensex%20OR%20Nifty%20OR%20RBI%20OR%20%22Bank%20of%20Korea%22+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q=site:larepublica.co+OR+ 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:larepublica.co+OR+site:valoraanalitik.com+OR+site:portafolio.co+when:1d&hl=es-419&gl=CO&ceid=CO:es-419
-em: movimientos 30 · agenda 8 · titulares 133
-   [spy] S&P 500 (futuro): 7.436,00; futuro, hoy +0,71 %, 5 días +7,9 %, 1 mes +3,3 %
-   [qqq] Nasdaq 100 (futuro): 28.089,75; futuro, hoy +0,99 %, 5 días +9,2 %, 1 mes +7,2 %
-   [dji] Dow Jones (futuro): 50.485,00; futuro, hoy +0,62 %, 5 días +5,8 %, 1 mes +0,9 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
+latam: movimientos 30 · agenda 8 · titulares 189
+   [spy] S&P 500 (futuro): 7.445,25; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.165,75; futuro, hoy +1,26 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.506,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
    [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,94; hoy +0,44 %, 5 días +3,9 %, 1 mes +0,4 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,71 %, 5 días +4,9 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,06; hoy −1,12 %, 5 días +5,8 %, 1 mes −11,2 %
-   [ewy] Corea (EWY): 127,33; hoy +2,19 %, 5 días +6,7 %, 1 mes −2,6 %
-   [inda] India (INDA): 52,22; hoy −0,12 %, 5 días −1,9 %, 1 mes −1,0 %
-   [colo] Colombia (COLO): 42,97; hoy +1,43 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,84; hoy −8,70 %, 5 días −37,6 %, 1 mes −40,5 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
-   [broad] Dólar (DXY): 106,33; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.413,99; hoy −1,62 %, 5 días −2,7 %, 1 mes +3,2 %
-   [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,71; hoy −9,45 %, 5 días −38,1 %, 1 mes −41,0 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
+   [broad] Dólar (DXY): 106,34; hoy +0,22 %, 5 días +0,6 %, 1 mes +1,9 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,23 %, 5 días −0,7 %, 1 mes −2,7 %
    [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
    [usdjpy] Dólar/yen: 161,81; hoy +0,13 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
-   [usdmxn] Dólar/peso mexicano: 19,88; hoy −0,27 %, 5 días −0,2 %, 1 mes +4,2 %
-   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,10 %, 5 días −2,3 %, 1 mes −5,0 %
-   [brent] Petróleo Brent: 88,50; hoy −3,11 %, 5 días +2,7 %, 1 mes −1,0 %
-   [gold] Oro: 3.634,70; hoy +0,76 %, 5 días −0,1 %, 1 mes −0,5 %
-   [copper] Cobre: 5,49; hoy +0,65 %, 5 días +5,1 %, 1 mes −2,4 %
-   [btc] Bitcoin: 47.110,07; hoy −1,80 %, 5 días +3,1 %, 1 mes −23,0 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,29 %, 5 días −0,7 %, 1 mes −2,6 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy −0,23 %, 5 días −0,1 %, 1 mes +4,3 %
+   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,06 %, 5 días −2,3 %, 1 mes −5,1 %
+   [brent] Petróleo Brent: 88,39; hoy −3,23 %, 5 días +2,6 %, 1 mes −1,1 %
+   [gold] Oro: 3.635,70; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,69 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.885,01; hoy −2,27 %, 5 días +2,6 %, 1 mes −23,4 %
    [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-em · Qwen3-8B · El mercado global subió, pero emergentes enfrentan presiones por chip y riesgos país.
+latam titular en sentido contrario al mercado: El peso mexicano se estabiliza tras caídas y subidas, mientras los mercados procesan datos de inflación (ilf +0.69 %); se pide de nuevo
+latam · Qwen3-8B · El índice ILF sube 0.7 % por fortaleza de los mercados emergentes
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-rss Google Noticias https://news.google.com/rss/search?q=mercados%20OR%20bolsa%2 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=mercados%20OR%20bolsa%20OR%20Fed%20OR%20%22Wall%20Street%22+when:1d&hl=es-419&gl=US&ceid=US:es-419
-rss Google Noticias https://news.google.com/rss/search?q="Euro%20Stoxx"%20OR%20" 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Euro%20Stoxx%22%20OR%20%22European%20stocks%22%20OR%20ECB%20OR%20%22euro%20zone%22%20OR%20Bund+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q="China%20stocks"%20OR%2 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22China%20stocks%22%20OR%20yuan%20OR%20PBOC%20OR%20%22Hang%20Seng%22%20OR%20%22China%20economy%22+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20TSMC%20OR%20Kospi%20OR%20%22Korean%20won%22%20OR%20Sensex%20OR%20Nifty%20OR%20RBI%20OR%20%22Bank%20of%20Korea%22+when:1d&hl=en-US&gl=US&ceid=US:en
-eu: movimientos 30 · agenda 8 · titulares 134
-   [spy] S&P 500 (futuro): 7.436,00; futuro, hoy +0,71 %, 5 días +7,9 %, 1 mes +3,3 %
-   [qqq] Nasdaq 100 (futuro): 28.090,75; futuro, hoy +0,99 %, 5 días +9,2 %, 1 mes +7,2 %
-   [dji] Dow Jones (futuro): 50.485,00; futuro, hoy +0,62 %, 5 días +5,8 %, 1 mes +0,9 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
+us: movimientos 30 · agenda 8 · titulares 188
+   [spy] S&P 500 (futuro): 7.445,25; futuro, hoy +0,84 %, 5 días +8,0 %, 1 mes +3,4 %
+   [qqq] Nasdaq 100 (futuro): 28.166,75; futuro, hoy +1,27 %, 5 días +9,5 %, 1 mes +7,4 %
+   [dji] Dow Jones (futuro): 50.506,00; futuro, hoy +0,66 %, 5 días +5,9 %, 1 mes +1,0 %
+   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 % (apertura +0,23 %), 5 días +3,9 %, 1 mes +2,7 %
    [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,94; hoy +0,44 %, 5 días +3,9 %, 1 mes +0,4 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,71 %, 5 días +4,9 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,06; hoy −1,12 %, 5 días +5,8 %, 1 mes −11,2 %
-   [ewy] Corea (EWY): 127,33; hoy +2,19 %, 5 días +6,7 %, 1 mes −2,6 %
-   [inda] India (INDA): 52,22; hoy −0,12 %, 5 días −1,9 %, 1 mes −1,0 %
-   [colo] Colombia (COLO): 42,97; hoy +1,43 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,84; hoy −8,70 %, 5 días −37,6 %, 1 mes −40,5 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
-   [broad] Dólar (DXY): 106,33; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.413,99; hoy −1,62 %, 5 días −2,7 %, 1 mes +3,2 %
-   [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
+   [eem] Emergentes (EEM): 56,94; hoy +0,44 % (apertura −0,92 %), 5 días +3,9 %, 1 mes +0,4 %
+   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 % (apertura −1,07 %), 5 días +4,2 %, 1 mes +0,2 %
+   [mchi] China (MCHI): 47,29; hoy +0,83 % (apertura +0,19 %), 5 días +3,0 %, 1 mes +1,5 %
+   [ilf] Latinoamérica (ILF): 29,82; hoy +0,69 % (apertura −0,27 %), 5 días +4,8 %, 1 mes +1,9 %
+   [ewt] Taiwán (EWT): 74,86; hoy −1,39 % (apertura −3,50 %), 5 días +5,6 %, 1 mes −11,5 %
+   [ewy] Corea (EWY): 127,34; hoy +2,19 % (apertura +0,13 %), 5 días +6,7 %, 1 mes −2,6 %
+   [inda] India (INDA): 52,26; hoy −0,06 % (apertura −0,36 %), 5 días −1,8 %, 1 mes −0,9 %
+   [colo] Colombia (COLO): 42,98; hoy +1,44 % (apertura +0,31 %), 5 días +2,8 %, 1 mes +6,0 %
+   [-] VIX: 15,70; hoy −9,51 %, 5 días −38,2 %, 1 mes −41,0 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb (apertura +1 pb), 5 días +19 pb, 1 mes +11 pb
+   [broad] Dólar (DXY): 106,34; hoy +0,22 %, 5 días +0,6 %, 1 mes +1,9 %
+   [usdcop] Dólar/peso colombiano: 3.402,49; hoy −1,95 %, 5 días −3,0 %, 1 mes +2,8 %
+   [eurusd] Euro/dólar: 1,07; hoy −0,23 %, 5 días −0,7 %, 1 mes −2,7 %
    [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
-   [usdjpy] Dólar/yen: 161,81; hoy +0,13 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
-   [usdmxn] Dólar/peso mexicano: 19,88; hoy −0,26 %, 5 días −0,1 %, 1 mes +4,2 %
-   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,09 %, 5 días −2,3 %, 1 mes −5,1 %
-   [brent] Petróleo Brent: 88,50; hoy −3,11 %, 5 días +2,7 %, 1 mes −1,0 %
-   [gold] Oro: 3.634,70; hoy +0,76 %, 5 días −0,1 %, 1 mes −0,5 %
-   [copper] Cobre: 5,49; hoy +0,65 %, 5 días +5,1 %, 1 mes −2,4 %
-   [btc] Bitcoin: 47.110,07; hoy −1,80 %, 5 días +3,1 %, 1 mes −23,0 %
+   [usdjpy] Dólar/yen: 161,80; hoy +0,13 %, 5 días +0,0 %, 1 mes +1,8 %
+   [gbpusd] Libra/dólar: 1,28; hoy −0,29 %, 5 días −0,7 %, 1 mes −2,6 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy −0,23 %, 5 días −0,1 %, 1 mes +4,3 %
+   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,06 %, 5 días −2,3 %, 1 mes −5,1 %
+   [brent] Petróleo Brent: 88,39; hoy −3,23 %, 5 días +2,6 %, 1 mes −1,1 %
+   [gold] Oro: 3.635,70; hoy +0,79 %, 5 días −0,1 %, 1 mes −0,4 %
+   [copper] Cobre: 5,49; hoy +0,69 %, 5 días +5,2 %, 1 mes −2,4 %
+   [btc] Bitcoin: 46.885,18; hoy −2,27 %, 5 días +2,6 %, 1 mes −23,4 %
    [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-eu · Qwen3-8B · Bolsas europeas suben por dudas sobre Trump y expectativas de datos económicos
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-rss Google Noticias https://news.google.com/rss/search?q="emerging%20markets"%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22emerging%20markets%22%20OR%20Brazil%20OR%20India%20OR%20Korea%20OR%20Taiwan%20stocks+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20"peso%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bovespa%20OR%20%22peso%20mexicano%22%20OR%20%22mercados%20emergentes%22%20OR%20Latinoam%C3%A9rica%20bolsas+when:1d&hl=es-419&gl=US&ceid=US:es-419
-rss Google Noticias https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20TSMC%20OR%20Kospi%20OR%20%22Korean%20won%22%20OR%20Sensex%20OR%20Nifty%20OR%20RBI%20OR%20%22Bank%20of%20Korea%22+when:1d&hl=en-US&gl=US&ceid=US:en
-rss Google Noticias https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+C 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+Colcap+OR+%22Banco+de+la+Rep%C3%BAblica%22+OR+inflaci%C3%B3n)+Colombia+when:1d&hl=es-419&gl=CO&ceid=CO:es-419
-global: movimientos 30 · agenda 8 · titulares 137
-   [spy] S&P 500 (futuro): 7.436,00; futuro, hoy +0,71 %, 5 días +7,9 %, 1 mes +3,3 %
-   [qqq] Nasdaq 100 (futuro): 28.090,75; futuro, hoy +0,99 %, 5 días +9,2 %, 1 mes +7,2 %
-   [dji] Dow Jones (futuro): 50.483,00; futuro, hoy +0,62 %, 5 días +5,8 %, 1 mes +0,9 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
-   [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,94; hoy +0,44 %, 5 días +3,9 %, 1 mes +0,4 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,71 %, 5 días +4,9 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,06; hoy −1,12 %, 5 días +5,8 %, 1 mes −11,2 %
-   [ewy] Corea (EWY): 127,33; hoy +2,19 %, 5 días +6,7 %, 1 mes −2,6 %
-   [inda] India (INDA): 52,22; hoy −0,12 %, 5 días −1,9 %, 1 mes −1,0 %
-   [colo] Colombia (COLO): 42,97; hoy +1,43 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,87; hoy −8,53 %, 5 días −37,5 %, 1 mes −40,4 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
-   [broad] Dólar (DXY): 106,33; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.413,99; hoy −1,62 %, 5 días −2,7 %, 1 mes +3,2 %
-   [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
-   [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
-   [usdjpy] Dólar/yen: 161,81; hoy +0,13 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
-   [usdmxn] Dólar/peso mexicano: 19,88; hoy −0,26 %, 5 días −0,1 %, 1 mes +4,2 %
-   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,09 %, 5 días −2,3 %, 1 mes −5,1 %
-   [brent] Petróleo Brent: 88,50; hoy −3,11 %, 5 días +2,7 %, 1 mes −1,0 %
-   [gold] Oro: 3.634,80; hoy +0,76 %, 5 días −0,1 %, 1 mes −0,5 %
-   [copper] Cobre: 5,49; hoy +0,65 %, 5 días +5,1 %, 1 mes −2,4 %
-   [btc] Bitcoin: 47.097,93; hoy −1,83 %, 5 días +3,1 %, 1 mes −23,1 %
-   [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
-   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
-   [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-global · Qwen3-8B · El mercado global se fortalece con datos de inflación y ventas en Estados Unidos
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20"peso%20 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bovespa%20OR%20%22peso%20mexicano%22%20OR%20%22mercados%20emergentes%22%20OR%20Latinoam%C3%A9rica%20bolsas+when:1d&hl=es-419&gl=US&ceid=US:es-419
-rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa%20OR%20%22peso%20mexicano%22%20OR%20Banxico%20OR%20%22Banco%20Central%20de%20Chile%22%20OR%20%22Copom%22%20OR%20Latinoam%C3%A9rica%20mercados+when:1d&hl=es-419&gl=US&ceid=US:es-419
-latam: movimientos 30 · agenda 8 · titulares 161
-   [spy] S&P 500 (futuro): 7.435,25; futuro, hoy +0,70 %, 5 días +7,9 %, 1 mes +3,3 %
-   [qqq] Nasdaq 100 (futuro): 28.087,75; futuro, hoy +0,98 %, 5 días +9,2 %, 1 mes +7,1 %
-   [dji] Dow Jones (futuro): 50.474,00; futuro, hoy +0,60 %, 5 días +5,8 %, 1 mes +0,9 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
-   [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,94; hoy +0,44 %, 5 días +3,9 %, 1 mes +0,4 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,71 %, 5 días +4,9 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,06; hoy −1,12 %, 5 días +5,8 %, 1 mes −11,2 %
-   [ewy] Corea (EWY): 127,33; hoy +2,19 %, 5 días +6,7 %, 1 mes −2,6 %
-   [inda] India (INDA): 52,22; hoy −0,12 %, 5 días −1,9 %, 1 mes −1,0 %
-   [colo] Colombia (COLO): 42,97; hoy +1,43 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,84; hoy −8,70 %, 5 días −37,6 %, 1 mes −40,5 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
-   [broad] Dólar (DXY): 106,33; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.413,99; hoy −1,62 %, 5 días −2,7 %, 1 mes +3,2 %
-   [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
-   [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
-   [usdjpy] Dólar/yen: 161,82; hoy +0,14 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
-   [usdmxn] Dólar/peso mexicano: 19,89; hoy −0,25 %, 5 días −0,1 %, 1 mes +4,2 %
-   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,10 %, 5 días −2,3 %, 1 mes −5,0 %
-   [brent] Petróleo Brent: 88,52; hoy −3,09 %, 5 días +2,7 %, 1 mes −1,0 %
-   [gold] Oro: 3.634,50; hoy +0,75 %, 5 días −0,1 %, 1 mes −0,5 %
-   [copper] Cobre: 5,49; hoy +0,64 %, 5 días +5,1 %, 1 mes −2,5 %
-   [btc] Bitcoin: 47.092,43; hoy −1,84 %, 5 días +3,0 %, 1 mes −23,1 %
-   [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
-   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
-   [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-latam · Qwen3-8B · Inflación en México y Brasil presiona divisas, mientras acciones globales suben
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-rss Google Noticias https://news.google.com/rss/search?q=BCE%20OR%20"zona%20euro 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=BCE%20OR%20%22zona%20euro%22%20OR%20%22bolsas%20europeas%22+when:1d&hl=es-419&gl=US&ceid=US:es-419
-rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa%20OR%20%22peso%20mexicano%22%20OR%20Banxico%20OR%20%22Banco%20Central%20de%20Chile%22%20OR%20%22Copom%22%20OR%20Latinoam%C3%A9rica%20mercados+when:1d&hl=es-419&gl=US&ceid=US:es-419
-us: movimientos 30 · agenda 8 · titulares 157
-   [spy] S&P 500 (futuro): 7.436,25; futuro, hoy +0,71 %, 5 días +7,9 %, 1 mes +3,3 %
-   [qqq] Nasdaq 100 (futuro): 28.090,75; futuro, hoy +0,99 %, 5 días +9,2 %, 1 mes +7,2 %
-   [dji] Dow Jones (futuro): 50.486,00; futuro, hoy +0,62 %, 5 días +5,8 %, 1 mes +0,9 %
-   [ezu] Euro Stoxx 50: 6.241,50; hoy +1,11 %, 5 días +3,9 %, 1 mes +2,7 %
-   [ewj] Nikkei 225: 60.196,63; hoy −1,34 %, 5 días +2,6 %, 1 mes +2,6 %
-   [eem] Emergentes (EEM): 56,94; hoy +0,44 %, 5 días +3,9 %, 1 mes +0,4 %
-   [emxc] Emergentes sin China (EMXC): 82,92; hoy +0,39 %, 5 días +4,2 %, 1 mes +0,2 %
-   [mchi] China (MCHI): 47,29; hoy +0,83 %, 5 días +3,0 %, 1 mes +1,5 %
-   [ilf] Latinoamérica (ILF): 29,82; hoy +0,71 %, 5 días +4,9 %, 1 mes +1,9 %
-   [ewt] Taiwán (EWT): 75,06; hoy −1,12 %, 5 días +5,8 %, 1 mes −11,2 %
-   [ewy] Corea (EWY): 127,33; hoy +2,19 %, 5 días +6,7 %, 1 mes −2,6 %
-   [inda] India (INDA): 52,22; hoy −0,12 %, 5 días −1,9 %, 1 mes −1,0 %
-   [colo] Colombia (COLO): 42,97; hoy +1,43 %, 5 días +2,8 %, 1 mes +6,0 %
-   [-] VIX: 15,84; hoy −8,70 %, 5 días −37,6 %, 1 mes −40,5 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,03 %; hoy +2 pb, 5 días +19 pb, 1 mes +11 pb
-   [broad] Dólar (DXY): 106,33; hoy +0,21 %, 5 días +0,6 %, 1 mes +1,9 %
-   [usdcop] Dólar/peso colombiano: 3.413,99; hoy −1,62 %, 5 días −2,7 %, 1 mes +3,2 %
-   [eurusd] Euro/dólar: 1,07; hoy −0,24 %, 5 días −0,7 %, 1 mes −2,7 %
-   [usdcny] Dólar/yuan: 6,70; hoy +0,10 %, 5 días +0,0 %, 1 mes +0,4 %
-   [usdjpy] Dólar/yen: 161,82; hoy +0,14 %, 5 días +0,0 %, 1 mes +1,8 %
-   [gbpusd] Libra/dólar: 1,28; hoy −0,30 %, 5 días −0,7 %, 1 mes −2,6 %
-   [usdmxn] Dólar/peso mexicano: 19,88; hoy −0,28 %, 5 días −0,2 %, 1 mes +4,2 %
-   [usdbrl] Dólar/real brasileño: 5,65; hoy +0,10 %, 5 días −2,3 %, 1 mes −5,0 %
-   [brent] Petróleo Brent: 88,52; hoy −3,09 %, 5 días +2,7 %, 1 mes −1,0 %
-   [gold] Oro: 3.635,00; hoy +0,77 %, 5 días −0,1 %, 1 mes −0,4 %
-   [copper] Cobre: 5,49; hoy +0,65 %, 5 días +5,1 %, 1 mes −2,4 %
-   [btc] Bitcoin: 47.078,18; hoy −1,87 %, 5 días +3,0 %, 1 mes −23,1 %
-   [tes10] TES 10 años (BanRep, 2026-12-18): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb
-   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
-   [sen] TES más negociados en el SEN del Banco de la República (2026-12-23 frente a 2026-12-22): TES 2030 12,93 % (+11 pb); TES 2040 13,41 % (+6 pb); TES 2029 12,82 % (+17 pb)
-us · Qwen3-8B · Inflación en EE.UU. eleva tasas y apoya acciones tecnológicas
+us · Qwen3-8B · Inflación estable en EE.UU. impulsa bonos y acciones; el dólar sube.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
