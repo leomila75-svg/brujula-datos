@@ -12,71 +12,81 @@
  {
   "fecha": "2027-01-29T13:00:00-05:00",
   "region": "co",
-  "titulo": "Decisión de tasas del Banco de la República (fecha estimada)",
+  "titulo": "Decisión de tasas del Banco de la República",
   "categoria": "tasas",
   "impacto": "alto",
   "pronostico": null,
   "anterior": null,
-  "fuente": "Banco de la República: regla de reuniones el último día hábil del mes (anuncio de jul-2024); fecha por confirmar con el calendario oficial de 2027"
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
  },
  {
   "fecha": "2027-03-31T13:00:00-05:00",
   "region": "co",
-  "titulo": "Decisión de tasas del Banco de la República (fecha estimada)",
+  "titulo": "Decisión de tasas del Banco de la República",
   "categoria": "tasas",
   "impacto": "alto",
   "pronostico": null,
   "anterior": null,
-  "fuente": "Banco de la República: regla de reuniones el último día hábil del mes (anuncio de jul-2024); fecha por confirmar con el calendario oficial de 2027"
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
  },
  {
   "fecha": "2027-04-30T13:00:00-05:00",
   "region": "co",
-  "titulo": "Decisión de tasas del Banco de la República (fecha estimada)",
+  "titulo": "Decisión de tasas del Banco de la República",
   "categoria": "tasas",
   "impacto": "alto",
   "pronostico": null,
   "anterior": null,
-  "fuente": "Banco de la República: regla de reuniones el último día hábil del mes (anuncio de jul-2024); fecha por confirmar con el calendario oficial de 2027"
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
  },
  {
   "fecha": "2027-06-30T13:00:00-05:00",
   "region": "co",
-  "titulo": "Decisión de tasas del Banco de la República (fecha estimada)",
+  "titulo": "Decisión de tasas del Banco de la República",
   "categoria": "tasas",
   "impacto": "alto",
   "pronostico": null,
   "anterior": null,
-  "fuente": "Banco de la República: regla de reuniones el último día hábil del mes (anuncio de jul-2024); fecha por confirmar con el calendario oficial de 2027"
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
  },
  {
   "fecha": "2027-07-30T13:00:00-05:00",
   "region": "co",
-  "titulo": "Decisión de tasas del Banco de la República (fecha estimada)",
+  "titulo": "Decisión de tasas del Banco de la República",
   "categoria": "tasas",
   "impacto": "alto",
   "pronostico": null,
   "anterior": null,
-  "fuente": "Banco de la República: regla de reuniones el último día hábil del mes (anuncio de jul-2024); fecha por confirmar con el calendario oficial de 2027"
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
  },
  {
   "fecha": "2027-09-30T13:00:00-05:00",
   "region": "co",
-  "titulo": "Decisión de tasas del Banco de la República (fecha estimada)",
+  "titulo": "Decisión de tasas del Banco de la República",
   "categoria": "tasas",
   "impacto": "alto",
   "pronostico": null,
   "anterior": null,
-  "fuente": "Banco de la República: regla de reuniones el último día hábil del mes (anuncio de jul-2024); fecha por confirmar con el calendario oficial de 2027"
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
  },
  {
   "fecha": "2027-10-29T13:00:00-05:00",
   "region": "co",
-  "titulo": "Decisión de tasas del Banco de la República (fecha estimada)",
+  "titulo": "Decisión de tasas del Banco de la República",
   "categoria": "tasas",
   "impacto": "alto",
   "pronostico": null,
   "anterior": null,
-  "fuente": "Banco de la República: regla de reuniones el último día hábil del mes (anuncio de jul-2024); fecha por confirmar con el calendario oficial de 2027"
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
+ },
+ {
+  "fecha": "2027-12-17T13:00:00-05:00",
+  "region": "co",
+  "titulo": "Decisión de tasas del Banco de la República",
+  "categoria": "tasas",
+  "impacto": "alto",
+  "pronostico": null,
+  "anterior": null,
+  "fuente": "Banco de la República: calendario oficial de la Junta Directiva 2027 (consultado el 23-dic-2026)"
  }
 ]
