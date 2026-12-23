@@ -54,13 +54,15 @@ def descargar(historia=False):
     info = {}
 
     def poner(clave, serie):
-        if serie and len(serie) > (100 if completa else 3):
+        if serie and len(serie) > (100 if completa and clave in L else 3):
             L[clave] = fusionar(L.get(clave), serie)
             info[clave] = max(L[clave])
 
     for k, (fuente, sym) in ACCIONES.items():
         try:
-            s = F.eastmoney_kline(sym, beg=beg) if fuente == "eastmoney" else F.cnbc_bars(sym, beg=beg)
+            # Series nuevas (o muy cortas): con toda su historia desde 2006.
+            b0 = INI_LARGO if len(L.get(k) or {}) < 1000 else beg
+            s = F.eastmoney_kline(sym, beg=b0) if fuente == "eastmoney" else F.cnbc_bars(sym, beg=b0)
             poner(k, s)
         except Exception as e:  # noqa
             log("largos", k, e)
