@@ -283,7 +283,10 @@ def tes():
                 plazo = re.search(r"(\d{2})(\d{2})(\d{2})-", x["nemo"])
                 vence = f"20{plazo.group(3)}" if plazo else ""
                 partes.append(f"TES {vence} {num(y, 2)} %" + (f" ({num(d, 0, True)} pb)" if d is not None else ""))
-            out.append(f"[sen] TES más negociados en el SEN del Banco de la República ({ks[-1]} frente a {ks[-2]}): " + "; ".join(partes))
+            ds = [(x.get("ul", [None, None])[1] - ant[x["nemo"]]["ul"][1]) for x in top if x.get("ul", [None, None])[1] is not None and ant.get(x["nemo"]) and ant[x["nemo"]].get("ul")]
+            prom = sum(ds) / len(ds) if ds else None
+            out.append(f"[sen] TES más negociados en el SEN del Banco de la República ({ks[-1]} frente a {ks[-2]}): " + "; ".join(partes)
+                       + (lectura_mov("sen", "tasa", prom).replace("los bonos", "los TES") if prom is not None and abs(prom) >= 0.02 else ""))
     except Exception as e:  # noqa: BLE001
         log("tes sen", e)
     return out
