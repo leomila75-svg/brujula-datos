@@ -1,0 +1,256 @@
+{
+ "n": {
+  ".dMIAS00000NUS": [
+   3092,
+   "2026-12-22",
+   430.2
+  ],
+  ".dMIMS00000NUS": [
+   3107,
+   "2026-12-22",
+   967.039
+  ],
+  ".dMILA00000NUS": [
+   3106,
+   "2026-12-22",
+   733.645
+  ],
+  ".dMICO00000NUS": [
+   3094,
+   "2026-12-22",
+   6761.505
+  ],
+  ".dMIEF00000NUS": [
+   3114,
+   "2026-12-22",
+   812.4
+  ],
+  ".dMICN00000NUS": [
+   3103,
+   "2026-12-22",
+   526.864
+  ],
+  ".dMIEE00000NUS": [
+   3103,
+   "2026-12-22",
+   418.026
+  ],
+  ".dMIME00000NUS": [
+   3106,
+   "2026-12-22",
+   307.698
+  ],
+  ".dMIEMA0000NUS": [
+   3096,
+   "2026-12-22",
+   628.681
+  ],
+  ".dMIEZ00000NUS": [
+   0,
+   null,
+   null
+  ],
+  ".dMIEX00000NUS": [
+   0,
+   null,
+   null
+  ],
+  ".dMIXC00000NUS": [
+   0,
+   null,
+   null
+  ],
+  ".dMIAJ00000NUS": [
+   0,
+   null,
+   null
+  ],
+  ".dMIZA00000NUS": [
+   3106,
+   "2026-12-22",
+   878.642
+  ],
+  ".dMITW00000NUS": [
+   3103,
+   "2026-12-22",
+   1526.91
+  ],
+  ".dMIKR00000NUS": [
+   3103,
+   "2026-12-22",
+   2003.778
+  ],
+  ".dMIIN00000NUS": [
+   3102,
+   "2026-12-22",
+   1229.898
+  ],
+  ".dMIBR00000NUS": [
+   3103,
+   "2026-12-22",
+   656.125
+  ],
+  ".dMIMX00000NUS": [
+   3098,
+   "2026-12-22",
+   949.522
+  ],
+  ".dMISA00000NUS": [
+   0,
+   null,
+   null
+  ],
+  ".MIMS00000PUS": [
+   3103,
+   "2026-12-22",
+   816.68
+  ],
+  ".MIAS00000PUS": [
+   3105,
+   "2026-12-23",
+   224.93
+  ],
+  "EEMA": [
+   3009,
+   "2026-12-22",
+   84.14
+  ],
+  "AAXJ": [
+   3009,
+   "2026-12-22",
+   97.72
+  ],
+  "ILF": [
+   3010,
+   "2026-12-22",
+   29.61
+  ],
+  "EMXC": [
+   2268,
+   "2026-12-22",
+   82.6
+  ],
+  "EZA": [
+   3010,
+   "2026-12-22",
+   59.91
+  ],
+  "EEM": [
+   3010,
+   "2026-12-22",
+   56.69
+  ]
+ },
+ "corr": {
+  ".dMIAS00000NUS~EEMA": [
+   0.469,
+   -0.008
+  ],
+  ".dMIAS00000NUS~AAXJ": [
+   0.484,
+   -0.01
+  ],
+  ".dMIMS00000NUS~EEMA": [
+   0.569,
+   -0.036
+  ],
+  ".dMIMS00000NUS~AAXJ": [
+   0.584,
+   -0.041
+  ],
+  ".MIMS00000PUS~EEMA": [
+   0.568,
+   -0.039
+  ],
+  ".MIMS00000PUS~AAXJ": [
+   0.582,
+   -0.043
+  ],
+  ".MIAS00000PUS~EEMA": [
+   0.47,
+   -0.01
+  ],
+  ".MIAS00000PUS~AAXJ": [
+   0.484,
+   -0.014
+  ],
+  ".dMILA00000NUS~ILF": [
+   0.898,
+   -0.068
+  ],
+  ".dMIEF00000NUS~EEM": [
+   0.642,
+   -0.05
+  ],
+  ".dMIEE00000NUS~EZA": [
+   0.667,
+   -0.023
+  ]
+ },
+ "fichas": {
+  "msci-emerging-markets-emea-index-usd-net.pdf": {
+   "status": 404
+  },
+  "msci-em-europe-middle-east-and-africa-index-usd-net.pdf": {
+   "status": 404
+  },
+  "msci-emerging-markets-europe-middle-east-and-africa-index-usd-net.pdf": {
+   "status": 404
+  },
+  "msci-em-emea-index-usd-net.pdf": {
+   "status": 404
+  },
+  "msci-emerging-markets-emea-net.pdf": {
+   "status": 404
+  },
+  "msci-emerging-markets-index-usd-net.pdf": {
+   "status": 200,
+   "parse": {
+    "fecha": "2026-11-30",
+    "titulo": "MSCI Emerging Markets",
+    "nombres": [
+     "MSCI Emerging Markets",
+     "MSCI ACWI",
+     "MSCI World"
+    ],
+    "filas": [
+     {
+      "dy": 2.3,
+      "pe": 12.05,
+      "pef": 8.06,
+      "pb": 2.09
+     },
+     {
+      "dy": 1.66,
+      "pe": 19.52,
+      "pef": 14.8,
+      "pb": 3.56
+     },
+     {
+      "dy": 1.58,
+      "pe": 21.19,
+      "pef": 16.54,
+      "pb": 3.91
+     }
+    ],
+    "paises": {
+     "Taiwan": 27.2,
+     "China": 20.28,
+     "South Korea": 18.14,
+     "India": 13.87,
+     "Brazil": 4.09,
+     "Other": 16.42
+    }
+   }
+  },
+  "msci-colombia-index-usd-net.pdf": {
+   "status": 404
+  },
+  "msci-emerging-markets-asia-index-usd-net.pdf": {
+   "status": 404
+  },
+  "msci-em-asia-index-usd-net.pdf": {
+   "status": 404
+  }
+ }
+}
