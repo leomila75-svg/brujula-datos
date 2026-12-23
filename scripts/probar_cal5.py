@@ -14,6 +14,6 @@ try:
     out["manual"] = C.eventos_manuales()
 except Exception as e:
     out["manual_error"] = str(e)
-os.makedirs("../diagnostico", exist_ok=True)
-json.dump(out, open("../diagnostico/cal5.json", "w"), ensure_ascii=False, indent=1, default=str)
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "diagnostico"); os.makedirs(D, exist_ok=True)
+json.dump(out, open(os.path.join(D, "cal5.json"), "w"), ensure_ascii=False, indent=1, default=str)
 print(len(out["co_em"]))
