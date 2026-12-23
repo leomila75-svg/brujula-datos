@@ -3,7 +3,8 @@
 Reglas (decididas el 1-dic-2026, Leonardo puede cambiarlas):
 - VIX ≥ 20: vigilar; VIX ≥ 30: alerta.
 - Salto del VIX de 4 puntos o más frente al cierre anterior.
-- Volatilidad realizada del S&P 500 a 1 mes por encima del percentil 80 de 5 años.
+- (23-dic-2026, Leonardo) Una sola referencia de volatilidad: el VIX (volatilidad implícita de las opciones del
+  S&P 500 a 1 mes). Se quitó el aviso de volatilidad realizada, que no coincidía con el VIX y confundía.
 
 Salida pública (sin datos personales): datos/alertas.json. Si existen los secretos VAPID_PRIVATE y PUSH_SUB en GitHub,
 además envía una notificación al teléfono cuando aparece una alerta nueva (no repite la misma alerta el mismo día).
@@ -152,7 +153,9 @@ def revisar():
     fecha_v, vix = (vivo if vivo and vivo[0] else (ks[-1], cierre_ant))
     previo = cierre_ant if fecha_v > ks[-1] else hist[ks[-2]]
     salto = round(vix - previo, 2)
-    vol, pctl = vol_spx()
+    # Percentil del VIX frente a sus últimos 5 años (cierres diarios de CBOE), para dar contexto.
+    h5 = [hist[k] for k in ks if k >= (dt.date.today() - dt.timedelta(days=1826)).isoformat()]
+    pctl = round(sum(1 for v in h5 if v <= vix) / len(h5) * 100) if h5 else None
     estado = "alerta" if vix >= UMBRAL["alerta"] else "vigilar" if vix >= UMBRAL["vigilar"] else "calma"
     mensajes = []
     if estado == "alerta":
@@ -161,8 +164,6 @@ def revisar():
         mensajes.append(("vix_vigilar", f"VIX en {n(vix)}: por encima de {UMBRAL['vigilar']:.0f}, para vigilar."))
     if salto >= UMBRAL["salto"]:
         mensajes.append(("vix_salto", f"El VIX sube {n(salto)} puntos frente al cierre anterior ({n(previo)})."))
-    if pctl is not None and pctl >= UMBRAL["pctl_vol"]:
-        mensajes.append(("vol_spx", f"Volatilidad del S&P 500 a 1 mes en {n(vol)} %, percentil {pctl} de 5 años."))
     # Notifica solo alertas nuevas del día (y cuando el estado empeora)
     est = leer("alertas_estado.json", {})
     hoy = dt.date.today().isoformat()
@@ -181,9 +182,9 @@ def revisar():
     if nuevas:
         registro = ([{"fecha": dt.datetime.utcnow().isoformat(timespec="minutes") + "Z", "mensajes": [m for _, m in nuevas]}] + registro)[:30]
     out = {"v": 1, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "umbral": UMBRAL,
-           "vix": vix, "vix_fecha": fecha_v, "vix_previo": previo, "salto": salto, "vol_spx": vol, "pctl_vol": pctl,
+           "vix": vix, "vix_fecha": fecha_v, "vix_previo": previo, "salto": salto, "pctl_vix": pctl,
            "estado": estado, "mensajes": [m for _, m in mensajes], "registro": registro,
-           "fuente": "CBOE (VIX), CNBC (VIX en vivo) y S&P 500 con dividendos (CNBC)"}
+           "fuente": "CBOE (VIX, cierres) y CNBC (VIX en vivo)"}
     with open(p, "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
     return {"vix": vix, "estado": estado, "nuevas": len(nuevas), "envio": envio}

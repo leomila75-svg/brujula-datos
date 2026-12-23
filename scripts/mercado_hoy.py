@@ -40,11 +40,14 @@ if os.environ.get("LLM_LOCAL"):
                         "url": os.environ["LLM_LOCAL"].rstrip("/") + "/v1/chat/completions", "cab": {}, "espera": 1500})
 
 ACTIVOS = [  # (código Yahoo, nombre, tipo, id en la app, futuro fuera de la sesión de Nueva York)
-    ("^GSPC", "S&P 500", "acc", "spy", "ES=F"), ("^NDX", "Nasdaq 100", "acc", "qqq", "NQ=F"), ("^STOXX50E", "Euro Stoxx 50", "acc", "ezu", None),
+    ("^GSPC", "S&P 500", "acc", "spy", "ES=F"), ("^NDX", "Nasdaq 100", "acc", "qqq", "NQ=F"), ("^DJI", "Dow Jones", "acc", "dji", "YM=F"),
+    ("^STOXX50E", "Euro Stoxx 50", "acc", "ezu", None),
     ("^N225", "Nikkei 225", "acc", "ewj", None), ("EEM", "Emergentes (EEM)", "acc", "eem", None), ("EMXC", "Emergentes sin China (EMXC)", "acc", "emxc", None),
     ("MCHI", "China (MCHI)", "acc", "mchi", None), ("ILF", "Latinoamérica (ILF)", "acc", "ilf", None), ("COLO", "Colombia (COLO)", "acc", "colo", None),
     ("^VIX", "VIX", "vix", "", None), ("^TNX", "Tesoro EE.UU. 10 años", "tasa", "dgs10", None), ("DX-Y.NYB", "Dólar (DXY)", "fx", "broad", None),
     ("COP=X", "Dólar/peso colombiano", "fx", "usdcop", None), ("EURUSD=X", "Euro/dólar", "fx", "eurusd", None), ("CNY=X", "Dólar/yuan", "fx", "usdcny", None),
+    ("JPY=X", "Dólar/yen", "fx", "usdjpy", None), ("GBPUSD=X", "Libra/dólar", "fx", "gbpusd", None), ("MXN=X", "Dólar/peso mexicano", "fx", "usdmxn", None),
+    ("BRL=X", "Dólar/real brasileño", "fx", "usdbrl", None),
     ("BZ=F", "Petróleo Brent", "cmd", "brent", None), ("GC=F", "Oro", "cmd", "gold", None), ("HG=F", "Cobre", "cmd", "copper", None), ("BTC-USD", "Bitcoin", "cmd", "btc", None),
 ]
 def gn(q, es=True):
@@ -73,12 +76,36 @@ RSS = [  # (medio, url, ámbito)
 ]
 # Regiones de la app: enfoque del texto y activo de referencia para que la app detecte si el texto quedó viejo.
 REGIONES = {
-    "global": ("GLOBAL: mercados de Estados Unidos, Europa, Asia y emergentes, tasas, dólar y materias primas; menciona Colombia solo si es relevante.", "spy"),
-    "us": ("ESTADOS UNIDOS: S&P 500, Nasdaq 100, Tesoro a 10 años, Reserva Federal, dólar, resultados de empresas y datos económicos de EE.UU.", "spy"),
-    "eu": ("ZONA EURO: Euro Stoxx 50, Banco Central Europeo, bonos europeos, euro/dólar y economía europea; conecta con EE.UU. solo si explica el movimiento.", "ezu"),
-    "cn": ("CHINA: acciones chinas (MCHI), yuan, Banco Popular de China, economía y políticas de China, tensiones comerciales.", "mchi"),
-    "em": ("EMERGENTES SIN CHINA: EMXC, Latinoamérica (ILF), Brasil, México, India, Corea, Taiwán, dólar y materias primas.", "emxc"),
-    "colombia": ("COLOMBIA: peso colombiano (dólar/peso), TES, acciones colombianas (COLCAP, COLO), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.", "colo"),
+    "global": ("GLOBAL: de lo internacional a lo local, con Colombia al final.", "spy"),
+    "us": ("ESTADOS UNIDOS: S&P 500, Nasdaq 100, Dow Jones, Tesoro a 10 años, Reserva Federal, dólar, resultados de empresas y datos económicos de EE.UU.", "spy"),
+    "eu": ("ZONA EURO: Euro Stoxx 50, Banco Central Europeo, bonos europeos (Bund), euro/dólar y economía europea; conecta con EE.UU. solo si explica el movimiento.", "ezu"),
+    "cn": ("CHINA: acciones chinas (MCHI), bonos y tasas de China, yuan, Banco Popular de China, economía y políticas de China, tensiones comerciales.", "mchi"),
+    "em": ("EMERGENTES SIN CHINA: EMXC, Latinoamérica (ILF), Brasil, México, India, Corea, Taiwán, sus bancos centrales y sus monedas frente al dólar.", "emxc"),
+    "colombia": ("COLOMBIA: TES (deuda pública; la privada solo si hay noticia), peso colombiano (dólar/peso), acciones colombianas (COLCAP, COLO), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.", "colo"),
+}
+# Orden «de arriba hacia abajo» de los párrafos (pedido de Leonardo el 23-dic-2026): primero acciones, luego renta fija
+# y luego monedas; en Global, EE.UU. es la referencia obligada, después la región que hace noticia y al final Colombia
+# (TES, dólar y acciones). Cada región aplica la misma lógica con sus propios mercados y noticias.
+ORDEN = {
+    "global": [
+        "Acciones de Estados Unidos: S&P 500 y Nasdaq 100 primero; el Dow Jones solo si se movió distinto o tuvo algo relevante. Qué pasó y por qué.",
+        "Renta fija de Estados Unidos: Tesoro a 10 años (cambio en puntos básicos) y por qué.",
+        "Monedas: primero el dólar global (DXY), luego el euro frente al dólar y, solo si fue relevante, otra moneda frente al dólar (yen, libra, yuan, peso mexicano o real).",
+        "La región que hace noticia hoy (Europa, China, Japón o emergentes): sus acciones, su renta fija o su moneda, según corresponda; si ninguna destaca, las materias primas que se movieron.",
+        "Colombia: primero los TES (deuda pública; deuda privada solo si hay noticia), luego el dólar/peso y por último las acciones colombianas.",
+    ],
+    "us": ["Acciones: S&P 500 y Nasdaq 100; el Dow Jones si fue relevante; los sectores o empresas que explican el día.",
+           "Renta fija: Tesoro a 10 años, la Reserva Federal y los datos que movieron las tasas.",
+           "Dólar: DXY y euro/dólar; otra moneda solo si fue relevante."],
+    "eu": ["Acciones: Euro Stoxx 50 y bolsas europeas.", "Renta fija: bono alemán a 10 años (Bund) y el Banco Central Europeo.",
+           "Moneda: euro frente al dólar (y la libra si fue relevante)."],
+    "cn": ["Acciones chinas (MCHI y bolsas de China).", "Renta fija y política monetaria: bonos chinos y el Banco Popular de China.",
+           "Moneda: yuan frente al dólar, y lo que implica para el comercio y las materias primas."],
+    "em": ["Acciones emergentes: EMXC, Latinoamérica (ILF) y el país que haga noticia.",
+           "Renta fija y tasas de los emergentes con noticia (bancos centrales, bonos).",
+           "Monedas emergentes frente al dólar (peso mexicano, real y otras con noticia)."],
+    "colombia": ["TES: deuda pública (y privada si hay noticia): tasas y por qué.", "Dólar/peso colombiano y por qué.",
+                 "Acciones colombianas (COLCAP, COLO) y empresas con noticia."],
 }
 
 
@@ -148,6 +175,37 @@ def cotizaciones():
     return out, ref
 
 
+def tes():
+    """TES para el párrafo de Colombia: tasa del TES a 10 años (BanRep) y los más negociados del día en el SEN."""
+    out = []
+    try:
+        b = json.loads((RAIZ / "datos" / "crudos" / "bonos.json").read_text()).get("co", {})
+        ks = sorted(b)
+        if len(ks) > 22:
+            u, a, w, m = b[ks[-1]], b[ks[-2]], b[ks[-6]], b[ks[-22]]
+            out.append(f"[tes10] TES 10 años (BanRep, {ks[-1]}): {num(u, 2)} %; día {num((u - a) * 100, 0, True)} pb, 5 días {num((u - w) * 100, 0, True)} pb, 1 mes {num((u - m) * 100, 0, True)} pb")
+    except Exception as e:  # noqa: BLE001
+        log("tes 10 años", e)
+    try:
+        sen = json.loads((RAIZ / "datos" / "crudos" / "sen.json").read_text())
+        ks = sorted(sen)
+        if len(ks) >= 2:
+            hoy, ant = sen[ks[-1]]["bonos"], {x["nemo"]: x for x in sen[ks[-2]]["bonos"]}
+            top = sorted(hoy, key=lambda x: -(x.get("monto") or 0))[:3]
+            partes = []
+            for x in top:
+                y = x.get("ul", [None, None])[1]
+                p = ant.get(x["nemo"])
+                d = (y - p["ul"][1]) * 100 if p and y is not None and p.get("ul") else None
+                plazo = re.search(r"(\d{2})(\d{2})(\d{2})-", x["nemo"])
+                vence = f"20{plazo.group(3)}" if plazo else ""
+                partes.append(f"TES {vence} {num(y, 2)} %" + (f" ({num(d, 0, True)} pb)" if d is not None else ""))
+            out.append(f"[sen] TES más negociados en el SEN del Banco de la República ({ks[-1]} frente a {ks[-2]}): " + "; ".join(partes))
+    except Exception as e:  # noqa: BLE001
+        log("tes sen", e)
+    return out
+
+
 def agenda():
     try:
         c = json.loads((RAIZ / "datos" / "calendario.json").read_text())
@@ -161,9 +219,17 @@ def agenda():
         except Exception:  # noqa: BLE001
             continue
         if -1 <= (f - hoy).total_seconds() / 86400 <= 3:
-            out.append({"fecha": f.strftime("%Y-%m-%d %H:%M"), "region": e.get("region"), "evento": e.get("titulo"), "impacto": e.get("impacto"),
-                        "pronostico": e.get("pronostico"), "anterior": e.get("anterior"), "ultimo": e.get("ultimo")})
-    return out[:14]
+            x = {"fecha": f.strftime("%Y-%m-%d %H:%M"), "region": e.get("region"), "evento": e.get("titulo"), "impacto": e.get("impacto"),
+                 "esperado": e.get("pronostico"), "anterior": e.get("anterior")}
+            if e.get("observado"):
+                so = e.get("sorpresa") or {}
+                x["observado"] = e["observado"]
+                x["sorpresa"] = {"positiva": "positiva", "negativa": "negativa", "en_linea": "en línea"}.get(so.get("sentido"), so.get("sentido"))
+                if so.get("magnitud"):
+                    x["sorpresa"] += f" {so['magnitud']}"
+            out.append(x)
+    out.sort(key=lambda x: (x["impacto"] != "alto", x["fecha"]))
+    return out[:18]
 
 
 def titulares():
@@ -215,7 +281,9 @@ Reglas:
 - Usa solo las cifras de MOVIMIENTOS (cópialas tal como están, con coma decimal) y los hechos de TITULARES y AGENDA. No inventes cifras, fechas, causas ni declaraciones. Si algo no está en los datos, no lo afirmes.
 - Atribuye una causa solo si un titular la explica; si no, di que el movimiento acompaña a otro o que no hay una causa clara.
 - Ignora titulares que no tengan relación con los mercados financieros o la economía.
-- «vigilar» sale de la AGENDA (con su día) o de riesgos concretos de los titulares.
+- Orden de arriba hacia abajo: escribe los párrafos EXACTAMENTE en el orden de «parrafos» del esquema (primero acciones, luego renta fija y luego monedas; en Global, al final Colombia: TES, luego dólar/peso y por último acciones). La locución y las implicaciones siguen el mismo orden.
+- Si en AGENDA un dato ya tiene «observado», dilo frente a lo «esperado» y con su sorpresa (positiva o negativa, leve, moderada o fuerte).
+- «vigilar»: lo más útil para los próximos días: los eventos de mayor impacto de la AGENDA que aún no salen (con día, hora de Colombia y dato esperado) y riesgos concretos de los titulares. No menciones el VIX: la app lo muestra en vivo.
 - «hoy» es la sesión en curso. Si una cifra de MOVIMIENTOS dice «cierre anterior», preséntala como el cierre de la sesión anterior, no como hoy. Las cifras «futuro, hoy» son los futuros en la preapertura de hoy.
 - No opines sobre si los mercados están baratos o caros, ni sobre el apetito por riesgo, la tendencia o el nivel de riesgo: la app los muestra con sus propios indicadores y horizontes.
 - Escribe con tus propias palabras: no copies frases de los titulares. Cita las fuentes por su número.
@@ -224,9 +292,9 @@ Reglas:
 ESQUEMA = """{
  "titular": "una frase de máximo 14 palabras que diga la causa principal y el efecto",
  "resumen": "2 o 3 frases (máximo 60 palabras) con lo esencial",
- "parrafos": ["qué pasó (cifras clave)", "por qué (las noticias o datos detrás)", "qué implica"],
- "implicaciones": [{"mercado": "nombre corto", "texto": "una o dos frases"}],
- "vigilar": ["evento o riesgo concreto de los próximos días (máximo 3)"],
+ "parrafos": __PARRAFOS__,
+ "implicaciones": [{"mercado": "nombre corto", "texto": "una o dos frases"}] (en el mismo orden: acciones, renta fija, monedas; Colombia al final),
+ "vigilar": ["evento de la AGENDA con día, hora y dato esperado, o riesgo concreto de los titulares (máximo 3)"],
  "fuentes": [números de los titulares usados],
  "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras, respetando el signo de su variación (si es + subió, si es − bajó); si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 4 a 8 activos del enfoque con movimientos más notables),
  "locucion": "el mismo análisis escrito para ser escuchado en unos 90 segundos (220 a 260 palabras): frases cortas, sin abreviaturas ni siglas difíciles (di «Estados Unidos», «puntos básicos», «el índice S and P quinientos»), cifras redondeadas a un decimal y escritas como se dicen (por ejemplo, «uno coma cinco por ciento»), sin listas ni paréntesis, con una apertura del tipo «Esto es El mercado hoy» y un cierre breve"
@@ -293,7 +361,9 @@ def pedir(ambito, mov, agen, heads, nota=""):
         "AGENDA": agen,
         "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
     }
-    prompt = (f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON:\n{ESQUEMA}\n\n"
+    esq = ESQUEMA.replace("__PARRAFOS__", json.dumps(ORDEN[ambito], ensure_ascii=False))
+    prompt = (f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON (un párrafo por cada "
+              f"elemento de «parrafos», en ese orden, cada uno con su qué pasó y su porqué):\n{esq}\n\n"
               "IMPORTANTE: escribe TODOS los textos en español de Colombia. Muchos titulares están en inglés: no los copies, "
               "explica su contenido en español con tus palabras. Solo los nombres propios y de índices quedan como son." + nota)
     ultimo = None
@@ -432,6 +502,7 @@ def revisar():
 def una_region(ambito):
     t0 = time.time()
     mov, ref = cotizaciones()
+    mov += tes()
     agen = agenda()
     heads = titulares()
     log(f"{ambito}: movimientos {len(mov)} · agenda {len(agen)} · titulares {len(heads)}")
