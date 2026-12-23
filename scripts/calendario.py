@@ -109,7 +109,7 @@ BANCO = {"US": "de la Fed", "EMU": "del BCE", "CN": "del Banco Popular de China"
 # (patrón, categoría, título en español, signo): signo +1 = un dato más alto que lo esperado es positivo para la
 # economía y los mercados; −1 = negativo (inflación, desempleo, tasas); 0 = solo se dice si quedó arriba o abajo.
 CATS_FXS = [
-    (r"Interest Rate Decision|Main Refinancing|Fed Funds|Monetary Policy Rate|Selic|Repo Rate|Policy Rate|Loan Prime Rate", "tasas", "Decisión de tasas {banco}", -1),
+    (r"Interest Rate Decision|Main Refinancing|Fed Funds|Monetary Policy Rate|Selic|Repo Rate|Policy Rate|Loan Prime Rate|^Interest Rate$|BCCH Interest Rate", "tasas", "Decisión de tasas {banco}", -1),
     (r"Rate On Deposit Facility", "tasas", "Tasa de depósito del BCE", -1),
     (r"FOMC Minutes", "tasas", "Minutas de la Fed", 0),
     (r"FOMC (Statement|Press Conference|Economic Projections)|ECB (Press Conference|Monetary Policy Statement)", "tasas", "Comunicado y rueda de prensa {banco}", 0),
@@ -129,7 +129,7 @@ CATS_FXS = [
     (r"Nonfarm Payrolls", "empleo", "Nómina no agrícola", 1),
     (r"ADP Employment Change$", "empleo", "Empleo privado ADP", 1),
     (r"Initial Jobless Claims", "empleo", "Solicitudes iniciales de subsidio por desempleo", -1),
-    (r"Unemployment Rate", "empleo", "Tasa de desempleo", -1),
+    (r"Unemployment Rate|Jobless Rate$", "empleo", "Tasa de desempleo", -1),
     (r"JOLTS Job Openings", "empleo", "Vacantes laborales (JOLTS)", 1),
     (r"Average Hourly Earnings \(YoY\)", "empleo", "Salario por hora (anual)", 0),
     (r"Gross Domestic Product Annualized", "pib", "PIB (trimestral anualizado)", 1),
@@ -162,11 +162,20 @@ def _num_txt(v, unidad):
     return t + ("%" if unidad == "%" else "")
 
 
-def calificar(act, cons, desvio, signo, mejor):
+def calificar(act, cons, desvio, signo, mejor, cat=None):
     """Sorpresa del dato frente al consenso: sentido (positiva / negativa / en línea, o arriba / abajo cuando no se
-    sabe qué es bueno) y magnitud según el desvío estándar frente a sus sorpresas históricas (FXStreet)."""
+    sabe qué es bueno) y magnitud según el desvío estándar frente a sus sorpresas históricas (FXStreet).
+    Decisiones de tasas: la magnitud va por la diferencia en puntos básicos (hasta 10 leve, hasta 25 moderada, más
+    fuerte), porque cualquier movimiento no esperado de un banco central es relevante."""
     if act is None or cons is None:
         return None
+    if cat == "tasas":
+        bp = round(abs(act - cons) * 100)
+        if bp == 0:
+            return {"sentido": "en_linea", "magnitud": None, "desvio": None, "arriba": None, "pb": 0}
+        arriba = act > cons
+        mag = "leve" if bp <= 10 else "moderada" if bp <= 25 else "fuerte"
+        return {"sentido": "negativa" if arriba else "positiva", "magnitud": mag, "desvio": None, "arriba": arriba, "pb": bp if arriba else -bp}
     if act == cons or (desvio is not None and abs(desvio) < 0.1):
         return {"sentido": "en_linea", "magnitud": None, "desvio": desvio, "arriba": None}
     arriba = act > cons
@@ -193,10 +202,21 @@ def eventos_fxs():
         reg, pais = PAIS_FXS[cc]
         vol = x.get("volatility")
         nombre = (x.get("name") or "").strip()
-        cat = next(((c, es, sg) for p_, c, es, sg in CATS_FXS if re.search(p_, nombre)), None)
-        if reg == "em" and not (vol == "HIGH" or (cat and cat[0] == "tasas")):
-            continue
-        if vol not in ("HIGH", "MEDIUM") or not cat and vol != "HIGH":
+        cat = next(((c, es, sg) for p_, c, es, sg in CATS_FXS if re.search(p_, nombre, re.I)), None)
+        if vol in (None, "NONE"):
+            continue  # festivos
+        # Colombia: FXStreet marca casi todo como de impacto bajo; entran todos los datos clasificados.
+        # Emergentes: los de impacto alto y, de cualquier impacto, las tasas y la inflación.
+        if reg == "co":
+            if not cat:
+                continue
+            vol = "HIGH" if cat[0] in ("tasas", "inflacion", "empleo", "pib") else "MEDIUM"
+        elif reg == "em":
+            if not (vol == "HIGH" or (cat and cat[0] in ("tasas", "inflacion"))):
+                continue
+            if cat and cat[0] == "tasas":
+                vol = "HIGH"
+        elif vol not in ("HIGH", "MEDIUM") or not cat and vol != "HIGH":
             continue
         if not cat:
             if x.get("actual") is None and x.get("consensus") is None:
@@ -221,7 +241,7 @@ def eventos_fxs():
                     "impacto": "alto" if vol == "HIGH" else "medio", "todo_dia": bool(x.get("isAllDay")),
                     "pronostico": _num_txt(cons, u), "anterior": _num_txt(x.get("revised") if x.get("revised") is not None else prev, u),
                     "observado": _num_txt(act, u), "obs": act, "esp": cons, "ant": prev, "unidad": u,
-                    "sorpresa": calificar(act, cons, x.get("ratioDeviation"), cat[2], x.get("isBetterThanExpected")),
+                    "sorpresa": calificar(act, cons, x.get("ratioDeviation"), cat[2], x.get("isBetterThanExpected"), cat[0]),
                     "serie": serie_de(reg, cat[0], nombre), "fuente": "FXStreet"})
     return out
 
@@ -368,7 +388,8 @@ def construir_calendario():
     out = {"v": 1, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "eventos": eventos, "series": series,
            "nota": "Calendario de FXStreet (dato observado, esperado y anterior) para EE.UU., Zona euro, China, Colombia y emergentes; "
                    "Colombia también con el DANE y el Banco de la República. Sorpresa: positiva o negativa para la economía y los mercados; "
-                   "leve (menos de 0,75 desviaciones estándar de sus sorpresas históricas), moderada (hasta 1,75) o fuerte."}
+                   "leve (menos de 0,75 desviaciones estándar de sus sorpresas históricas), moderada (hasta 1,75) o fuerte. "
+                   "Decisiones de tasas: por la diferencia con lo esperado (hasta 10 pb leve, hasta 25 pb moderada, más fuerte)."}
     with open(os.path.join(RAIZ, "datos", "calendario.json"), "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
     return info
