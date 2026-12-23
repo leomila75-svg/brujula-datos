@@ -1,7 +1,11 @@
 """Calendario de datos económicos por región (idea 5): próximas publicaciones y la serie de cada dato.
 
 Salida: datos/calendario.json.
-- Eventos de EE.UU., Zona euro y China: calendario semanal público de Forex Factory (dato esperado y anterior).
+- v5.2 (23-dic-2026): calendario público de FXStreet para EE.UU., Zona euro, China, Colombia y los principales
+  emergentes, con el dato OBSERVADO, el esperado (consenso) y el anterior, y la sorpresa calificada: positiva,
+  negativa o en línea (para la economía y los mercados) y leve, moderada o fuerte (desvío estándar del dato frente a
+  sus sorpresas históricas, que publica FXStreet). Forex Factory queda de respaldo si FXStreet no responde.
+- Eventos de EE.UU., Zona euro y China (respaldo): calendario semanal público de Forex Factory (esperado y anterior).
 - Colombia: calendario de publicaciones del DANE (IPC, mercado laboral, PIB) y reuniones del Banco de la República
   (agenda_manual.json, porque su página bloquea las consultas automáticas).
 - Series para graficar: inflación anual (BIS), desempleo (BLS, Eurostat y OCDE), PIB trimestral (OCDE) y tasas de
@@ -87,6 +91,138 @@ def eventos_ff():
             out.append({"fecha": x.get("date"), "region": reg, "titulo": tit, "original": t, "categoria": cat[0],
                         "impacto": "alto" if x.get("impact") == "High" else "medio", "pronostico": x.get("forecast") or None,
                         "anterior": x.get("previous") or None, "serie": serie_de(reg, cat[0], t), "fuente": "Forex Factory"})
+    return out
+
+
+# ------------------------------------------------------------------ FXStreet (con dato observado)
+FXS = "https://calendar-api.fxstreet.com/en/api/v1/eventDates/{a}T00:00:00Z/{b}T23:59:59Z"
+FXS_H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+         "Accept": "application/json", "Referer": "https://www.fxstreet.com/", "Origin": "https://www.fxstreet.com"}
+PAIS_FXS = {"US": ("us", None), "EMU": ("eu", None), "DE": ("eu", "Alemania"), "FR": ("eu", "Francia"), "IT": ("eu", "Italia"),
+            "ES": ("eu", "España"), "CN": ("cn", None), "CO": ("co", None), "BR": ("em", "Brasil"), "MX": ("em", "México"),
+            "IN": ("em", "India"), "KR": ("em", "Corea"), "ZA": ("em", "Sudáfrica"), "TW": ("em", "Taiwán"), "CL": ("em", "Chile"),
+            "ID": ("em", "Indonesia"), "TR": ("em", "Turquía"), "PL": ("em", "Polonia"), "SA": ("em", "Arabia Saudita"), "PE": ("em", "Perú")}
+BANCO = {"US": "de la Fed", "EMU": "del BCE", "CN": "del Banco Popular de China", "CO": "del Banco de la República", "BR": "del Banco Central de Brasil",
+         "MX": "de Banxico", "IN": "del Banco de la Reserva de India", "KR": "del Banco de Corea", "ZA": "del Banco de Reserva de Sudáfrica",
+         "CL": "del Banco Central de Chile", "PE": "del BCRP", "TR": "del Banco Central de Turquía", "PL": "del Banco Nacional de Polonia",
+         "ID": "del Banco de Indonesia", "TW": "del Banco Central de Taiwán"}
+# (patrón, categoría, título en español, signo): signo +1 = un dato más alto que lo esperado es positivo para la
+# economía y los mercados; −1 = negativo (inflación, desempleo, tasas); 0 = solo se dice si quedó arriba o abajo.
+CATS_FXS = [
+    (r"Interest Rate Decision|Main Refinancing|Fed Funds|Monetary Policy Rate|Selic|Repo Rate|Policy Rate|Loan Prime Rate", "tasas", "Decisión de tasas {banco}", -1),
+    (r"Rate On Deposit Facility", "tasas", "Tasa de depósito del BCE", -1),
+    (r"FOMC Minutes", "tasas", "Minutas de la Fed", 0),
+    (r"FOMC (Statement|Press Conference|Economic Projections)|ECB (Press Conference|Monetary Policy Statement)", "tasas", "Comunicado y rueda de prensa {banco}", 0),
+    (r"Fed Chair .*(Speech|Testimony)|ECB President .*speech", "discurso", "Discurso del presidente {banco}", 0),
+    (r"Core Personal Consumption Expenditures - Price Index \(YoY\)", "inflacion", "Inflación PCE básica (anual)", -1),
+    (r"Core Personal Consumption Expenditures - Price Index \(MoM\)", "inflacion", "Inflación PCE básica (mensual)", -1),
+    (r"^Personal Consumption Expenditures - Price Index \(YoY\)", "inflacion", "Inflación PCE (anual)", -1),
+    (r"^Personal Consumption Expenditures - Price Index \(MoM\)", "inflacion", "Inflación PCE (mensual)", -1),
+    (r"(Core Consumer Price Index|Consumer Price Index ex Food|CPI ex Food, Energy|Core Harmonized Index of Consumer Prices|Core Inflation).*\(YoY\)", "inflacion", "Inflación básica (anual)", -1),
+    (r"(Core Consumer Price Index|Consumer Price Index ex Food|Core Harmonized Index of Consumer Prices).*\(MoM\)", "inflacion", "Inflación básica (mensual)", -1),
+    (r"(Consumer Price Index|Harmonized Index of Consumer Prices|National Consumer Price Index|Inflation Rate|IPCA|CPI).*\(YoY\)", "inflacion", "Inflación (anual)", -1),
+    (r"(Consumer Price Index|Harmonized Index of Consumer Prices|Inflation Rate|CPI).*\(MoM\)", "inflacion", "Inflación (mensual)", -1),
+    (r"Producer Price Index ex Food & Energy \(YoY\)", "inflacion", "Precios al productor sin alimentos ni energía (anual)", -1),
+    (r"Producer Price Index.*\(YoY\)", "inflacion", "Precios al productor (anual)", -1),
+    (r"Producer Price Index.*\(MoM\)", "inflacion", "Precios al productor (mensual)", -1),
+    (r"UoM 1-year Consumer Inflation", "inflacion", "Expectativas de inflación a 1 año (U. de Michigan)", -1),
+    (r"Nonfarm Payrolls", "empleo", "Nómina no agrícola", 1),
+    (r"ADP Employment Change$", "empleo", "Empleo privado ADP", 1),
+    (r"Initial Jobless Claims", "empleo", "Solicitudes iniciales de subsidio por desempleo", -1),
+    (r"Unemployment Rate", "empleo", "Tasa de desempleo", -1),
+    (r"JOLTS Job Openings", "empleo", "Vacantes laborales (JOLTS)", 1),
+    (r"Average Hourly Earnings \(YoY\)", "empleo", "Salario por hora (anual)", 0),
+    (r"Gross Domestic Product Annualized", "pib", "PIB (trimestral anualizado)", 1),
+    (r"Gross Domestic Product \(QoQ\)|GDP \(QoQ\)", "pib", "PIB (trimestral)", 1),
+    (r"Gross Domestic Product \(YoY\)|GDP \(YoY\)", "pib", "PIB (anual)", 1),
+    (r"ISM Manufacturing PMI", "pmi", "PMI manufacturero ISM", 1),
+    (r"ISM Services PMI", "pmi", "PMI de servicios ISM", 1),
+    (r"NBS Manufacturing PMI", "pmi", "PMI manufacturero oficial (NBS)", 1),
+    (r"NBS Non-Manufacturing PMI", "pmi", "PMI no manufacturero oficial (NBS)", 1),
+    (r"(RatingDog|Caixin|S&P Global|HCOB).*Manufacturing PMI", "pmi", "PMI manufacturero", 1),
+    (r"(RatingDog|Caixin|S&P Global|HCOB).*Services PMI", "pmi", "PMI de servicios", 1),
+    (r"(S&P Global|HCOB).*Composite PMI", "pmi", "PMI compuesto", 1),
+    (r"Retail Sales Control Group", "consumo", "Ventas minoristas, grupo de control", 1),
+    (r"Retail Sales \((MoM|YoY)\)", "consumo", "Ventas minoristas ({per})", 1),
+    (r"Industrial Production.*\((MoM|YoY)\)|Industrial Output", "produccion", "Producción industrial ({per})", 1),
+    (r"Durable Goods Orders$", "produccion", "Pedidos de bienes durables", 1),
+    (r"Michigan Consumer Sentiment", "confianza", "Confianza del consumidor (U. de Michigan)", 1),
+    (r"Conference Board Consumer Confidence|^Consumer Confidence$", "confianza", "Confianza del consumidor", 1),
+    (r"IFO – Business Climate", "confianza", "Clima de negocios IFO", 1),
+    (r"ZEW Survey – Economic Sentiment", "confianza", "Expectativas económicas ZEW", 1),
+    (r"Trade Balance", "comercio", "Balanza comercial", 0),
+]
+PER = {"MoM": "mensual", "YoY": "anual", "QoQ": "trimestral"}
+
+
+def _num_txt(v, unidad):
+    if v is None:
+        return None
+    t = f"{v:,.2f}".rstrip("0").rstrip(".") if abs(v) < 1000 else f"{v:,.1f}".rstrip("0").rstrip(".")
+    return t + ("%" if unidad == "%" else "")
+
+
+def calificar(act, cons, desvio, signo, mejor):
+    """Sorpresa del dato frente al consenso: sentido (positiva / negativa / en línea, o arriba / abajo cuando no se
+    sabe qué es bueno) y magnitud según el desvío estándar frente a sus sorpresas históricas (FXStreet)."""
+    if act is None or cons is None:
+        return None
+    if act == cons or (desvio is not None and abs(desvio) < 0.1):
+        return {"sentido": "en_linea", "magnitud": None, "desvio": desvio, "arriba": None}
+    arriba = act > cons
+    d = abs(desvio) if desvio is not None else None
+    mag = None if d is None else "leve" if d < 0.75 else "moderada" if d < 1.75 else "fuerte"
+    if signo:
+        sentido = "positiva" if (arriba and signo > 0) or (not arriba and signo < 0) else "negativa"
+    elif mejor is not None:
+        sentido = "positiva" if mejor else "negativa"
+    else:
+        sentido = "arriba" if arriba else "abajo"
+    return {"sentido": sentido, "magnitud": mag, "desvio": desvio, "arriba": arriba}
+
+
+def eventos_fxs():
+    hoy = dt.date.today()
+    js = get(FXS.format(a=(hoy - dt.timedelta(days=10)).isoformat(), b=(hoy + dt.timedelta(days=21)).isoformat()),
+             headers=FXS_H, tries=2, timeout=(10, 60)).json()
+    out, vistos = [], set()
+    for x in js:
+        cc = x.get("countryCode")
+        if cc not in PAIS_FXS or x.get("isSpeech") and not re.search(r"Fed Chair|ECB President", x.get("name") or ""):
+            continue
+        reg, pais = PAIS_FXS[cc]
+        vol = x.get("volatility")
+        nombre = (x.get("name") or "").strip()
+        cat = next(((c, es, sg) for p_, c, es, sg in CATS_FXS if re.search(p_, nombre)), None)
+        if reg == "em" and not (vol == "HIGH" or (cat and cat[0] == "tasas")):
+            continue
+        if vol not in ("HIGH", "MEDIUM") or not cat and vol != "HIGH":
+            continue
+        if not cat:
+            if x.get("actual") is None and x.get("consensus") is None:
+                continue  # reuniones y eventos sin dato
+            cat = ("otros", nombre, 0)
+        m = re.search(r"\((MoM|YoY|QoQ)\)", nombre)
+        tit = cat[1].format(banco=BANCO.get(cc, "del banco central"), per=PER.get(m.group(1), "") if m else "").replace(" ()", "")
+        if pais and cat[0] != "tasas":
+            tit = f"{pais} · {tit}"
+        elif pais:
+            tit = tit + f" ({pais})" if "{banco}" not in cat[1] else tit
+        if x.get("isPreliminary"):
+            tit += ", preliminar"
+        clave = (x.get("dateUtc"), tit, cc)
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        u = x.get("unit")
+        act, cons, prev = x.get("actual"), x.get("consensus"), x.get("previous")
+        fecha = dt.datetime.fromisoformat(x["dateUtc"].replace("Z", "+00:00")).astimezone(dt.timezone(dt.timedelta(hours=-5)))
+        out.append({"fecha": fecha.isoformat(), "region": reg, "pais": cc, "titulo": tit, "original": nombre, "categoria": cat[0],
+                    "impacto": "alto" if vol == "HIGH" else "medio", "todo_dia": bool(x.get("isAllDay")),
+                    "pronostico": _num_txt(cons, u), "anterior": _num_txt(x.get("revised") if x.get("revised") is not None else prev, u),
+                    "observado": _num_txt(act, u), "obs": act, "esp": cons, "ant": prev, "unidad": u,
+                    "sorpresa": calificar(act, cons, x.get("ratioDeviation"), cat[2], x.get("isBetterThanExpected")),
+                    "serie": serie_de(reg, cat[0], nombre), "fuente": "FXStreet"})
     return out
 
 
@@ -199,13 +335,24 @@ def serie_pib():
 
 def construir_calendario():
     eventos, info = [], {}
-    for nombre, fn in (("ff", eventos_ff), ("dane", eventos_dane), ("manual", eventos_manuales)):
+    fxs = []
+    try:
+        fxs = eventos_fxs(); info["fxstreet"] = len(fxs)
+    except Exception as ex:  # noqa
+        log("calendario fxstreet", ex); info["fxstreet"] = f"error: {ex}"[:120]
+    eventos += fxs
+    fuentes = (("dane", eventos_dane), ("manual", eventos_manuales)) if len(fxs) > 20 else (("ff", eventos_ff), ("dane", eventos_dane), ("manual", eventos_manuales))
+    for nombre, fn in fuentes:
         try:
-            e = fn(); eventos += e; info[nombre] = len(e)
+            e = fn()
+            # Colombia: si FXStreet ya trae el mismo dato ese día, queda el de FXStreet (tiene el observado).
+            ya = {(x["fecha"][:10], x["categoria"]) for x in fxs if x["region"] == "co"}
+            e = [x for x in e if not (x["region"] == "co" and (x["fecha"][:10], x["categoria"]) in ya)]
+            eventos += e; info[nombre] = len(e)
         except Exception as ex:  # noqa
             log("calendario", nombre, ex); info[nombre] = f"error: {ex}"[:120]
     hoy = dt.date.today()
-    eventos = [e for e in eventos if hoy - dt.timedelta(days=7) <= dt.date.fromisoformat(e["fecha"][:10]) <= hoy + dt.timedelta(days=21)]
+    eventos = [e for e in eventos if hoy - dt.timedelta(days=10) <= dt.date.fromisoformat(e["fecha"][:10]) <= hoy + dt.timedelta(days=21)]
     eventos.sort(key=lambda e: e["fecha"])
     series = {}
     for nombre, fn in (("ipc", serie_ipc), ("tasas", serie_tasas), ("desempleo", serie_desempleo), ("pib", serie_pib)):
@@ -219,8 +366,9 @@ def construir_calendario():
         if s and s["datos"]:
             e["ultimo"] = s["datos"][-1]
     out = {"v": 1, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "eventos": eventos, "series": series,
-           "nota": "EE.UU., Zona euro y China: calendario de Forex Factory (dato esperado y anterior). Colombia: DANE y Banco de la República. "
-                   "EM sin China: sin calendario público gratuito; se muestran sus tasas de política e inflación."}
+           "nota": "Calendario de FXStreet (dato observado, esperado y anterior) para EE.UU., Zona euro, China, Colombia y emergentes; "
+                   "Colombia también con el DANE y el Banco de la República. Sorpresa: positiva o negativa para la economía y los mercados; "
+                   "leve (menos de 0,75 desviaciones estándar de sus sorpresas históricas), moderada (hasta 1,75) o fuerte."}
     with open(os.path.join(RAIZ, "datos", "calendario.json"), "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
     return info
