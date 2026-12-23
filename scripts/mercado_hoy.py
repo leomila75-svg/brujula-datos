@@ -43,7 +43,8 @@ ACTIVOS = [  # (código Yahoo, nombre, tipo, id en la app, futuro fuera de la se
     ("^GSPC", "S&P 500", "acc", "spy", "ES=F"), ("^NDX", "Nasdaq 100", "acc", "qqq", "NQ=F"), ("^DJI", "Dow Jones", "acc", "dji", "YM=F"),
     ("^STOXX50E", "Euro Stoxx 50", "acc", "ezu", None),
     ("^N225", "Nikkei 225", "acc", "ewj", None), ("EEM", "Emergentes (EEM)", "acc", "eem", None), ("EMXC", "Emergentes sin China (EMXC)", "acc", "emxc", None),
-    ("MCHI", "China (MCHI)", "acc", "mchi", None), ("ILF", "Latinoamérica (ILF)", "acc", "ilf", None), ("COLO", "Colombia (COLO)", "acc", "colo", None),
+    ("MCHI", "China (MCHI)", "acc", "mchi", None), ("ILF", "Latinoamérica (ILF)", "acc", "ilf", None),
+    ("EWT", "Taiwán (EWT)", "acc", "ewt", None), ("EWY", "Corea (EWY)", "acc", "ewy", None), ("INDA", "India (INDA)", "acc", "inda", None), ("COLO", "Colombia (COLO)", "acc", "colo", None),
     ("^VIX", "VIX", "vix", "", None), ("^TNX", "Tesoro EE.UU. 10 años", "tasa", "dgs10", None), ("DX-Y.NYB", "Dólar (DXY)", "fx", "broad", None),
     ("COP=X", "Dólar/peso colombiano", "fx", "usdcop", None), ("EURUSD=X", "Euro/dólar", "fx", "eurusd", None), ("CNY=X", "Dólar/yuan", "fx", "usdcny", None),
     ("JPY=X", "Dólar/yen", "fx", "usdjpy", None), ("GBPUSD=X", "Libra/dólar", "fx", "gbpusd", None), ("MXN=X", "Dólar/peso mexicano", "fx", "usdmxn", None),
@@ -71,6 +72,10 @@ RSS = [  # (medio, url, ámbito)
     ("Google Noticias", gn("\"China stocks\" OR yuan OR PBOC OR \"Hang Seng\" OR \"China economy\"", es=False), "cn"),
     ("Google Noticias", gn("\"emerging markets\" OR Brazil OR India OR Korea OR Taiwan stocks", es=False), "em"),
     ("Google Noticias", gn("Bovespa OR \"peso mexicano\" OR \"mercados emergentes\" OR Latinoamérica bolsas"), "em"),
+    # v5.3: Latinoamérica y Asia sin China
+    ("Google Noticias", gn("Bovespa OR Ibovespa OR \"peso mexicano\" OR Banxico OR \"Banco Central de Chile\" OR \"Copom\" OR Latinoamérica mercados"), "latam"),
+    ("Google Noticias", gn("Brazil stocks OR Mexico peso OR Banxico OR Copom OR \"Latin America\" markets", es=False), "latam"),
+    ("Google Noticias", gn("Taiwan stocks OR TSMC OR Kospi OR \"Korean won\" OR Sensex OR Nifty OR RBI OR \"Bank of Korea\"", es=False), "asia"),
     ("Google Noticias", "https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+Colcap+OR+%22Banco+de+la+Rep%C3%BAblica%22+OR+inflaci%C3%B3n)+Colombia+when:1d&hl=es-419&gl=CO&ceid=CO:es-419", "colombia"),
     ("Google Noticias", "https://news.google.com/rss/search?q=site:larepublica.co+OR+site:valoraanalitik.com+OR+site:portafolio.co+when:1d&hl=es-419&gl=CO&ceid=CO:es-419", "colombia"),
 ]
@@ -81,6 +86,8 @@ REGIONES = {
     "eu": ("ZONA EURO: Euro Stoxx 50, Banco Central Europeo, bonos europeos (Bund), euro/dólar y economía europea; conecta con EE.UU. solo si explica el movimiento.", "ezu"),
     "cn": ("CHINA: acciones chinas (MCHI), bonos y tasas de China, yuan, Banco Popular de China, economía y políticas de China, tensiones comerciales.", "mchi"),
     "em": ("EMERGENTES SIN CHINA: EMXC, Latinoamérica (ILF), Brasil, México, India, Corea, Taiwán, sus bancos centrales y sus monedas frente al dólar.", "emxc"),
+    "latam": ("LATINOAMÉRICA (sin Colombia, que tiene su propia región): Brasil, México, Chile y Perú; Ibovespa, bolsa mexicana, ILF, bonos a 10 años de Brasil y México, real y peso mexicano, Copom y Banxico.", "ilf"),
+    "asia": ("ASIA SIN CHINA: Taiwán, Corea e India (95 % de la región) y el Sudeste Asiático; TSMC y tecnológicas, Kospi, Sensex/Nifty, bonos de Corea e India, won, rupia, dólar taiwanés, Banco de Corea y RBI.", "ewt"),
     "colombia": ("COLOMBIA: TES (deuda pública; la privada solo si hay noticia), peso colombiano (dólar/peso), acciones colombianas (COLCAP, COLO), Banco de la República, inflación y petróleo; conecta con lo que pasa afuera.", "colo"),
 }
 # Orden «de arriba hacia abajo» de los párrafos (pedido de Leonardo el 23-dic-2026): primero acciones, luego renta fija
@@ -104,6 +111,12 @@ ORDEN = {
     "em": ["Acciones emergentes: EMXC, Latinoamérica (ILF) y el país que haga noticia.",
            "Renta fija y tasas de los emergentes con noticia (bancos centrales, bonos).",
            "Monedas emergentes frente al dólar (peso mexicano, real y otras con noticia)."],
+    "latam": ["Acciones: Brasil (Ibovespa) y México primero, luego Chile o Perú si hacen noticia.",
+              "Renta fija: bonos a 10 años de Brasil y México y sus bancos centrales (Copom, Banxico).",
+              "Monedas: real y peso mexicano frente al dólar (y el peso chileno o el sol si fueron relevantes)."],
+    "asia": ["Acciones: Taiwán (TSMC y tecnológicas), Corea (Kospi) e India (Sensex/Nifty), y el Sudeste Asiático si hace noticia.",
+             "Renta fija: bonos de Corea e India y sus bancos centrales (Banco de Corea, RBI).",
+             "Monedas: dólar taiwanés, won y rupia frente al dólar."],
     "colombia": ["TES: deuda pública (y privada si hay noticia): tasas y por qué.", "Dólar/peso colombiano y por qué.",
                  "Acciones colombianas (COLCAP, COLO) y empresas con noticia."],
 }

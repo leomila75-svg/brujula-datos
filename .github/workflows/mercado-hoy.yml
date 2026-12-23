@@ -47,7 +47,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        region: [global, us, eu, cn, em, colombia]
+        region: [global, us, eu, cn, em, latam, asia, colombia]
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
