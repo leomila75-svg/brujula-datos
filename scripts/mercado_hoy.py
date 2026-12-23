@@ -608,6 +608,7 @@ def una_region(ambito):
         log(ambito, "sin síntesis:", e)
         return 0
     rid = REGIONES[ambito][1]
+    j["momento"] = momento()["fase"]  # la app lo muestra junto a la hora: preapertura, apertura, sesión o cierre
     if not titular_coherente(ambito, j["titular"], ref):
         chg = ref[rid]  # (en Global, el S&P 500 como referencia del texto)
         log(ambito, "titular en sentido contrario al mercado:", j["titular"], f"({rid} {chg:+.2f} %); se pide de nuevo")
