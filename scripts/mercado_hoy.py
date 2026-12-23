@@ -212,13 +212,15 @@ def agenda():
     except Exception:  # noqa: BLE001
         return []
     hoy = dt.datetime.now(COT)
+    # Viernes, sábado y domingo: la agenda cubre también la semana siguiente (publicación especial de los viernes).
+    hasta = 3 if hoy.weekday() < 4 else (11 - hoy.weekday())
     out = []
     for e in c.get("eventos", []):
         try:
             f = dt.datetime.fromisoformat(e["fecha"])
         except Exception:  # noqa: BLE001
             continue
-        if -1 <= (f - hoy).total_seconds() / 86400 <= 3:
+        if -1 <= (f - hoy).total_seconds() / 86400 <= hasta and (hasta == 3 or e.get("impacto") == "alto" or (f - hoy).total_seconds() / 86400 <= 3):
             x = {"fecha": f.strftime("%Y-%m-%d %H:%M"), "region": e.get("region"), "evento": e.get("titulo"), "impacto": e.get("impacto"),
                  "esperado": e.get("pronostico"), "anterior": e.get("anterior")}
             if e.get("observado"):
@@ -287,6 +289,7 @@ Reglas:
 - Cada mercado va solo en su párrafo: el dólar/peso colombiano y los TES van en el párrafo de Colombia, no en el de monedas globales.
 - Tasas y bonos: si la tasa sube, el precio de los bonos baja (se desvalorizan); si la tasa baja, los bonos se valorizan. Un dólar/peso que baja es un peso que se fortalece.
 - Si un dato salió «en línea» con lo esperado, no lo presentes como causa de un movimiento.
+- Si hoy es viernes, sábado o domingo, «vigilar» destaca los eventos más importantes de la SEMANA SIGUIENTE (con su día), empezando por los de mayor impacto.
 - «vigilar»: lo más útil para los próximos días: los eventos de mayor impacto de la AGENDA que aún no salen (con día, hora de Colombia y dato esperado) y riesgos concretos de los titulares. No menciones el VIX: la app lo muestra en vivo.
 - «hoy» es la sesión en curso. Si una cifra de MOVIMIENTOS dice «cierre anterior», preséntala como el cierre de la sesión anterior, no como hoy. Las cifras «futuro, hoy» son los futuros en la preapertura de hoy.
 - No opines sobre si los mercados están baratos o caros, ni sobre el apetito por riesgo, la tendencia o el nivel de riesgo: la app los muestra con sus propios indicadores y horizontes.

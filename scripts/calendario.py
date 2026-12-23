@@ -246,6 +246,64 @@ def eventos_fxs():
     return out
 
 
+# ------------------------------------------------------------------ festivos de las bolsas y resultados de empresas
+# v5.2 (23-dic): para «Para vigilar» y la publicación especial de los viernes (la semana que viene).
+MERCADOS = [("us", "NYSE", "Bolsa de Nueva York"), ("co", "XBOG", "Bolsa de Colombia"), ("eu", "XETR", "Bolsa de Fráncfort"),
+            ("cn", "XSHG", "Bolsa de Shanghái"), ("em", "BVMF", "B3 de Brasil"), ("em", "XMEX", "Bolsa Mexicana")]
+FEST_ES = {"Christmas Day": "Navidad", "Christmas Holiday": "Navidad", "Christmas Eve": "Nochebuena", "New Year's Day": "Año Nuevo",
+           "New Year's Eve": "Fin de año", "Martin Luther King Jr. Day": "Día de Martin Luther King", "Washington's Birthday": "Día de los Presidentes",
+           "Good Friday": "Viernes Santo", "Easter Monday": "Lunes de Pascua", "Memorial Day": "Día de los Caídos",
+           "Juneteenth National Independence Day": "Juneteenth", "Independence Day": "Día de la Independencia", "Labor Day": "Día del Trabajo",
+           "Labour Day": "Día del Trabajo", "Thanksgiving Day": "Acción de Gracias", "Chinese New Year (Spring Festival)": "Año Nuevo chino",
+           "Chinese New Year's Eve": "Víspera del Año Nuevo chino", "National Day": "Día Nacional", "Carnival": "Carnaval"}
+
+
+def festivos():
+    import holidays
+    hoy = dt.date.today()
+    fin = hoy + dt.timedelta(days=21)
+    yrs = sorted({hoy.year, fin.year})
+    out = []
+    for reg, cod, mercado in MERCADOS:
+        try:
+            h = holidays.financial_holidays(cod, years=yrs, language="es")
+        except Exception:  # noqa: BLE001
+            h = holidays.financial_holidays(cod, years=yrs)
+        for d, n in sorted(h.items()):
+            if hoy - dt.timedelta(days=1) <= d <= fin and d.weekday() < 5:
+                out.append({"fecha": d.isoformat(), "region": reg, "mercado": mercado, "nombre": FEST_ES.get(n, n)})
+    return out
+
+
+CORTOS = {"2330.TW": "TSMC", "TCS.NS": "Tata Consultancy Services", "005930.KS": "Samsung Electronics", "000660.KS": "SK Hynix",
+          "HDFCBANK.NS": "HDFC Bank", "ICICIBANK.NS": "ICICI Bank", "RELIANCE.NS": "Reliance Industries", "INFY.NS": "Infosys"}
+
+
+def _nombre_corto(n):
+    n = re.sub(r"[,.]?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Co\.|Ltd\.?|LTD\.?|LIMITED|Limited|PLC|plc|S\.A\.|SA|AG|SE|N\.V\.|NV|Holdings?|Group|& Co\.?)$", "", n.strip())
+    n = re.sub(r"[,.]?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|LTD\.?|LIMITED|Limited|PLC|Group)$", "", n)
+    return n.title() if n.isupper() else n
+
+
+def resultados():
+    """Próximas publicaciones de resultados de las mayores empresas que sigue la app (Utilidades)."""
+    with open(os.path.join(RAIZ, "datos", "utilidades_empresas.json")) as fh:
+        emp = json.load(fh).get("empresas", [])
+    hoy = dt.date.today()
+    fin = hoy + dt.timedelta(days=21)
+    out = []
+    for e in emp:
+        try:
+            f = dt.date.fromisoformat(e.get("prox") or "")
+        except ValueError:
+            continue
+        if hoy - dt.timedelta(days=1) <= f <= fin:
+            reg = "co" if e.get("reg") == "colombia" else e.get("reg")
+            out.append({"fecha": f.isoformat(), "s": e.get("s"), "n": CORTOS.get(e.get("s")) or _nombre_corto(e.get("n") or e.get("s")), "region": reg, "cap": e.get("cap")})
+    out.sort(key=lambda x: (x["fecha"], -(x["cap"] or 0)))
+    return out
+
+
 def eventos_dane():
     r = get("https://www.dane.gov.co/index.php/calendario", timeout=(10, 40))
     t = re.sub(r"<[^>]+>", " ", r.text)
@@ -385,7 +443,13 @@ def construir_calendario():
         s = series.get(e.get("serie") or "")
         if s and s["datos"]:
             e["ultimo"] = s["datos"][-1]
-    out = {"v": 1, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "eventos": eventos, "series": series,
+    extra = {}
+    for nombre, fn in (("festivos", festivos), ("resultados", resultados)):
+        try:
+            extra[nombre] = fn(); info[nombre] = len(extra[nombre])
+        except Exception as ex:  # noqa
+            log("calendario", nombre, ex); info[nombre] = f"error: {ex}"[:120]
+    out = {"v": 1, "generado": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "eventos": eventos, "series": series, **extra,
            "nota": "Calendario de FXStreet (dato observado, esperado y anterior) para EE.UU., Zona euro, China, Colombia y emergentes; "
                    "Colombia también con el DANE y el Banco de la República. Sorpresa: positiva o negativa para la economía y los mercados; "
                    "leve (menos de 0,75 desviaciones estándar de sus sorpresas históricas), moderada (hasta 1,75) o fuerte. "
