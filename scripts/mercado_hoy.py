@@ -283,6 +283,10 @@ Reglas:
 - Ignora titulares que no tengan relación con los mercados financieros o la economía.
 - Orden de arriba hacia abajo: escribe los párrafos EXACTAMENTE en el orden de «parrafos» del esquema (primero acciones, luego renta fija y luego monedas; en Global, al final Colombia: TES, luego dólar/peso y por último acciones). La locución y las implicaciones siguen el mismo orden.
 - Si en AGENDA un dato ya tiene «observado», dilo frente a lo «esperado» y con su sorpresa (positiva o negativa, leve, moderada o fuerte).
+- Cada párrafo empieza directo con el contenido: no copies el nombre de la sección ni la instrucción («Acciones de Estados Unidos:», «La región que hace noticia hoy:»).
+- Cada mercado va solo en su párrafo: el dólar/peso colombiano y los TES van en el párrafo de Colombia, no en el de monedas globales.
+- Tasas y bonos: si la tasa sube, el precio de los bonos baja (se desvalorizan); si la tasa baja, los bonos se valorizan. Un dólar/peso que baja es un peso que se fortalece.
+- Si un dato salió «en línea» con lo esperado, no lo presentes como causa de un movimiento.
 - «vigilar»: lo más útil para los próximos días: los eventos de mayor impacto de la AGENDA que aún no salen (con día, hora de Colombia y dato esperado) y riesgos concretos de los titulares. No menciones el VIX: la app lo muestra en vivo.
 - «hoy» es la sesión en curso. Si una cifra de MOVIMIENTOS dice «cierre anterior», preséntala como el cierre de la sesión anterior, no como hoy. Las cifras «futuro, hoy» son los futuros en la preapertura de hoy.
 - No opines sobre si los mercados están baratos o caros, ni sobre el apetito por riesgo, la tendencia o el nivel de riesgo: la app los muestra con sus propios indicadores y horizontes.
