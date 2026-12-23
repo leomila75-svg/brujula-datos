@@ -190,6 +190,24 @@ def ultimo(sym):
     return last, prev, dt.datetime.fromtimestamp(ts, dt.timezone.utc) if ts else None, apertura
 
 
+MON_LOCAL = {"usdcop": "el peso colombiano", "usdmxn": "el peso mexicano", "usdbrl": "el real", "usdcny": "el yuan", "usdjpy": "el yen"}
+
+
+def lectura_mov(ida, tipo, cambio):
+    """Qué significa el movimiento, ya interpretado, para que el texto no confunda tasas con precios ni monedas."""
+    if cambio is None or abs(cambio) < 1e-9:
+        return ""
+    if tipo == "tasa":
+        return " → la tasa sube: los bonos se desvalorizan" if cambio > 0 else " → la tasa baja: los bonos se valorizan"
+    if ida in MON_LOCAL:
+        return f" → {MON_LOCAL[ida]} se {'debilita' if cambio > 0 else 'fortalece'} frente al dólar"
+    if ida in ("eurusd", "gbpusd"):
+        return f" → {'el euro' if ida == 'eurusd' else 'la libra'} {'sube' if cambio > 0 else 'baja'} frente al dólar"
+    if ida == "broad":
+        return f" → el dólar se {'fortalece' if cambio > 0 else 'debilita'} frente a las demás monedas"
+    return ""
+
+
 def cotizaciones():
     """Movimientos con la misma base que la app: índices de EE.UU. en futuros fuera de la sesión de Nueva York,
     ETF con preapertura, y la fecha del dato para no presentar el cierre de ayer como si fuera de hoy."""
@@ -211,12 +229,12 @@ def cotizaciones():
             ap = ape is not None and not base and not viejo and tipo in ("acc", "tasa") and prev
             if tipo == "tasa":  # rendimiento en %: los cambios van en puntos básicos
                 out.append(f"[{ida}] {nm}: {num(last, 2)} %; {etq} {num((last - prev) * 100, 0, True)} pb" + (f" (apertura {num((ape - prev) * 100, 0, True)} pb)" if ap else "")
-                           + f", 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb")
+                           + f", 5 días {num((last - wk) * 100, 0, True)} pb, 1 mes {num((last - mo) * 100, 0, True)} pb" + lectura_mov(ida, tipo, last - prev))
                 ref[ida] = (last - prev) / 100
             else:
                 ch = (last / prev - 1) * 100
                 out.append(f"[{ida or '-'}] {nm}: {num(last, 2)}; {etq} {num(ch, 2, True)} %" + (f" (apertura {num((ape / prev - 1) * 100, 2, True)} %)" if ap else "")
-                           + f", 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %")
+                           + f", 5 días {num((last / wk - 1) * 100, 1, True)} %, 1 mes {num((last / mo - 1) * 100, 1, True)} %" + lectura_mov(ida, tipo, ch))
                 if ida:
                     ref[ida] = round(ch, 3)
         except Exception as e:  # noqa: BLE001
@@ -234,7 +252,9 @@ def tes():
         ks = sorted(b)
         if len(ks) > 22:
             u, a, w, m = b[ks[-1]], b[ks[-2]], b[ks[-6]], b[ks[-22]]
-            out.append(f"[tes10] TES 10 años (BanRep, {ks[-1]}): {num(u, 2)} %; día {num((u - a) * 100, 0, True)} pb, 5 días {num((u - w) * 100, 0, True)} pb, 1 mes {num((u - m) * 100, 0, True)} pb")
+            viejo = ks[-1] < dt.datetime.now(COT).strftime("%Y-%m-%d")
+            out.append(f"[tes10] TES 10 años (BanRep, dato del {ks[-1]}{', NO de hoy: el movimiento de hoy lo da [sen]' if viejo else ''}): {num(u, 2)} %; día {num((u - a) * 100, 0, True)} pb, 5 días {num((u - w) * 100, 0, True)} pb, 1 mes {num((u - m) * 100, 0, True)} pb"
+                       + lectura_mov("tes10", "tasa", u - a).replace("los bonos", "los TES"))
         # v5.3: curva cero cupón 1-5-10 años, pendiente e inflación implícita (pesos menos UVR).
         c1, c5, u5, u10 = bb.get("co1") or {}, bb.get("co5") or {}, (bb.get("uvr5") or {}), (bb.get("uvr10") or {})
         if c1 and c5 and len(ks) > 22:
@@ -286,6 +306,8 @@ def agenda():
         if -1 <= (f - hoy).total_seconds() / 86400 <= hasta and (hasta == 3 or e.get("impacto") == "alto" or (f - hoy).total_seconds() / 86400 <= 3):
             x = {"fecha": f.strftime("%Y-%m-%d %H:%M"), "region": e.get("region"), "evento": e.get("titulo"), "impacto": e.get("impacto"),
                  "esperado": e.get("pronostico"), "anterior": e.get("anterior")}
+            if f <= hoy:
+                x["estado"] = "ya publicado"
             if e.get("observado"):
                 so = e.get("sorpresa") or {}
                 x["observado"] = e["observado"]
@@ -353,6 +375,9 @@ Reglas:
 - Tasas y bonos: si la tasa sube, el precio de los bonos baja (se desvalorizan); si la tasa baja, los bonos se valorizan. Un dólar/peso que baja es un peso que se fortalece.
 - Si un dato salió «en línea» con lo esperado, no lo presentes como causa de un movimiento.
 - Si hoy es viernes, sábado o domingo, «vigilar» destaca los eventos más importantes de la SEMANA SIGUIENTE (con su día), empezando por los de mayor impacto.
+- TES: el movimiento de HOY lo dan los TES más negociados del SEN (línea [sen], con su cambio en pb). Las líneas [tes10] y [tescurva] son de la fecha que indican (el Banco de la República publica con días de rezago): úsalas para el nivel y la forma de la curva, no como el movimiento de hoy.
+- Las flechas «→» de MOVIMIENTOS ya dicen qué significa cada movimiento (qué moneda se fortalece, si los bonos se valorizan o se desvalorizan): respétalas al pie de la letra.
+- En «vigilar» y en el cierre de la locución no incluyas eventos «ya publicados»: solo lo que viene. Para cerrar la locución di «Atentos a…» (no uses «vigile», «vigila» ni «vigilemos»).
 - «vigilar»: lo más útil para los próximos días: los eventos de mayor impacto de la AGENDA que aún no salen (con día, hora de Colombia y dato esperado) y riesgos concretos de los titulares. No menciones el VIX: la app lo muestra en vivo.
 - MOMENTO dice en qué parte del día estás (preapertura, apertura, sesión, cierre o fin de semana). Dilo siempre en el titular o en la primera frase, y en la locución: antes de la apertura («antes de la apertura, los futuros del S&P 500…»), en la primera hora («Wall Street abre al alza…»), en la sesión («a esta hora, el S&P 500 sube 0,6 %, tras abrir al alza…»), después del cierre («el S&P 500 cerró en 6.840 puntos, con un alza de 0,6 %»). Para Europa y Asia, di si la cifra es de su cierre o de su sesión en curso.
 - Cifras: habla de cambios porcentuales (en puntos básicos para las tasas). Da el nivel solo del S&P 500 (una vez); el de otro activo solo si es noticia (máximo histórico, cifra redonda o el mayor o menor nivel en meses); de una tasa (Tesoro, TES, Bund) puedes dar el nivel cuando aporte. No enumeres cifras: elige las que cuentan la historia.
@@ -422,12 +447,20 @@ def titular_coherente(ambito, titular, ref):
     return not ((chg > 0 and baja and not sube) or (chg < 0 and sube and not baja))
 
 
+DIAS_ES = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+MESES_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def fecha_es(d):
+    return f"{DIAS_ES[d.weekday()]} {d.day} de {MESES_ES[d.month - 1]} de {d.year}, {d:%H:%M}"
+
+
 def pedir(ambito, mov, agen, heads, nota=""):
     foco = REGIONES[ambito][0]
     propios = [h for h in heads if h["ambito"] == ambito]
     hs = (propios + [h for h in heads if h["ambito"] == "global"])[:16] if ambito != "global" else propios[:16]
     datos = {
-        "fecha_hora_colombia": dt.datetime.now(COT).strftime("%A %d de %B de %Y, %H:%M"),
+        "fecha_hora_colombia": fecha_es(dt.datetime.now(COT)),
         "MOMENTO": momento()["texto"],
         "enfoque": foco,
         "MOVIMIENTOS": mov,
