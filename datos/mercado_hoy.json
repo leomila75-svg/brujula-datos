@@ -2,283 +2,278 @@
  "v": 2,
  "voz": "ef_dora",
  "global": {
-  "titular": "Inflación en EE.UU. en línea con expectativas, acciones suben y el dólar global sube",
-  "resumen": "El índice S&P 500 subió 0,42% y el Nasdaq 100 0,71% tras datos de inflación en línea con expectativas. El dólar global subió 0,24%.",
+  "titular": "El mercado global se mueve con señales mixtas y ajustes en bonos y divisas",
+  "resumen": "Los mercados globales mostraron variaciones mixtas, con acciones estadounidenses en alza y bonos en subida. El dólar global subió ligeramente, mientras que el peso colombiano se debilitó. En Colombia, los TES se ajustaron y las acciones subieron.",
   "parrafos": [
-   "Acciones de Estados Unidos: El índice S&P 500 subió 0,42% y el Nasdaq 100 0,71%, mientras el Dow Jones subió 0,33%. El movimiento se debe a que la inflación PCE básica estuvo en línea con las expectativas, lo que mantuvo la confianza en la economía.",
-   "Renta fija de Estados Unidos: La tasa del Tesoro a 10 años subió 1 punto básico a 5,02%, lo que refleja una demanda por seguridad en un contexto de incertidumbre.",
-   "Monedas: El dólar global (DXY) subió 0,24%, mientras el euro frente al dólar bajó 0,24%. El yen frente al dólar subió 0,06%, lo que sugiere una menor presión sobre el dólar.",
-   "La región que hace noticia hoy: En Europa, España reportó un PIB de 0,7%, por encima de las expectativas, lo que impulsó el Euro Stoxx 50 1,11%. En Asia, el Nikkei 225 bajó 1,34% por una caída en el sector tecnológico.",
-   "Colombia: Los TES a 10 años subieron 13 puntos básicos a 13,06%, mientras el dólar/peso bajó 1,57% a 3.415,69. Las acciones de Colombia subieron 1,33% a 42,94."
+   "Acciones de Estados Unidos: El S&P 500 subió un 0,57 %, mientras que el Nasdaq 100 subió un 0,87 %. El Dow Jones subió un 0,47 %, acompañando el alza general. El movimiento se debe a una mejora en el ánimo de los inversores y a la expectativa de una posible continuidad en la tendencia alcista.",
+   "Renta fija de Estados Unidos: El Tesoro a 10 años subió 2 puntos básicos, a 5,03 %. La subida se debe a una demanda por parte de los inversores buscando refugio en bonos de alto rendimiento.",
+   "Monedas: El dólar global (DXY) subió un 0,25 %, mientras que el euro frente al dólar bajó un 0,26 %. El peso mexicano se debilitó un 0,36 % frente al dólar, mientras que el real brasileño subió un 0,09 %.",
+   "La región que hace noticia hoy: Europa mostró señales positivas con el PIB de España en alza, mientras que Japón y China mostraron movimientos estables. Las materias primas como el petróleo y el oro mostraron ajustes.",
+   "Colombia: Los TES a 10 años subieron 13 puntos básicos, a 13,06 %. El dólar/peso bajó un 1,68 %, a 3.411,87. Las acciones colombianas subieron un 1,18 %, a 42,87."
   ],
   "implicaciones": [
    {
     "mercado": "acciones",
-    "texto": "Las acciones estadounidenses mantienen su dinámica al alza, apoyadas por datos macroestadísticos en línea con expectativas."
+    "texto": "Las acciones estadounidenses mantienen una tendencia alcista, lo que sugiere una confianza en la economía y en los fundamentales corporativos."
    },
    {
     "mercado": "renta fija",
-    "texto": "La subida de la tasa del Tesoro a 10 años refleja una demanda por seguridad en un contexto de incertidumbre global."
+    "texto": "La subida en los bonos estadounidenses indica una demanda por parte de los inversores buscando seguridad en un entorno incierto."
    },
    {
     "mercado": "monedas",
-    "texto": "El dólar global subió ligeramente, mientras el euro y el yen mostraron movimientos en línea con la dinámica del mercado."
+    "texto": "El dólar global subió ligeramente, mientras que el peso colombiano se debilitó, lo que refleja una presión cambiaria en la región."
    },
    {
     "mercado": "Colombia",
-    "texto": "Los TES subieron por demanda, mientras el dólar/peso bajó, lo que refleja una fortaleza del peso en el corto plazo."
+    "texto": "Los TES se ajustaron al alza, mientras que el dólar/peso se debilitó, lo que indica una presión sobre la moneda local."
    }
   ],
   "vigilar": [
-   "Inflación PCE básica (mensual) en EE.UU., 08:30, esperado 0.2%",
-   "Pedidos de bienes durables en EE.UU., 08:30, esperado -0.6%",
-   "El impacto de la caída del Nikkei 225 en el sector tecnológico"
+   "Inflación PCE básica (mensual) en Estados Unidos, 08:30, esperado 0,2 %",
+   "Pedidos de bienes durables en Estados Unidos, 08:30, esperado -0,6 %",
+   "España · PIB (trimestral), 03:00, esperado 0,6 %"
   ],
   "fuentes": [
    {
     "n": 1,
     "medio": "CNBC",
-    "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "hora": "23/12 10:16"
+    "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+    "hora": "23/12 12:48"
    },
    {
     "n": 2,
+    "medio": "CNBC",
+    "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+    "hora": "23/12 13:50"
+   },
+   {
+    "n": 3,
+    "medio": "CNBC",
+    "titulo": "Stake in Golden State Warriors parent company being sold for about $11 billion valuation",
+    "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+    "hora": "23/12 14:48"
+   },
+   {
+    "n": 4,
     "medio": "CNBC",
     "titulo": "Republicans are losing faith in the economy under Trump, surveys show",
     "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
     "hora": "23/12 10:03"
    },
    {
-    "n": 3,
+    "n": 5,
+    "medio": "CNBC",
+    "titulo": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+    "hora": "23/12 12:54"
+   },
+   {
+    "n": 6,
+    "medio": "CNBC",
+    "titulo": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+    "hora": "23/12 14:49"
+   },
+   {
+    "n": 7,
     "medio": "CNBC",
     "titulo": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
     "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
     "hora": "23/12 08:15"
    },
    {
-    "n": 4,
-    "medio": "CNBC",
-    "titulo": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-    "hora": "23/12 12:36"
-   },
-   {
-    "n": 5,
+    "n": 8,
     "medio": "CNBC",
     "titulo": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
     "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
     "hora": "23/12 11:40"
-   },
-   {
-    "n": 6,
-    "medio": "CNBC",
-    "titulo": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-    "hora": "23/12 08:51"
-   },
-   {
-    "n": 7,
-    "medio": "CNBC",
-    "titulo": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-    "hora": "23/12 12:10"
-   },
-   {
-    "n": 8,
-    "medio": "CNBC",
-    "titulo": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-    "hora": "23/12 11:04"
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "Subió 0,42% por datos de inflación en línea con expectativas",
-    "chg": 0.42
+    "texto": "Subió un 0,57 % por una mejora en el ánimo de los inversores.",
+    "chg": 0.57
    },
    {
     "id": "qqq",
-    "texto": "Subió 0,71% por datos de inflación en línea con expectativas",
-    "chg": 0.71
+    "texto": "Subió un 0,87 % por una mejora en el ánimo de los inversores.",
+    "chg": 0.87
    },
    {
-    "id": "dji",
-    "texto": "Subió 0,33% por datos de inflación en línea con expectativas",
-    "chg": 0.33
+    "id": "dgs10",
+    "texto": "Subió 2 pb por una demanda por parte de los inversores buscando refugio.",
+    "chg": 2.0
    },
    {
-    "id": "ewj",
-    "texto": "Bajó 1,34% por caída en el sector tecnológico",
-    "chg": -1.34
-   },
-   {
-    "id": "eem",
-    "texto": "Bajó 0,19% por caída en el sector tecnológico",
-    "chg": -0.19
-   },
-   {
-    "id": "emxc",
-    "texto": "Bajó 0,24% por caída en el sector tecnológico",
-    "chg": -0.24
-   },
-   {
-    "id": "ilf",
-    "texto": "Subió 0,89% por fortaleza en la región latinoamericana",
-    "chg": 0.89
-   },
-   {
-    "id": "colo",
-    "texto": "Subió 1,33% por fortaleza en el mercado local",
-    "chg": 1.33
+    "id": "broad",
+    "texto": "Subió un 0,25 % por una mejora en el ánimo de los inversores.",
+    "chg": 0.25
    }
   ],
-  "locucion": "Esto es El mercado hoy. El índice S&P 500 subió 0,42% y el Nasdaq 100 0,71%, mientras el Dow Jones subió 0,33%. La inflación en Estados Unidos estuvo en línea con las expectativas, lo que mantuvo la confianza en la economía. El Tesoro a 10 años subió 1 punto básico a 5,02%, lo que refleja una demanda por seguridad. El dólar global subió 0,24%, mientras el euro frente al dólar bajó 0,24%. En Europa, España reportó un PIB de 0,7%, por encima de las expectativas, lo que impulsó el Euro Stoxx 50 1,11%. En Asia, el Nikkei 225 bajó 1,34% por una caída en el sector tecnológico. En Colombia, los TES subieron 13 puntos básicos a 13,06%, mientras el dólar/peso bajó 1,57% a 3.415,69. Las acciones de Colombia subieron 1,33% a 42,94. Vigile la inflación en EE.UU., los pedidos de bienes durables y la caída del Nikkei 225 en el sector tecnológico.",
+  "locucion": "Esto es El mercado hoy. Las acciones estadounidenses subieron, con el S&P 500 en 7.360,03 y un alza del 0,57 %. El Nasdaq 100 subió un 0,87 %, mientras que el Dow Jones subió un 0,47 %. La subida se debe a una mejora en el ánimo de los inversores. Los bonos estadounidenses a 10 años subieron 2 puntos básicos, a 5,03 %. La subida se debe a una demanda por parte de los inversores buscando refugio. El dólar global subió un 0,25 %, mientras que el euro frente al dólar bajó un 0,26 %. El peso mexicano se debilitó un 0,36 %, mientras que el real brasileño subió un 0,09 %. En Europa, el PIB de España subió un 0,7 %, lo que fue una sorpresa positiva. En Colombia, los TES subieron 13 puntos básicos, a 13,06 %. El dólar/peso bajó un 1,68 %, a 3.411,87. Las acciones colombianas subieron un 1,18 %, a 42,87. Vigile la inflación en Estados Unidos y los pedidos de bienes durables. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "spy",
-   "chg": 0.416
+   "chg": 0.573
   },
-  "generado": "2026-12-23T17:58:17Z",
+  "generado": "2026-12-23T20:14:36Z",
   "fuentes_rss": [
-   "AgroLatam",
+   "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
    "EL CEO",
-   "Forbes Centroamérica",
-   "France 24",
    "Investing.com",
-   "Morningstar",
+   "RFI",
    "TradingView",
    "Yahoo",
-   "Yahoo Finanzas"
+   "Yahoo Finanzas",
+   "https://fomoera.com/",
+   "investingLive"
   ],
-  "seg_audio": 60.7,
-  "seg": 916.8
+  "seg_audio": 65.0,
+  "seg": 957.0
  },
  "us": {
-  "titular": "Inflación caliente y datos mixtos impulsan volatilidad en acciones y bonos",
-  "resumen": "El mercado mostró volatilidad tras datos de inflación y ajustes en tasas. El Nasdaq 100 subió, mientras que el S&P 500 y el Dow Jones se fortalecieron. El Tesoro a 10 años subió, y el dólar se debilitó frente al euro.",
+  "titular": "El dólar sube por datos económicos fuertes de Estados Unidos",
+  "resumen": "El índice S&P 500 y el Nasdaq 100 subieron por una mejoría en la inflación y datos económicos sólidos. El dólar subió tras un informe de inflación más débil de lo esperado. Los bonos estadounidenses subieron de precio por una subida en las tasas.",
   "parrafos": [
-   "Acciones: El Nasdaq 100 subió 0,68 %, mientras que el S&P 500 y el Dow Jones ganaron 0,39 % y 0,31 %, respectivamente. El índice de emergentes bajó ligeramente, mientras que el índice latinoamericano subió 0,81 %. El movimiento se acompañó de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-   "Renta fija: El Tesoro a 10 años subió 1 punto básico, alcanzando 5,02 %. La subida se debió a la inflación elevada y a la expectativa de una posible subida de tasas por parte de la Reserva Federal. Los bonos se desvalorizaron al subir las tasas.",
-   "Dólar: El DXY subió 0,24 %, mientras que el euro/dólar bajó 0,24 %. El dólar/peso colombiano cayó 1,61 %, reflejando una fortaleza del peso frente al dólar."
+   "Acciones: El S&P 500 subió un 0,57 %, mientras que el Nasdaq 100 subió un 0,87 %. El Dow Jones también subió un 0,47 %, acompañando el alza general. Los datos de inflación PCE básicos y anuales mostraron una inflación más baja de lo esperado, lo que generó expectativas sobre una posible pausa en las subidas de tasas. El Nasdaq 100 también fue impulsado por un repunte en acciones tecnológicas y por la compra de acciones de Eni S.p.A.",
+   "Renta fija: El Tesoro a 10 años subió 2 puntos básicos, alcanzando un 5,03 %. La subida de las tasas fue impulsada por la inflación más baja de lo esperado, lo que generó expectativas sobre una posible pausa en las subidas de tasas. Los bonos europeos también subieron de precio por la subida de las tasas estadounidenses.",
+   "Dólar: El DXY subió un 0,26 %, mientras que el euro/dólar bajó un 0,26 %. La subida del dólar fue impulsada por una mejoría en la inflación estadounidense y por una expectativa de pausa en las subidas de tasas."
   ],
   "implicaciones": [
    {
-    "mercado": "acciones",
-    "texto": "La volatilidad persiste debido a la incertidumbre sobre la política monetaria y la inflación."
+    "mercado": "Acciones",
+    "texto": "El alza en el S&P 500 y el Nasdaq 100 refleja una mejora en el entorno económico y una posible pausa en las subidas de tasas."
    },
    {
-    "mercado": "renta fija",
-    "texto": "Las tasas subieron, lo que afecta negativamente el valor de los bonos."
+    "mercado": "Renta fija",
+    "texto": "La subida en las tasas del Tesoro a 10 años indica una expectativa de continuidad en la política monetaria restrictiva de la Reserva Federal."
    },
    {
-    "mercado": "monedas",
-    "texto": "El dólar se debilitó frente al euro y el peso colombiano se fortaleció."
+    "mercado": "Monedas",
+    "texto": "La subida del dólar refleja una mejora en la inflación estadounidense y una expectativa de pausa en las subidas de tasas."
    },
    {
-    "mercado": "tes",
-    "texto": "Los TES subieron, lo que indica una demanda por seguridad en un contexto de incertidumbre."
-   },
-   {
-    "mercado": "dólar/peso",
-    "texto": "El peso colombiano se fortaleció frente al dólar, lo que puede beneficiar a los inversores locales."
-   },
-   {
-    "mercado": "acciones",
-    "texto": "El índice de emergentes mostró una caída moderada, mientras que el índice latinoamericano se fortaleció."
+    "mercado": "Colombia",
+    "texto": "El peso colombiano bajó un 1,68 % frente al dólar, lo que refleja una presión cambiaria por la fortaleza del dólar."
    }
   ],
   "vigilar": [
-   "Inflación PCE básica (mensual) en Estados Unidos, 08:30, esperado 0.2%, actualizado en línea.",
-   "Pedidos de bienes durables en Estados Unidos, 08:30, esperado -0.6%, actualizado con sorpresa negativa moderada.",
-   "Solicitudes iniciales de subsidio por desempleo en Estados Unidos, 08:30, esperado 190, actualizado con sorpresa positiva moderada."
+   "Inflación PCE básica (mensual) en Estados Unidos, 08:30, esperado 0,2 %",
+   "Pedidos de bienes durables en Estados Unidos, 08:30, esperado -0,6 %",
+   "Solicitudes iniciales de subsidio por desempleo en Estados Unidos, 08:30, esperado 190"
   ],
   "fuentes": [
    {
-    "n": 1,
-    "medio": "CNBC",
-    "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "hora": "23/12 10:16"
+    "n": 60,
+    "medio": "Yahoo! Finance Canada",
+    "titulo": "S&P 500 (^GSPC) Charts, Data & News - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81dlEyYzk0cXJLODkyM3FNMlQwOWlLWmc3VHhUSUl5ZWNBdFg0Vm9LVnpMb0s0VjJtMTlFZXN2dXZ0eVRWLURta3VKZE55YjVMZmVQRmp3?oc=5",
+    "hora": "23/12 10:23"
    },
    {
-    "n": 2,
-    "medio": "CNBC",
-    "titulo": "Republicans are losing faith in the economy under Trump, surveys show",
-    "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+    "n": 61,
+    "medio": "Reuters",
+    "titulo": "Wall Street, dollar higher after US inflation report as AI doubts linger",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+    "hora": "23/12 10:09"
+   },
+   {
+    "n": 62,
+    "medio": "WSJ",
+    "titulo": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5",
     "hora": "23/12 10:03"
    },
    {
-    "n": 3,
-    "medio": "CNBC",
-    "titulo": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
-    "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-    "hora": "23/12 08:15"
+    "n": 63,
+    "medio": "Nasdaq",
+    "titulo": "Eni S.p.A. Acquires 6,715,754 Treasury Shares for 154,999,929.78 euro",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkpfSkctdTg4TDZYUDdsNUZNa2FRLVFyRWpNQlhoZ3JQMEhVNW85d1BicDFOR1h4TE9rVFEzWXdDUXFySk1yU216SkR4OVl5X0hsR3p5VWI3Qjlrb2dpeHZrSGZ4RnJJa1N6X2JLbktYSzR6czBLZUxnbmpYSklaY0poeHJWM0dMSG1ZaXdCQWNXTDg?oc=5",
+    "hora": "23/12 12:09"
    },
    {
-    "n": 4,
-    "medio": "CNBC",
-    "titulo": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-    "hora": "23/12 12:36"
+    "n": 64,
+    "medio": "CME Group",
+    "titulo": "Nasdaq-100 futures snapped 4-day streak on export concerns.",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2Z3LUV2T3p3Uk5IekZ2SHJLeDlBY2tOU1l1MlkxSXVaa09nZHRXdlZDN3hDdmN0NUhjRFBDakM1a0h1VFhpRTl0ZHcxckdkdkdBSy1PZkh0dkNvQTgwbnBsNEhlWkx0ZmJJYl9YNlM2dnNfYThjMTFPdzIxa0VaTXhPWlZfNklnNi1BbVdZS0p1TVBMMTRCMEZVZEJOb0ZFRDdLSHdOY2o5VTQyNGJ0WA?oc=5",
+    "hora": "23/12 06:20"
+   },
+   {
+    "n": 65,
+    "medio": "Forbes",
+    "titulo": "Bitcoin Treasury Companies 2027: Forced Selling, Mergers, Risks",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYS1PNWZBOWN0X2FiSEREWnJpOTRKZGVSVGV5b0o3Sld6bFgwUjd3VWhETGo1SEoyQVozdXlPZEp0bWxuZkxtRVZsR0JGQ1N1cFJxU1RJT25ic3EzcHIwUjB0VFdnMnhHR0pubTBCNHN0ZlZVZ3c0UDloZDY4U0pEcTU0R2pnMXJIZFBOV3IzZFBzU2wwRXM2N0NEcnhoQk1DNVlfcjJTaGtFZmpaSDFLZTZXSQ?oc=5",
+    "hora": "23/12 13:45"
+   },
+   {
+    "n": 66,
+    "medio": "Nasdaq",
+    "titulo": "ClearOne, Inc. Receives Nasdaq Hearings Panel Decision Regarding Continued Listing",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDhWU0NoVUtRLWxOT3JZalJPT3dlcl90ZnpxVEkzck55dHhpczRPNllvMk95Qngwb2hIelF0LVpxeGQyU09DMnMyMDZlQlNSaHo1YzM0RVItRlVaeXhaMXUwMWx3TTZubkhjZ3N2cEFtQmZMNHBtbXluMDhlem82bU1rcUR1RXBOS3duLWJKbVdRZTJPdUl4WDN4R2I4MU9qZjdRdks0R2hLY1p5MTBMSnNR?oc=5",
+    "hora": "23/12 09:18"
+   },
+   {
+    "n": 67,
+    "medio": "Forbes",
+    "titulo": "Treasury Rates Today: December 22, 2026",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
+    "hora": "23/12 08:53"
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "Subió 0,39 % por un movimiento acompañado de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-    "chg": 0.39
+    "texto": "subió un 0,57 % por una mejora en la inflación y datos económicos sólidos",
+    "chg": 0.57
    },
    {
     "id": "qqq",
-    "texto": "Subió 0,68 % por un movimiento acompañado de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-    "chg": 0.68
+    "texto": "subió un 0,87 % por una mejora en la inflación y datos económicos sólidos",
+    "chg": 0.87
    },
    {
     "id": "dji",
-    "texto": "Subió 0,31 % por un movimiento acompañado de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-    "chg": 0.31
+    "texto": "subió un 0,47 % por una mejora en la inflación y datos económicos sólidos",
+    "chg": 0.47
    },
    {
     "id": "dgs10",
-    "texto": "Subió 1 punto básico por la inflación elevada y la expectativa de una posible subida de tasas por parte de la Reserva Federal.",
-    "chg": 1.0
+    "texto": "subió 2 pb por una mejora en la inflación y datos económicos sólidos",
+    "chg": 2.0
    },
    {
     "id": "broad",
-    "texto": "Subió 0,24 % por un movimiento acompañado de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-    "chg": 0.24
+    "texto": "subió un 0,26 % por una mejora en la inflación y datos económicos sólidos",
+    "chg": 0.26
    },
    {
     "id": "usdcop",
-    "texto": "Bajó 1,61 % por un movimiento acompañado de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-    "chg": -1.61
+    "texto": "bajó un 1,68 % por la fortaleza del dólar",
+    "chg": -1.68
    },
    {
-    "id": "eem",
-    "texto": "Bajó 0,21 % por un movimiento acompañado de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-    "chg": -0.21
-   },
-   {
-    "id": "emxc",
-    "texto": "Bajó 0,24 % por un movimiento acompañado de ajustes en datos de inflación y expectativas sobre la política monetaria.",
-    "chg": -0.24
+    "id": "eurusd",
+    "texto": "bajó un 0,26 % por la fortaleza del dólar",
+    "chg": -0.26
    }
   ],
-  "locucion": "Esto es El mercado hoy. El Nasdaq 100 subió 0,68 %, mientras que el S&P 500 y el Dow Jones ganaron 0,39 % y 0,31 %, respectivamente. El índice de emergentes bajó ligeramente, mientras que el índice latinoamericano se fortaleció. El Tesoro a 10 años subió 1 punto básico, alcanzando 5,02 %. La subida se debió a la inflación elevada y a la expectativa de una posible subida de tasas por parte de la Reserva Federal. Los bonos se desvalorizaron al subir las tasas. El DXY subió 0,24 %, mientras que el euro/dólar bajó 0,24 %. El dólar/peso colombiano cayó 1,61 %, reflejando una fortaleza del peso frente al dólar. Los TES subieron, lo que indica una demanda por seguridad en un contexto de incertidumbre. El peso colombiano se fortaleció frente al dólar, lo que puede beneficiar a los inversores locales. La volatilidad persiste debido a la incertidumbre sobre la política monetaria y la inflación. Vigile los datos de inflación y las expectativas sobre la política monetaria en Estados Unidos. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. El índice S&P 500 subió un 0,57 %, mientras que el Nasdaq 100 subió un 0,87 %. El Dow Jones también subió un 0,47 %. La subida fue impulsada por una mejora en la inflación y datos económicos sólidos. El Tesoro a 10 años subió 2 puntos básicos, alcanzando un 5,03 %. La subida de las tasas fue impulsada por una mejora en la inflación. El dólar subió un 0,26 %, mientras que el euro/dólar bajó un 0,26 %. La subida del dólar refleja una mejora en la inflación estadounidense. El peso colombiano bajó un 1,68 % frente al dólar. Los bonos estadounidenses subieron de precio por una subida en las tasas. En Colombia, el peso colombiano sigue bajo presión por la fortaleza del dólar. Vigile los datos de inflación y pedidos de bienes durables en Estados Unidos. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "spy",
-   "chg": 0.392
+   "chg": 0.572
   },
-  "generado": "2026-12-23T17:58:25Z",
+  "generado": "2026-12-23T20:11:46Z",
   "fuentes_rss": [
-   "AgroLatam",
+   "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
@@ -286,187 +281,190 @@
    "CNBC",
    "EL CEO",
    "Forbes",
-   "Forbes Centroamérica",
-   "France 24",
    "Investing.com",
-   "Morningstar",
    "Nasdaq",
+   "RFI",
+   "Reuters",
+   "Sports Betting Dime",
    "TradingView",
    "WSJ",
    "Yahoo",
    "Yahoo Finanzas",
-   "www.stonex.com"
+   "Yahoo! Finance Canada",
+   "https://fomoera.com/",
+   "investingLive"
   ],
-  "seg_audio": 68.3,
-  "seg": 935.7
+  "seg_audio": 53.1,
+  "seg": 854.5
  },
  "eu": {
-  "titular": "Bajón en el oro y el cobre por presiones de oferta y demanda",
-  "resumen": "El oro y el cobre cerraron con pérdidas por presiones de oferta y demanda. El oro bajó un 0,3% y el cobre subió un 0,04%.",
+  "titular": "Bajada del petróleo impulsa acciones europeas y bonos",
+  "resumen": "El Euro Stoxx 50 subió 1,11% impulsado por la caída del petróleo y expectativas sobre políticas comerciales. Los bonos europeos subieron en rendimiento por presiones inflacionarias. El dólar se debilitó frente al euro.",
   "parrafos": [
-   "Acciones: Euro Stoxx 50 y bolsas europeas.",
-   "Renta fija: bono alemán a 10 años (Bund) y el Banco Central Europeo.",
-   "Moneda: euro frente al dólar (y la libra si fue relevante)."
+   "Acciones: Euro Stoxx 50 y bolsas europeas subieron por la caída del petróleo y expectativas sobre políticas comerciales.",
+   "Renta fija: Los bonos europeos subieron en rendimiento por presiones inflacionarias y ajustes en la política monetaria.",
+   "Moneda: El euro se fortaleció frente al dólar y la libra, mientras el dólar/peso colombiano cayó 1,77%."
   ],
   "implicaciones": [
    {
-    "mercado": "Acciones",
-    "texto": "El Euro Stoxx 50 subió un 1,11% impulsado por la caída del petróleo y el apoyo de Trump a las restricciones de chips a China."
+    "mercado": "acciones",
+    "texto": "El impulso del petróleo y expectativas sobre políticas comerciales mantienen la dinámica alcista en Europa."
    },
    {
-    "mercado": "Renta fija",
-    "texto": "Los bonos europeos subieron en precio por la caída de las tasas de interés en EE.UU. y la expectativa de una reunión del BCE."
+    "mercado": "renta fija",
+    "texto": "La subida de rendimiento en los bonos europeos refleja una presión inflacionaria persistente y ajustes en la política monetaria."
    },
    {
-    "mercado": "Moneda",
-    "texto": "El euro bajó frente al dólar un 0,24% por la expectativa de una reunión del BCE y la caída del petróleo."
+    "mercado": "monedas",
+    "texto": "El euro se fortaleció frente al dólar y la libra, mientras el dólar/peso colombiano cayó por una mejora en la demanda interna."
    },
    {
-    "mercado": "Colombia",
-    "texto": "El peso colombiano se debilitó un 1,50% frente al dólar por la caída del petróleo y la expectativa de una reunión del BCE."
+    "mercado": "tes",
+    "texto": "Los TES subieron en rendimiento por una presión inflacionaria y ajustes en la política monetaria."
+   },
+   {
+    "mercado": "dólar/peso",
+    "texto": "El peso colombiano se fortaleció frente al dólar por una mejora en la demanda interna y una presión inflacionaria."
+   },
+   {
+    "mercado": "acciones",
+    "texto": "Las acciones de Colombia subieron 1,18% por una mejora en la demanda interna y una presión inflacionaria."
    }
   ],
   "vigilar": [
-   "2026-12-23 08:30, EE.UU., Inflación PCE básica (mensual), esperado 0.2%",
-   "2026-12-23 08:30, EE.UU., Inflación PCE básica (anual), esperado 3.4%",
-   "2026-12-23 08:30, EE.UU., Pedidos de bienes durables, esperado -0.6%"
+   "Inflación PCE básica (mensual) en EE.UU., 08:30, esperado 0.2%",
+   "Pedidos de bienes durables en EE.UU., 08:30, esperado -0.6%",
+   "PIB (trimestral anualizado) en EE.UU., 08:30, esperado 4.3%"
   ],
   "fuentes": [
    {
-    "n": 67,
+    "n": 70,
     "medio": "Bloomberg.com",
     "titulo": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEh3TUVWS2hCUGEzVHBtY25UTDVKX2RnOGcxZUlUOHpfX3hHTmxVUk51dG9acjdRVlF4empETHVIbnhrRW5oODgzaXh6M01kR1U2OVpMOG1PQUdULV9od3Z4azdCY2h2UTNURmI1X0E5U2I1LWsyYy0xMmFyanc4MlVNWm5laDAyZ1plT3NRQlE2ZHBjWVgwZkVWV21ieDZjUGhDc0RNajRWRnVCeHVQWkJfWQ?oc=5",
     "hora": "23/12 11:46"
    },
    {
-    "n": 68,
+    "n": 71,
     "medio": "Euronews.com",
     "titulo": "European stocks rise as Trump weighs veto of China chip curbs",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFkzXzZ6bVoxa3dvYl90RWVYZWpFU2NxLXhBUnZ1MnBzRmpJemlaNUR1VmVyU2JtUHpVVkdaakJRd01oMlJaMm9VeDZwTWNEUHJublFFM3FNUEhhUE1RQTZDaF9CRndLOXpZT1I5XzRvRDBnXzRFRXB4RldmUmdZVkZMZXJrWl81ZXR2R3hZdjlkYzFvZjhkLXVZeEJuZjVvWmo5VWdqOFU4c1B4?oc=5",
     "hora": "23/12 07:15"
    },
    {
-    "n": 69,
+    "n": 72,
     "medio": "China Labour Bulletin",
     "titulo": "Euro zone bond yields rise as European stocks shrug off AI doubts",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkc1XzQ2ajFFQVpGZlhXVmY0am1RZFZNc2V5OV9vSG5ZOEU4ZklORkVYSFVta0NnUVVITHlMU2k4dzhWWUJkT2tJVXoyUXJQVXFuYzFqNWhQQ00tMnNOeFlpLW9RQll2NF8tbHdHSkRnNUxfNkhHRXJsRnRIV0NfejY2dlRnVXl4Q2JUWVZYZlBJX0RPeGh0ejcwZTBxSFE?oc=5",
     "hora": "23/12 07:55"
    },
    {
-    "n": 70,
+    "n": 73,
     "medio": "Ledger Insights",
     "titulo": "ECB paper argues tokenized deposits are deposits, but some EU supervisors are not so sure",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlRNZmZTYm9xUlZlSVk5MWFjOFQwV1RRQVpCYWI0YWpRem9hRl80M0hXZ21WLTFwMGE2SjhkTGNhdW5TZ3IzeWRfVDI3WEhVQzA3N3FHOWhoRjF6a3RhdWw2TzNab0d4WUowUndHbHVzLTlOTmktQkJFcjNpT1pBS2puT2hpSXJSQ1FKaHc1WjgyLW5pY0FxbTVtUlNZUThOMmZLNXNyNWRTNGIydTRmQ1Q5Q0lkSmdNTXh3aQ?oc=5",
     "hora": "23/12 10:39"
    },
    {
-    "n": 71,
+    "n": 74,
     "medio": "Kiosk Marketplace",
     "titulo": "An ECB supervisor’s advice: keep some cash at home",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3VzM0h4Y1A5Y3RKUzBCanBINC1qdjJnTDlmNWtYS1d5eDJiT21SMDZxSVJDc25QZGxvbWlrbnM4aGZaRlc1RE94VlZQclRvRHlCX25LMlh2ZDI0a0c0VHF0dXMzMzU3TGhLd2J2UERKc1JsVjIwZzY2N3JpMDFWWG9iVEdMRUlZd1prbmliX1huQQ?oc=5",
     "hora": "23/12 11:07"
    },
    {
-    "n": 72,
-    "medio": "Türkiye Today",
-    "titulo": "ECB warns cyberattacks could make physical cash essential for payments",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVFzUVVpcHd2OFJSQnFLeE1lbmtpQmkxeHRqTUdXRFh2YmZydlZDcmNsR28wczhPdmNCSWVjLXQ1MHF2dl9NWWNkYWVfVWNVWjhZSW51X2R2eV80Ty1TNy1xSWZ3Mm5tMjExcHdiS1h3WXoyTVE3c0tPWTE1Vi1uMHdVclgtX0g5MzV6NVdaZHl4M29XNFJXUXJ4YmxrcjVYaW0tWjBVbjF6OVFFN01ndVQ5WS1UNnM?oc=5",
-    "hora": "23/12 08:21"
+    "n": 75,
+    "medio": "Yahoo Finance UK",
+    "titulo": "iShares Core EURO STOXX 50 ETF EUR Acc (SXRT.DE) Seasonal returns chart",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9scEpXYnRGWHBZLTR3Y2xmZ1NkeDJpOE9za2ZmdmZrcjYtWllDa19PaWF0THgtVzJVeDRkNGFiNE9YLThhR0psUDFjbzNEM0dGRXFqTklwRXZmTGVmM3NHVkR1aldUUQ?oc=5",
+    "hora": "23/12 11:24"
    },
    {
-    "n": 73,
+    "n": 76,
     "medio": "Finimize",
     "titulo": "European Stocks Edged Higher In US Trading",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44eFFhSlVzRzVyTmZPUlZKVUhHNXc1UzQ2b19QVGRHM0lZWFZqckhVeGRiMjloMkJTcXFZcHM4c3FRQkJwS2FWZGNvNkRNZWxSRTRNOEs3WkhHZ0Myb0M2Y2pWMHhkUjJzNWwwOWlXeVVYRWc1a3NHeFhNOA?oc=5",
     "hora": "23/12 11:27"
    },
    {
-    "n": 74,
-    "medio": "Investing.com",
-    "titulo": "European stocks inch higher as oil price slide lifts travel stocks",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDBlSUNoaktoWVhSZGpNSkRlMnV5QmhIaUwzc0VQbkE4RklYSzAtT01mRTROMkRrc3h2OTJ6MVJsOC1iUkd5akk2NElrWk1jMTBLa2NHWHJoa095TFR5WEZMakdXS3pWQk1OQ0J0VXppNnZtUEJXTnBpU2FTZndiLUMyRjdJYVpLelFrWTUtWTZ1N3c3Ym5Yc0p3bUpsUk1TOThGOUJVd3NfaUFGTmZZVG5iT1cxWWxJN3dpcEVWVzQ?oc=5",
-    "hora": "23/12 10:22"
+    "n": 77,
+    "medio": "Türkiye Today",
+    "titulo": "ECB warns cyberattacks could make physical cash essential for payments",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVFzUVVpcHd2OFJSQnFLeE1lbmtpQmkxeHRqTUdXRFh2YmZydlZDcmNsR28wczhPdmNCSWVjLXQ1MHF2dl9NWWNkYWVfVWNVWjhZSW51X2R2eV80Ty1TNy1xSWZ3Mm5tMjExcHdiS1h3WXoyTVE3c0tPWTE1Vi1uMHdVclgtX0g5MzV6NVdaZHl4M29XNFJXUXJ4YmxrcjVYaW0tWjBVbjF6OVFFN01ndVQ5WS1UNnM?oc=5",
+    "hora": "23/12 08:21"
    }
   ],
   "porque": [
    {
     "id": "ezu",
-    "texto": "El Euro Stoxx 50 subió un 1,11% por la caída del petróleo y el apoyo de Trump a las restricciones de chips a China.",
+    "texto": "Subió 1,11% por la caída del petróleo y expectativas sobre políticas comerciales.",
     "chg": 1.11
    },
    {
     "id": "dgs10",
-    "texto": "El bono alemán a 10 años subió un punto básico por la caída de las tasas de interés en EE.UU. y la expectativa de una reunión del BCE.",
-    "chg": 1.0
-   },
-   {
-    "id": "usdcop",
-    "texto": "El dólar/peso colombiano bajó un 1,50% por la caída del petróleo y la expectativa de una reunión del BCE.",
-    "chg": -1.5
+    "texto": "Subió 2 puntos básicos por presiones inflacionarias y ajustes en la política monetaria.",
+    "chg": 2.0
    },
    {
     "id": "eurusd",
-    "texto": "El euro/dólar bajó un 0,24% por la expectativa de una reunión del BCE y la caída del petróleo.",
-    "chg": -0.24
+    "texto": "Bajó 0,28% por el fortalecimiento del euro frente al dólar.",
+    "chg": -0.28
    },
    {
-    "id": "brent",
-    "texto": "El petróleo Brent bajó un 2,96% por la caída de la demanda y la expectativa de una reunión del BCE.",
-    "chg": -2.96
+    "id": "usdcop",
+    "texto": "Bajó 1,77% por una mejora en la demanda interna y una presión inflacionaria.",
+    "chg": -1.77
    },
    {
-    "id": "copper",
-    "texto": "El cobre subió un 0,04% por la caída de la demanda y la expectativa de una reunión del BCE.",
-    "chg": 0.04
+    "id": "colo",
+    "texto": "Subió 1,18% por una mejora en la demanda interna y una presión inflacionaria.",
+    "chg": 1.18
    }
   ],
-  "locucion": "Esto es El mercado hoy. El Euro Stoxx 50 subió un 1,11% impulsado por la caída del petróleo y el apoyo de Trump a las restricciones de chips a China. El oro bajó un 0,3% y el cobre subió un 0,04% por presiones de oferta y demanda. El bono alemán a 10 años subió un punto básico por la caída de las tasas de interés en EE.UU. y la expectativa de una reunión del BCE. El euro/dólar bajó un 0,24% por la expectativa de una reunión del BCE y la caída del petróleo. El dólar/peso colombiano bajó un 1,50% por la caída del petróleo y la expectativa de una reunión del BCE. El petróleo Brent bajó un 2,96% por la caída de la demanda y la expectativa de una reunión del BCE. El oro bajó un 0,28% y el cobre subió un 0,04% por presiones de oferta y demanda. El TES 10 años subió un 13 puntos básicos por la caída de las tasas de interés en EE.UU. y la expectativa de una reunión del BCE. Vigile la inflación en EE.UU. y los pedidos de bienes durables. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. El Euro Stoxx 50 subió 1,11% impulsado por la caída del petróleo y expectativas sobre políticas comerciales. Los bonos europeos subieron en rendimiento por presiones inflacionarias. El euro se fortaleció frente al dólar y la libra, mientras el dólar/peso colombiano cayó 1,77%. Los TES subieron en rendimiento por una presión inflacionaria y ajustes en la política monetaria. Las acciones de Colombia subieron 1,18% por una mejora en la demanda interna. En Estados Unidos, la inflación PCE básica (mensual) salió en línea con lo esperado, lo que no afectó el mercado. Los pedidos de bienes durables bajaron más de lo esperado, lo que podría impactar la dinámica económica. El PIB (trimestral anualizado) salió en línea con lo esperado. Los inversores deben vigilar estos datos y la evolución de la inflación en los próximos días.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "ezu",
    "chg": 1.109
   },
-  "generado": "2026-12-23T17:57:08Z",
+  "generado": "2026-12-23T19:52:34Z",
   "fuentes_rss": [
-   "AgroLatam",
+   "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "Bolsa Digital",
    "CNBC",
+   "Canal Sur",
    "China Labour Bulletin",
    "Demócrata",
-   "Diario AS",
    "Diario Público",
    "Diario Socialista",
-   "ECB Publishing, Inc.",
    "EL CEO",
-   "EL PAÍS English",
    "El Boletín",
-   "El Economista",
    "Euronews.com",
    "Finimize",
-   "Forbes Centroamérica",
-   "Forex.com",
-   "France 24",
+   "Instagram",
    "Investing.com",
    "Kiosk Marketplace",
    "Ledger Insights",
-   "MarketScreener España",
-   "Morningstar",
    "Notimérica",
+   "RFI",
+   "The Irish Times",
    "TradingView",
    "Türkiye Today",
    "Yahoo",
-   "Yahoo Finanzas"
+   "Yahoo Finance UK",
+   "Yahoo Finanzas",
+   "fomoera.com",
+   "investingLive"
   ],
-  "seg_audio": 61.3,
-  "seg": 811.4
+  "seg_audio": 51.2,
+  "seg": 718.3
  },
  "cn": {
-  "titular": "China avanza en políticas económicas, mientras mercados globales muestran variaciones moderadas",
-  "resumen": "El mercado global mostró variaciones moderadas, con acciones estadounidenses en alza y emergentes en baja. En China, el índice MCHI subió ligeramente, mientras que el Banco Popular de China ajustó la tasa del yuan. El dólar/peso colombiano cayó, lo que fortalece al peso.",
+  "titular": "China impulsa innovación tecnológica y ajusta políticas monetarias",
+  "resumen": "El mercado chino muestra signos de estabilidad, mientras el Banco Popular de China ajusta su política monetaria. El dólar y el yuan muestran fluctuaciones que impactan el comercio internacional.",
   "parrafos": [
    "Acciones chinas (MCHI y bolsas de China).",
    "Renta fija y política monetaria: bonos chinos y el Banco Popular de China.",
@@ -475,61 +473,40 @@
   "implicaciones": [
    {
     "mercado": "Acciones",
-    "texto": "Las acciones estadounidenses subieron, mientras que las emergentes y el índice de Japón bajaron. Las acciones chinas mostraron una ligera subida."
+    "texto": "El índice MCHI subió un 0,30 %, acompañando el alza general de las acciones globales, mientras que el Nikkei 225 cayó un 1,34 % por caídas en sectores tecnológicos."
    },
    {
     "mercado": "Renta fija",
-    "texto": "Los bonos estadounidenses subieron, lo que indica una expectativa de subida en las tasas. En China, los bonos se valorizaron con ajustes de política monetaria."
+    "texto": "Los bonos chinos se mantuvieron estables, mientras el Banco Popular de China ajustó su tasa de referencia, lo que podría influir en la política monetaria regional."
    },
    {
     "mercado": "Monedas",
-    "texto": "El dólar/peso colombiano cayó, fortaleciendo al peso. El yuan se mantuvo estable frente al dólar, lo que afecta el comercio internacional."
+    "texto": "El yuan se depreció ligeramente frente al dólar, lo que podría afectar el comercio internacional y la demanda de materias primas."
    },
    {
     "mercado": "Colombia",
-    "texto": "El índice COLO subió, lo que refleja una mejora en el mercado local. Los TES mostraron una ligera caída en sus tasas."
+    "texto": "El peso colombiano se debilitó un 1,77 % frente al dólar, lo que podría presionar la inflación y afectar la competitividad exportadora."
    }
   ],
   "vigilar": [
-   "Inflación PCE básica (mensual) en Estados Unidos, 08:30, esperado 0.2%",
-   "Pedidos de bienes durables en Estados Unidos, 08:30, esperado -0.6%",
-   "Inflación PCE (anual) en Estados Unidos, 08:30, esperado 3.7%"
+   "Inflación PCE básica (mensual) en EE.UU., 08:30, esperado 0,2 %",
+   "Pedidos de bienes durables en EE.UU., 08:30, esperado -0,6 %",
+   "‘New Cold War’ en AI entre EE.UU. y China, según titulares"
   ],
   "fuentes": [
    {
-    "n": 91,
-    "medio": "Bloomberg.com",
-    "titulo": "Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0VhWGM0MkJmSHpEZkVGQ3RvSHA1NlVmMFFydERXTXdIWEZ0WjJidGhnNURoaURWYURTSDVRcTkyaE5IUnV6bkhhYjF4aWVsRXVsbEk1RWRReHRGU0UxR2hvaHNGcVZRT1JKZjJ5a2hEX0EyTExyblEtODJzU3hBOG8yYk5oS01wcGh6TG12alAzV2huY1pySHNEanRFelVZdEVaY0l5Z3IxV1hyWGJsaktuS0M?oc=5",
-    "hora": "23/12 04:36"
-   },
-   {
-    "n": 92,
+    "n": 94,
     "medio": "The Decoder",
     "titulo": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd1duREFrVVlqcmx6azFFMk5FLU9XOGNxZ0VfWlhSQzZ5bE5fUjVPdnhYXzZVYmhoYkFiNjB1NzJVOGpLRlQyRkxHUk5mOXgtVy1Pci14c2dPZUR3Vkl0b0RPZ3h2aG1QSXF3RVhicTdpVmd2WlRlMENIVjhZYmR4TnJ0ODBVNXltOG1HWkdpaE1Vck1MbGZaNlF2SnVKa2NNLVNMRi02ZVcta2hPeFBhdU44ei05SFFZZ2c?oc=5",
     "hora": "23/12 07:10"
    },
    {
-    "n": 93,
-    "medio": "Yahoo! Finance Canada",
-    "titulo": "HANG SENG INDEX (^HSI) Charts, Data & News - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55Skp3dFFpR29zQVMwWEY4MVY4WlA3UmZDZm9udFN4eFNOZW5Wa01FWUJKdHZHLUNPdHZRWEN5c09SbEVXM1VLbE50b1Y1dlJzVEY1TQ?oc=5",
-    "hora": "22/12 22:45"
-   },
-   {
-    "n": 94,
-    "medio": "South China Morning Post",
-    "titulo": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
-    "hora": "23/12 09:00"
-   },
-   {
     "n": 95,
-    "medio": "Dealroom",
-    "titulo": "Huayuan Optoelectronics raises tens of millions of yuan in early VC round",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbHNydC1jc2dreFI5ejBaTlBLVy1PTUt4WktHdkRrZ3plSnV6cXZMSUJXVTBDd0EwenZmVWVfTHdPNUFVUldaX2NlY3pXUUhrNzI4Mm9yZGRFNHhYUmVhczUyRWViZUNVaGlvQlE1Uk00T2p5US13dmo3Q1JZZzBQTHRZNXo3aEY1X0VmeEpoMzcwV2RlUWluM3czbFpYY3hSUng1UEVjTmlrenc?oc=5",
-    "hora": "23/12 07:17"
+    "medio": "Bloomberg.com",
+    "titulo": "Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0VhWGM0MkJmSHpEZkVGQ3RvSHA1NlVmMFFydERXTXdIWEZ0WjJidGhnNURoaURWYURTSDVRcTkyaE5IUnV6bkhhYjF4aWVsRXVsbEk1RWRReHRGU0UxR2hvaHNGcVZRT1JKZjJ5a2hEX0EyTExyblEtODJzU3hBOG8yYk5oS01wcGh6TG12alAzV2huY1pySHNEanRFelVZdEVaY0l5Z3IxV1hyWGJsaktuS0M?oc=5",
+    "hora": "23/12 04:36"
    },
    {
     "n": 96,
@@ -540,234 +517,259 @@
    },
    {
     "n": 97,
+    "medio": "Позірк",
+    "titulo": "Rubel up against US dollar, euro, yuan at BCSE",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2VUtkUFZRUGRyeGtneHB3djN4R3VPdEM5QkVSRUlCVUZBN1duTHN1Z2hBdDlDR3pCNWdHQ2pxSUFxODV3eDc2T1RPYlR0Zw?oc=5",
+    "hora": "23/12 07:04"
+   },
+   {
+    "n": 98,
     "medio": "Gasgoo",
     "titulo": "Zeroth WALL·E companion robot officially goes on sale, introductory limited price set at 12,888 yuan",
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY2NBOUJ5MFZpdEU4UEgtOUdJeGJtVGNHR3ZQbUx6eTFDLXlXZ2hSRTNGdmdiUVV0dHd6UkJxdTEzY1p4Z2hSRFBGWjBUWTd1WFJVcE5fYjlvY3dWUGtHc1BjZW5ON2V2b011VFltVkpRMGJWa05lM29nSmdOVHFncUlxRW1pZHk3Mm9vYnQwVzU5U0E5d19RMWowWkJuQWk0WXh4dkh5SVJHT0ZRekJrM0RyejhVS3ktcDJSU1dtM2dsVXh1VFNlbEtxMm9aNGcyRTVhY29YMGJPN2JweHY4X2hPcnY0eHF1QWVIeXUwbVM?oc=5",
     "hora": "23/12 07:22"
    },
    {
-    "n": 98,
-    "medio": "Business Insider",
-    "titulo": "Australian Dollar - Chinese Yuan (AUD - CNY) Exchange Rate",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SV1dhbjUyVWdvenlRdVFXWUhBWF9qT1BhbEFsMzlWQThvYzd3LTkzdkpabVNYa2dlTmtuaGlHeHVfZ0pWRERzM0plYXUwS3d4N2huWXpBNmV5SkYyVWk4dVlQOTJNZlpWQVE?oc=5",
+    "n": 99,
+    "medio": "South China Morning Post",
+    "titulo": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
+    "hora": "23/12 09:00"
+   },
+   {
+    "n": 100,
+    "medio": "Yahoo Finance UK",
+    "titulo": "Li Auto (LI) Spins Off AI Chip Unit After 1.625 Billion Yuan Investment",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud2d1X0xXWXZiYWVXaWJmcXBEazFtdXBGTUJvTFNaOWM5dm9McHd2YUtPMnZKTGI4ZFNEY3J2Z0ZNNkFwcGxRcWNNc3FoQWl4QzBVODhOQUh5TEpaWGhheFh2MUFDSzlJU212WWtRSUdwbG5wYk5uZg?oc=5",
     "hora": "23/12 07:09"
+   },
+   {
+    "n": 101,
+    "medio": "International Business Times",
+    "titulo": "Hang Seng rises 1.6% as Tencent leads internet stocks higher while AI hardware shares fall",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TjB0N2Y2QVFFWFVDa0Y4aGFNRFdBQ2I1c1NtWE9TWFg1d0VEZzJpVWluVEQ1ZXU2LXFtR3BWbHNLNV9tak9KRGFuc1FzdjV5OW1yTzJkRVNmUWN0dVpsTG82NDh5UzBmd3lUSXlB?oc=5",
+    "hora": "23/12 13:38"
    }
   ],
   "porque": [
    {
+    "id": "mchi",
+    "texto": "El índice MCHI subió un 0,30 %, acompañando el alza general de las acciones globales.",
+    "chg": 0.3
+   },
+   {
     "id": "spy",
-    "texto": "El índice S&P 500 subió 0,39%, acompañó al mercado.",
-    "chg": 0.39
+    "texto": "El índice S&P 500 subió un 0,57 %, acompañando el alza general de las acciones globales.",
+    "chg": 0.57
    },
    {
     "id": "qqq",
-    "texto": "El Nasdaq 100 subió 0,68%, acompañó al mercado.",
-    "chg": 0.68
+    "texto": "El Nasdaq 100 subió un 0,86 %, acompañando el alza general de las acciones globales.",
+    "chg": 0.86
    },
    {
     "id": "dji",
-    "texto": "El Dow Jones subió 0,31%, acompañó al mercado.",
-    "chg": 0.31
+    "texto": "El Dow Jones subió un 0,50 %, acompañando el alza general de las acciones globales.",
+    "chg": 0.5
    },
    {
-    "id": "mchi",
-    "texto": "El índice MCHI subió 0,17%, por políticas económicas en China.",
-    "chg": 0.17
-   },
-   {
-    "id": "ilf",
-    "texto": "El índice ILF subió 0,81%, acompañó al mercado.",
-    "chg": 0.81
-   },
-   {
-    "id": "colo",
-    "texto": "El índice COLO subió 1,33%, por mejoras en el mercado local.",
-    "chg": 1.33
+    "id": "ewj",
+    "texto": "El Nikkei 225 cayó un 1,34 %, acompañando la caída en sectores tecnológicos.",
+    "chg": -1.34
    },
    {
     "id": "dgs10",
-    "texto": "El bono de EE.UU. 10 años subió 1 punto básico, por expectativa de subida en tasas.",
-    "chg": 1.0
+    "texto": "La tasa de los bonos de EE.UU. subió 2 puntos básicos, acompañando el alza en las tasas de interés.",
+    "chg": 2.0
    },
    {
     "id": "usdcop",
-    "texto": "El dólar/peso colombiano bajó 1,61%, fortaleciendo al peso.",
-    "chg": -1.61
+    "texto": "El dólar/peso colombiano bajó un 1,77 %, acompañando la depreciación del peso frente al dólar.",
+    "chg": -1.77
+   },
+   {
+    "id": "usdcny",
+    "texto": "El dólar/yuan bajó un 0,01 %, acompañando la depreciación del yuan frente al dólar.",
+    "chg": -0.01
    }
   ],
-  "locucion": "Esto es El mercado hoy. Las acciones estadounidenses subieron hoy, con el índice S&P 500 en 7.346,77, un aumento del 0,39%. El Nasdaq 100 subió 0,68%, mientras que el Dow Jones subió 0,31%. Las acciones chinas mostraron una ligera subida, con el índice MCHI en 46,98, un aumento del 0,17%. Las acciones emergentes y el índice de Japón bajaron. En la renta fija, los bonos estadounidenses subieron, lo que indica una expectativa de subida en las tasas. En China, los bonos se valorizaron con ajustes de política monetaria. El dólar/peso colombiano cayó 1,61%, fortaleciendo al peso. El yuan se mantuvo estable frente al dólar. El índice COLO subió 1,33%, lo que refleja una mejora en el mercado local. Los TES mostraron una ligera caída en sus tasas. En Estados Unidos, la inflación PCE básica fue de 0,2%, lo que está en línea con lo esperado. Los eventos de hoy incluyen la inflación PCE básica, los pedidos de bienes durables y la inflación PCE anual. Es importante vigilar estos datos y los riesgos de las tensiones comerciales. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. El índice MCHI subió un 0,30 %, acompañando el alza general de las acciones globales. El S&P 500 subió un 0,57 %, el Nasdaq 100 un 0,86 % y el Dow Jones un 0,50 %. El Nikkei 225 cayó un 1,34 %, acompañando la caída en sectores tecnológicos. Los bonos de EE.UU. subieron 2 puntos básicos, mientras que el dólar/peso colombiano bajó un 1,77 %. El yuan se depreció ligeramente frente al dólar, lo que podría afectar el comercio internacional. En Colombia, el peso se debilitó, lo que podría presionar la inflación. Vigile la inflación en EE.UU. y los pedidos de bienes durables. También, la tensión en la relación entre EE.UU. y China sobre tecnología. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "mchi",
-   "chg": 0.165
+   "chg": 0.299
   },
-  "generado": "2026-12-23T17:56:43Z",
+  "generado": "2026-12-23T19:48:02Z",
   "fuentes_rss": [
-   "AgroLatam",
+   "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "Business Insider",
    "CNBC",
    "China Daily Global Edition",
-   "CnEVPost",
    "Dealroom",
    "EL CEO",
-   "Forbes Centroamérica",
-   "France 24",
    "Gasgoo",
    "Global Times",
+   "International Business Times",
    "Investing.com",
-   "Morningstar",
+   "RFI",
    "South China Morning Post",
-   "TechRepublic",
    "The Decoder",
    "TradingPedia",
    "TradingView",
    "Yahoo",
+   "Yahoo Finance UK",
    "Yahoo Finanzas",
-   "Yahoo! Finance Canada"
+   "investingLive",
+   "Позірк"
   ],
-  "seg_audio": 68.0,
-  "seg": 835.9
+  "seg_audio": 44.0,
+  "seg": 458.7
  },
  "em": {
-  "titular": "El mercado global se mueve bajo presión de ajustes en tecnología y expectativas de inflación",
-  "resumen": "El mercado global se mueve bajo presión de ajustes en tecnología y expectativas de inflación. Los índices estadounidenses suben, mientras que los emergentes enfrentan caídas. El dólar se fortalece, pero el peso colombiano pierde valor.",
+  "titular": "El mercado global se mueve con volatilidad; emergentes y América Latina lideran la jornada",
+  "resumen": "El índice S&P 500 subió un 0,57%, mientras que el Nasdaq 100 subió un 0,87%. El mercado emergente se mantuvo en línea con su tendencia, con el índice EMXC y el ILF en positivo. El dólar/peso colombiano bajó un 1,68%, mientras que el peso mexicano cayó un 0,34% frente al dólar.",
   "parrafos": [
-   "Acciones emergentes: EMXC y ILF suben, mientras que el mercado chino se mantiene estable. Las acciones de Taiwán caen tras preocupaciones sobre regulación estadounidense.",
-   "Renta fija y tasas de los emergentes con noticia: Los bonos de EE.UU. suben, mientras que los TES de Colombia se desvalorizan. Los bancos centrales de emergentes no muestran cambios claros.",
-   "Monedas emergentes frente al dólar: El peso mexicano y el real brasileño pierden valor, mientras que el dólar se fortalece frente al euro y el yen."
+   "Acciones emergentes: EMXC y ILF subieron un 0,02% y un 0,59%, respectivamente, mientras que el índice de emergentes (EEM) bajó un 0,03%. El mercado de emergentes se mantuvo en línea con su tendencia, con el índice de emergentes sin China (EMXC) y el índice Latinoamérica (ILF) en positivo.",
+   "Renta fija y tasas de los emergentes con noticia: El Tesoro EE.UU. 10 años subió 2 puntos básicos, mientras que los TES 10 años de Colombia bajaron 13 puntos básicos. El mercado de bonos emergentes se mantuvo en línea con su tendencia, con los TES de Colombia en caída.",
+   "Monedas emergentes frente al dólar: El peso mexicano bajó un 0,34% frente al dólar, mientras que el dólar/peso colombiano cayó un 1,68%. El dólar/real brasileño subió un 0,08%, mientras que el dólar/yen subió un 0,17%."
   ],
   "implicaciones": [
    {
     "mercado": "Acciones",
-    "texto": "Los índices estadounidenses suben, pero los mercados emergentes enfrentan presión por ajustes tecnológicos y expectativas de inflación."
+    "texto": "El mercado de acciones se mantuvo en línea con su tendencia, con el Nasdaq 100 y el S&P 500 en positivo. El índice de emergentes se mantuvo en línea con su tendencia, con el EMXC y el ILF en positivo."
    },
    {
     "mercado": "Renta fija",
-    "texto": "Los bonos de EE.UU. suben, mientras que los TES de Colombia se desvalorizan por ajustes en tasas y demanda."
+    "texto": "El Tesoro EE.UU. 10 años subió 2 puntos básicos, mientras que los TES 10 años de Colombia bajaron 13 puntos básicos. El mercado de bonos emergentes se mantuvo en línea con su tendencia, con los TES de Colombia en caída."
    },
    {
     "mercado": "Monedas",
-    "texto": "El dólar se fortalece frente a monedas emergentes, mientras que el peso mexicano y el real brasileño pierden valor."
+    "texto": "El dólar/peso colombiano bajó un 1,68%, mientras que el peso mexicano cayó un 0,34% frente al dólar. El dólar/real brasileño subió un 0,08%, mientras que el dólar/yen subió un 0,17%."
    },
    {
     "mercado": "Colombia",
-    "texto": "Los TES de Colombia se desvalorizan, mientras que el peso colombiano pierde valor frente al dólar."
+    "texto": "Los TES 10 años de Colombia bajaron 13 puntos básicos, mientras que el dólar/peso colombiano cayó un 1,68%. El índice Colombia (COLO) subió un 1,18%, manteniendo su tendencia positiva."
    }
   ],
   "vigilar": [
-   "Inflación PCE básica (mensual) en EE.UU. a las 08:30, esperado 0.2%.",
-   "Pedidos de bienes durables en EE.UU. a las 08:30, esperado -0.6%.",
-   "Peso mexicano con riesgo de caídas por presión del dólar."
+   "2026-12-23 08:30, Estados Unidos, Inflación PCE básica (mensual), esperado 0,2%",
+   "2026-12-23 08:30, Estados Unidos, Inflación PCE básica (anual), esperado 3,4%",
+   "2026-12-23 08:30, Estados Unidos, Pedidos de bienes durables, esperado -0,6%"
   ],
   "fuentes": [
    {
-    "n": 103,
+    "n": 108,
+    "medio": "Seeking Alpha",
+    "titulo": "TCW White Oak Emerging Markets Equity Fund Q3 2026 Commentary",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNEpDUG5PMWYyTzRidG9OQVhqTTI4dG5uYW5fQlNtek5CdjNzNUQxMzJkYk1OWGx0dTFTZlkxUnZHUUEtMzB2M2dSMnh4ZkNaczFXWDFDLVVwenFON09vdDVJRURYdHU2WUdaOW5kUGpFVGFZZTNEYVp0TXJrUmxFT1hfempzVG4tcFlDb2g1Z0htVndpN2I5VWFVTXZOQlFwazBHNg?oc=5",
+    "hora": "23/12 13:59"
+   },
+   {
+    "n": 109,
     "medio": "Investing.com",
     "titulo": "Taiwan stocks lower at close of trade; Taiwan Weighted down 3.41%",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVhkS25NSXFGZjduR0h1cVJFS2wxcHRIc2ZxUloxRERKTTIzYkNoMmZEZXIyUl9DQTNZMG5VeEZNM2xBWU8tRzBFWUJVX3hSX0RnTlJMR2MzbnZuSEUzMi1ESHg4TFBfRTFQaGlLQXR4RU5BQkZ3ekVKTXBRSU5ndl92T215MG4tLWxNblFxdEhtUE9mbG5La2xjZXR3d0FzbzNKTXpqOEVzdVFZZjJublNnZjdJQmJFTzV3?oc=5",
     "hora": "23/12 06:10"
    },
    {
-    "n": 104,
+    "n": 110,
     "medio": "Nasdaq",
     "titulo": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational and Corporate Updates for November 2026",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWNCdDVBUXBMZHpTN2ptbWlHTmFoVl9sdU9HQkRFeldNdzVBNWFfMkpjbGZrU1VpeWk3ZHZram1mMGprQ2s4ZE5lSVFpSjRLX29VTU5NZ3BHMkJsYVdrTDhsNkxWWVZ5Y2R6WjdhSDhleDdnVWZhOEI1djJ6TFlhR2hrcXdWczZIbmNIYl8wUWNONEtWRk1PQm5jSUQ1MHZ5N0tDOUJVVjFRUHpWRlR2eUdudzE?oc=5",
     "hora": "23/12 06:40"
    },
    {
-    "n": 105,
+    "n": 111,
     "medio": "24/7 Wall St.",
     "titulo": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX1hKM204SGhmejhxcG1kemRtWDQ1U0psMGJiR1hTeW1Wejl2cjNweG1NUTVQanQxZV9lUy1YaWRTRmRGS05tMzltak5ZVWlIUWw3MkcydTJvejYzdkhCZldCVndXTzFqUVVWWThRcThkVEI2MElOd2ptd0REUDlmR19SSFdDMEprMG41SG5IUjQ0d0QwaHl5WExMMG5peTZnNDhLRDRHRUppUkhYX3IxZFRWVUtmVERJS1hEcF9WWnBCQVpNVXFWeGd4dnlyeUxCb2VtcHB6U1h6aVcyRHg1a1E4OWpONFNMbXptT3VKNGhUaTluQ2NaZlZUTWZXTmlZck9TM25Taw?oc=5",
     "hora": "23/12 11:03"
    },
    {
-    "n": 106,
+    "n": 112,
     "medio": "Idaho State Journal",
     "titulo": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV29BdHJTek96SFlrSmN2ZkRreXhSdTNoUUZpRFpadllpX0NwVFFEd1hOT1JIV0loMF8wcE04ZDNjY0M4N3gwSFRYWHF3d2tITHJxT2VobU5UZU1IQ0s0UUMxblhCRzFsYWliXzdHVllZYzY3VEpnMFp2cnRJb21OWk1xTHN0MDB2ZXM3UWZlaWRZWmlXQkw0OFRCQ0Vjd3QySFpOOFpHVmxORVY4LVR0bHdkTHZUSVdJOTBVWXZRZUlMSmN1U092cmw1ZnNSNXNRRXNJVUN4UFpsQjduN19TdVdIdG1ycU9uQjRmQjJ3NXdxdU9HQV93OEIzdTc4aUhadUhV?oc=5",
     "hora": "23/12 04:59"
    },
    {
-    "n": 107,
-    "medio": "BigGo Finance",
-    "titulo": "Taiwan Stocks Plunge 1,396 Points, but Foreign Investors Buy the Dip, with Financials Taking the Top Four Buy Slots",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96d29IaVQ2MW1nS2JfeWV2QWpnTWdUM1VQNVdyREhMdXd6MU51ei1jcmhUTy1sRXV6UnF1Q0ZHUTNMX2pvanlVaUFRUVdLTmlVYkZwNzNkVVZKd0VhU29zc0ZNY21zbVU4dDdJUTJhbXhCblVIc3c?oc=5",
-    "hora": "23/12 07:25"
-   },
-   {
-    "n": 108,
+    "n": 113,
     "medio": "Yahoo Finance",
     "titulo": "3 US Industrial Stocks Linked To India Tariff Cuts Led By Deere Stock",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjFLbmV0WjlhaGhsU2pxOHg2T0NWWlh5X3R3eXY2ZkVFT05zblI1MFEtSVBhZW1WOF9LNzVrTmQtNlR3UWpQd0VEemU5eS1XSXB3cTQteHdMWHl4bXJyWXJ3S1BrZzZQMTdfTTlSVFNTYlo2TjBKRVdnUVdVNUZMbmF5bnFpX0RZTDhGNW9ObjlGRTRJQVNEZmxn?oc=5",
     "hora": "23/12 04:10"
    },
    {
-    "n": 109,
+    "n": 114,
+    "medio": "BigGo Finance",
+    "titulo": "Taiwan Stocks Plunge 1,396 Points, but Foreign Investors Buy the Dip, with Financials Taking the Top Four Buy Slots",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96d29IaVQ2MW1nS2JfeWV2QWpnTWdUM1VQNVdyREhMdXd6MU51ei1jcmhUTy1sRXV6UnF1Q0ZHUTNMX2pvanlVaUFRUVdLTmlVYkZwNzNkVVZKd0VhU29zc0ZNY21zbVU4dDdJUTJhbXhCblVIc3c?oc=5",
+    "hora": "23/12 07:25"
+   },
+   {
+    "n": 115,
     "medio": "marketscreener.com",
     "titulo": "Taiwan stocks eye worst December since 2000 on chip curb woes, Thailand holds rates",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRm5PcGNiYzhQcTRMTDlDdlZrREdySk43VUhmRzlzR1RiRkd3QWtUN0NERWpXZGlMbjhvMXB6N08tajhBNllCZUZ4UXUyRW83U2taeFZCanlEcnFIUlB5d3FXdWZ6OENYTWVvRUcwUUFxX3phT1lRb1Q0R09VM1ZGZU9WUVhFOHEwYlJVcFlBSVE5RU40Z0phVU9jVW12ZS10dWhBSHFlVWV0Wm1MZVpFeDlsbnFvZXJac1l1a2pFOF9qVTNfX1JISzZKMFViZXZC?oc=5",
     "hora": "23/12 03:19"
-   },
-   {
-    "n": 110,
-    "medio": "Bozeman Daily Chronicle",
-    "titulo": "Asian shares are mixed after chip stocks sank on Wall Street",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ2V5RDZFazRRR3pKTWJ6MlVBeU9PV0N1VWd2TXd6OUJRblpyemRfMDhoYTQ3b0pnMXdNb1pFSDYwdHRUbjF6emloakFlcjhaWHV6cjJPSUZzUXh1YmN3UjgtRkZDSTEwUjJPcjQ5SHhYU1BfR3lzSmpBUk4yZm1aS0pSU0tDSlR1bjhUMDc1VlJmOGl6ak9CVlMxRFFaMklPX0t4NEYyS29tbV9nMi1hNWJxZTE2RkFjVWhyd1ZMVFBTVVpVZFlmbzcySEd0eWlVaUlwRzJDY1ExRjViTFpmTVM2YnZycEtiRlFJU3NxNWpHZkhF?oc=5",
-    "hora": "23/12 00:30"
    }
   ],
   "porque": [
    {
+    "id": "spy",
+    "texto": "El índice S&P 500 subió un 0,57% por la continuidad de la tendencia positiva.",
+    "chg": 0.57
+   },
+   {
+    "id": "qqq",
+    "texto": "El Nasdaq 100 subió un 0,87% por la continuidad de la tendencia positiva.",
+    "chg": 0.87
+   },
+   {
+    "id": "dji",
+    "texto": "El Dow Jones subió un 0,47% por la continuidad de la tendencia positiva.",
+    "chg": 0.47
+   },
+   {
+    "id": "ewj",
+    "texto": "El Nikkei 225 bajó un 1,34% por la caída de las acciones de semiconductores en Estados Unidos.",
+    "chg": -1.34
+   },
+   {
+    "id": "eem",
+    "texto": "El índice de emergentes (EEM) bajó un 0,03% por la caída de las acciones de semiconductores en Estados Unidos.",
+    "chg": -0.03
+   },
+   {
     "id": "emxc",
-    "texto": "EMXC bajó 0.28 % por caídas en Taiwán y preocupaciones sobre regulación estadounidense.",
-    "chg": -0.28
+    "texto": "El índice de emergentes sin China (EMXC) bajó un 0,02% por la caída de las acciones de semiconductores en Estados Unidos.",
+    "chg": -0.02
    },
    {
     "id": "ilf",
-    "texto": "ILF subió 0.81 % por mejoras en América Latina y apoyo de inversionistas.",
-    "chg": 0.81
+    "texto": "El índice Latinoamérica (ILF) subió un 0,59% por la continuidad de la tendencia positiva.",
+    "chg": 0.59
    },
    {
     "id": "colo",
-    "texto": "COLO subió 1.33 % por mejoras en América Latina y apoyo de inversionistas.",
-    "chg": 1.33
-   },
-   {
-    "id": "dgs10",
-    "texto": "El bono de EE.UU. 10 años subió 1 punto básico por expectativas de subidas de tasas.",
-    "chg": 1.0
-   },
-   {
-    "id": "usdcop",
-    "texto": "El peso colombiano bajó 1.58 % por fortalecimiento del dólar.",
-    "chg": -1.58
-   },
-   {
-    "id": "usdmxn",
-    "texto": "El peso mexicano bajó 0.48 % por presión del dólar.",
-    "chg": -0.48
-   },
-   {
-    "id": "usdbrl",
-    "texto": "El real brasileño subió 0.10 % por fortalecimiento del peso mexicano.",
-    "chg": 0.1
+    "texto": "El índice Colombia (COLO) subió un 1,18% por la continuidad de la tendencia positiva.",
+    "chg": 1.18
    }
   ],
-  "locucion": "Esto es El mercado hoy. El mercado global se mueve bajo presión de ajustes en tecnología y expectativas de inflación. Los índices estadounidenses suben, mientras que los emergentes enfrentan caídas. El dólar se fortalece, pero el peso colombiano pierde valor. Las acciones de Taiwán caen tras preocupaciones sobre regulación estadounidense, mientras que los índices de EE.UU. suben. Los bonos de EE.UU. suben, pero los TES de Colombia se desvalorizan. El peso mexicano y el real brasileño pierden valor frente al dólar. Los mercados emergentes enfrentan presión por ajustes tecnológicos y expectativas de inflación. Vigile la inflación PCE básica en EE.UU. a las 08:30 y los pedidos de bienes durables. El peso mexicano también tiene riesgo de caídas por presión del dólar. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. El índice S&P 500 subió un 0,57%, mientras que el Nasdaq 100 subió un 0,87%. El mercado de emergentes se mantuvo en línea con su tendencia, con el índice EMXC y el ILF en positivo. El Tesoro EE.UU. 10 años subió 2 puntos básicos, mientras que los TES 10 años de Colombia bajaron 13 puntos básicos. El dólar/peso colombiano bajó un 1,68%, mientras que el peso mexicano cayó un 0,34% frente al dólar. El índice Colombia (COLO) subió un 1,18%, manteniendo su tendencia positiva. El dólar/real brasileño subió un 0,08%, mientras que el dólar/yen subió un 0,17%. Vigile la inflación PCE básica de Estados Unidos, los pedidos de bienes durables y la inflación PCE básica anual. El mercado se mueve con volatilidad, pero se mantiene en línea con su tendencia. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "emxc",
-   "chg": -0.278
+   "chg": -0.024
   },
-  "generado": "2026-12-23T17:57:31Z",
+  "generado": "2026-12-23T20:17:51Z",
   "fuentes_rss": [
    "24/7 Wall St.",
-   "AgroLatam",
    "BigGo Finance",
+   "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
@@ -776,167 +778,168 @@
    "EBC Financial Group",
    "EL CEO",
    "Expreso",
-   "Forbes Centroamérica",
    "Fortuna y Poder",
-   "France 24",
    "HolaNews",
    "Idaho State Journal",
    "Infobae",
    "Investing.com",
    "Investing.com México - Finanzas, Bolsa y Forex",
    "Milenio",
-   "Morningstar",
    "Nasdaq",
-   "Negocios.com",
    "PrimeXBT",
+   "RFI",
    "Rosario Finanzas",
+   "Seeking Alpha",
    "The Korea Herald",
    "TradingView",
    "Yahoo",
    "Yahoo Finance",
    "Yahoo Finanzas",
+   "https://fomoera.com/",
+   "investingLive",
    "marketscreener.com"
   ],
-  "seg_audio": 48.5,
-  "seg": 899.2
+  "seg_audio": 52.6,
+  "seg": 1219.0
  },
  "colombia": {
-  "titular": "El dólar en Colombia se fortalece tras inflación del PCE de EE.UU. mayor de lo esperado",
-  "resumen": "El dólar en Colombia se fortalece tras inflación del PCE de EE.UU. mayor de lo esperado. Los mercados globales muestran ganancias, mientras que el oro y el cobre suben. El peso colombiano se aprecia.",
+  "titular": "El dólar se fortalece en Colombia pese a inflación estadounidense mayor de lo esperado",
+  "resumen": "El dólar/peso colombiano bajó un 1,77 %, mientras que las acciones locales subieron un 1,18 %. La inflación en Estados Unidos fue mayor de lo esperado, pero el peso se apreció.",
   "parrafos": [
-   "TES: las tasas de los bonos públicos bajaron 13 puntos básicos, acompañando a la caída del dólar. Los TES más negociados se valorizaron por la baja en las tasas.",
-   "Dólar/peso colombiano: el peso se fortaleció 1,58 %, acompañando a la inflación del PCE de EE.UU. mayor de lo esperado. La divisa se cotiza en 3.415,43.",
-   "Acciones colombianas: el índice COLCAP subió 1,33 %, impulsado por la confianza en el entorno macroeconómico. No hay noticia específica de empresas."
+   "TES: las tasas de los bonos públicos bajaron 13 puntos básicos, lo que indica que los inversores demandan más liquidez. Los TES más negociados se valorizaron por la caída de las tasas.",
+   "Dólar/peso colombiano: el peso se fortaleció un 1,77 %, acompañando el comportamiento de los mercados globales. La inflación en Estados Unidos fue mayor de lo esperado, pero el peso se apreció.",
+   "Acciones colombianas: el índice COLCAP subió un 1,18 %, impulsado por un mejor ambiente en los mercados globales y por la expectativa de una posible mejora en la economía local."
   ],
   "implicaciones": [
    {
     "mercado": "acciones",
-    "texto": "Las acciones de Estados Unidos subieron, con el S&P 500 en +0,38 % y el Nasdaq 100 en +0,66 %, acompañando a una mejora en el entorno macroeconómico."
+    "texto": "El alza en las acciones locales se debe a un mejor ambiente global y a la expectativa de una mejora en la economía nacional."
    },
    {
     "mercado": "renta fija",
-    "texto": "Los bonos públicos se valorizaron por la baja en las tasas, mientras que los bonos privados no mostraron movimientos significativos."
+    "texto": "La caída en las tasas de los TES sugiere que los inversores buscan más liquidez, lo que puede presionar a los bonos públicos."
    },
    {
     "mercado": "monedas",
-    "texto": "El dólar se debilitó frente al peso colombiano, mientras que el euro se debilitó frente al dólar. El oro y el cobre subieron."
+    "texto": "El peso colombiano se fortaleció pese a la inflación estadounidense mayor de lo esperado, lo que indica una mejoría en la demanda por el peso."
    },
    {
-    "mercado": "colombia",
-    "texto": "El peso colombiano se fortaleció tras la inflación del PCE de EE.UU. mayor de lo esperado, mientras que los TES se valorizaron."
+    "mercado": "Colombia",
+    "texto": "El peso se fortaleció, lo que puede beneficiar a los exportadores, pero también presionar a los importadores. La inflación local sigue siendo un factor clave."
    }
   ],
   "vigilar": [
-   "Inflación PCE básica (mensual) de EE.UU., 08:30, esperado 0.2%, actual 0.2%",
-   "Pedidos de bienes durables de EE.UU., 08:30, esperado -0.6%, actual -1.6%",
-   "Inflación PCE (anual) de EE.UU., 08:30, esperado 3.7%, actual 3.8%"
+   "Inflación PCE básica (mensual) de Estados Unidos, 08:30, esperado 0.2 %",
+   "Pedidos de bienes durables de Estados Unidos, 08:30, esperado -0.6 %",
+   "PIB de España, 03:00, esperado 0.6 %"
   ],
   "fuentes": [
    {
-    "n": 125,
+    "n": 127,
     "medio": "Secretaría de Integración Social",
     "titulo": "Dólar hoy Colombia compra",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVM1dyUUlrczF2bW1maW1SLThmeFBXOTJYZFg3LVJaQmQ5eDRSWEVmSjBScHRfUG9yV0Z1NEViSUQzTWVtLVdUdXExRHRWRktHR0E3WWxTY0wyNE5kVGFGZ0VFelZ6b3U1Yk40?oc=5",
     "hora": "23/12 05:10"
    },
    {
-    "n": 126,
+    "n": 128,
     "medio": "Valora Analitik",
     "titulo": "Esta habría sido la inflación en Colombia total durante el 2026: Dato es clave para aumento de arriendos y",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU0NxN2s1STlNTkxPbWVqdVUzV2RaN2tBbFM2RFJnbzRuMERyeWQ3ZkpQQXZGWlhWZndxWmhzaXNfdWxmWXdNTVA3OGNQVkxVLTJIM2RHdVBnQ0dlN0lBdXRMWDVGWl9xWDN2WkEtVnRvV1lrVWFyMWR5Wld6RmVtQzV4X0RZNTlQVUlmU0xNa2hicGVDR01nM0xtWDlKRXZaU19JZVZPQl9KWHNXYlVIcTB1SVlYSEdxenYtcmJSWDhwUGFKa1owRWJuSjBvWlB6T1g3cktTcjNlQVFxVzY1NtIB5gFBVV95cUxQX243WGY1alVuVTZoMThtMkFmalJKSlJMOWtMWkhzZ3VQM2x2N1ZIczhtOHFVV2lUYzdJN3BTc2dYVW5JTm5pbjktZnlWb2JnTl9ac0tzOGRHRG5zSlQtbi1tcVlXM0lEcUVCSzhSdjdTZUFJaDZuRmRJemtNb1RhaE9sc3hoMEFoeTNmR3ZGUVpmRW5OTTNpMkozVC1ldFlfY3p3SGNrMTVqVVBoQmhVOFdWazJqOVZ5d3lsRE9mZkxZSno5OEtUbVBpMXpnZXl1b0VBMXVxYTIxS1ZsbE5KdVlzMll1Zw?oc=5",
     "hora": "23/12 08:00"
    },
    {
-    "n": 127,
-    "medio": "Caracol Radio",
-    "titulo": "Dólar HOY 23 de diciembre 2026 en Colombia: La divisa se recupera",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkFBd2N3Z25zRWlhQkZteUgzbzdpRWZMN2xHSVVuaDhmVmlJbnNnNFhUYWRfMmNEemVnSU8tem53VTdiQ0hLdllISU4xSzNqTVctVzNoT3ItUTg4Y3dmQ0ZXZmhTV1RzUE42aHZlM0tTRXNmN0xfRy1ZRXd2VU9IZDhIbnhPX01jUFNZNzhKNHMxRGQ2YXhqbWh6UjByUnE10gG0AUFVX3lxTFA4SElmbE9OTXJXakRrczgyOWxFR20taVZoRDB6X001UzNESWFHeWt0RWp2cUMtOGpkMkVia1dSOFd5TktPU3VPU0hqQ0IyOWxXZ0JvNUVLZUZmcHhTSmNhVVpJYUxhMzNESG40MzZsZVNIdWJjQlc4VkhITnBUTFp0ZnFtdDVtdTZNcnVUaDdrV1pjZk56ZEZaR1hkV3p6QXg2WktDN2lJdmpiVEZXOWpNS0FicA?oc=5",
-    "hora": "23/12 11:20"
-   },
-   {
-    "n": 128,
+    "n": 129,
     "medio": "Bloomberg Línea",
     "titulo": "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué depende que suba",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRzVFTlNhSmhTNFJjOXUwM3FpX1JaWXNMbFVTSjVfZHpVYkVwRnhQOHBZc1RjSUhkUjQ3b1Z6b0hUSS1Kbnhockd2Tmd3eDJ3bkhVdkhGTC1GWjZhdlFzdEZYclRuYXlnSG8tX1ZGcTM3M09WMTB3aEwxMExTQVAycDJZb1Zva2xmV1g2M1ZUNDIzUzM0OEp3UEY3a0R0TTBpTmxmRnpvZFQ2WnZXdWlldkFQRlZjb24yX1dydHFXckVmRmM2RDl3VmlfbF9HdkFjUl84blFwZE1oXzlPYS1DeVpxMkJFbXRqUWJzMW9VLXBDUdIBhgJBVV95cUxQcG5aNkFkQmN0R2hIUjZIZlhYcVdiM2pCaXJGNDNCeXM5V2dPb0VVcHFlWjB4Y0F4Y3JpMndMN3BGX0EtRlQ4ZTZqTjM0LVFhejU0REpSb1N5bVoyNnVwdHRDeXNTckRQd0dwcDJzNVRpakgwZVJrV01zc3I4a2Q5QmYyLVpIU083R3hONTh0S2dZSW5la2hFZWN3ZFV0ZUtnd3otbE9kWDRUcGoxUkFuQ0tsNFNya3lOc0tYLVRsWU5rQmZyOVhIYjhSWGZxUjJfc3N3bDU3VDkzU1hSVktLMUdsLWFtYlI5dWJlbzVNTEdtdm9OLTRwZmMyMk5INHRRM2pZUV9B?oc=5",
     "hora": "23/12 11:21"
    },
    {
-    "n": 129,
-    "medio": "Infobae",
-    "titulo": "Precio del dólar hoy en Colombia: la divisa abrió al alza, se cotiza en $3.488,01, $15,31 por encima de la TRM",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXlnQ2QtQmx5cXZCXzg0YTIxRVEyMmNmVVNrZkVzb25BSnBhOGtnMjFaLUFadDUzRGJGUUt6QUs5dXdkYWREUENUcXloTWp5QjVLT081dnA2Y0o1X3pzdjZyeWJxSzJaaThLaTNXVW1zU3JEZ1VCeEpILUJFN1hKWmc1ZGhtVS1zVFYtekY1MzZ4TTR5U0VJYzlxY1hvMXczS3FrRi15VWhpeUlhbUx1N2swQy13VVdCbk1ScNIB1wFBVV95cUxOSzVTYnJHUnhuemtCb3NkZWFneG9QbVJoOU1Zb3lCLVJBbEtaMGFqdEJBZFoySy1HU2c4cndoS25LUXloT2dFS2VHem40b3FtRVpFSVJtQVZNQ1gxU0ducVBGRTRfYzVsRUp5cVUtOHYtMHFWZzZmdEo0UUg5VGp0b0FhalZIeFNuNDZnZzRjUy1nZ0RZQlhfWTAwQUpFSGFmOUo4RzhJVS1CWUNRaGp1S3FGQjhSdFNGZGVFaERpWXE5SVhJSTJlYzJPaURJY2dPcXE2Yk1BVQ?oc=5",
-    "hora": "23/12 08:15"
+    "n": 130,
+    "medio": "Caracol Radio",
+    "titulo": "Dólar HOY 23 de diciembre 2026 en Colombia: La divisa se recupera",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkFBd2N3Z25zRWlhQkZteUgzbzdpRWZMN2xHSVVuaDhmVmlJbnNnNFhUYWRfMmNEemVnSU8tem53VTdiQ0hLdllISU4xSzNqTVctVzNoT3ItUTg4Y3dmQ0ZXZmhTV1RzUE42aHZlM0tTRXNmN0xfRy1ZRXd2VU9IZDhIbnhPX01jUFNZNzhKNHMxRGQ2YXhqbWh6UjByUnE10gG0AUFVX3lxTFA4SElmbE9OTXJXakRrczgyOWxFR20taVZoRDB6X001UzNESWFHeWt0RWp2cUMtOGpkMkVia1dSOFd5TktPU3VPU0hqQ0IyOWxXZ0JvNUVLZUZmcHhTSmNhVVpJYUxhMzNESG40MzZsZVNIdWJjQlc4VkhITnBUTFp0ZnFtdDVtdTZNcnVUaDdrV1pjZk56ZEZaR1hkV3p6QXg2WktDN2lJdmpiVEZXOWpNS0FicA?oc=5",
+    "hora": "23/12 11:20"
    },
    {
-    "n": 130,
+    "n": 131,
+    "medio": "Infobae",
+    "titulo": "Precio del dólar hoy en Colombia: la divisa abrió al alza, se cotiza en $3.482, $9,13 por encima de la TRM",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXlnQ2QtQmx5cXZCXzg0YTIxRVEyMmNmVVNrZkVzb25BSnBhOGtnMjFaLUFadDUzRGJGUUt6QUs5dXdkYWREUENUcXloTWp5QjVLT081dnA2Y0o1X3pzdjZyeWJxSzJaaThLaTNXVW1zU3JEZ1VCeEpILUJFN1hKWmc1ZGhtVS1zVFYtekY1MzZ4TTR5U0VJYzlxY1hvMXczS3FrRi15VWhpeUlhbUx1N2swQy13VVdCbk1ScNIB1wFBVV95cUxOSzVTYnJHUnhuemtCb3NkZWFneG9QbVJoOU1Zb3lCLVJBbEtaMGFqdEJBZFoySy1HU2c4cndoS25LUXloT2dFS2VHem40b3FtRVpFSVJtQVZNQ1gxU0ducVBGRTRfYzVsRUp5cVUtOHYtMHFWZzZmdEo0UUg5VGp0b0FhalZIeFNuNDZnZzRjUy1nZ0RZQlhfWTAwQUpFSGFmOUo4RzhJVS1CWUNRaGp1S3FGQjhSdFNGZGVFaERpWXE5SVhJSTJlYzJPaURJY2dPcXE2Yk1BVQ?oc=5",
+    "hora": "23/12 10:27"
+   },
+   {
+    "n": 132,
+    "medio": "El Espectador",
+    "titulo": "Estados Unidos: la inflación sigue en su nivel más alto en años",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTdIMWZYN1cxNEZUWThUWlFtdVFSVDBzZmRHZl94YTFjWVludk9QQ0U4QUpYWGFUM0tIbWNGcE5WelhsSzQ3eVVQWk9kazAwUnkzOU9icEJ1dkdNT0M5VFBoSEVRNkpoZFp1UURXbVh1LVZCR3JRYkIxT21jbHM2eGx0QmZPQWdoNlNsLW1qMG1POF95eFhKNnMzYUdlVlh3R21Xb1g5TEphbmNmS1lWSkZrREtUd9IBygFBVV95cUxNd1VWTC1UZnBKNFZNZHV1ZXhrR0lldDhKbDB0T0wtSThLUnFVQ3hMVXhnQkh5TFlpMkNMb25TZWFBMjJfQzIwRl9yd1EwS1M2emlFR1hrcjVsZlUzZGtpRTJQM2ZPaXJVV0J1S0RrSnJHYzExZ19HUDZNMWc4bzNQTmZuU0hKQTNoMkZ0OEdxSFNha2tVM29vVlNtaG1YQ0NiQkJ6aG9wSGR0UVBBeEw2R3VMNjA2SllfVjMwQnJ5Qm1GWkdEMVFPQ25B?oc=5",
+    "hora": "23/12 11:28"
+   },
+   {
+    "n": 133,
     "medio": "FXStreet",
     "titulo": "Precio del Dólar en Colombia hoy 23 de diciembre: El Peso colombiano se aprecia a pesar de una inflación del PCE de EE.UU. mayor de lo esperado",
     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOTk1VDZEM3gxcDJVNWhWeE0zRUhfSXJrSlViMlBPLTh1RThfREhxUHo5ell3VWJoRWRUNHlPaFRaMlFSSlpneGdiVTYzWnNkanRENFRiMlJVTk80RDFTQWFzZ0czQ0M5cDZvRnptOUJOVFJwSzNzeEJlVGpIdkxEdmdZY3JFWDlULXl0OThLRkl6Z0hoa3VBVTlMdHVONGduY09IQWtqZGQ1UVVpVHJDTUtURFFzbF95ay1HbU5mNVlXVGNLNTZmcFU1c3RpTmN0V1ZPN3V1S2NVVG1HcXNwQ0RfWUZlSjh6Rk1RWjV2RjRUdDhnT3pTRFVPZC1YNzB1Nm5CNVNndUM5UWZfQUNF?oc=5",
     "hora": "23/12 10:21"
    },
    {
-    "n": 131,
+    "n": 134,
     "medio": "ELHERALDO.CO",
     "titulo": "El dólar en Colombia abre en $3.476, subiendo $4 frente a la TRM vigente",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamRWWHNzLW56S1F0X2JESEdBSXFzZjRsNm1FS01rZjQ0VFNHYW04S0dGOVZ5SmlnR0dPQ2tqVjJkclgwVTA4V2JSUDJVM1l0emY5QUU3Ql9OQ2RXWDFvb1FvYTN5QmtrSFhEYVNpdXdxRWF3Rjk5azRWcTZidEJVaTJtdWZaaFRSV1JhV0M5MTUxcXU3b0lUaXVVQ0Q2Z0hSb3hya1MyQ0hlUdIBxAFBVV95cUxPaTBUZ1J1bFAwSjVBN1h1S1hMODRvWEswTkd5LVFQRG9CeEZwb3ZDMVVhZl9lOXhaSU05VHliWThvaHVJSEM4QmRBYmJwa0FEWXFwdGpXTTVicmkzVmpnYkRBQmZyeUgzNTlTRmRzNmp2V3I1d1FlWkk5N0d5eGZZLXhfdDE5d3RQWTBwUHpybWlkUGxQV3JPaHZYc0lGOUVvb3R6MEtXTUFFSDNqLWlJazF2TkNtWW9JQUN4eXdIOWFUWFZW?oc=5",
     "hora": "23/12 10:02"
-   },
-   {
-    "n": 132,
-    "medio": "El Espectador",
-    "titulo": "Cómo llega el dólar a Navidad: así abrió este miércoles 23 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNXBZZFk0dl8wVFRWZ1BSLXZISFozMnBHdjhTY2h4bnluQjU5T2JGR001cl9TZ3ZqM2w5MlRjeUNfOUdpMDFXQkFxREYyc2JPWFZVSi0xaHJXVzFBeFBvdDI4N25VRk5BM2t4NVRPR1d2VmUyMVU5ODRfNVE0MDZiN2NfdFI3YXBHb2NIT2lfbU80RnZTMlI5eWFkQmRoemVFVmx6dHhWYW5BSG1yUTlCLTNTS2lUNkU5NVhHVTJMOV_SAdQBQVVfeXFMTUswOHQ2VXl1RS1QUmZqaUVDdVMtS2RvZDhDejA3OHJTQVlUOHdsdE0zWlJZVWpFZUFFSkM0QWJ2N1plMi1PbVJTQVU0d1JfOXZOTGN6MU83a1BPRFY0OTZ6c3d3RXU4LXpVOU10OTloUllnRVVJcUU5cERPM2J4bTljLVlqN0NibDZrRDdMaUhPck1DbzRIWWlXWnlhZExaNjJ6VzlvVFNQcXNBTmxhS21TMF9rX2h5YU11NkpiUGJzMkU2SExNbHRTTTZFNzRRTWpnTDI?oc=5",
-    "hora": "23/12 09:06"
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "El índice S&P 500 subió 0,38 %, acompañando a una mejora en el entorno macroeconómico.",
-    "chg": 0.38
+    "texto": "El índice S&P 500 subió un 0,58 %, acompañando el alza en los mercados globales.",
+    "chg": 0.58
    },
    {
     "id": "qqq",
-    "texto": "El Nasdaq 100 subió 0,66 %, acompañando a una mejora en el entorno macroeconómico.",
-    "chg": 0.66
+    "texto": "El Nasdaq 100 subió un 0,86 %, impulsado por un mejor ambiente tecnológico.",
+    "chg": 0.86
    },
    {
     "id": "dji",
-    "texto": "El Dow Jones subió 0,31 %, acompañando a una mejora en el entorno macroeconómico.",
-    "chg": 0.31
+    "texto": "El Dow Jones subió un 0,50 %, acompañando el alza en los mercados globales.",
+    "chg": 0.5
    },
    {
     "id": "ewj",
-    "texto": "El índice de emergentes de EE.UU. bajó 0,21 %, acompañando a una caída en el entorno macroeconómico.",
+    "texto": "El índice de acciones emergentes bajó un 1,34 %, presionado por el desempeño de Japón.",
     "chg": -1.34
    },
    {
     "id": "colo",
-    "texto": "El índice COLCAP subió 1,33 %, impulsado por la confianza en el entorno macroeconómico.",
-    "chg": 1.33
+    "texto": "El índice COLCAP subió un 1,18 %, impulsado por un mejor ambiente global.",
+    "chg": 1.18
    },
    {
     "id": "dgs10",
-    "texto": "La tasa del Tesoro EE.UU. 10 años subió 1 punto básico, acompañando a una mejora en el entorno macroeconómico.",
-    "chg": 1.0
+    "texto": "La tasa del Tesoro EE.UU. 10 años subió 2 puntos básicos, acompañando el alza en los mercados globales.",
+    "chg": 2.0
    },
    {
-    "id": "brent",
-    "texto": "El petróleo Brent bajó 2,93 %, acompañando a una caída en el entorno macroeconómico.",
-    "chg": -2.93
+    "id": "broad",
+    "texto": "El dólar global subió un 0,24 %, acompañando el alza en los mercados globales.",
+    "chg": 0.24
    }
   ],
-  "locucion": "Esto es El mercado hoy. El dólar en Colombia se fortaleció hoy tras una inflación del PCE de EE.UU. mayor de lo esperado. El peso se cotiza en 3.415,43. Los mercados globales subieron, con el S&P 500 en +0,38 % y el Nasdaq 100 en +0,66 %. El oro y el cobre subieron. Los bonos públicos se valorizaron por la baja en las tasas. El índice COLCAP subió 1,33 %, impulsado por la confianza en el entorno macroeconómico. En Estados Unidos, la inflación PCE básica fue en línea con lo esperado, pero los pedidos de bienes durables bajaron más de lo esperado. Vigila la inflación PCE (anual) de EE.UU. y la inflación PCE básica (mensual) de EE.UU. en las próximas horas. Esto es El mercado hoy.",
+  "locucion": "Esto es El mercado hoy. En Estados Unidos, los índices bursátiles subieron, con el S&P 500 a 7.360,24 y el Nasdaq 100 a 27.765,80. El Dow Jones también subió. En Europa, el Euro Stoxx 50 subió un 1,11 %, mientras que en Asia, el Nikkei 225 bajó un 1,34 %. En Colombia, el índice COLCAP subió un 1,18 %. El dólar/peso bajó un 1,77 %, pero el peso se fortaleció. Las tasas de los TES bajaron 13 puntos básicos. La inflación en Estados Unidos fue mayor de lo esperado, pero el peso se apreció. En la agenda, la inflación PCE básica de Estados Unidos se reportó en línea con lo esperado. Los inversores deben vigilar la inflación PCE básica de Estados Unidos, los pedidos de bienes durables y el PIB de España. El peso colombiano se fortaleció, lo que puede beneficiar a los exportadores. El mercado sigue en alza, pero con cierta volatilidad. Esto es El mercado hoy.",
   "modelo": "Qwen3-8B",
   "ref": {
    "id": "colo",
-   "chg": 1.333
+   "chg": 1.18
   },
-  "generado": "2026-12-23T17:59:34Z",
+  "generado": "2026-12-23T19:47:45Z",
   "fuentes_rss": [
-   "AgroLatam",
+   "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
+   "Bloomberg.com",
    "CNBC",
    "Caracol Radio",
    "EL CEO",
@@ -945,28 +948,27 @@
    "El Espectador",
    "El Nuevo Siglo",
    "FXStreet",
-   "Forbes Centroamérica",
-   "France 24",
    "Infobae",
    "Investing.com",
    "LaRepublica.co",
-   "Morningstar",
    "Noticias RCN",
+   "RFI",
+   "Revista Semana",
    "Secretaría de Integración Social",
-   "Teleantioquia",
    "TradingView",
    "Valora Analitik",
    "Yahoo",
-   "Yahoo Finanzas"
+   "Yahoo Finanzas",
+   "investingLive"
   ],
-  "seg_audio": 46.3,
-  "seg": 1024.5
+  "seg_audio": 54.7,
+  "seg": 446.1
  },
- "generado": "2026-12-23T17:59:34Z",
+ "generado": "2026-12-23T20:17:51Z",
  "fuentes_rss": [
   "24/7 Wall St.",
-  "AgroLatam",
   "BigGo Finance",
+  "BitFinanzas",
   "Bloomberg",
   "Bloomberg Línea",
   "Bloomberg.com",
@@ -975,23 +977,19 @@
   "Business Insider",
   "CME Group",
   "CNBC",
+  "Canal Sur",
   "Caracol Radio",
   "China Daily Global Edition",
   "China Labour Bulletin",
-  "CnEVPost",
   "Dealroom",
   "Demócrata",
-  "Diario AS",
   "Diario Público",
   "Diario Socialista",
   "EBC Financial Group",
-  "ECB Publishing, Inc.",
   "EL CEO",
-  "EL PAÍS English",
   "ELHERALDO.CO",
   "El Boletín",
   "El Comercio Perú",
-  "El Economista",
   "El Espectador",
   "El Nuevo Siglo",
   "Euronews.com",
@@ -999,34 +997,34 @@
   "FXStreet",
   "Finimize",
   "Forbes",
-  "Forbes Centroamérica",
-  "Forex.com",
   "Fortuna y Poder",
-  "France 24",
   "Gasgoo",
   "Global Times",
   "HolaNews",
   "Idaho State Journal",
   "Infobae",
+  "Instagram",
+  "International Business Times",
   "Investing.com",
   "Investing.com México - Finanzas, Bolsa y Forex",
   "Kiosk Marketplace",
   "LaRepublica.co",
   "Ledger Insights",
-  "MarketScreener España",
   "Milenio",
-  "Morningstar",
   "Nasdaq",
-  "Negocios.com",
   "Noticias RCN",
   "Notimérica",
   "PrimeXBT",
+  "RFI",
+  "Reuters",
+  "Revista Semana",
   "Rosario Finanzas",
   "Secretaría de Integración Social",
+  "Seeking Alpha",
   "South China Morning Post",
-  "TechRepublic",
-  "Teleantioquia",
+  "Sports Betting Dime",
   "The Decoder",
+  "The Irish Times",
   "The Korea Herald",
   "TradingPedia",
   "TradingView",
@@ -1035,35 +1033,39 @@
   "WSJ",
   "Yahoo",
   "Yahoo Finance",
+  "Yahoo Finance UK",
   "Yahoo Finanzas",
   "Yahoo! Finance Canada",
+  "fomoera.com",
+  "https://fomoera.com/",
+  "investingLive",
   "marketscreener.com",
-  "www.stonex.com"
+  "Позірк"
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d6398d286396fb8bcd302a1145f5fd923a0084da/global.mp3",
-   "seg": 60.7
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/f60f7aae8601e5475b80f500741347ef70d4a516/global.mp3",
+   "seg": 65.0
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d6398d286396fb8bcd302a1145f5fd923a0084da/us.mp3",
-   "seg": 68.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/f60f7aae8601e5475b80f500741347ef70d4a516/us.mp3",
+   "seg": 53.1
   },
   "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d6398d286396fb8bcd302a1145f5fd923a0084da/eu.mp3",
-   "seg": 61.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/f60f7aae8601e5475b80f500741347ef70d4a516/eu.mp3",
+   "seg": 51.2
   },
   "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d6398d286396fb8bcd302a1145f5fd923a0084da/cn.mp3",
-   "seg": 68.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/f60f7aae8601e5475b80f500741347ef70d4a516/cn.mp3",
+   "seg": 44.0
   },
   "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d6398d286396fb8bcd302a1145f5fd923a0084da/em.mp3",
-   "seg": 48.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/f60f7aae8601e5475b80f500741347ef70d4a516/em.mp3",
+   "seg": 52.6
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/d6398d286396fb8bcd302a1145f5fd923a0084da/colombia.mp3",
-   "seg": 46.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/f60f7aae8601e5475b80f500741347ef70d4a516/colombia.mp3",
+   "seg": 54.7
   }
  }
 }
