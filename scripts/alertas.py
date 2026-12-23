@@ -14,7 +14,7 @@ import requests
 from comun import get, leer, guardar, log, RAIZ
 import fuentes as F
 
-UMBRAL = {"vigilar": 20.0, "alerta": 30.0, "salto": 4.0, "pctl_vol": 80.0}
+UMBRAL = {"vigilar": 20.0, "alerta": 30.0, "salto": 4.0}
 # Apple rechaza (403 BadJwtToken) contactos que no son una dirección real; se usa la dirección https de la app.
 CONTACTO = "https://fastidious-kleicha-ca92d1.netlify.app"
 # Clave pública VAPID de la app (es pública: está también en js/config.js). Sirve para comprobar el secreto.
@@ -30,19 +30,6 @@ def vix_historia():
             m, d, y = p[0].split("/")
             out[f"{y}-{m}-{d}"] = float(p[4])
     return out
-
-
-def vol_spx():
-    L = leer("largos.json", {})
-    s = L.get("SPXTR") or {}
-    ks = sorted(s)
-    r = [math.log(s[b] / s[a]) for a, b in zip(ks[:-1], ks[1:]) if s[a] and s[b]]
-    if len(r) < 1300:
-        return None, None
-    vols = [math.sqrt(sum(x * x for x in r[i - 21:i]) / 21 * 252) * 100 for i in range(len(r) - 1260, len(r) + 1)]
-    hoy = vols[-1]
-    pctl = sum(1 for v in vols if v <= hoy) / len(vols) * 100
-    return round(hoy, 1), round(pctl)
 
 
 def clave_ok(priv):
