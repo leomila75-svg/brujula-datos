@@ -103,18 +103,18 @@ ORDEN = {
     "us": ["Acciones: S&P 500 y Nasdaq 100 con la causa concreta y las empresas que explican el día (cuánto se mueven y, si publicaron resultados, frente a lo esperado); el Dow Jones solo si se movió distinto.",
            "Renta fija: Tesoro a 10 años, la Reserva Federal y el dato que movió las tasas (observado frente a esperado).",
            "Dólar: DXY y euro/dólar; otra moneda solo si fue relevante."],
-    "eu": ["Acciones: Euro Stoxx 50 y las empresas europeas que explican el día.", "Renta fija: bono alemán a 10 años (Bund) y el Banco Central Europeo.",
+    "eu": ["Acciones: Euro Stoxx 50 y las empresas europeas que explican el día.", "Renta fija: el bono alemán a 10 años (Bund, línea [bono]) y el Banco Central Europeo.",
            "Moneda: euro frente al dólar (y la libra si fue relevante)."],
-    "cn": ["Acciones chinas (MCHI y bolsas de China) y las empresas que explican el día.", "Renta fija y política monetaria: bonos chinos y el Banco Popular de China.",
+    "cn": ["Acciones chinas (MCHI y bolsas de China) y las empresas que explican el día.", "Renta fija y política monetaria: el bono chino a 10 años (línea [bono]) y el Banco Popular de China.",
            "Moneda: yuan frente al dólar, y lo que implica para el comercio y las materias primas."],
     "em": ["Acciones emergentes: EMXC, Latinoamérica (ILF) y el país o la empresa que haga noticia.",
-           "Renta fija y tasas de los emergentes con noticia (bancos centrales, bonos).",
+           "Renta fija: bonos a 10 años de los emergentes (línea [bono]) y los bancos centrales con noticia.",
            "Monedas emergentes frente al dólar (peso mexicano, real y otras con noticia)."],
     "latam": ["Acciones: Brasil (Ibovespa) y México primero, con sus empresas con noticia; luego Chile o Perú si hacen noticia.",
-              "Renta fija: bonos a 10 años de Brasil y México y sus bancos centrales (Copom, Banxico).",
+              "Renta fija: bonos a 10 años de Latinoamérica (línea [bono]) y sus bancos centrales (Copom, Banxico) si hay noticia.",
               "Monedas: real y peso mexicano frente al dólar (y el peso chileno o el sol si fueron relevantes)."],
     "asia": ["Acciones: Taiwán (TSMC y tecnológicas), Corea (Kospi, Samsung, SK Hynix) e India (Sensex/Nifty), con las empresas que explican el día.",
-             "Renta fija: bonos de Corea e India y sus bancos centrales (Banco de Corea, RBI).",
+             "Renta fija: bonos a 10 años de Asia sin China (línea [bono]) y sus bancos centrales (Banco de Corea, RBI) si hay noticia.",
              "Monedas: dólar taiwanés, won y rupia frente al dólar."],
     "colombia": ["TES: deuda pública (y privada si hay noticia): tasas, la forma de la curva (corto, 5 y 10 años) cuando cambie, y por qué.", "Dólar/peso colombiano y por qué.",
                  "Acciones colombianas (COLCAP, COLO) y las empresas que explican el día."],
@@ -178,11 +178,17 @@ def momento(ambito="global"):
     co_t = "la Bolsa de Colombia todavía no abre (abre a las 9:30)" if hc < 9.5 else ("la Bolsa de Colombia está abierta" if hc < 16 else "la Bolsa de Colombia ya cerró")
     asia = "Asia ya cerró su sesión de hoy: sus cifras son de su cierre."
     if ambito in ("eu",):
+        cerr = festivo_hoy("eu")
+        if cerr:
+            eu = f"Hoy no abre {cerr} (festivo); las cifras de Europa son del cierre anterior: habla en pasado («cerró»)."
         return {"fase": fase, "texto": f"{eu} Empieza por Europa (no por Wall Street)."}
     if ambito in ("cn", "asia"):
         return {"fase": fase, "texto": f"{asia} Empieza por {'China' if ambito == 'cn' else 'Taiwán, Corea e India'} (no por Wall Street)."}
     if ambito in ("latam", "em"):
         bz = "las bolsas de Brasil y México están abiertas" if 9 <= hc < 16 else ("las bolsas de Brasil y México ya cerraron" if hc >= 16 else "las bolsas de Brasil y México todavía no abren")
+        cerr = " ni ".join(x for x in (festivo_hoy("em"),) if x)
+        if cerr:
+            bz = f"hoy no abre {cerr} (festivo); las demás bolsas de la región siguen su horario"
         return {"fase": fase, "texto": f"En Latinoamérica, {bz}; los ETF de EE.UU. que siguen a la región (ILF, EMXC) se mueven con la sesión de Nueva York. {asia if ambito == 'em' else ''} Empieza por la región (no por Wall Street)."}
     if ambito == "colombia":
         return {"fase": fase, "texto": f"En Colombia, {co_t}. Empieza por los TES (no por Wall Street)."}
@@ -419,6 +425,44 @@ def contexto(ambito):
     if ano:
         partes.append(f"en {fechas[-1].year} {num((c[-1] / ano - 1) * 100, 1, True)} %")
     return [f"[contexto] {nom} ({hasta}): " + "; ".join(partes)]
+
+
+# 24-dic: bono a 10 años de cada región (del proceso de Valoración), para que el párrafo de renta fija tenga cifra real
+# y el modelo no la invente (había puesto la tasa del Tesoro como si fuera la del Bund).
+BONO_REG = {"eu": "ez", "cn": "cn", "em": "em", "latam": "la", "asia": "as"}
+
+
+def bonos_region(ambito):
+    r = BONO_REG.get(ambito)
+    if not r:
+        return []
+    try:
+        v = json.loads((RAIZ / "datos" / "valoracion.json").read_text())
+        c = ({**v.get("regiones", {}), **v.get("regiones_em", {})}.get(r) or {}).get("bono") or {}
+        d, pts = dt.date.fromisoformat(c["d0"]), []
+        for dd, x in zip(c["dd"], c["v"]):
+            d += dt.timedelta(days=dd)
+            pts.append((d, x))
+    except Exception as e:  # noqa: BLE001
+        log("bono región", ambito, e)
+        return []
+    if len(pts) < 7:
+        return []
+    (f1, y1), (_, y0) = pts[-1], pts[-2]
+    y5 = pts[-6][1]
+    ch = (y1 - y0) * 100
+    return [f"[bono] {c.get('nombre', 'Bono 10 años')} (dato del {f1.isoformat()}): {num(y1, 2)} %; día {num(ch, 0, True)} pb, 5 días {num((y1 - y5) * 100, 0, True)} pb"
+            + lectura_mov("", "tasa", ch / 100 if abs(ch) >= 0.5 else 0)]
+
+
+def festivo_hoy(region):
+    """Nombre del mercado cerrado hoy en la región (calendario de festivos de la app), o ''."""
+    try:
+        c = json.loads((RAIZ / "datos" / "calendario.json").read_text())
+    except Exception:  # noqa: BLE001
+        return ""
+    hoy = dt.datetime.now(COT).date().isoformat()
+    return " ni ".join(sorted({f.get("mercado") or "" for f in c.get("festivos", []) if f.get("fecha") == hoy and f.get("region") == region} - {""}))
 
 
 def tes():
@@ -939,7 +983,7 @@ OTRA_REGION = re.compile(r"(?i)\b(Colombia|colombian[oa]s?|COLCAP|TES)\b")
 # 24-dic: cada región habla de lo suyo. Una frase que menciona mercados de otra región y ninguno de la propia se quita.
 TERMINOS = {
     "us": r"Wall Street|S&P|Nasdaq|Dow Jones|Bitcoin|cripto|Tesoro|Reserva Federal|\bFed\b|DXY|índice del dólar|Estados Unidos|EE\.?\s?UU",
-    "eu": r"Euro\s?Stoxx|Europa|europe[oa]s?|BCE|Banco Central Europeo|Bund|alem[aá]n|Alemania|Francia|euro\b|libra|zona euro",
+    "eu": r"Euro\s?Stoxx|Europa|europe[oa]s?|BCE|Banco Central Europeo|Bund|alem[aá]n|Alemania|Francia|zona euro",
     "cn": r"China|chin[oa]s?|MCHI|yuan|Hang Seng|Shanghái|Banco Popular de China|PBOC|Hong Kong",
     "asia": r"Taiw[aá]n|taiwan[eé]s|TSMC|Corea|coreana?s?|Kospi|won\b|India|Sensex|Nifty|rupia|RBI|Samsung|SK Hynix|Asia",
     "latam": r"Brasil|brasile[nñ]|Ibovespa|real\b|México|mexican[oa]|Banxico|Copom|Chile|Per[uú]|ILF|Latinoam[eé]rica|Petrobras|Vale\b",
@@ -956,6 +1000,63 @@ def _ajena(f, ambito):
         return False
     otras = [k for k in _RX if k != ambito and not (ambito == "em" and k in ("asia", "latam")) and not (k == "em" and ambito in ("asia", "latam"))]
     return any(_RX[k].search(f) for k in otras)
+
+
+RESULTADOS = re.compile(r"(?i)\bresultados\b|\butilidad(es)? (trimestral|por acción)|reporte trimestral|balances?\b")
+SUBE_V = r"(?:sub\w*|gan\w*|avanz\w*|repunt\w*|se valoriz\w*|se fortalec\w*|se aprecia\w*)"
+BAJA_V = r"(?:baj\w*|ca[eyí]\w*|pierd\w*|perdi\w*|retroced\w*|se desvaloriz\w*|se debilit\w*|se deprecia\w*|cede\w*)"
+# Nombre en el texto → código en MOVIMIENTOS; «inv»: la moneda local se fortalece cuando el dólar frente a ella baja.
+DIRECCION = [(r"S&P 500", "spy", 1), (r"Nasdaq(?: 100)?", "qqq", 1), (r"Dow Jones", "dji", 1), (r"Euro Stoxx(?: 50)?", "ezu", 1),
+             (r"peso colombiano", "usdcop", -1), (r"peso mexicano", "usdmxn", -1), (r"real(?: brasileño)?", "usdbrl", -1),
+             (r"yuan", "usdcny", -1), (r"yen", "usdjpy", -1), (r"(?:índice del )?dólar global|índice del dólar|DXY", "broad", 1),
+             (r"oro", "gold", 1), (r"cobre", "copper", 1), (r"petróleo(?: Brent)?", "brent", 1), (r"bitcoin", "btc", 1)]
+CTX = {"mov": [], "resultados": False}
+
+
+def _signo(ida):
+    linea = next((m for m in CTX["mov"] if m.startswith(f"[{ida}]")), "")
+    m = re.search(r"(?:hoy|anterior) ([+−-])([\d.,]+)", linea)
+    if not m or float(m.group(2).replace(".", "").replace(",", ".")) < 0.05:
+        return 0
+    return 1 if m.group(1) == "+" else -1
+
+
+def _contradice(f):
+    """True si la frase dice que un activo sube cuando hoy baja (o al revés)."""
+    for nom, ida, k in DIRECCION:
+        sg = _signo(ida)
+        if not sg:
+            continue
+        for m in re.finditer(rf"(?i)(?<![/\w])(?:el |la |los )?{nom}\b(?!\s*(?:/|frente al peso))\s+(?:\w+\s+){{0,2}}?({SUBE_V}|{BAJA_V})", f):
+            dice = 1 if re.match(SUBE_V, m.group(1), re.I) else -1
+            if dice * k != sg:
+                return True
+    return False
+
+
+def _clausulas_ajenas(f, ambito):
+    """Quita de una frase las cláusulas («…, mientras que…», «… y el peso colombiano…») que hablan de otra región."""
+    if ambito == "global" or ambito not in _RX:
+        return f
+    partes = re.split(r"(,\s+(?:mientras(?: que)?|y|aunque|pero)\s+|\s+y\s+(?=(?:el|la|los|las)\s))", f)
+    if len(partes) < 3:
+        return f
+    out = [partes[0]]
+    for i in range(1, len(partes), 2):
+        sep, cl = partes[i], partes[i + 1]
+        if _ajena(cl, ambito):
+            continue
+        out += [sep, cl]
+    g = "".join(out).strip()
+    return g if g.endswith((".", "!", "?")) else g.rstrip(",; ") + "."
+
+
+def _sin_resultados(f):
+    """Quita la atribución a «resultados» cuando ninguna empresa publicó ni hay titular de resultados."""
+    if CTX["resultados"] or not RESULTADOS.search(f):
+        return f
+    g = re.sub(r"(?i),?\s*(?:tras|por|con|gracias a|impulsad[oa]s? por|apoyad[oa]s? en)\s+(?:los\s+)?(?:buenos\s+|sólidos\s+|malos\s+|débiles\s+)?resultados[^,.;]*", "", f)
+    return g if not RESULTADOS.search(g) else ""
 
 
 def _palabras(f):
@@ -983,13 +1084,16 @@ def _sin_repetir(textos, ambito):
                 elif len(frases) > 1:
                     continue
                 w = _palabras(f)
-            if _ajena(f, ambito):
+            f = _sin_resultados(_clausulas_ajenas(f, ambito))
+            f = re.sub(r"(?i)\b(?:sub|baj|ca)\w*\s+0\s+(?:puntos básicos|pb)\b", "se mantuvo estable", f)
+            if not f or _ajena(f, ambito) or _contradice(f):
                 continue
+            w = _palabras(f)
             if w and any(len(w & d) / max(1, min(len(w), len(d))) >= 0.6 or len(_cifras(w) & _cifras(d)) >= 2 for d in dichas):
                 continue
             dichas.append(w)
             quedan.append(f)
-        out.append(" ".join(quedan) if quedan else (t or ""))
+        out.append(" ".join(quedan))  # un párrafo que solo repetía o hablaba de otra región se quita entero
     return [x for x in out if x]
 
 
@@ -1004,9 +1108,11 @@ def pulir(j):
     for k in ("titular", "resumen"):
         j[k] = fix(j.get(k))
     j["resumen"] = " ".join(_sentido(f) for f in re.split(r"(?<=[.!?])\s+", j["resumen"] or ""))
-    j["resumen"] = (_sin_repetir([j["resumen"]], j.get("_ambito") or "global") or [j["resumen"]])[0]
+    j["resumen"] = (_sin_repetir([j["resumen"]], j.get("_ambito") or "global") or [""])[0]
     j["parrafos"] = [" ".join(_sentido(f) for f in re.split(r"(?<=[.!?])\s+", fix(p))) for p in j["parrafos"]]
     j["parrafos"] = _sin_repetir(j["parrafos"], j.get("_ambito") or "global")
+    if not j["resumen"] and j["parrafos"]:
+        j["resumen"] = " ".join(re.split(r"(?<=[.!?])\s+", j["parrafos"][0])[:2])
     j["implicaciones"] = []  # 24-dic: repetían los párrafos; la app oculta la sección cuando viene vacía
     frases = re.split(r"(?<=[.!?])\s+", fix(j.get("locucion") or "").strip())
     frases = [f for f in frases if not re.match(r"(?i)(atentos|vigil|hay que vigilar|para mañana|en los próximos días)", f)]
@@ -1028,7 +1134,7 @@ def pulir(j):
 def una_region(ambito):
     t0 = time.time()
     mov, ref = cotizaciones()
-    mov += tes()
+    mov += tes() + bonos_region(ambito)
     agen = agenda()
     heads = titulares()
     ctx = contexto(ambito)
@@ -1059,7 +1165,14 @@ def una_region(ambito):
             j["incoherente"] = True
         if j.get("incoherente"):
             log(ambito, "sigue en sentido contrario: la app mostrará la lectura automática")
-    j["momento"] = momento()["fase"]  # la app lo muestra junto a la hora: preapertura, apertura, sesión o cierre
+    j["momento"] = momento(ambito)["fase"]  # la app lo muestra junto a la hora: preapertura, apertura, sesión o cierre
+    CTX["mov"] = mov
+    CTX["resultados"] = any("publicó resultados" in x for x in emp) or any(
+        re.search(r"(?i)\b(earnings|results|resultados|quarterly profit|beats? estimates|misses? estimates)\b", h["titulo"]) for h in heads if h["ambito"] in (ambito, "global"))
+    t2 = _sin_resultados(j.get("titular") or "")
+    if t2 and t2 != j.get("titular"):
+        log(ambito, "titular sin resultados que lo respalden:", j["titular"], "→", t2)
+        j["titular"] = t2.rstrip(".")
     j["_ambito"] = ambito
     pulir(j)
     j.pop("_ambito", None)
