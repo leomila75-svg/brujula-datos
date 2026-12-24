@@ -1,0 +1,377 @@
+{
+ "v": 1,
+ "fecha": "2026-10-31",
+ "generado": "2026-12-24T14:20:17Z",
+ "fuente": "Porvenir, fichas técnicas mensuales de los portafolios del Fondo Voluntario de Pensión (integraciones.masivapp.com/FichasTecnicasPorvenir). Datos públicos; uso personal.",
+ "campos": "valor: valor del portafolio en millones de pesos; part: partícipes; com: comisión máxima %; ext: % en emisores del exterior; ret: rentabilidad efectiva anual % (1M, 3M, 1A, 3A, 5A); vol: volatilidad anual % (1A, 3A, 5A); top: 5 mayores inversiones [nombre, %]",
+ "productos": {
+  "cons": {
+   "nombre": "Diversificado Conservador",
+   "valor": 2728858,
+   "part": 56443,
+   "com": 2.5,
+   "ext": 12.53,
+   "ret": {
+    "1M": 11.25,
+    "3M": 11.11,
+    "1A": 9.01,
+    "3A": 9.52,
+    "5A": 8.75
+   },
+   "vol": {
+    "1A": 1,
+    "3A": 1.4,
+    "5A": 1.29
+   },
+   "top": [
+    [
+     "Ministerio de Hacienda (TES)",
+     26.39
+    ],
+    [
+     "Banco Davivienda",
+     14.5
+    ],
+    [
+     "BBVA Colombia",
+     11.69
+    ],
+    [
+     "Gobierno de Panamá",
+     10.9
+    ],
+    [
+     "Findeter",
+     8.98
+    ]
+   ]
+  },
+  "basi": {
+   "nombre": "Diversificado Básico",
+   "valor": 168770,
+   "part": 14360,
+   "com": 3,
+   "ext": 23.67,
+   "ret": {
+    "1M": 2.98,
+    "3M": 5.68,
+    "1A": 3.27,
+    "3A": 8.26,
+    "5A": 5.22
+   },
+   "vol": {
+    "1A": 4.84,
+    "3A": 4.4,
+    "5A": 5.26
+   },
+   "top": [
+    [
+     "Ministerio de Hacienda (TES)",
+     31.65
+    ],
+    [
+     "EPM",
+     7.62
+    ],
+    [
+     "Ecopetrol",
+     5.05
+    ],
+    [
+     "Banco GNB Sudameris",
+     4.67
+    ],
+    [
+     "Insight XI",
+     4.5
+    ]
+   ]
+  },
+  "dina": {
+   "nombre": "Diversificado Dinámico",
+   "valor": 49645,
+   "part": 2316,
+   "com": 3,
+   "ext": 33.35,
+   "ret": {
+    "1M": -12.79,
+    "3M": 5.62,
+    "1A": -1.33,
+    "3A": 7.66,
+    "5A": 4.46
+   },
+   "vol": {
+    "1A": 6.24,
+    "3A": 5.93,
+    "5A": 7.21
+   },
+   "top": [
+    [
+     "Ministerio de Hacienda (TES)",
+     27.94
+    ],
+    [
+     "Banco GNB Sudameris",
+     9.29
+    ],
+    [
+     "Banistmo",
+     6.58
+    ],
+    [
+     "Promigas",
+     6.37
+    ],
+    [
+     "Oleoducto Central",
+     6.3
+    ]
+   ]
+  },
+  "extr": {
+   "nombre": "Diversificado Extremo",
+   "valor": 30199,
+   "part": 1160,
+   "com": 3,
+   "ext": 47.78,
+   "ret": {
+    "1M": -18.15,
+    "3M": 7.5,
+    "1A": 4.09,
+    "3A": 13.26,
+    "5A": 6.93
+   },
+   "vol": {
+    "1A": 8.25,
+    "3A": 7.85,
+    "5A": 9.04
+   },
+   "top": [
+    [
+     "Ministerio de Hacienda (TES)",
+     21.71
+    ],
+    [
+     "Technology Select Sector SPDR",
+     10.51
+    ],
+    [
+     "Promigas",
+     6.01
+    ],
+    [
+     "Grupo Cibest",
+     4.86
+    ],
+    [
+     "iShares Core S&P 500",
+     4.72
+    ]
+   ]
+  },
+  "pref": {
+   "nombre": "Preferente Plus",
+   "valor": 138946,
+   "part": 17188,
+   "com": 0.6,
+   "ext": 0.02,
+   "ret": {
+    "1M": 10.23,
+    "3M": 12.23,
+    "1A": 11.48,
+    "3A": 11.37,
+    "5A": 11.01
+   },
+   "vol": {
+    "1A": 0.59,
+    "3A": 0.68,
+    "5A": 0.79
+   },
+   "top": [
+    [
+     "Ministerio de Hacienda (TES)",
+     30.86
+    ],
+    [
+     "Banco Davivienda",
+     18.24
+    ],
+    [
+     "BBVA Colombia",
+     12.95
+    ],
+    [
+     "Findeter",
+     9.56
+    ],
+    [
+     "Bogotá Distrito Capital",
+     5.33
+    ]
+   ]
+  },
+  "eco31": {
+   "nombre": "Renta Fija Ecopetrol 2031",
+   "valor": 111208,
+   "part": 796,
+   "com": 1.25,
+   "ext": 0.02,
+   "ret": {
+    "1M": 42.48,
+    "3M": 1.07,
+    "1A": 14.11
+   },
+   "vol": {
+    "1A": 12.41
+   },
+   "top": [
+    [
+     "Ecopetrol (bono)",
+     98.19
+    ],
+    [
+     "Banco de la República (liquidez)",
+     1.79
+    ],
+    [
+     "Citibank (liquidez)",
+     0.02
+    ]
+   ]
+  },
+  "accol": {
+   "nombre": "Acciones Colombia Pesos",
+   "valor": 73869,
+   "part": 2012,
+   "com": 3,
+   "ext": 2.39,
+   "ret": {
+    "1M": -24.13,
+    "3M": 23.29,
+    "1A": 27.34,
+    "3A": 37.49,
+    "5A": 17.62
+   },
+   "vol": {
+    "1A": 20.9,
+    "3A": 16.61,
+    "5A": 18.34
+   },
+   "top": [
+    [
+     "Grupo Cibest",
+     31.37
+    ],
+    [
+     "iShares COLCAP",
+     14.3
+    ],
+    [
+     "Grupo Sura",
+     10.92
+    ],
+    [
+     "Ecopetrol",
+     7.55
+    ],
+    [
+     "ISA",
+     6.85
+    ]
+   ]
+  },
+  "tech": {
+   "nombre": "Acciones Tech+",
+   "valor": 65741,
+   "part": 1202,
+   "com": 1.25,
+   "ext": 95.16,
+   "ret": {
+    "1M": -74.45,
+    "3M": 11.67,
+    "1A": -4.38,
+    "3A": 16.48,
+    "5A": 10.43
+   },
+   "vol": {
+    "1A": 23.86,
+    "3A": 22.55,
+    "5A": 24.72
+   },
+   "top": [
+    [
+     "Technology Select Sector SPDR",
+     66.32
+    ],
+    [
+     "Invesco Nasdaq 100 ETF",
+     28.62
+    ],
+    [
+     "Bancolombia (liquidez)",
+     4.84
+    ],
+    [
+     "Citibank (liquidez)",
+     0.2
+    ]
+   ]
+  },
+  "ia": {
+   "nombre": "Acciones Inteligencia Artificial y Big Data",
+   "valor": 20425,
+   "part": 545,
+   "com": 1.25,
+   "ext": 95.2,
+   "ret": {
+    "1M": -74.49,
+    "3M": 13.35
+   },
+   "vol": {},
+   "top": [
+    [
+     "Global X AI & Technology ETF",
+     72.32
+    ],
+    [
+     "Xtrackers AI & Big Data UCITS",
+     22.83
+    ],
+    [
+     "Banco de la República (liquidez)",
+     4.39
+    ],
+    [
+     "Banco Davivienda (liquidez)",
+     0.41
+    ]
+   ]
+  },
+  "crypto": {
+   "nombre": "Crypto Porvenir",
+   "valor": 5109,
+   "part": 262,
+   "com": 1.25,
+   "ext": 97.14,
+   "ret": {
+    "1M": -76.51,
+    "3M": 119.05
+   },
+   "vol": {},
+   "top": [
+    [
+     "iShares Bitcoin Trust ETF",
+     97.07
+    ],
+    [
+     "Banco de la República (liquidez)",
+     2.79
+    ],
+    [
+     "Citibank (liquidez)",
+     0.07
+    ]
+   ]
+  }
+ }
+}
