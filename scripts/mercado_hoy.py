@@ -155,7 +155,7 @@ def sesion_ny():
     return n.weekday() < 5 and (n.hour, n.minute) >= (9, 30) and n.hour < cierre_ny(n.date())
 
 
-def momento():
+def momento(ambito="global"):
     """En qué parte del día está cada mercado cuando se escribe el texto (pedido de Leonardo el 23-dic-2026: decir si
     es la preapertura, la apertura, cómo va el día o el cierre)."""
     ny, fr, co = dt.datetime.now(NY), dt.datetime.now(FRA), dt.datetime.now(COT)
@@ -176,7 +176,17 @@ def momento():
         us += f" Hoy es {festivo}: Wall Street tiene sesión corta (cierra a la 1:00 p. m. de Nueva York) y poco volumen; es parte del contexto del día."
     eu = "Europa está abierta (cierra a las 11:30 de Colombia): di cómo va." if 9 <= hf < 17.5 else ("Europa ya cerró: sus cifras son del cierre de hoy." if hf >= 17.5 else "Europa todavía no abre.")
     co_t = "la Bolsa de Colombia todavía no abre (abre a las 9:30)" if hc < 9.5 else ("la Bolsa de Colombia está abierta" if hc < 16 else "la Bolsa de Colombia ya cerró")
-    return {"fase": fase, "texto": f"{us} {eu} Asia ya cerró su sesión de hoy: sus cifras son de su cierre. En Colombia, {co_t}."}
+    asia = "Asia ya cerró su sesión de hoy: sus cifras son de su cierre."
+    if ambito in ("eu",):
+        return {"fase": fase, "texto": f"{eu} Empieza por Europa (no por Wall Street)."}
+    if ambito in ("cn", "asia"):
+        return {"fase": fase, "texto": f"{asia} Empieza por {'China' if ambito == 'cn' else 'Taiwán, Corea e India'} (no por Wall Street)."}
+    if ambito in ("latam", "em"):
+        bz = "las bolsas de Brasil y México están abiertas" if 9 <= hc < 16 else ("las bolsas de Brasil y México ya cerraron" if hc >= 16 else "las bolsas de Brasil y México todavía no abren")
+        return {"fase": fase, "texto": f"En Latinoamérica, {bz}; los ETF de EE.UU. que siguen a la región (ILF, EMXC) se mueven con la sesión de Nueva York. {asia if ambito == 'em' else ''} Empieza por la región (no por Wall Street)."}
+    if ambito == "colombia":
+        return {"fase": fase, "texto": f"En Colombia, {co_t}. Empieza por los TES (no por Wall Street)."}
+    return {"fase": fase, "texto": f"{us} {eu} {asia} En Colombia, {co_t}."}
 
 
 def chart(sym, **params):
@@ -278,7 +288,7 @@ NOMBRES = {
     "EC": "Ecopetrol", "CIB": "Grupo Cibest", "ISA.CL": "ISA", "GRUPOSURA.CL": "Grupo Sura", "GEB.CL": "Grupo Energía Bogotá",
     "PFDAVVNDA.CL": "Davivienda", "AVAL": "Grupo Aval", "GRUPOARGOS.CL": "Grupo Argos", "CEMARGOS.CL": "Cementos Argos",
     "BOGOTA.CL": "Banco de Bogotá", "CORFICOLCF.CL": "Corficolombiana", "CELSIA.CL": "Celsia", "PROMIGAS.CL": "Promigas",
-    "MINEROS.CL": "Mineros", "GOOGL": "Alphabet", "META": "Meta", "BRK-B": "Berkshire Hathaway", "JPM": "JP Morgan",
+    "MINEROS.CL": "Mineros", "LLY": "Eli Lilly", "AMZN": "Amazon", "GOOGL": "Alphabet", "META": "Meta", "BRK-B": "Berkshire Hathaway", "JPM": "JP Morgan",
 }
 SUF_LATAM = (".SA", ".MX", ".SN", ".LM", ".BA")
 SUF_ASIA = (".TW", ".TWO", ".KS", ".KQ", ".NS", ".BO", ".JK", ".BK", ".SI", ".KL")
@@ -291,6 +301,7 @@ def corto(e):
     n = NOMBRES.get(e["s"]) or e.get("n") or e["s"]
     n = re.sub(r"[,.]?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Co\.|Ltd\.?|LTD\.?|LIMITED|Limited|PLC|plc|S\.A\.|SA|AG|SE|N\.V\.|NV|Holdings?|Group|& Co\.?)$", "", n.strip())
     n = re.sub(r"[,.]?\s+(Inc\.?|Corporation|Corp\.?|Platforms|Technologies|Technology|TECHNOLOGY)$", "", n)
+    n = re.sub(r"\s+(and|&)$", "", n)
     return n.title() if n.isupper() else n
 
 
@@ -543,7 +554,7 @@ def titulares():
 # ------------------------------------------------------------------ modelo de lenguaje (GitHub Models)
 SISTEMA = """Eres el editor de mercados de una administradora de pensiones en Colombia. Escribes «El mercado hoy» como CNBC y el Markets Wrap de Bloomberg: directo, con una historia clara desde la primera frase y con hechos concretos. Español de Colombia, tercera persona, sin recomendar comprar o vender nada.
 Cómo se cuenta:
-1. Primero la noticia. El titular y la primera frase dicen QUÉ se movió y POR QUÉ, con nombre propio: la empresa, el dato, el banco central o la decisión de gobierno. Formas que sirven: «Wall Street sube por tercera sesión, con Nvidia al frente»; «El Tesoro a 10 años supera 5 % tras un dato de empleo más fuerte de lo esperado»; «El peso se fortalece 0,9 % con el petróleo al alza».
+1. Primero la noticia. El titular y la primera frase dicen QUÉ se movió y POR QUÉ, con nombre propio: la empresa, el dato, el banco central o la decisión de gobierno. Forma: «[mercado] [sube/baja] [cifra o racha del CONTEXTO], [por/con/tras] [causa con nombre propio]». Llena los corchetes SOLO con los datos de hoy; nunca copies este molde ni inventes la racha (está en CONTEXTO).
 2. Luego la prueba: las cifras y las empresas que lo explican (EMPRESAS: cuánto se mueve cada una y, si publicó resultados, qué reportó frente a lo esperado).
 3. Después lo demás que se movió, de mayor a menor importancia.
 4. Cada frase dice algo nuevo: no repitas una idea, una cifra ni una causa en otra frase ni en otro párrafo.
@@ -552,7 +563,7 @@ Reglas:
 - Datos económicos: si un dato explica el movimiento, di cuál, su cifra observada frente a la esperada y si sorprendió (DATOS_PUBLICADOS). Un dato «en línea» no explica un movimiento.
 - Causa solo si un titular o un dato la respalda (cita su número en «fuentes»). Si no hay causa clara, dilo en pocas palabras («sin un catalizador claro») y apóyate en el CONTEXTO: racha, máximo, festivo, poco volumen.
 - Prohibido el relleno: «jornada mixta», «ambiente económico», «expectativas positivas», «datos mixtos», «dinamismo», «en un contexto de», «los inversionistas están atentos», «se ajusta a la tendencia», «movimientos relevantes». Cámbialo por el hecho concreto o quítalo.
-- Cada mercado va solo en su párrafo (en Global, los TES y el dólar/peso van en el de Colombia). Habla solo de los mercados del ENFOQUE. Otra región o Colombia, solo si un titular dice que causó el movimiento.
+- Cada mercado va solo en su párrafo (en Global, los TES y el dólar/peso van en el de Colombia). Habla solo de los mercados del ENFOQUE; fuera de Global y EE.UU., no empieces por Wall Street. Si un mercado no tiene cifra en MOVIMIENTOS (por ejemplo, el Bund), nómbralo sin cifra o no lo menciones: nunca le pongas la cifra de otro activo. Otra región o Colombia, solo si un titular dice que causó el movimiento.
 - Cifras: solo las de MOVIMIENTOS, CONTEXTO y EMPRESAS, copiadas con coma decimal. Cambios en % (las tasas en puntos básicos). El nivel, solo del índice principal (una vez) o si es noticia. Máximo dos cifras por frase.
 - Tasas: si la tasa sube, los bonos se desvalorizan; si baja, se valorizan. Un dólar/peso que baja es un peso que se fortalece. Respeta las flechas «→» de MOVIMIENTOS.
 - TES: el movimiento de hoy lo da la línea [sen]; [tes10] y [tescurva] son de días anteriores (sirven para el nivel y la forma de la curva).
@@ -567,7 +578,7 @@ ESQUEMA = """{
  "parrafos": __PARRAFOS__ (un párrafo por elemento, en ese orden; cada uno de 2 o 3 frases y máximo 55 palabras; empieza por el hecho más importante, sin copiar el nombre de la sección),
  "fuentes": [números de los titulares usados],
  "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 20 palabras y con nombre propio, respetando el signo de su variación; si nada lo explica, «sin un catalizador claro»"}] (los 3 a 6 activos del enfoque con movimientos más notables),
- "locucion": "la misma historia contada en voz alta por una presentadora de noticias económicas en Colombia, en __LOC__. Arranca con «Esto es El mercado hoy» y, en la misma frase, el momento y la noticia principal («Esto es El mercado hoy. A esta hora, Wall Street sube por tercera sesión, con Nvidia al frente»). Frases de 10 a 20 palabras, conversacionales, con conectores («mientras tanto», «la razón», «en Colombia»). Sin repetir ideas. Máximo una cifra por frase y unas 6 en total, redondeadas a un decimal; escribe «por ciento» y «puntos básicos» (nunca % ni pb), sin signos + o −, siglas, barras ni paréntesis (di «el índice del dólar», «el dólar frente al peso», «el S and P quinientos»). Termina con una frase que resuma el día, sin agenda"
+ "locucion": "la misma historia contada en voz alta por una presentadora de noticias económicas en Colombia, en __LOC__. Arranca con «Esto es El mercado hoy.» y sigue de inmediato con el momento del día y la noticia principal de hoy. Frases de 10 a 20 palabras, conversacionales, con conectores («mientras tanto», «la razón», «en Colombia»). Sin repetir ideas. Máximo una cifra por frase y unas 6 en total, redondeadas a un decimal; escribe «por ciento» y «puntos básicos» (nunca % ni pb), sin signos + o −, siglas, barras ni paréntesis (di «el índice del dólar», «el dólar frente al peso», «el S and P quinientos»). Termina con una frase que resuma el día, sin agenda"
 }"""
 
 
@@ -634,7 +645,7 @@ def pedir(ambito, mov, agen, heads, nota="", ctx=None, emp=None):
     hs = (propios + [h for h in heads if h["ambito"] == "global"])[:16] if ambito != "global" else propios[:16]
     datos = {
         "fecha_hora_colombia": fecha_es(dt.datetime.now(COT)),
-        "MOMENTO": momento()["texto"],
+        "MOMENTO": momento(ambito)["texto"],
         "enfoque": foco,
         "MOVIMIENTOS": mov,
         "CONTEXTO": ctx or [],
@@ -921,12 +932,38 @@ def _sentido(f):
 # 24-dic: frases de relleno que no dicen nada (estilo CNBC/Bloomberg: cada frase con un hecho).
 RELLENO = re.compile(r"(?i)(jornada mixta|ambiente económico|expectativas positivas|datos (económicos )?mixtos|dinamismo|"
                      r"en un contexto de|inversionistas (están|se mantienen) atentos|se ajusta a la tendencia|movimientos relevantes|"
-                     r"sin fuerza significativa|muestran? (una )?(jornada|comportamiento)|no hay noticia relevante)")
+                     r"sin fuerza significativa|muestran? (una )?(jornada|comportamiento)|no hay noticia relevante|no publicaron datos|no hubo datos|"
+                     r"ambiente financiero|mejor ambiente|mejora en el ambiente|sin señales claras|alza general|confianza en el entorno|"
+                     r"tras un contexto)")
 OTRA_REGION = re.compile(r"(?i)\b(Colombia|colombian[oa]s?|COLCAP|TES)\b")
+# 24-dic: cada región habla de lo suyo. Una frase que menciona mercados de otra región y ninguno de la propia se quita.
+TERMINOS = {
+    "us": r"Wall Street|S&P|Nasdaq|Dow Jones|Bitcoin|cripto|Tesoro|Reserva Federal|\bFed\b|DXY|índice del dólar|Estados Unidos|EE\.?\s?UU",
+    "eu": r"Euro\s?Stoxx|Europa|europe[oa]s?|BCE|Banco Central Europeo|Bund|alem[aá]n|Alemania|Francia|euro\b|libra|zona euro",
+    "cn": r"China|chin[oa]s?|MCHI|yuan|Hang Seng|Shanghái|Banco Popular de China|PBOC|Hong Kong",
+    "asia": r"Taiw[aá]n|taiwan[eé]s|TSMC|Corea|coreana?s?|Kospi|won\b|India|Sensex|Nifty|rupia|RBI|Samsung|SK Hynix|Asia",
+    "latam": r"Brasil|brasile[nñ]|Ibovespa|real\b|México|mexican[oa]|Banxico|Copom|Chile|Per[uú]|ILF|Latinoam[eé]rica|Petrobras|Vale\b",
+    "colombia": r"Colombia|colombian[oa]s?|COLCAP|COLO\b|TES\b|peso\b|Banco de la República|Ecopetrol",
+}
+TERMINOS["em"] = "|".join([TERMINOS["asia"], TERMINOS["latam"], r"EMXC|emergentes"])
+_RX = {k: re.compile(f"(?i)({v})") for k, v in TERMINOS.items()}
+
+
+def _ajena(f, ambito):
+    if ambito == "global" or ambito not in _RX:
+        return False
+    if _RX[ambito].search(f):
+        return False
+    otras = [k for k in _RX if k != ambito and not (ambito == "em" and k in ("asia", "latam")) and not (k == "em" and ambito in ("asia", "latam"))]
+    return any(_RX[k].search(f) for k in otras)
 
 
 def _palabras(f):
-    return {w for w in re.findall(r"[a-záéíóúñ0-9]+", f.lower()) if len(w) > 3}
+    return {w for w in re.findall(r"\d[\d.,]*\d|\d|[a-záéíóúñ]+", f.lower()) if len(w) > 3 or w[0].isdigit()}
+
+
+def _cifras(w):
+    return {x for x in w if x[0].isdigit() and len(x) > 1}
 
 
 def _sin_repetir(textos, ambito):
@@ -946,9 +983,9 @@ def _sin_repetir(textos, ambito):
                 elif len(frases) > 1:
                     continue
                 w = _palabras(f)
-            if ambito not in ("global", "colombia") and OTRA_REGION.search(f) and len(frases) > 1:
+            if _ajena(f, ambito):
                 continue
-            if w and any(len(w & d) / max(1, min(len(w), len(d))) >= 0.6 for d in dichas):
+            if w and any(len(w & d) / max(1, min(len(w), len(d))) >= 0.6 or len(_cifras(w) & _cifras(d)) >= 2 for d in dichas):
                 continue
             dichas.append(w)
             quedan.append(f)
@@ -967,6 +1004,7 @@ def pulir(j):
     for k in ("titular", "resumen"):
         j[k] = fix(j.get(k))
     j["resumen"] = " ".join(_sentido(f) for f in re.split(r"(?<=[.!?])\s+", j["resumen"] or ""))
+    j["resumen"] = (_sin_repetir([j["resumen"]], j.get("_ambito") or "global") or [j["resumen"]])[0]
     j["parrafos"] = [" ".join(_sentido(f) for f in re.split(r"(?<=[.!?])\s+", fix(p))) for p in j["parrafos"]]
     j["parrafos"] = _sin_repetir(j["parrafos"], j.get("_ambito") or "global")
     j["implicaciones"] = []  # 24-dic: repetían los párrafos; la app oculta la sección cuando viene vacía
