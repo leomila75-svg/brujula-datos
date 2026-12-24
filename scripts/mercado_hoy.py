@@ -225,6 +225,10 @@ def cotizaciones():
             base = "futuro" if usa != sym else ""
             viejo = ts is not None and ts.astimezone(NY).date() < hoy and tipo != "cmd"
             etq = "cierre anterior" if viejo else ("futuro, hoy" if base else "hoy")
+            if not viejo and not base and ts is not None and tipo in ("acc", "tasa"):
+                tny = ts.astimezone(NY)
+                if usa.isalpha() and (tny.hour, tny.minute) < (9, 30):  # ETF de EE.UU. antes de la apertura
+                    etq = "preapertura, hoy"
             nm = f"{nombre} ({'futuro' if base else 'índice'})" if fut else nombre
             ap = ape is not None and not base and not viejo and tipo in ("acc", "tasa") and prev
             if tipo == "tasa":  # rendimiento en %: los cambios van en puntos básicos
@@ -732,6 +736,17 @@ def _coma(t):
     return re.sub(r"(\d)\.(\d{1,2})(?=\s*(?:%|pb|puntos))", r"\1,\2", t) if isinstance(t, str) else t
 
 
+def _sentido(f):
+    """Corrige dos confusiones frecuentes: índices de acciones en «puntos básicos» y tasas que suben leídas como más
+    demanda por bonos."""
+    f = re.sub(r"((?:S&P 500|Nasdaq 100|Dow Jones|Euro Stoxx 50|Nikkei 225|COLCAP|índice)[^.;]{0,40}?\d+(?:,\d+)?)\s*(?:puntos básicos|pb)\b", r"\1 %", f)
+    if re.search(r"\b(sube|suben|subió|subieron|al alza)\b", f) and re.search(r"tasa|TES|Tesoro|bono", f):
+        f = re.sub(r"lo que (?:indica|refleja|muestra) una (?:mayor demanda|demanda mayor) por (?:los )?bonos", "lo que desvaloriza los bonos", f)
+    if re.search(r"\b(baja|bajan|bajó|bajaron|cae|caen|cayó)\b", f) and re.search(r"tasa|TES|Tesoro|bono", f):
+        f = re.sub(r"lo que (?:indica|refleja|muestra) una (?:menor demanda|demanda menor) por (?:los )?bonos", "lo que valoriza los bonos", f)
+    return f
+
+
 def pulir(j):
     """Correcciones seguras que el modelo pequeño a veces omite: coma decimal, cierre con «Atentos a…» y sin eventos
     ya publicados en «vigilar»."""
@@ -742,9 +757,20 @@ def pulir(j):
     fix = lambda t: re.sub(r"\b(este|esta)\s+(lunes|martes|miércoles|jueves|viernes|sábado|domingo)\b", f"este {dia}", t) if isinstance(t, str) else t  # noqa: E731
     for k in ("titular", "resumen"):
         j[k] = fix(j.get(k))
-    j["parrafos"] = [fix(p) for p in j["parrafos"]]
+    j["resumen"] = " ".join(_sentido(f) for f in re.split(r"(?<=[.!?])\s+", j["resumen"] or ""))
+    j["parrafos"] = [" ".join(_sentido(f) for f in re.split(r"(?<=[.!?])\s+", fix(p))) for p in j["parrafos"]]
     frases = re.split(r"(?<=[.!?])\s+", fix(j.get("locucion") or "").strip())
     frases = [f for f in frases if not re.match(r"(?i)(atentos|vigil|hay que vigilar|para mañana|en los próximos días)", f)]
+    frases = [f for i, f in enumerate(frases) if i == 0 or not re.match(r"(?i)esto es el mercado hoy\.?$", f)]
+    # Sin frases repetidas (el modelo pequeño repite «El peso colombiano se fortalece…»).
+    vistas, limpias = set(), []
+    for f in frases:
+        k = " ".join(re.findall(r"\w+", f.lower())[:6])
+        if k in vistas:
+            continue
+        vistas.add(k)
+        limpias.append(_sentido(f))
+    frases = limpias
     j["vigilar"], cierre = vigilar_de(j.get("_ambito") or "global")
     j["locucion"] = " ".join(frases + ([cierre] if cierre else []))
 
