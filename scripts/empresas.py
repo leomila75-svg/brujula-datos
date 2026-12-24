@@ -198,6 +198,14 @@ def main():
             f["reg"], f["fecha"] = reg, hoy
             u = f["q"][-1] if f.get("q") else None
             f["sor_u"] = u["sor"] if u else None
+            # Fecha en que publicó su último resultado (para «El mercado hoy»: qué empresas reportaron y si sorprendieron).
+            # Si aparece un trimestre nuevo, la publicación fue en la fecha «prox» anterior (si ya pasó) o hoy.
+            p = previo.get(s) or {}
+            pu = (p.get("q") or [{}])[-1].get("t")
+            if u and pu and u.get("t") != pu:
+                f["rep"] = p["prox"] if p.get("prox") and p["prox"] <= hoy else hoy
+            elif p.get("rep"):
+                f["rep"] = p["rep"]
             fichas[s] = f
             time.sleep(0.4)
     log(f"empresas leídas: {len(fichas)} de {sum(len(v) for v in EMPRESAS.values())} · fallas: {len(fallas)}")
