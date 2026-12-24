@@ -1021,16 +1021,26 @@ def _signo(ida):
     return 1 if m.group(1) == "+" else -1
 
 
+MON_DE = {"peso colombiano": "usdcop", "peso mexicano": "usdmxn", "real": "usdbrl", "real brasileño": "usdbrl", "yuan": "usdcny", "yen": "usdjpy"}
+
+
 def _contradice(f):
     """True si la frase dice que un activo sube cuando hoy baja (o al revés)."""
-    for nom, ida, k in DIRECCION:
-        sg = _signo(ida)
-        if not sg:
-            continue
-        for m in re.finditer(rf"(?i)(?<![/\w])(?:el |la |los )?{nom}\b(?!\s*(?:/|frente al peso))\s+(?:\w+\s+){{0,2}}?({SUBE_V}|{BAJA_V})", f):
-            dice = 1 if re.match(SUBE_V, m.group(1), re.I) else -1
-            if dice * k != sg:
+    try:
+        for nom, ida, k in DIRECCION:
+            sg = _signo(ida)
+            if not sg:
+                continue
+            for m in re.finditer(rf"(?i)(?<![/\w])(?:el |la |los )?(?:{nom})\b(?!\s*(?:/|frente al peso))\s+(?:\w+\s+){{0,2}}?({SUBE_V}|{BAJA_V})", f):
+                if m.group(1) and (1 if re.match(SUBE_V, m.group(1), re.I) else -1) * k != sg:
+                    return True
+        # «el dólar se debilita frente al peso mexicano» = el peso mexicano se fortalece
+        for m in re.finditer(rf"(?i)\bdólar\s+(?:\w+\s+){{0,2}}?({SUBE_V}|{BAJA_V})\s+frente al (peso colombiano|peso mexicano|real brasileño|real|yuan|yen)\b", f):
+            sg = _signo(MON_DE[m.group(2).lower()])
+            if sg and (1 if re.match(SUBE_V, m.group(1), re.I) else -1) != sg:
                 return True
+    except Exception as e:  # noqa: BLE001
+        log("coherencia", e)
     return False
 
 
@@ -1085,6 +1095,9 @@ def _sin_repetir(textos, ambito):
                     continue
                 w = _palabras(f)
             f = _sin_resultados(_clausulas_ajenas(f, ambito))
+            f = re.sub(r"^[A-ZÁÉÍÓÚ][^:.\d]{2,60}:\s+(?=[A-ZÁÉÍÓÚ])", "", f)  # «Afuera: …», «Estados Unidos, la historia del día: …»
+            if len(re.findall(r"\w+", f)) < 4:
+                continue
             f = re.sub(r"(?i)\b(?:sub|baj|ca)\w*\s+0\s+(?:puntos básicos|pb)\b", "se mantuvo estable", f)
             if not f or _ajena(f, ambito) or _contradice(f):
                 continue
