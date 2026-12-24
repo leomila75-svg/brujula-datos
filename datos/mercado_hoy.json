@@ -2,97 +2,72 @@
  "v": 2,
  "voz": "ef_dora",
  "global": {
-  "titular": "El dólar global se debilita mientras los mercados emergentes suben",
-  "resumen": "Los mercados globales muestran una jornada mixta, con acciones estadounidenses al alza y el dólar global en retroceso. Los TES colombianos se desvalorizan mientras el peso se fortalece frente al dólar.",
+  "titular": "Wall Street sube por segunda sesión, con tecnología y emergentes al frente",
+  "resumen": "A esta hora, Wall Street abre al alza tras una racha de tres días consecutivos. El S&P 500 y el Nasdaq 100 lideran el movimiento, impulsados por empresas tecnológicas. El Tesoro a 10 años sube, con la tasa en 5,03 %.",
   "parrafos": [
-   "Acciones de Estados Unidos: Los futuros del S&P 500 suben 0,18 %, mientras que el Nasdaq 100 y el Dow Jones también registran alzas moderadas. El movimiento se ajusta a la tendencia alcista de los últimos días.",
-   "Renta fija de Estados Unidos: La tasa del Tesoro a 10 años sube 2 puntos básicos, lo que desvaloriza los bonos. La subida se debe a la expectativa de una política monetaria más restrictiva.",
-   "Monedas: El índice del dólar global se debilita 0,10 %, mientras el euro sube frente al dólar. El yuan y el yen también muestran movimientos relevantes, con el yuan fortaleciéndose y el yen debilitándose.",
-   "La región que hace noticia hoy: Los mercados emergentes suben, liderados por el índice de Latinoamérica. El oro y el cobre también registran alzas, mientras el petróleo Brent cae.",
-   "Colombia: Los TES más negociados del SEN suben 11 puntos básicos, lo que desvaloriza los bonos. El dólar/peso baja 0,68 %, fortaleciendo el peso. Las acciones de Colombia suben 1,39 %."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "acciones",
-    "texto": "Los mercados estadounidenses continúan en tendencia alcista, pero sin fuerza significativa."
-   },
-   {
-    "mercado": "renta fija",
-    "texto": "La subida de las tasas de los bonos estadounidenses refleja expectativas de ajustes monetarios más estrictos."
-   },
-   {
-    "mercado": "monedas",
-    "texto": "El dólar global se debilita, lo que beneficia a las monedas emergentes y a los países con economías fuertes."
-   },
-   {
-    "mercado": "Colombia",
-    "texto": "El peso colombiano se fortalece frente al dólar, mientras los TES se desvalorizan por la subida de las tasas."
-   }
+   "Estados Unidos, la historia del día: El S&P 500 y el Nasdaq 100 suben 0,65 % y 0,72 %, respectivamente, impulsados por empresas como Nvidia y Meta. El Tesoro a 10 años sube a 5,03 %, con la tasa en alza.",
+   "Afuera: El dólar global se debilita, mientras que el oro y el cobre suben.",
+   "Colombia en dos frases: Los TES más negociados suben 11 puntos básicos, con la tasa en 12,93 %. El dólar frente al peso baja 0,70 %, con el peso a 3.388,03. Las acciones locales suben 1,21 %, con el índice del mercado a 43,48."
   ],
   "fuentes": [
    {
-    "n": 1,
+    "n": 8,
     "medio": "CNBC",
-    "titulo": "Business is booming in the year-round Christmas town",
-    "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-    "hora": "24/12 08:00"
+    "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+    "hora": "23/12 16:37"
    },
    {
-    "n": 4,
+    "n": 9,
     "medio": "CNBC",
-    "titulo": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-    "hora": "23/12 17:19"
-   },
-   {
-    "n": 11,
-    "medio": "CNBC",
-    "titulo": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-    "hora": "23/12 17:12"
-   },
-   {
-    "n": 14,
-    "medio": "CNBC",
-    "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "hora": "23/12 10:16"
+    "titulo": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+    "hora": "23/12 12:10"
    },
    {
     "n": 15,
-    "medio": "CNBC",
-    "titulo": "Japan’s megabanks are betting billions on India’s credit boom",
-    "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-    "hora": "23/12 00:07"
-   },
-   {
-    "n": 16,
-    "medio": "CNBC",
-    "titulo": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-    "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-    "hora": "23/12 10:55"
+    "medio": "Bloomberg",
+    "titulo": "S&P 500 Rises as Year-End Tech Recovery Rolls On: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+    "hora": "23/12 17:23"
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "El S&P 500 sube por la continuidad de la tendencia alcista",
-    "chg": 0.18
+    "texto": "el S&P 500 sube por la demanda de tecnología y emergentes",
+    "chg": 0.65
    },
    {
-    "id": "dgs10",
-    "texto": "La tasa del Tesoro a 10 años sube por expectativas de ajustes monetarios",
-    "chg": 2.0
+    "id": "qqq",
+    "texto": "el Nasdaq 100 sube por la recuperación de empresas tecnológicas",
+    "chg": 0.72
    },
    {
-    "id": "broad",
-    "texto": "El índice del dólar se debilita por la fortaleza de las monedas emergentes",
-    "chg": -0.1
+    "id": "dji",
+    "texto": "el Dow Jones sube por la mejora en sectores industriales",
+    "chg": 0.71
+   },
+   {
+    "id": "eem",
+    "texto": "los emergentes suben por la mejora en mercados internacionales",
+    "chg": 0.54
+   },
+   {
+    "id": "btc",
+    "texto": "el bitcoin sube por la recuperación de activos digitales",
+    "chg": 4.93
+   },
+   {
+    "id": "gold",
+    "texto": "el oro sube por la demanda de refugio en tiempos de incertidumbre",
+    "chg": 1.19
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura. Los mercados globales muestran una jornada mixta, con acciones estadounidenses al alza y el dólar global en retroceso. El S&P 500 sube 0,18 %, mientras que el Nasdaq 100 y el Dow Jones también registran alzas moderadas. La tasa del Tesoro a 10 años sube 2 puntos básicos, lo que desvaloriza los bonos. El índice del dólar se debilita 0,10 %, mientras el euro sube frente al dólar. El yuan y el yen también muestran movimientos relevantes, con el yuan fortaleciéndose y el yen debilitándose. En Colombia, los TES se desvalorizan por la subida de las tasas, mientras el peso se fortalece frente al dólar. Las acciones de Colombia suben 1,39 %. La región que hace noticia hoy es la de los mercados emergentes, que suben liderados por el índice de Latinoamérica. El oro y el cobre también registran alzas, mientras el petróleo Brent cae. En Colombia, el peso se fortalece frente al dólar, mientras los TES se desvalorizan por la subida de las tasas. Atentos a lo que viene: hoy cierra Fráncfort por Nochebuena; mañana cierran Nueva York, Colombia y Fráncfort por Navidad; el miércoles 30, PMI manufacturero oficial en China y el miércoles 30, PMI no manufacturero oficial en China.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street sube por segunda sesión, con tecnología y emergentes al frente. El S&P 500 y el Nasdaq 100 lideran el movimiento, impulsados por empresas como Nvidia y Meta. El Tesoro a 10 años sube a 5,03 %. Mientras tanto, el dólar global se debilita, mientras que el oro y el cobre suben. En Colombia, los TES más negociados suben 11 puntos básicos, con la tasa en 12,93 %. El dólar frente al peso baja 0,70 %, con el peso a 3.388,03. Las acciones locales suben 1,21 %, con el índice del mercado a 43,48. Atentos a lo que viene: hoy cierra Fráncfort por Nochebuena; mañana cierran Nueva York, Colombia y Fráncfort por Navidad; el miércoles 30, PMI manufacturero oficial en China y el miércoles 30, PMI no manufacturero oficial en China.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "sesión",
+  "implicaciones": [],
   "vigilar": [
    "Jue 24 dic · Festivo: Nochebuena (Bolsa de Fráncfort cerrada)",
    "Vie 25 dic · Festivo: Navidad (Bolsa de Nueva York, Bolsa de Colombia, Bolsa de Fráncfort cerradas)",
@@ -101,151 +76,103 @@
   ],
   "ref": {
    "id": "spy",
-   "chg": 0.178
+   "chg": 0.655
   },
-  "generado": "2026-12-24T14:02:42Z",
+  "generado": "2026-12-24T15:30:52Z",
   "fuentes_rss": [
-   "BeInCrypto",
    "Bloomberg",
-   "Bloomberg.com",
+   "Bloomberg Línea",
    "CNBC",
    "Coinbase",
+   "El Tiempo Latino",
    "Investing.com",
-   "MarketScreener España",
    "Mises Institute",
+   "Rosario Finanzas",
    "TradingView",
    "Yahoo",
    "Yahoo Finanzas",
    "bolsadigital.org",
    "fomoera.com"
   ],
-  "seg_audio": 80.1,
-  "seg": 423.8
+  "seg_audio": 57.0,
+  "seg": 602.2
  },
  "us": {
-  "titular": "Los mercados globales suben tras un mejor ambiente económico y expectativas positivas",
-  "resumen": "Los índices de Estados Unidos muestran alza en sus futuros, impulsados por datos económicos mixtos y expectativas sobre la Reserva Federal. El dólar se debilita frente a otras monedas, mientras el oro y el cobre suben. En Colombia, el peso se fortalece frente al dólar.",
+  "titular": "Wall Street sube por tercera sesión, con Nvidia al frente",
+  "resumen": "A esta hora, Wall Street abre al alza tras un contexto de expectativas positivas. El S&P 500 lidera el movimiento con un avance del 0,64 %, impulsado por empresas como Nvidia y Meta.",
   "parrafos": [
-   "Acciones: Los futuros del S&P 500 y Nasdaq 100 suben, acompañados por un mejor ambiente económico y expectativas positivas. El Dow Jones también muestra alza, aunque con menor magnitud. Los sectores tecnológicos y emergentes muestran dinamismo, mientras que algunos mercados como Taiwán y Corea enfrentan presión bajista.",
-   "Renta fija: La tasa del Tesoro a 10 años sube, lo que implica que los bonos se desvalorizan. Los datos económicos mixtos y la expectativa de una posible pausa en las subidas de tasas por parte de la Reserva Federal influyen en el comportamiento de los bonos.",
-   "Dólar: El índice del dólar (DXY) se debilita, mientras el euro y el yuan suben frente al dólar. El peso colombiano se fortalece frente al dólar, lo que refleja una mejora en la demanda por moneda local."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "Acciones",
-    "texto": "Los índices de Estados Unidos muestran alza, impulsados por expectativas positivas y datos económicos mixtos."
-   },
-   {
-    "mercado": "Renta fija",
-    "texto": "La subida de la tasa del Tesoro a 10 años indica que los bonos se desvalorizan, lo que refleja una menor demanda por activos de riesgo."
-   },
-   {
-    "mercado": "Monedas",
-    "texto": "El dólar se debilita frente a otras monedas, mientras el peso colombiano se fortalece, lo que sugiere una mejora en la demanda por moneda local."
-   },
-   {
-    "mercado": "Colombia",
-    "texto": "El peso colombiano se fortalece frente al dólar, lo que refleja una mejora en la demanda por moneda local."
-   }
+   "El S&P 500 sube 0,64 %, impulsado por un repunte de Nvidia y Meta, mientras el Nasdaq 100 avanza 0,72 %, liderado por el alza de tecnológicas. El Dow Jones también gana 0,67 %, en una jornada con volumen limitado por la celebración de Nochebuena.",
+   "Las tasas del Tesoro a 10 años suben 2 puntos básicos a 5,03 %. Los bonos se desvalorizan al subir las tasas.",
+   "El índice del dólar pierde 0,33 %, mientras el euro sube frente al dólar 0,35 %."
   ],
   "fuentes": [
    {
-    "n": 56,
-    "medio": "WSJ",
-    "titulo": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
-    "hora": "24/12 05:18"
+    "n": 54,
+    "medio": "Bloomberg.com",
+    "titulo": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
+    "hora": "24/12 09:20"
    },
    {
-    "n": 57,
-    "medio": "Reuters",
-    "titulo": "Gold rises as dollar eases; Fed rate hike concerns linger",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-    "hora": "24/12 05:29"
-   },
-   {
-    "n": 58,
-    "medio": "Nasdaq",
-    "titulo": "The S&P 500 Just Had Its Worst December Start Since 2018. History Says Here's What Tends to Happen in January.",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUkNOVmRpeHR4R2RLM2FtSjJVd0lzQWdtSTJDWURlZDRTQTlBRkhxVHZnY1BleUd0R1laalU1QnFSNFYtYkc2bXBmUjFGRnZvUGVZRHNoV0RNQVQ5QlF3bkJIZk9rYi1aV0Zma2c3ZXJLUm9qQWRmNUlzLUlRbkpvN0xXelFkYXBtNUhjbWEyUm12N1RhR25PZHJkOGVwdlBScVA2UVdNZmMxeWRjMUYxWHBHd20yZGRXX2MyaGczZw?oc=5",
-    "hora": "24/12 05:20"
-   },
-   {
-    "n": 59,
-    "medio": "www.stonex.com",
-    "titulo": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control?",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVwN3Vuck1UUW5fRF80d3YyOWNxdm9EQ3FTNy03aEtKNTJ2UTZwNWlSc1VROGdSM001SDViZ3JLRFh0VWtQN1NjdEEyWjR2R3NyemZ1NjFyelR5X21FZGxQOF85Z016eHhFMWxjVDZjX3ZyNm43QTQyc0tfV3NPbUxBMFpKTG1QUU9jSE84ajc4YVlpendpUjRNRlNwN0ZmdWpIQU1valN3bkREZGVzM0Zfc1lQU2ZtOTRSZjQ4em1ZV0x4N3hLMnBxZm1NQVVSZ2l5aFBiMmt5dw?oc=5",
-    "hora": "24/12 00:05"
-   },
-   {
-    "n": 60,
-    "medio": "Nasdaq",
-    "titulo": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHhZc0I1QXJaT2psRVFGd25XNEN0dXNvaW1HS3Y2ZmFwLUZ4d2pzek5vLTE2dTVqcnFSVEx0TEFETTltVkxDbVR1dHhNajhpbnE1ZGRKcGtoZ0Q0WEllYlBrZDBHbktNYmRBanNjaW85VGdwRC10dTdXOV9QSkV0Yl9tMExWd1g2ME1JcURwMFZtVUFvbGdmb29jck9Id1Jz?oc=5",
-    "hora": "24/12 03:05"
-   },
-   {
-    "n": 61,
+    "n": 55,
     "medio": "WSJ",
     "titulo": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
     "hora": "24/12 07:21"
    },
    {
-    "n": 62,
-    "medio": "Reuters",
-    "titulo": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-    "hora": "24/12 05:03"
+    "n": 56,
+    "medio": "Nasdaq",
+    "titulo": "Wall Street Keeps Cutting Nvidia's Price Target. So Why Are Analysts Still Recommending the Stock?",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeVNPODhrTmt5c1VxcVFmM3RsWVE2MFhYeUVsM0hzdURWRWY3bktVQS0tM1ZVc0gxTTVVU2s1cnNiTWt3N05EcE8yTU9DOHJKWGEzeFNodUFlSE1YXzVMLVNRRmJaM0RZMUMzZUx4d2w1dU5LX1JsRzZTNUtJdEZibXl3VmZyVm1vWmIwb3F6V0htdUxBS0tpV01ucld4UXh6RXd2R3cxcVRFMnZpakJDRzNZendpT2JZ?oc=5",
+    "hora": "24/12 09:48"
    },
    {
-    "n": 63,
-    "medio": "Yahoo Finance",
-    "titulo": "META_TITLE_QUOTE",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-    "hora": "24/12 06:09"
+    "n": 58,
+    "medio": "CNBC",
+    "titulo": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
+    "hora": "24/12 03:28"
+   },
+   {
+    "n": 62,
+    "medio": "Nasdaq",
+    "titulo": "Wall Street Might Continue Positive At Open",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YcUo1X19weGdGdHJjREZQNmJEU2VwZHRSeDhVZnBGZ2lyYms0bk1waUw0Q0Y0UWtFTmdfdC1zd052eGFobzlQd0xFdmpnUXJNR1BNSTlkbHFBUXIzczFTR1UxNXd0NkJpTEFIdHNYZUhpX3RZbkFQWkZ6VzQ?oc=5",
+    "hora": "24/12 08:04"
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "El S&P 500 sube por un mejor ambiente económico y expectativas positivas",
-    "chg": 0.18
+    "texto": "El S&P 500 sube por el alza de empresas tecnológicas como Nvidia y Meta",
+    "chg": 0.64
    },
    {
     "id": "qqq",
-    "texto": "El Nasdaq 100 sube por un mejor ambiente económico y expectativas positivas",
-    "chg": 0.03
-   },
-   {
-    "id": "dji",
-    "texto": "El Dow Jones sube por un mejor ambiente económico y expectativas positivas",
-    "chg": 0.32
-   },
-   {
-    "id": "ewj",
-    "texto": "El Nikkei 225 sube por un mejor ambiente económico y expectativas positivas",
-    "chg": 0.7
+    "texto": "El Nasdaq 100 gana impulso por el repunte de tecnológicas",
+    "chg": 0.72
    },
    {
     "id": "dgs10",
-    "texto": "La tasa del Tesoro a 10 años sube por datos económicos mixtos y expectativas sobre la Reserva Federal",
+    "texto": "Las tasas del Tesoro a 10 años suben por incertidumbre sobre la política monetaria",
     "chg": 2.0
    },
    {
     "id": "broad",
-    "texto": "El índice del dólar se debilita por un mejor ambiente económico y expectativas positivas",
-    "chg": -0.1
+    "texto": "El índice del dólar pierde terreno frente a monedas europeas",
+    "chg": -0.33
    },
    {
-    "id": "eurusd",
-    "texto": "El euro sube frente al dólar por un mejor ambiente económico y expectativas positivas",
-    "chg": 0.21
+    "id": "usdcop",
+    "texto": "El peso colombiano fortalece frente al dólar por demanda interna",
+    "chg": -0.68
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura. Los índices de Estados Unidos muestran alza en sus futuros, impulsados por un mejor ambiente económico y expectativas positivas. El S&P 500 sube 0,18 %, mientras el Nasdaq 100 sube 0,03 %. El Dow Jones también muestra alza, aunque con menor magnitud. Los sectores tecnológicos y emergentes muestran dinamismo, mientras que algunos mercados como Taiwán y Corea enfrentan presión bajista. En renta fija, la tasa del Tesoro a 10 años sube 2 puntos básicos, lo que implica que los bonos se desvalorizan. Los datos económicos mixtos y la expectativa de una posible pausa en las subidas de tasas por parte de la Reserva Federal influyen en el comportamiento de los bonos. En monedas, el índice del dólar se debilita, mientras el euro y el yuan suben frente al dólar. El peso colombiano se fortalece frente al dólar, lo que refleja una mejora en la demanda por moneda local. En Colombia, el peso se fortalece frente al dólar, lo que sugiere una mejora en la demanda por moneda local. El mercado muestra una tendencia positiva, impulsada por expectativas económicas favorables. Atentos a lo que viene: mañana cierra Nueva York por Navidad; el martes 29, confianza del consumidor en Estados Unidos; el jueves 31, solicitudes iniciales de subsidio por desempleo en Estados Unidos y el martes 5, PMI manufacturero ISM en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street sube por tercera sesión, con Nvidia al frente. El S&P 500 gana 0,64 %, impulsado por un alza de empresas tecnológicas como Nvidia y Meta. El Nasdaq 100 también sube 0,72 %, liderado por el repunte de tecnológicas. Mientras tanto, el Dow Jones gana 0,67 %, en una jornada con volumen limitado por la celebración de Nochebuena. Las tasas del Tesoro a 10 años suben 2 puntos básicos a 5,03 %. El índice del dólar pierde 0,33 %, mientras el euro sube frente al dólar 0,35 %. El mercado cierra con un alza general, pero sin un catalizador claro para seguir subiendo. Atentos a lo que viene: mañana cierra Nueva York por Navidad; el martes 29, confianza del consumidor en Estados Unidos; el jueves 31, solicitudes iniciales de subsidio por desempleo en Estados Unidos y el martes 5, PMI manufacturero ISM en Estados Unidos.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "sesión",
+  "implicaciones": [],
   "vigilar": [
    "Vie 25 dic · Festivo: Navidad (Bolsa de Nueva York cerrada)",
    "Mar 29 dic, 10:00 a. m. · Confianza del consumidor · Estados Unidos",
@@ -254,125 +181,133 @@
   ],
   "ref": {
    "id": "spy",
-   "chg": 0.178
+   "chg": 0.636
   },
-  "generado": "2026-12-24T14:03:39Z",
+  "generado": "2026-12-24T15:31:31Z",
   "fuentes_rss": [
-   "BeInCrypto",
    "Bloomberg",
+   "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
    "Coinbase",
+   "El Tiempo Latino",
    "Investing.com",
-   "MarketScreener España",
    "Mises Institute",
    "Nasdaq",
    "Reuters",
+   "Rosario Finanzas",
    "TradingView",
    "WSJ",
    "Yahoo",
-   "Yahoo Finance",
    "Yahoo Finanzas",
    "bolsadigital.org",
-   "fomoera.com",
-   "www.stonex.com"
+   "fomoera.com"
   ],
-  "seg_audio": 88.4,
-  "seg": 472.2
+  "seg_audio": 62.4,
+  "seg": 559.1
  },
  "eu": {
-  "titular": "Mercados globales suben tras tregua comercial y pausa en subidas de tasas",
-  "resumen": "El Euro Stoxx 50 y bolsas europeas suben tras la tregua comercial entre Estados Unidos y China y la caída del petróleo. El Banco Central Europeo podría pausar subidas de tasas. El euro sube frente al dólar.",
+  "titular": "Euro Stoxx 50 sube 1,11 % por expectativas de pausa en subidas de tipos del BCE",
+  "resumen": "A esta hora, Wall Street abre al alza con el S&P 500 en 7.426,11. El Euro Stoxx 50 cierra al alza 1,11 % tras señales de que el BCE podría pausar subidas de tipos. El dólar se debilita frente al euro y al peso colombiano.",
   "parrafos": [
-   "Acciones: Euro Stoxx 50 y bolsas europeas suben tras la tregua comercial entre Estados Unidos y China y la caída del petróleo.",
-   "Renta fija: El bono alemán a 10 años (Bund) baja, mientras que el Banco Central Europeo podría pausar subidas de tasas.",
-   "Moneda: El euro sube frente al dólar, mientras que el dólar se debilita frente a las demás monedas."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "Acciones",
-    "texto": "La tregua comercial y la caída del petróleo impulsan el optimismo en Europa."
-   },
-   {
-    "mercado": "Renta fija",
-    "texto": "La posibilidad de pausa en subidas de tasas reduce la presión sobre los bonos europeos."
-   },
-   {
-    "mercado": "Monedas",
-    "texto": "El euro se fortalece frente al dólar, mientras que el dólar se debilita frente a otros activos."
-   },
-   {
-    "mercado": "Colombia",
-    "texto": "El peso colombiano se fortalece frente al dólar, mientras que los TES se desvalorizan por subida de tasas."
-   }
+   "El Euro Stoxx 50 subió 1,11 % al cierre, alcanzando 6.241,82, tras señales de que el Banco Central Europeo podría pausar subidas de tipos en su próxima reunión. El índice se encuentra cerca de su máximo de 12 meses, con un alza del 2,5 % en diciembre y del 7,7 % en 2026.",
+   "El bono alemán a 10 años (Bund) subió 2 puntos básicos a 5,03 %, mientras que los TES más negociados en el SEN del Banco de la República subieron 11 puntos básicos al 12,93 %, lo que indica una presión de corto plazo sobre las tasas.",
+   "El peso mexicano también se fortaleció frente al dólar (-0,07 %)."
   ],
   "fuentes": [
    {
-    "n": 73,
+    "n": 63,
+    "medio": "Reuters",
+    "titulo": "ECB likely to pause rate hikes at next meeting, Stournaras says",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5",
+    "hora": "24/12 05:01"
+   },
+   {
+    "n": 64,
+    "medio": "Bloomberg.com",
+    "titulo": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDBPMTF1M2s0Tm5zYmFsVThNdHFsa1FBc25GMHRmYkhBeWpvamFEYVJibHNaREZxeVowRHJ5M3JrLVc3QlNUTFFrYndGMlFNZUQ3R0pBdUFXU3M4MUwzRWp1NDNyM0NBQkJLVXdjSFlOSHBQckVXaTU1VlpyQ3BUeVROWGhHdEVLei1uM2tYRG0xTjRiR051UFdfOUlDbVA3YzdIWFNpZEt5anRweGNsanhnY1NMUQ?oc=5",
+    "hora": "24/12 04:43"
+   },
+   {
+    "n": 65,
+    "medio": "Idaho Statesman",
+    "titulo": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVBWdUh1dXhhYk1ROTZkcTFRVzhpd2pqYWg4TVBOUmdZdHc5QjE3cGpNQ0Z3bk51bGZJMW1vWEZDYmJkVFFUNXoxZi0yQWwtUHNVUHZ0VnlHR3BLNVZaZmxNb0pfN0dmQ1IzWERxS3dGQ2NVcmctbHlMS2taN0NTcjV1aGJNdw?oc=5",
+    "hora": "24/12 05:50"
+   },
+   {
+    "n": 66,
+    "medio": "FXStreet",
+    "titulo": "ECB’s Stournaras: ECB likely to pause rate hikes at its next meeting",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkwwdDBhb0lPWGhLNHh0YUhOY1NLWjRCZUIzY0I3UkYxaEJUNUg0UV9mc29lM2k2dk5hOS0xTUplc1o4ZUtwN3VuVU1pVmd3Y0hRbDJuLXJrdEdVUUtpc1BteERPOUdMazBGVUtERFRZSU9Lak55TUtLNkl3dlo2MHRUUk14a0lXOE5ybk5Jczhfc21qRy1uMC1iUFBheENVMk5uYThnY2tzR0pYY1E?oc=5",
+    "hora": "24/12 05:09"
+   },
+   {
+    "n": 67,
+    "medio": "ECB Publishing, Inc.",
+    "titulo": "Christmas time is here…everywhere around the world",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOHNRdkFhMExSX1g4NUJzT3JHMHVoUzlFNjFOMXF2TThianl4ejRUeFRiUGpCaWpxMmVYY05kQlE0Z2N0Sy1YbnBoMEtoa2VWYUlUQVNQdDhoZmpKME9MSEZxd1liRG5IaWJjN19qM19rRW1qblhkTWRMQ3pWdjlWc1g3S19yUQ?oc=5",
+    "hora": "24/12 08:02"
+   },
+   {
+    "n": 68,
     "medio": "Finimize",
     "titulo": "European Stocks Gain As Trade Truce Is Extended",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYms1MXpKNXVEUDdQd2NHT0FNdzZHblpXRTlyOVRHU2QxUmpJalh4YUdOcXBkYURPaVZlOU9rQTZ1UTVfSDRkVTZaVlN3UXRSWUpPMVk2YnFnckVTbDQ1aEpjOWZjdm8xLUE0X2Z5N2l2eDFUSVItY3laU1pqZ3RzaWV3?oc=5",
     "hora": "24/12 06:42"
    },
    {
-    "n": 74,
+    "n": 69,
+    "medio": "TradingView",
+    "titulo": "ECB Bancorp, Inc. Market Cap – NASDAQ:ECBK",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tUklFTlJYV0JwdWs1OFZzdkpSRUZTbTlHdE1pNjhMZFJvNHpFNmxzV1otZVBsaXVKYUhBdEduUXJuOFl4VTVNVk1Da3VlcDB4QWJYWU1nMm9QY0ZuLUh2bG9lcU8wbFo4aHI3ZXNhV1hOMk1VZ3o5N3dn?oc=5",
+    "hora": "24/12 07:27"
+   },
+   {
+    "n": 70,
     "medio": "investingLive",
     "titulo": "ECB policymaker Stournaras signals a pause in February, markets eye a mid-year rate hike",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTNxWWFwbW51enEtaFg1aXExWDFOT244Y2l1NGcwb1V6OW4xREgzeVV4NTZMLVowdXZ6YjBqQTlmZ0thSkkxVUlQV28xdF9lekEtWm5jRUN6RWx1MklKSzFWSjlXWW9ua2FsR3hJM2NEOUNJUWxPQXhOV0p1b3E4S1liZU42eHdKOHBmdlFCdm56NjhpUzNEMVU3NDAxM01kOFJLMnplZXE1bFlpSDJmXzlSV3BTZFRpV1RaamhDM3d2WTZzSDZz?oc=5",
     "hora": "24/12 04:58"
-   },
-   {
-    "n": 80,
-    "medio": "TradingView",
-    "titulo": "Las bolsas europeas suben tras la tregua comercial entre EEUU y China y la bajada del petróleo",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05VHZpSUpLZm1XdWZnQzBVUEt6UXF4NE9RY01GRFNQUEg1S0NkSVVGZE5QV3dPRXcxekVzeTdBclZIeGo3OTBiNFFtekdUS2lkNFQyMlY1dHp3Vlg3YnJseGNlcWNMYnFZMWFVa1FWZU9lRlZLUl95cA?oc=5",
-    "hora": "24/12 03:49"
-   },
-   {
-    "n": 81,
-    "medio": "investingLive",
-    "titulo": "El consejero del BCE Stournaras señala una pausa en febrero, los mercados anticipan una subida de tipos a mediados de año",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWVd2LVVqUlBFeV93cXZGZnZjbmh1MWpVaFVVdFhuZHh0dGpGcHVyOXJXQW1WdHdqWE1KMTB5WHh6OGxYbUo4eVduLVVOMnRnWHFfX0VtTWFlbENrRHB1Z05wOC1aVzJ3bTFoWnB2TFptclgwRjF4YmRPY2VVSkYzNnJ4cE0zOHNEcGlsbDZPQ09ISmdlTWczQzlMNXl0cGJGa3BwZlpTNll1MUoyUmI3cnJmcVhjU0pLSERLNTZPTUFPU3NHSEhSUmZzaVVGajZGTlE3N3RQRVRLeTRncTBMTy1xOURtWGlya0pFNFc3THAxRXY5TVRnb3dFNA?oc=5",
-    "hora": "24/12 04:58"
-   },
-   {
-    "n": 83,
-    "medio": "MarketScreener España",
-    "titulo": "Las bolsas europeas avanzan impulsadas por la tregua comercial entre Estados Unidos y China y la caída del petróleo",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVFcwUnNzaGRMbWRhNVRXUXNweFNoNzg4YkpzdUZFZkxhNjZiSGlJTmFFck9qVDBqaVJUTG1BZ2I4NE5fZndRVGQ2MVd1amhoTzZsMVhoUkRDOWE5MDh5WEtwclBPZzFNejlxR1BiV291cjlReDJpd0FBYnlvSzN5Ujh2WFB3ZFZPWWhpWFhjaWtfelZneVNyNUFBdS1pYUllalRDMDZJeHpnYkhneVRjWnRhYThXaUdBaW5yVVV3WW8yVTg1aTlscGM2R1pTZ0dYRFlobm9MYXl0Q1FvOGN2VEI0OE1fVmJURHg2bQ?oc=5",
-    "hora": "24/12 03:22"
    }
   ],
   "porque": [
    {
     "id": "ezu",
-    "texto": "Sube por tregua comercial y caída del petróleo",
+    "texto": "sube 1,11 % por expectativas de pausa en subidas de tipos del BCE",
     "chg": 1.11
    },
    {
-    "id": "dgs10",
-    "texto": "Sube por expectativa de pausa en subidas de tasas",
-    "chg": 2.0
+    "id": "spy",
+    "texto": "sube 0,65 % en sesión de Nochebuena con volumen limitado",
+    "chg": 0.65
    },
    {
-    "id": "broad",
-    "texto": "Baja por debilidad del dólar frente a otras monedas",
-    "chg": -0.1
+    "id": "qqq",
+    "texto": "sube 0,72 % liderado por tecnología y confianza en el entorno",
+    "chg": 0.72
    },
    {
-    "id": "eurusd",
-    "texto": "Sube por fortalecimiento del euro frente al dólar",
-    "chg": 0.21
+    "id": "dji",
+    "texto": "sube 0,70 % con apertura estable y volumen moderado",
+    "chg": 0.7
    },
    {
-    "id": "gbpusd",
-    "texto": "Sube por fortalecimiento de la libra frente al dólar",
-    "chg": 0.22
+    "id": "colo",
+    "texto": "sube 1,21 % por fortaleza del peso frente al dólar",
+    "chg": 1.21
+   },
+   {
+    "id": "btc",
+    "texto": "sube 4,96 % con demanda en el mercado de criptomonedas",
+    "chg": 4.96
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura. El Euro Stoxx 50 y bolsas europeas suben tras la tregua comercial entre Estados Unidos y China y la caída del petróleo. El Banco Central Europeo podría pausar subidas de tasas, lo que reduce la presión sobre los bonos europeos. El euro sube frente al dólar, mientras que el dólar se debilita frente a otras monedas. En Colombia, el peso colombiano se fortalece frente al dólar, mientras que los TES se desvalorizan por subida de tasas. La tregua comercial y la caída del petróleo impulsan el optimismo en Europa. La posibilidad de pausa en subidas de tasas reduce la presión sobre los bonos europeos. El euro se fortalece frente al dólar, mientras que el dólar se debilita frente a otros activos. El peso colombiano se fortalece frente al dólar, mientras que los TES se desvalorizan por subida de tasas. Atentos a lo que viene: hoy cierra Fráncfort por Nochebuena; mañana cierra Fráncfort por Navidad; el miércoles 30, inflación anual preliminar en España y el martes 5, inflación mensual y anual preliminar en Alemania.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street abre al alza con el S&P 500 en 7.426,11. El Euro Stoxx 50 cierra al alza 1,11 % tras señales de que el BCE podría pausar subidas de tipos. El índice se encuentra cerca de su máximo de 12 meses, con un alza del 2,5 % en diciembre y del 7,7 % en 2026. El peso mexicano también se fortalece frente al dólar. El S&P 500 sube 0,65 % en sesión de Nochebuena con volumen limitado. El Nasdaq 100 sube 0,72 % liderado por tecnología y confianza en el entorno. El Bitcoin sube 4,96 % con demanda en el mercado de criptomonedas. El mercado muestra una racha positiva en la víspera de Navidad. Atentos a lo que viene: hoy cierra Fráncfort por Nochebuena; mañana cierra Fráncfort por Navidad; el miércoles 30, inflación anual preliminar en España y el martes 5, inflación mensual y anual preliminar en Alemania.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "sesión",
+  "implicaciones": [],
   "vigilar": [
    "Jue 24 dic · Festivo: Nochebuena (Bolsa de Fráncfort cerrada)",
    "Vie 25 dic · Festivo: Navidad (Bolsa de Fráncfort cerrada)",
@@ -383,18 +318,19 @@
    "id": "ezu",
    "chg": 1.114
   },
-  "generado": "2026-12-24T14:03:01Z",
+  "generado": "2026-12-24T15:33:55Z",
   "fuentes_rss": [
-   "Ambito",
-   "BeInCrypto",
    "Bloomberg",
+   "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
+   "Cinco Días",
    "Coinbase",
    "Daily Forex",
    "ECB Publishing, Inc.",
    "El Boletín",
-   "El Debate",
+   "El Economista",
+   "El Tiempo Latino",
    "FXStreet",
    "Fana News -",
    "Finimize",
@@ -406,6 +342,7 @@
    "Mises Institute",
    "Reuters",
    "Robin J Brooks | Substack",
+   "Rosario Finanzas",
    "TradingView",
    "Yahoo",
    "Yahoo Finanzas",
@@ -414,116 +351,87 @@
    "investingLive",
    "وكالة سبأ"
   ],
-  "seg_audio": 67.2,
-  "seg": 434.1
+  "seg_audio": 62.2,
+  "seg": 759.2
  },
  "cn": {
-  "titular": "El yuan se fortalece tras truce comercial, mientras acciones emergentes suben",
-  "resumen": "El yuan china sube tras un acuerdo comercial entre Estados Unidos y China. Las acciones emergentes, incluyendo China, suben al alza. Los mercados globales muestran una tendencia positiva.",
+  "titular": "El yuan sube por acuerdo comercial, acciones chinas suben por sexta sesión",
+  "resumen": "A esta hora, Wall Street sube por tercera sesión consecutiva, con el Nasdaq 100 liderando el alza. En China, el índice MCHI sube 0,77 %, impulsado por un acuerdo comercial entre Estados Unidos y China. El dólar se debilita frente al yuan y el peso colombiano se fortalece.",
   "parrafos": [
-   "Acciones chinas (MCHI y bolsas de China).",
-   "Renta fija y política monetaria: bonos chinos y el Banco Popular de China.",
-   "Moneda: yuan frente al dólar, y lo que implica para el comercio y las materias primas."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "Acciones",
-    "texto": "Las acciones chinas suben al alza, acompañando el movimiento positivo de las acciones emergentes."
-   },
-   {
-    "mercado": "Renta fija",
-    "texto": "Los bonos chinos se valorizan al subir las tasas, lo que refleja una política monetaria más activa."
-   },
-   {
-    "mercado": "Monedas",
-    "texto": "El yuan se fortalece frente al dólar, lo que puede influir en el comercio internacional y en el precio de las materias primas."
-   },
-   {
-    "mercado": "Colombia",
-    "texto": "El peso colombiano se fortalece frente al dólar, lo que puede mejorar la competitividad de las exportaciones colombianas."
-   }
+   "El índice de acciones chinas (MCHI) sube 0,77 %, su sexta sesión consecutiva al alza, impulsado por un acuerdo comercial entre Estados Unidos y China. El Banco Popular de China y la Comisión Reguladora de Valores de China prometen coordinar medidas para estabilizar el mercado. La acción de Bank Of China cierra 1,7 % más, mientras que Catl cae 1,6 %.",
+   "Los bonos chinos se desvalorizan, ya que la tasa del Tesoro a 10 años sube 2 puntos básicos, mientras que el Banco Popular de China no anunció nuevas medidas monetarias. El yuan sube 0,26 % frente al dólar, lo que refleja una mejora en el clima comercial. El oro y el cobre suben, mientras que el petróleo Brent cae 0,64 %.",
+   "El Bitcoin sube 4,91 %, mientras que el índice de emergentes (EEM) sube 0,54 %."
   ],
   "fuentes": [
    {
-    "n": 92,
-    "medio": "China-US Focus",
-    "titulo": "Can AI Deliver for China’s Economy? - China-US Focus",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjhiSndBdERadXU0M2NCaXEzLXlvVm1JeFV5eHlvakFQS2lIQVN3b2hPZ1NHZGxCMTZMYkJfZWE5QXVKdGpZQ1JkekRxMVFhbllKNGQ1ZU9sUGZCZTNVUllxdG4yX0tPNmh6UFdJNURtWm1BZmtTa0gzZ0NlVDVwblJpMkU?oc=5",
-    "hora": "24/12 06:05"
+    "n": 87,
+    "medio": "Reuters",
+    "titulo": "Dollar eyes best year since 2022, yuan rises on trade truce",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+    "hora": "24/12 09:41"
    },
    {
-    "n": 94,
+    "n": 90,
     "medio": "China Daily",
     "titulo": "PBOC, CSRC chiefs discuss measures to stabilize capital market",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnNDI3Zm9WLUh0VENxcFpiRHl0WFVvTGNHZlFQOV8xMFR4ZU1mSWJIZmRDdVRwWkszODAzQURhbGZZS1ROalVnaWREZ0tLeVBfTU9LMG5UQlBPVkhyWWlQZ0pTcjBYUnA0ZXN2RnYyQXdnWDRWTWFESDRpYjBkUQ?oc=5",
     "hora": "24/12 06:10"
    },
    {
-    "n": 95,
+    "n": 91,
     "medio": "China Labour Bulletin",
     "titulo": "Onshore yuan hits near two-week high, analyst warns of Q1 correction",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3ozQTFIYnRjNERld2xlbWhKTWNxUmNQM2dmWW5NYU1GQVhFNTNiZXVYX3JqeHhpNGNXM1RfcXlwdHhxaDdhZ2V5eXNXQ1ZhSlFacEFSRHdKUENVa2h6Y0tTa2c5ME9GemIxM0JzaDVvVmlmQ3RFcFVMTXlLM2tQTGpJcGNVNHhlOWxRMkJqeC1YNGhuODZBaGlxUEY5T00?oc=5",
     "hora": "24/12 04:59"
    },
    {
-    "n": 98,
+    "n": 95,
+    "medio": "South China Morning Post",
+    "titulo": "China’s central bank, securities watchdog vow coordination to stabilise market",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRUZLUFFGeVVvRDhQeFFFRk0yZGFvY293RU5YYVhja0dTcU9Wa09JRXhNdzYyVEoteHpsNXpoVjJ1LTFieE9wNE14RE9iUUUtUmhIX3pnLVVJNEo3amtUU1dIdFA4R0VKZDlFbU96eU1EUkZGSUJfVGs5WXNCbGdnUi1Vc3k5dXJ2LVNSenE4Qk1TZTMtT0JrNjc3ajAyWEE5RzlMUWNxRXZNUXBEWV84ZG9pb0FWdnJoUTdOcTJCblQ4R2JZRmYyMnhBbXBQR0g5dmMzWHMycWnSAdgBQVVfeXFMTUVGS1BRRnlVb0Q4UHhRRUZNMmRhb2Nvd0VOWGFYY2tHU3FPVmtPSUV4TXc2MlRKLXh6bDV6aFYydS0xYnhPcDRNeERPYlFFLVJoSF96Zy1VSTRKN2prVFNXSHRQOEdFSmQ5RW1PenlNRFJGRklCX1RrOVlzQmxnZ1ItVXN5OXVydi1TUnpxOEJNU2UzLU9CazY3N2owMlhBOUc5TFFjcUV2TVFwRFlfOGRvaW9BVnZyaFE3TnEyQm5UOEdiWUZmMjJ4QW1wUEdIOXZjM1hzMnFp?oc=5",
+    "hora": "24/12 06:49"
+   },
+   {
+    "n": 96,
     "medio": "FXStreet",
     "titulo": "Chinese Yuan gains on US-China trade truce rollover",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejNhYWkyQ0VHTzQ5Wng3RDRaZXkzZXlEZ0x4UG00QzZHS2k5aC02YkdEbEpYMktoTjkzU0VWWXdWSkVxYk1DMEhER204Q2JNSHg2cUhKVXM5MlJ5d3FvdEw5dGVPV01HZXF4ajEtMjA4N2U0NFlwRFM1S1Z5QWpnV0VkRVBxd3dhdGlKeFNXeE93S2JndmdYT213?oc=5",
     "hora": "23/12 23:51"
    },
    {
-    "n": 100,
+    "n": 98,
     "medio": "Investing.com",
     "titulo": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORm8yQldTWE0xWndsa2V3bkVrWGFmNG1jS1hDdG42a3ZoY2s3T3pXTDl4cGdCb3pQaHMtaUxsY2M2R3lHMjI4SzgwY05QTGxvNlFTWEQxaHhYR2ExVk9hQlJoQkg1bnRGU3dfbnpEc1RhVzM5UjE5QlJ6Z0s3c29MdE9QRlR1RWpYLXBqWWprMUp5c2p4eFNySVhaYlJWR29vMDJCYXljWmdYSTV3UlZOSm10cFdUMFlLbUY1dUo0bUw0cHpSMFI4?oc=5",
     "hora": "24/12 03:59"
-   },
-   {
-    "n": 102,
-    "medio": "Finimize",
-    "titulo": "Yuan Strengthens As US And China Extend Trade Truce",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0pYaWlJMV82bEd0dGVpRFVfS0VzOWdWbm5PN1VBN0hlcnBBQ282c0xRLTQwTTVzQUxYNDBWdjZZbXhSTVJGcHVGR21rR1BmR2k5SnBUTGFNakVkZTJ4WXhQb3hiZHJVcDJGek9rQW1fcU9KdWRWRkdabmhMYWtobHRNZWEwTEk?oc=5",
-    "hora": "23/12 22:43"
-   },
-   {
-    "n": 103,
-    "medio": "REFORM.news",
-    "titulo": "Dollar, Euro And Yuan Fall on the BCSE Ahead Of Long Weekend",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUEwRXpKYUU1SjlqVTRoZS1xSFgzMnd0LU5KaDNLNjZXbUtWUUNQNENiWnpWTERUQmtYdGcwLUs2Q01WRkZMeDc4YlVxbmJCVDR2ZUJjekJDS0xCUERhVFhtRTBXenFiNFVwempGX1RvM19xQ1oxc1FxWTAyaWIxTGFPQkxQUGhBT2tz0gGQAUFVX3lxTE9EU2VxTUFBYTBjT2poRTMtWF9zZWYtYVp5eEozZWpQbF82bUMyTmFiYTFHaWMzV0pIejZURnlIVklvQWlkSTlLV2VDcG9rTHRCaVYwWVVaYVRYWEwtNVptWlpnQ3NBM0NkcTF5WjNyamUwTDhQMU4wc1RvenJGdG04MkltR3V1NHpsejBhV2FHOQ?oc=5",
-    "hora": "24/12 05:17"
    }
   ],
   "porque": [
    {
     "id": "mchi",
-    "texto": "Las acciones chinas suben al alza, acompañando el movimiento positivo de las acciones emergentes.",
-    "chg": 0.04
+    "texto": "acciones chinas suben por acuerdo comercial entre EE.UU. y China",
+    "chg": 0.77
    },
    {
-    "id": "ewt",
-    "texto": "Las acciones de Taiwán bajan, acompañando el movimiento negativo de las acciones emergentes.",
-    "chg": -1.92
+    "id": "spy",
+    "texto": "Wall Street sube por tercera sesión consecutiva",
+    "chg": 0.65
    },
    {
-    "id": "dgs10",
-    "texto": "La tasa de los bonos de EE.UU. sube, lo que desvaloriza los bonos.",
-    "chg": 2.0
+    "id": "dji",
+    "texto": "el Dow Jones sube 0,70 % por mejor clima de inversión",
+    "chg": 0.7
    },
    {
-    "id": "brent",
-    "texto": "El petróleo Brent baja, acompañando el movimiento negativo de las materias primas.",
-    "chg": -0.75
-   },
-   {
-    "id": "gold",
-    "texto": "El oro sube, acompañando el movimiento positivo de las materias primas.",
-    "chg": 1.08
+    "id": "colo",
+    "texto": "el índice de Colombia sube 1,21 % por mejora en el clima de inversión",
+    "chg": 1.21
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura. El yuan china se fortalece tras un acuerdo comercial entre Estados Unidos y China, lo que ha impulsado las acciones emergentes. Las acciones chinas suben al alza, acompañando el movimiento positivo de las acciones emergentes. Los bonos chinos se valorizan al subir las tasas, lo que refleja una política monetaria más activa. El peso colombiano se fortalece frente al dólar, lo que puede mejorar la competitividad de las exportaciones colombianas. El petróleo Brent baja, mientras que el oro sube. El índice del dólar se debilita frente a las demás monedas. El mercado muestra una tendencia positiva, con acciones emergentes al alza y bonos chinos valorizados. Atentos a lo que viene: el miércoles 30, PMI manufacturero oficial en China; el miércoles 30, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street sube por tercera sesión consecutiva, con el Nasdaq 100 liderando el alza. En China, el índice MCHI sube 0,77 %, su sexta sesión al alza, impulsado por un acuerdo comercial entre Estados Unidos y China. El Banco Popular de China no anunció nuevas medidas monetarias, pero el yuan sube 0,26 % frente al dólar. El oro y el cobre suben, mientras que el petróleo Brent cae 0,64 %. El dólar se debilita frente al euro y al peso. El día se cierra con un clima positivo en Wall Street y en las acciones chinas. Atentos a lo que viene: el miércoles 30, PMI manufacturero oficial en China; el miércoles 30, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "sesión",
+  "implicaciones": [],
   "vigilar": [
    "Mié 30 dic, 8:30 p. m. · PMI manufacturero oficial (NBS) · China",
    "Mié 30 dic, 8:30 p. m. · PMI no manufacturero oficial (NBS) · China",
@@ -531,166 +439,115 @@
   ],
   "ref": {
    "id": "mchi",
-   "chg": 0.043
+   "chg": 0.772
   },
-  "generado": "2026-12-24T14:05:30Z",
+  "generado": "2026-12-24T15:32:18Z",
   "fuentes_rss": [
    "36Kr",
-   "BeInCrypto",
    "Bloomberg",
-   "Bloomberg.com",
+   "Bloomberg Línea",
    "CNBC",
    "China Daily",
    "China Labour Bulletin",
    "China-US Focus",
    "Coinbase",
    "Dealroom",
+   "El Tiempo Latino",
    "FXStreet",
-   "Finimize",
+   "Global Times",
    "Investing.com",
-   "MarketScreener España",
    "Mises Institute",
-   "REFORM.news",
+   "Reuters",
+   "Rosario Finanzas",
    "South China Morning Post",
-   "The East is Read",
+   "The Daily News | Texas' Oldest Newspaper",
    "TradingView",
    "Yahoo",
    "Yahoo Finanzas",
    "bolsadigital.org",
    "fomoera.com"
   ],
-  "seg_audio": 56.4,
-  "seg": 582.4
+  "seg_audio": 48.5,
+  "seg": 675.8
  },
  "em": {
-  "titular": "Los mercados emergentes se fortalecen tras mejoras en las relaciones comerciales entre EE.UU. y China",
-  "resumen": "Los mercados emergentes se mueven al alza tras una mejora en las relaciones comerciales entre EE.UU. y China. El índice EMXC sube 0,4 %, mientras que el ILF gana 0,6 %. El peso mexicano y el real brasileño también se fortalecen frente al dólar.",
+  "titular": "Wall Street sube por tercera sesión, con Nasdaq al frente por el optimismo en China y Corea",
+  "resumen": "A esta hora, Wall Street sube por tercera sesión consecutiva, impulsada por el optimismo en el comercio internacional. El Nasdaq 100 lidera el alza con un avance del 0,72 %, mientras que el S&P 500 y el Dow Jones también ganan terreno.",
   "parrafos": [
-   "Acciones emergentes: EMXC, Latinoamérica (ILF) y el país que haga noticia. El índice EMXC sube 0,4 %, mientras que el ILF gana 0,6 %, impulsado por una mejora en las relaciones comerciales entre EE.UU. y China. El índice de Taiwán (EWT) cae 1,9 %, mientras que Corea (EWY) sube 1,6 %, y el índice de India (INDA) baja 0,02 %.",
-   "Renta fija y tasas de los emergentes con noticia (bancos centrales, bonos). La tasa de los TES más negociados en el SEN sube 11 puntos básicos, lo que implica que los bonos se desvalorizan. El índice del dólar (DXY) baja 0,1 %, lo que indica una debilidad del dólar frente a las demás monedas.",
-   "Monedas emergentes frente al dólar (peso mexicano, real y otras con noticia). El peso mexicano se fortalece 0,12 %, mientras que el real brasileño se debilita 0,02 %. El peso colombiano se fortalece 0,68 % frente al dólar."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "Acciones",
-    "texto": "Los mercados emergentes se mueven al alza tras una mejora en las relaciones comerciales entre EE.UU. y China, lo que refleja una mayor confianza en la región."
-   },
-   {
-    "mercado": "Renta fija",
-    "texto": "La subida de las tasas de los TES indica una mayor demanda por seguridad, lo que implica que los bonos se desvalorizan."
-   },
-   {
-    "mercado": "Monedas",
-    "texto": "El peso mexicano y el peso colombiano se fortalecen frente al dólar, mientras que el real brasileño se debilita, lo que refleja una mayor demanda por monedas locales."
-   },
-   {
-    "mercado": "Colombia",
-    "texto": "El peso colombiano se fortalece frente al dólar, lo que indica una mayor demanda por la moneda local, mientras que los TES se desvalorizan por la subida de las tasas."
-   }
+   "Las acciones emergentes, especialmente el índice EMXC, suben 0,57 %, impulsado por el mejor desempeño de Corea y Taiwán. El índice ILF de Latinoamérica también gana terreno, con un alza del 0,37 %, mientras que el mercado brasileño cierra al alza.",
+   "El peso mexicano se fortalece 0,08 %, mientras que el real brasileño se debilita ligeramente.",
+   "El oro y el cobre suben por la expectativa de menor oferta, mientras que el petróleo Brent cae 0,64 % por la menor demanda. El Bitcoin lidera el alza en criptomonedas con un avance del 4,83 %."
   ],
   "fuentes": [
    {
-    "n": 104,
-    "medio": "Yahoo Finance",
-    "titulo": "Wall Street Eyes Santa Rally As Taiwan Stocks Lag Behind South Korea, Japan And China",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2dBLTlHUElPOW1wWXlaTnVaME11c2NUdUtSQXg1eFI1ZXdjcXJzbUJKMWw2WWhfM1BuaXVRYzRrSmVpN00yMXkzdjJZVVNXVUpSSEtlUWhvcDhyZHluME1DQkNITGh1dE9lODhqR0FqUXVsVWNObFRscW9uWEswZnBHbXJEUDRvUEJlR1ZibkIzQTVTZmxMdg?oc=5",
-    "hora": "24/12 02:16"
-   },
-   {
-    "n": 105,
+    "n": 101,
     "medio": "Reuters",
     "titulo": "US-China trade truce gives stocks Christmas lift",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
     "hora": "24/12 06:22"
    },
    {
+    "n": 105,
+    "medio": "The Korea Herald",
+    "titulo": "Seoul stocks close higher for 2nd day amid eased US-China trade tensions",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1dFdSNDFIQkhOek5OSDhLN0xyQUNrNVI5NDNqU3had1ktRk5tVjNneU9Ob3gzbkRwc1UzR2RzWjc2dWV2Q3ZyZGdrb3RqazRZbVN5R1JIUQ?oc=5",
+    "hora": "24/12 02:36"
+   },
+   {
     "n": 108,
-    "medio": "Sacramento Bee",
-    "titulo": "US, China trade truce lends Christmas lift to stocks",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KSUZ3MXpYVldVakVxWjhZN3Uxem5tSGppLTVGQWpSNXAxalR2SG4wS0lEQzA2MTBtekd3RlpNWDI4N1F5TUcwNHFYN1V3LTJiNENPZmVTQWZKak5WLUhsWmdvOGZjZUZBWmhhVmFFZkJyclN1Z25WS1Z2QQ?oc=5",
-    "hora": "24/12 00:10"
-   },
-   {
-    "n": 109,
-    "medio": "marketscreener.com",
-    "titulo": "India stocks, rupee, swaps, call at close",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVdmRnpZQ1pwZHN3cW01ZGZ2ZjNfZ25OcGtSZzl6QVFQRC1oMWhVRHYyV1N2dFNmcERxT0xicW5URVNYdXlZVzA2bUxjNWJGSmVlMHdkNWtaci1XNU5YTmFSSFl5WS1wVEY1NjFPYkQ0b0U3WEZrTy1sRG1UTncycnVsRXpSRThBYUhzVDRseERzNmVWMlE?oc=5",
-    "hora": "24/12 06:51"
-   },
-   {
-    "n": 110,
     "medio": "BigGo Finance",
     "titulo": "Stocks and Currency Both Rally! Taiwan Stocks Surge 768 Points; Taiwan Dollar Turns Positive to Close at NT$33.043, Weekly Line Ends Three-Week Losing Streak",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyeC01YjVCVmpLUVF0ODV0RWxJTFdkRmpvVGZOZ00xUDh0SXl5SEZYZl9CRXQ0WTd4WXk0Z25MUWtTOE1NWmdLOFV5YUJuZzhKUXJkVEt5a0l3S3hUYTNMNTNaQjM4ZVp2eWZLOU5xTGd3ZC1zQmc?oc=5",
     "hora": "24/12 06:55"
    },
    {
+    "n": 110,
+    "medio": "Investing.com",
+    "titulo": "Brazil stocks higher at close of trade; Bovespa up 0.63%",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVFLbFJ2NHZrZ0Q5OU82NlZnMS1MbHVDeXgyV29lNjlhbHNuZzl2a2ZzdFV2YzJLWEE1TzE1MnNieXZRbnpKeVg5ZDJjTnNxaUFKb1BwdHZJWlBablh5aHhVUkJWT0hDM1pfQWFGNkM5bWVnMGNjUU5xLXVjR21Sd0JaQ0VQbFMwbXVFZnZaS0RTNk9McEM2VjQtRUhtYkVNUk43Ry1pOWE4Z2QzMnRR?oc=5",
+    "hora": "23/12 17:21"
+   },
+   {
     "n": 111,
-    "medio": "The Korea Herald",
-    "titulo": "Seoul stocks open higher on eased US-China trade tensions",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyX2lTQUJmc2pwQzZyRVQxN0dqaFd5MDk0UVZlQU9BVElwX1JwWjU0T3dEUWpUZjJBLTc3ZnUxRVpxLUZZRk16RUhpZng2cHczdVczajEtSQ?oc=5",
-    "hora": "23/12 19:46"
+    "medio": "Investing.com México - Finanzas, Bolsa y Forex",
+    "titulo": "Las bolsas de valores de Brasil cerraron con subidas; el Bovespa ganó un 0.63% - Investing.com México",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3dYTWw4NUpubm9MTzBNSndQTGtWYmxoTzJvbjlRV0NyNkF6ME5TbnFhdUwydFZrOFdZYVVhM3ZELVE1Tm4wYm9ZLVlfdXdwN1pfX21SMFVLdWVDVUltaDFqVHZwQnhNbW1kOVRhX1BJY05SdVVhUkQtWG52NG00QlNMZW5pU1FHUXV3cG9TcDhJZ21jN3ZFVEdYLUQycDFfNHlDcFNvcHBJM0JUQ2NvcTgxc1VTcVZmN1BBdTdpeUFoX3Nrem9UZURKNA?oc=5",
+    "hora": "23/12 19:21"
    },
    {
-    "n": 112,
-    "medio": "Financial Times",
-    "titulo": "Carlsberg and Pernod chase growth in India with stock market listings",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTThFSUc3SjFPQXVZOS1rOVNva0pHVmpwWDdQQUloOG5Fb3RoTzlNOE9wcU9kR3NFUUItNWtmaWl0Wm5KX0dUb2xQR3lFMi0wZlMzV2hVZDhxTlRSMVlTNE9uM29ERmhxWEgtd1YwTkV5OTR5YjE1NG91VGsxOUNSaDA4MjQ?oc=5",
-    "hora": "24/12 01:07"
-   },
-   {
-    "n": 113,
-    "medio": "www.theconnectmoney.com",
-    "titulo": "[2026 Stock Market Yearbook] August, South Korea | Stocks Rose Even as Rates Hit 3%—Fueled by Semiconductors and Shareholder Returns",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZjZNQ1hfVVBiU0F0bFhhSzVycGRsNHBZUXFXSHNjdEtWSlRnMF9Mekg1ZEF2aUExZE90LWkzY2F5ZnZtT2FGRG02aXVobEJOMWNvQjVHWElCUHB6VkpfQg?oc=5",
-    "hora": "23/12 18:16"
+    "n": 114,
+    "medio": "Rosario Finanzas",
+    "titulo": "Rally de Papá Noel: acciones de Latinoamérica superan al S&P 500 en el cierre del año",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHFvNzdsNzhLYml0Nl8tVENnS0ZVMWhsamJwSzJlaUFNM1E5SzRaUk0zM1pibnkxUHJVVVgxeXRYdzVVWUFMNlA1ZkZ1NUYyeWRPX3pvbWNsZG5PMXdFbXhmZEVyVXc1VEpMdkEybTFsR25NTzI4YWlnaDRiZncwd1dJdHJRZ3E0ZUMzeXhGU2JHRk9abGdiMGxKekJNcW1qSVdLaHJnVExrNFE3S2p5SlpBeFdOcjYyb0FjSw?oc=5",
+    "hora": "23/12 18:10"
    }
   ],
   "porque": [
    {
+    "id": "qqq",
+    "texto": "Nasdaq sube por el optimismo en el comercio internacional y el mejor desempeño de Corea y Taiwán",
+    "chg": 0.72
+   },
+   {
     "id": "emxc",
-    "texto": "subió 0,4 % por mejoras en las relaciones comerciales entre EE.UU. y China",
-    "chg": 0.39
+    "texto": "EMXC sube por el mejor desempeño de Corea y Taiwán, mientras que Brasil y México también ganan terreno",
+    "chg": 0.57
    },
    {
-    "id": "ilf",
-    "texto": "subió 0,6 % por mejoras en las relaciones comerciales entre EE.UU. y China",
-    "chg": 0.61
+    "id": "gold",
+    "texto": "El oro sube 1,19 % por la expectativa de menor oferta y la volatilidad en los mercados",
+    "chg": 1.19
    },
    {
-    "id": "ewt",
-    "texto": "bajó 1,9 % por una caída en el mercado local",
-    "chg": -1.92
-   },
-   {
-    "id": "ewy",
-    "texto": "subió 1,6 % por una mejora en las relaciones comerciales entre EE.UU. y China",
-    "chg": 1.63
-   },
-   {
-    "id": "inda",
-    "texto": "bajó 0,02 % por una caída en el mercado local",
-    "chg": -0.02
-   },
-   {
-    "id": "dgs10",
-    "texto": "subió 2 pb por una subida en la demanda por seguridad",
-    "chg": 2.0
-   },
-   {
-    "id": "usdcop",
-    "texto": "bajó 0,68 % por una mejora en el mercado local",
-    "chg": -0.68
-   },
-   {
-    "id": "usdmxn",
-    "texto": "subió 0,12 % por una mejora en el mercado local",
-    "chg": 0.12
+    "id": "btc",
+    "texto": "El Bitcoin sube 4,83 % por la mejora en el entorno global y la demanda de activos riesgosos",
+    "chg": 4.83
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura en Nueva York. Los mercados emergentes se mueven al alza tras una mejora en las relaciones comerciales entre EE.UU. y China. El índice EMXC sube 0,4 %, mientras que el ILF gana 0,6 %. El peso mexicano y el peso colombiano también se fortalecen frente al dólar. La tasa de los TES más negociados en el SEN sube 11 puntos básicos, lo que implica que los bonos se desvalorizan. El índice del dólar baja 0,1 %, lo que indica una debilidad del dólar frente a las demás monedas. El peso mexicano se fortalece 0,12 %, mientras que el real brasileño se debilita 0,02 %. El peso colombiano se fortalece 0,68 % frente al dólar. y China, lo que refleja una mayor confianza en la región. Atentos a lo que viene: hoy cierra Brasil por Nochebuena; mañana cierran Brasil y México por Navidad; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street sube por tercera sesión, con Nasdaq al frente por el optimismo en China y Corea. El Nasdaq 100 lidera el alza con un avance del 0,72 %, mientras que el S&P 500 y el Dow Jones también ganan terreno. Las acciones emergentes, especialmente el índice EMXC, suben 0,57 %, impulsado por el mejor desempeño de Corea y Taiwán. El índice ILF de Latinoamérica también gana terreno, con un alza del 0,37 %, mientras que el mercado brasileño cierra al alza. El oro y el cobre suben por la expectativa de menor oferta, mientras que el petróleo Brent cae 0,64 % por la menor demanda. Hoy, los mercados emergentes muestran una mejora general, impulsados por el optimismo en el comercio internacional y la mejora en el entorno global. Atentos a lo que viene: hoy cierra Brasil por Nochebuena; mañana cierran Brasil y México por Navidad; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "apertura",
+  "implicaciones": [],
   "vigilar": [
    "Jue 24 dic · Festivo: Nochebuena (B3 de Brasil cerrada)",
    "Vie 25 dic · Festivo: Navidad (B3 de Brasil, Bolsa Mexicana cerradas)",
@@ -699,34 +556,35 @@
   ],
   "ref": {
    "id": "emxc",
-   "chg": 0.387
+   "chg": 0.567
   },
-  "generado": "2026-12-24T14:11:31Z",
+  "generado": "2026-12-24T15:27:56Z",
   "fuentes_rss": [
    "Ambito",
-   "BeInCrypto",
    "BigGo Finance",
    "Bloomberg",
+   "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
+   "Citywire",
    "Coinbase",
+   "Dircomfidencial",
    "El Informador",
-   "Expreso",
+   "El Tiempo Latino",
    "Financial Times",
    "Fortuna y Poder",
    "HolaNews",
    "Investing.com",
    "Investing.com México - Finanzas, Bolsa y Forex",
    "LM Noticias",
+   "La Razón de México",
    "MILENIO",
-   "MarketScreener España",
    "Merca2.es",
    "Mises Institute",
-   "Palco Noticias",
    "Rankia",
    "Reuters",
    "Rosario Finanzas",
-   "Sacramento Bee",
+   "Seeking Alpha",
    "The Korea Herald",
    "TradingView",
    "Yahoo",
@@ -734,300 +592,242 @@
    "Yahoo Finanzas",
    "bolsadigital.org",
    "fomoera.com",
-   "marketscreener.com",
-   "www.theconnectmoney.com"
+   "marketscreener.com"
   ],
-  "seg_audio": 64.8,
-  "seg": 958.9
+  "seg_audio": 64.9,
+  "seg": 402.6
  },
  "latam": {
-  "titular": "El peso mexicano se fortalece mientras los mercados analizan datos de inflación",
-  "resumen": "El peso mexicano se fortalece frente al dólar, mientras los mercados procesan datos de inflación en México y Estados Unidos. Los índices de Estados Unidos muestran ganancias en la preapertura, mientras que los bonos de EE.UU. se desvalorizan por una subida en las tasas. En Colombia, el peso sigue fortaleciéndose frente al dólar.",
+  "titular": "Wall Street sube por tercera sesión, con Nasdaq 100 al frente",
+  "resumen": "A esta hora, Wall Street sube por tercera sesión consecutiva, impulsada por el Nasdaq 100 que gana 0,77 %. En Latinoamérica, el índice ILF avanza 0,37 %, mientras el peso mexicano retrocede frente al dólar.",
   "parrafos": [
-   "Acciones: Los futuros del S&P 500 suben 0,18 % en la preapertura, mientras que el Nasdaq 100 y el Dow Jones también muestran ganancias. El índice de emergentes sube 0,44 %, mientras que el de Taiwán cae 1,92 %. En Latinoamérica, el índice ILF sube 0,61 %, impulsado por el mejor desempeño del peso mexicano.",
-   "Renta fija: La tasa del Tesoro EE.UU. a 10 años sube 2 puntos básicos, lo que hace que los bonos se desvaloricen. En Colombia, los TES más negociados del SEN suben 11 puntos básicos, lo que hace que los bonos se desvaloricen.",
-   "Monedas: El peso mexicano se fortalece frente al dólar, mientras que el real brasileño se debilita. El dólar se debilita frente al euro y al yen, mientras que el yuan se fortalece frente al dólar."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "Acciones",
-    "texto": "Los mercados estadounidenses muestran una tendencia al alza, impulsados por una expectativa positiva sobre la economía global."
-   },
-   {
-    "mercado": "Renta fija",
-    "texto": "La subida en las tasas de EE.UU. afecta negativamente a los bonos, mientras que en Colombia, la subida en los TES indica una demanda por seguridad."
-   },
-   {
-    "mercado": "Monedas",
-    "texto": "El peso mexicano se fortalece frente al dólar, mientras que el real brasileño se debilita, reflejando la incertidumbre sobre la inflación en la región."
-   }
+   "El Nasdaq 100 lidera el alza en Wall Street, subiendo 0,77 %, mientras el S&P 500 y el Dow Jones ganan 0,70 % y 0,76 %, respectivamente. El índice de emergentes sin China también gana 0,49 %, mientras que el índice de emergentes cae 0,50 %.",
+   "En Latinoamérica, el índice ILF sube 0,37 %, mientras el peso mexicano se debilita frente al dólar, alcanzando 19,85. El real brasileño también pierde terreno frente al dólar, mientras el peso chileno se mantiene estable.",
+   "En renta fija, los bonos del Tesoro a 10 años de EE.UU. La curva de tasas se mantiene estable, con una pendiente de 46 puntos básicos."
   ],
   "fuentes": [
    {
-    "n": 128,
-    "medio": "TradingView",
-    "titulo": "Peso mexicano cae mientras los mercados digieren datos de México y EEUU",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82SGtjZktpcU81TkdqYmUwVk5ZSnZ0RklnVE1jeHJQcUtVMXBzRmJjZWpfaVJacVV6SkJHTWRlZjZHa19FNWxTLXkxQ0phSndOY3ZNTWFkam9HRDVXMzB0ZzR4VVBkdkVqV1RjcXI3ZG5VakNYVFd2eA?oc=5",
-    "hora": "23/12 09:11"
+    "n": 1,
+    "medio": "CNBC",
+    "titulo": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "hora": "24/12 08:43"
    },
    {
-    "n": 129,
-    "medio": "EL CEO",
-    "titulo": "Peso mexicano revierte su caída: tipo de cambio se mantiene por debajo de las 20 unidades por dólar",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVFvclYzSGhZY2ZLT1hYb1dxb2xSRkxPaUdFNjVnUF8wNlRXamVKNk5aUXdsUkY2UWZnZlg0ajNlWUdTVy1TNWZFMU5Zbkc3YjVGZDd0RkhFNjMxeHhtY0p6LXZ3bzdUeERURUJxcllVSEQ3V0JwYmVaTUk4dHlmbHA5T2sxd3Zj?oc=5",
-    "hora": "23/12 16:07"
+    "n": 2,
+    "medio": "CNBC",
+    "titulo": "Republicans are losing faith in the economy under Trump, surveys show",
+    "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+    "hora": "23/12 10:03"
    },
    {
-    "n": 130,
-    "medio": "El Economista",
-    "titulo": "Peso mexicano cae frente al dólar mientras mercados digieren datos de inflación en México y EU",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1pkR3dweGtzYXBFRTVGRWpYZkhCTVQxSFFEUGdIV01pVVg1Mk42UkxGaDVtRFY4cXVndjRJMmoyYVVMVUJSMm9tRzk2dGg5ck5YN1VfeGhUZjZfcWwtQUVpcFc3R3JWTExYdEpJMzZfTGpUdzc3dEotSjk5RFJQY0FfZ2Fja0pZbXFMWmJ6dTdKOGVIUDdGTmxpeXkxaExfcE81ek5xUVE4TEg4TGRLWUpFY0N1TFRCUG4tNlo5TlhMbGJOUWYwLWlkbFdab1p4MnfSAdcBQVVfeXFMTl9sNF9KR0hlWVNVcnItY2JCc21yS0pCX3VzcldYZncxX2ZLNDRMeWNReGZTUTV6WlhacUdNSkRNOG4yZnVxd0VRQXM3ZGZfQjhkbUd2NFJSeUNMcVYxN2JhQ2tLV1dZcHFmUEpmd3Azc3RGLXF1cDBzUENubVNlZm1LMzVEb2k0Vm5qLUt4b2hoQjR5SjFCbGpwa2lkLWJGNFlYY3JVQTNjYW1pcl9zODFGTHljSno4VWpNQXVvSXM2OU4xOUJFendlN2paRGh3bWZKNmdmNWc?oc=5",
-    "hora": "23/12 09:24"
+    "n": 3,
+    "medio": "CNBC",
+    "titulo": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+    "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+    "hora": "24/12 01:07"
    },
    {
-    "n": 131,
-    "medio": "El Comercio Perú",
-    "titulo": "Precio del dólar en México hoy, jueves 24 de diciembre de 2026: tipo de cambio USD a MXN, cuánto vale y cotización de Banxico",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUmduWnB1ZWdfQVBlMnlZcWl5TnJoVXlaVm4wVXFFbzlmYlBRMkNZNmd4WVpibnhBdHdUbnA4OEQyZUNwU2pRcmhPLVl4bF92WGYyRzc1VmhGdWtHMUlhN0lwdlc2RFdHQ3BCU0ZPdGl4ejRkQzlYMmRsdV93TjRJSUl1X2ozRFB1OUpLUzhMampwY2UycDA3cWRCUWVxUi1YUDh6OVotREZoaG81R3NXd3B6UmE1cWk2YkFzY0YxZFg4d0o0ektvcndiUGY3QXV2S3BJbmo2Y3hwVHZ2WnNORWJDQjFCWmNvZ2sycDRwQWRVQ19hX2dkN2tQaWVwcXBsZXFYN1NqcnN3RnB1RzcxakV0cw?oc=5",
-    "hora": "24/12 05:00"
-   },
-   {
-    "n": 132,
-    "medio": "laparadoja.com.mx",
-    "titulo": "El peso mexicano cae frente al dólar mientras los mercados digieren los datos de inflación de México y Estados Unidos",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQXJvSHdYNEJBVVZQUWJVU29lT1pxRE1UNmFWdGNhTUdkT0JPZ0Zzblk5Zm42STllaVBBYjAtaWo4LWtOTnRNZ19fWWpTQjlsbGlFYV9JRGhuMUpFa2ljZS02V3E5ckxLT2xZZ1FSZVVyV2ROM1ZFWHdfbEtGUll1RTZ2OWs0UXRxUWRrTFduMjcwTXNBdmQ5OXg0LTNxc1h3Q2d1UFM0RnJ2RURpdE5yTmFwQ095NDBSUzI0WFdyeVFaSGlNS2lnVmlGOUs1ek1vZGFxZ2Y4eU1xVlVqYmUtX19lTDZRUQ?oc=5",
-    "hora": "23/12 21:17"
-   },
-   {
-    "n": 135,
-    "medio": "oscarmariobeteta.com",
-    "titulo": "Inflación, dólar y T-MEC ponen a prueba la estabilidad financiera de México",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORTY4N3VqdUdreDU1MWhRNWYtNkp5TjJRN1lUcUhMNDRBaHpRYkNieko4WTZmclVoVzFnRHYtbjJrOEtqdlZJUVdCcWRXOVhJaUxZZGJrVDlvZVNtd0pQRGFGdVc5ZDdPMlJxSmxFZXVPRmhROWUzNHhudHItMmdyc1VoUzdOcVQ0NU9pYl91WFZqamJaSkdySmNMd2xiR1hROVYycA?oc=5",
-    "hora": "24/12 08:13"
-   },
-   {
-    "n": 137,
-    "medio": "ABC Noticias",
-    "titulo": "Precio del dólar HOY en México: ¿A cuánto se vende el peso mexicano en Nochebuena?",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNVNGeGJXNFpWS2FweEFzUkFXWEFURkNsSk5nYmEzblpsSkQzOC1COVNsTkhval9Xd0oxcWJReHdEcW5vMmY3OUkyTGtDcE1kRGFTcGFJcjlfZlR2dzdPX0VlVEplVVBvdHpYRHRJSDJqU05KQXJaM29XcVRqWGlXaXVrYllwSnkyYV8xeXU0NElXdFI5aTdvT2dsVkFTYlRRaFppY3IzQ3hVMDBXOVNFUHFyMFc4RmY4MzlCQkJraXp6RE0xNUJZRjZWbXZHQmM?oc=5",
-    "hora": "24/12 01:00"
-   },
-   {
-    "n": 140,
-    "medio": "LatinAmerican Post",
-    "titulo": "Latin American Currencies Slide. Who Cashes In on the Dollar?",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMU14Zy1PREp2dVM0aE1NVDJxc01oRXpaaE8yY2JPeGpoTXBpWHFwX0I5R1hHMzZWdGxsUERabG9UTkRHaDVwTkVtRnQ3dURCWHBMNmlTSjh6aktHMGtuTl9GbU01ZDR3eEpqOXlmdy1NWEtHNDN5QzBtdkI4bjJod2I4dHlHUmxYelZDSngzdlRwQ0dnVi05bUhlZ016STZESGlV?oc=5",
-    "hora": "24/12 03:09"
+    "n": 4,
+    "medio": "CNBC",
+    "titulo": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+    "hora": "23/12 11:40"
    }
   ],
   "porque": [
    {
-    "id": "spy",
-    "texto": "Los futuros del S&P 500 suben 0,18 %, acompañando el alza general en los mercados estadounidenses.",
-    "chg": 0.18
-   },
-   {
     "id": "qqq",
-    "texto": "Los futuros del Nasdaq 100 suben 0,03 %, acompañando el alza en los mercados tecnológicos.",
-    "chg": 0.03
-   },
-   {
-    "id": "dji",
-    "texto": "Los futuros del Dow Jones suben 0,32 %, acompañando el alza en los mercados industriales.",
-    "chg": 0.32
+    "texto": "Nasdaq 100 sube 0,77 % por demanda de tecnologías",
+    "chg": 0.77
    },
    {
     "id": "ilf",
-    "texto": "El índice ILF sube 0,61 %, impulsado por el mejor desempeño del peso mexicano.",
-    "chg": 0.61
-   },
-   {
-    "id": "dgs10",
-    "texto": "La tasa del Tesoro EE.UU. a 10 años sube 2 pb, lo que hace que los bonos se desvaloricen.",
-    "chg": 2.0
+    "texto": "Índice latinoamericano gana 0,37 % por estabilidad regional",
+    "chg": 0.37
    },
    {
     "id": "usdmxn",
-    "texto": "El peso mexicano se fortalece 0,14 %, impulsado por la expectativa sobre la inflación.",
-    "chg": 0.14
+    "texto": "Peso mexicano cae 0,17 % frente al dólar",
+    "chg": -0.17
+   },
+   {
+    "id": "usdbrl",
+    "texto": "Real brasileño pierde 0,04 % frente al dólar",
+    "chg": 0.04
+   },
+   {
+    "id": "dgs10",
+    "texto": "Bonos del Tesoro a 10 años caen 1 punto básico",
+    "chg": -1.0
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura en Nueva York. Los futuros del S&P 500 suben 0,18 %, mientras que el Nasdaq 100 y el Dow Jones también muestran ganancias. En Latinoamérica, el índice ILF sube 0,61 %, impulsado por el mejor desempeño del peso mexicano. Los bonos de EE.UU. se desvalorizan por una subida en las tasas, mientras que en Colombia, los TES más negociados del SEN suben 11 pb, lo que hace que los bonos se desvaloricen. El peso mexicano se fortalece frente al dólar, mientras que el real brasileño se debilita. El dólar se debilita frente al euro y al yen, mientras que el yuan se fortalece frente al dólar. En Colombia, el peso sigue fortaleciéndose frente al dólar. La razón es la expectativa sobre la inflación en la región. El mercado sigue en una tendencia al alza, con una demanda por seguridad en los bonos. Atentos a lo que viene: hoy cierra Brasil por Nochebuena y mañana cierran Colombia, Brasil y México por Navidad.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street sube por tercera sesión, con Nasdaq 100 al frente. El índice del Nasdaq 100 gana 0,77 %, mientras el S&P 500 y el Dow Jones suben 0,70 % y 0,76 %, respectivamente. En Latinoamérica, el índice ILF avanza 0,37 %, mientras el peso mexicano retrocede frente al dólar. El real brasileño también pierde terreno, mientras el peso chileno se mantiene estable. La curva de tasas se mantiene estable, con una pendiente de 46 puntos básicos. El día se cierra con un ambiente de estabilidad, sin un catalizador claro. Atentos a lo que viene: hoy cierra Brasil por Nochebuena y mañana cierran Colombia, Brasil y México por Navidad.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "sesión",
+  "implicaciones": [],
   "vigilar": [
    "Jue 24 dic · Festivo: Nochebuena (B3 de Brasil cerrada)",
    "Vie 25 dic · Festivo: Navidad (Bolsa de Colombia, B3 de Brasil, Bolsa Mexicana cerradas)"
   ],
   "ref": {
    "id": "ilf",
-   "chg": 0.608
+   "chg": 0.369
   },
-  "generado": "2026-12-24T14:09:21Z",
+  "generado": "2026-12-24T15:42:05Z",
   "fuentes_rss": [
-   "ABC Noticias",
-   "AktienCheck.de",
-   "BNamericas",
-   "BeInCrypto",
    "Bloomberg",
-   "Bloomberg.com",
-   "Business Insider",
-   "CIME",
+   "Bloomberg Línea",
    "CNBC",
-   "Citywire",
    "Coinbase",
    "EL CEO",
    "El Comercio Perú",
    "El Economista",
    "El Financiero",
-   "FactMR",
-   "FintechExpert",
+   "El Informador",
+   "El Tiempo Latino",
+   "Fortuna y Poder",
    "Investing.com",
-   "LatinAmerican Post",
-   "LatinFinance",
-   "MarketScreener España",
-   "Mexico Business News",
+   "Investing.com México - Finanzas, Bolsa y Forex",
    "Mises Institute",
-   "Monthly Review",
-   "Revista SUMMA",
-   "Seoul Economic Daily",
+   "Oscar Mario Beteta",
+   "Real Estate Market & Lifestyle",
+   "Rosario Finanzas",
    "TradingView",
    "Yahoo",
    "Yahoo Finanzas",
    "Yogonet",
    "bolsadigital.org",
    "fomoera.com",
-   "laparadoja.com.mx",
-   "news.sbs.co.kr",
-   "oscarmariobeteta.com"
+   "laparadoja.com.mx"
   ],
-  "seg_audio": 62.4,
-  "seg": 823.8
+  "seg_audio": 46.6,
+  "seg": 680.2
  },
  "asia": {
-  "titular": "Taiwán baja 1,92 % por desaceleración tecnológica, mientras Corea y India suben",
-  "resumen": "El índice de Taiwán (EWT) bajó 1,92 % tras una caída de 1,400 puntos, mientras Corea y India subían. El dólar taiwanés y el won se fortalecen frente al dólar. Los bonos de Corea e India se valorizan.",
+  "titular": "Wall Street sube por tercera sesión, con TSMC y tecnológicas al frente",
+  "resumen": "A esta hora, Wall Street abre al alza, impulsado por acciones tecnológicas como TSMC. El S&P 500 sube 0,64 %, mientras que el Nasdaq 100 gana 0,71 %. En Asia, Taiwán y Corea lideran el alza, mientras que el dólar se debilita frente a monedas asiáticas.",
   "parrafos": [
-   "Acciones: Taiwán (EWT) bajó 1,92 % tras una caída de 1,400 puntos, mientras Corea (EWY) subió 1,63 % y India (INDA) subió 0,02 %. El índice del Sudeste Asiático se mantuvo estable.",
-   "Renta fija: Los bonos de Corea e India se valorizan por la baja en las tasas. El Banco de Corea y el RBI no ajustaron su política monetaria.",
-   "Monedas: El dólar taiwanés y el won se fortalecen frente al dólar. La rupia también sube frente al dólar."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "Acciones",
-    "texto": "La desaceleración tecnológica en Taiwán afecta a las acciones locales, mientras Corea e India muestran cierta estabilidad."
-   },
-   {
-    "mercado": "Renta fija",
-    "texto": "La baja en las tasas de bonos de Corea e India refleja una mejora en la confianza de los inversores."
-   },
-   {
-    "mercado": "Monedas",
-    "texto": "El fortalecimiento del dólar taiwanés y el won frente al dólar sugiere una mejora en la demanda de monedas asiáticas."
-   },
-   {
-    "mercado": "Colombia",
-    "texto": "El peso colombiano se fortalece frente al dólar, mientras los TES se desvalorizan por la subida en las tasas."
-   }
+   "El mercado de Estados Unidos abre al alza, con el S&P 500 en 7.425,31 y un avance del 0,64 %, impulsado por acciones tecnológicas como TSMC. El Nasdaq 100 sube 0,71 %, mientras que el Dow Jones gana 0,68 %. En Asia, Taiwán lidera el alza con un avance del 1,11 %, mientras que Corea y India muestran ganancias moderadas.",
+   "El Banco de Corea y el RBI no publicaron datos que afectaran el mercado.",
+   "El dólar se debilita frente a monedas asiáticas, con el dólar taiwanés y el won en alza."
   ],
   "fuentes": [
    {
-    "n": 152,
+    "n": 146,
     "medio": "Bloomberg.com",
     "titulo": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
     "hora": "24/12 05:31"
    },
    {
-    "n": 153,
-    "medio": "digitimes",
-    "titulo": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUJyX2xHVU9OUGxKSVhIU282ckFkVGJZQnU5cFNrZDIxVXFYY0VjRVB4SWl1eVNRMHFXZDk0MjJ1ZXozUkFGbFBqYzdXdFVQcXVES0dOc1VHLWJqdE4xUTc0clR2TUd0V2FEN1ZRZ1VOd05hWmN4YzBHeGZYcXdEMWtwZjM5NmMwbG1pd3BB?oc=5",
-    "hora": "24/12 03:00"
-   },
-   {
-    "n": 154,
+    "n": 147,
     "medio": "TradingView",
     "titulo": "Semiconductor and hardware companies dominate foreign technology stock rankings",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjQ2anVRQUFqejg3TktrVkdsR3NrSWd5bDdDZHBUOHhENEZRWFZ4anBDSmhnTHlBS3ZuMXNXRDJvT2dyQTJBSVFYV0tmVi1ZeU50NFRHa3F4VjdVNWlfYmQtd284Q2JoVFlNbmVRd2dodjhWTUZzTW5HVFd3a19XenpxenVzOVZwUkZDSS1qNmVTcU9meE1iUTRfMDFNYzRWTzZNLVFpOS1CZVhsdlZUZGNFR2VuYVZ0RF9pSC02dnRfdm5ISFhITjZsb0s0ejF6QXJ4X3kwbFRVQQ?oc=5",
     "hora": "24/12 06:59"
    },
    {
-    "n": 155,
-    "medio": "BeInCrypto",
-    "titulo": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94NnQtS0k3QnNXVU10UUJYSjhWdDFoQ0VRZWpaaG51ODNPOWF6bXVNclotdlpXNGpXeE5QNlFDVkxSS1ZFYXNHcjBtWWtVVDVac3JrR2RpVlJzSW9hSUIyUXhVYWhIbXRnR0tudWlmRFFpdw?oc=5",
-    "hora": "24/12 01:42"
-   },
-   {
-    "n": 156,
+    "n": 148,
     "medio": "International Business Times",
     "titulo": "Taiwan stocks plunge nearly 1,400 points as Nvidia downgrade hits AI shares",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWFdrRlhsQzJ3dGlIV1ZLSmhibUpoS2FTUkdqblZIRUVKYnA4UGhYRDFMZ1RWY0ZXTUU1NWJuSXBlZTZaUzhSU3o4T0RSTVk1Y0ZzMHg3d2Uzb1FSWkNMdFdYUi1Sd2pQelRV?oc=5",
     "hora": "23/12 16:18"
    },
    {
-    "n": 157,
+    "n": 149,
     "medio": "Newsquawk",
     "titulo": "PRE-MARKET TAIWAN AND SINGAPORE STOCKS NEWS: EVA Airways (2618 TT) signed a USD 6.76bln agreement with Boeing to purchase 16 Boeing (BA) 787-9 aircraft",
     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaXg1V05hZEY5MjF1bWx2bmNIaE5ITTZYdmpJWDgxMFhGX3p0akJQamlka2Q3Sm9oZmZjNnJtdkkydUVVVHRHYXpDenhza3h3R2FCS1Y4WmtYRXNNdWJkTVNYNEhzSDl4UjIydDJWbThTSzZjaE9fVlRueGxIZ2ZvTGkyQWtDTkVzd0pnX1VEX0JBQ2llVVMtemFoS0JGWWlEbEVWQXh5b3lubGszSTBBSTZpOHBhMUFhUHlONExuRkxFRnRpWTZ4aFNVNzZKd2tiRzF4d3U0a0lfRmt4N1MxeXFDSkMzWEQ5MFYtUUdIUVFLa3IzNF9IRFEtRGhTbWo1RkhBY2lCVlM1aWotX3c?oc=5",
     "hora": "23/12 19:35"
    },
    {
-    "n": 158,
+    "n": 150,
     "medio": "marketscreener.com",
     "titulo": "Taiwan, S.Korean stocks lift Asian stocks; ringgit extends climb",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnRDN1ZSUzRHUE5vUzNuR29BSGRmTEFkd2ZhNGpVNlRhVW9KWlF5bURlazhSVzRkcTlLbWhNUjllVDhPZGVrMksydUpMaGpUZnIxVm5ISzczbDF5RlUwUHhmVElPOUFYWGUwU3ZQSUtuTzRCTWZBcFBSUndVV0RMbDBRcjRBeGZ5VjNmS3p0Sld0dmlvVmZKRl9IZ1VSOXNVMzhWR3hBejcxQWRxQnU4QzZMNFBtQQ?oc=5",
     "hora": "24/12 02:22"
    },
    {
-    "n": 159,
+    "n": 151,
     "medio": "IntelliNews",
     "titulo": "Taiwan’s TSMC to sell TWD6.9bn in green bonds",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SYWN1UlExa0dkWTdkVi1hWHJoZi1zNjVQc1kyeXVMMlFlRG5YRjZtZFh5NnhFZ25PcFZuMWFzWEJSRTl0dFJtWXlHWHppem9UdmE5dTk3bjBZZHFReTBHZ016QmZiclNaVjBFajhSR016eHNtaGxYaXF4QjhDUQ?oc=5",
     "hora": "23/12 15:34"
+   },
+   {
+    "n": 152,
+    "medio": "Taiwan News",
+    "titulo": "Trump says chips 'all come out of Taiwan'",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LU1VNVE5aUF9RYlhNWnV4N0ZMdnR4clZ4bU5QNUNYREpJaW9hYlN2MENfQXp6OW1mejhRS25Jb1dNdHIxa05VMVc4a3ZHZzRhY0g1VktuVVo?oc=5",
+    "hora": "24/12 03:15"
+   },
+   {
+    "n": 153,
+    "medio": "The Edge Malaysia",
+    "titulo": "Taiwan, South Korean stocks lift emerging Asian stocks; ringgit extends climb",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UTV4UzhUUUlMbzVfY3VpT1pPOG1TajhlZ3JWZy1LdVVEaURoaXpzNVdsZzN1Y0FnVlFPVmJYYjlmYlJncGNYRG1uOC1kLUNt?oc=5",
+    "hora": "24/12 00:37"
    }
   ],
   "porque": [
    {
     "id": "ewt",
-    "texto": "El índice de Taiwán bajó 1.92 % por una caída de 1,400 puntos tras una desaceleración tecnológica.",
-    "chg": -1.92
+    "texto": "Taiwán sube 1,11 % por el alza en acciones tecnológicas y compras extranjeras",
+    "chg": 1.11
    },
    {
     "id": "ewy",
-    "texto": "Corea subió 1.63 % por una mejora en la confianza de los inversores.",
-    "chg": 1.63
+    "texto": "Corea gana 0,09 % por la estabilidad en el mercado y la demanda de tecnología",
+    "chg": 0.09
    },
    {
-    "id": "dgs10",
-    "texto": "La tasa subió 2 puntos básicos, lo que desvalorizó los bonos.",
-    "chg": 2.0
+    "id": "inda",
+    "texto": "India cae 0,55 % por la presión de los bonos y la incertidumbre en el sector",
+    "chg": -0.55
+   },
+   {
+    "id": "spy",
+    "texto": "El S&P 500 sube 0,64 % por el alza en tecnología y la confianza en el mercado",
+    "chg": 0.64
+   },
+   {
+    "id": "qqq",
+    "texto": "El Nasdaq 100 gana 0,71 % por el impulso de empresas tecnológicas",
+    "chg": 0.71
+   },
+   {
+    "id": "dji",
+    "texto": "El Dow Jones sube 0,68 % por el alza en acciones industriales y tecnológicas",
+    "chg": 0.68
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura. El índice de Taiwán (EWT) bajó 1,92 % tras una caída de 1,400 puntos, mientras Corea (EWY) subió 1,63 % y India (INDA) subió 0,02 %. El índice del Sudeste Asiático se mantuvo estable. Los bonos de Corea e India se valorizan por la baja en las tasas. El dólar taiwanés y el won se fortalecen frente al dólar. El peso colombiano se fortalece frente al dólar, mientras los TES se desvalorizan por la subida en las tasas. La razón es una desaceleración tecnológica en Taiwán, mientras Corea e India muestran cierta estabilidad. En Colombia, el peso se fortalece frente al dólar. La tendencia del día refleja una mejora en la confianza de los inversores en Asia, mientras se observa una estabilidad en los mercados locales. Atentos a lo que viene: el miércoles 30, inflación mensual y anual en Corea y el jueves 31, inflación básica anual en Indonesia.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street sube por tercera sesión, con TSMC y tecnológicas al frente. El S&P 500 sube 0,64 %, mientras que el Nasdaq 100 gana 0,71 %. En Asia, Taiwán lidera el alza con un avance del 1,11 %. El mercado de tecnología sigue siendo el principal impulsor, con acciones como TSMC y Samsung en alza. El dólar taiwanés y el won se fortalecen frente al dólar. El día se cierra con un alza general en los mercados, sin señales claras de retroceso. Atentos a lo que viene: el miércoles 30, inflación mensual y anual en Corea y el jueves 31, inflación básica anual en Indonesia.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "sesión",
+  "implicaciones": [],
   "vigilar": [
    "Mié 30 dic, 6:00 p. m. · Corea · Inflación (mensual y anual)",
    "Jue 31 dic, 11:00 p. m. · Indonesia · Inflación básica (anual)"
   ],
   "ref": {
    "id": "ewt",
-   "chg": -1.923
+   "chg": 1.107
   },
-  "generado": "2026-12-24T14:18:29Z",
+  "generado": "2026-12-24T15:33:24Z",
   "fuentes_rss": [
+   "Avi-Go",
    "BeInCrypto",
    "BigGo Finance",
    "Bloomberg",
+   "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
    "Coinbase",
+   "El Tiempo Latino",
    "IntelliNews",
    "International Business Times",
    "Investing.com",
-   "MarketScreener España",
    "Mises Institute",
    "Newsquawk",
    "Taiwan News",
@@ -1035,138 +835,81 @@
    "TradingView",
    "Yahoo",
    "Yahoo Finanzas",
-   "bolsadigital.org",
    "digitimes",
-   "fomoera.com",
    "marketscreener.com"
   ],
-  "seg_audio": 58.9,
-  "seg": 1357.4
+  "seg_audio": 43.1,
+  "seg": 716.3
  },
  "colombia": {
-  "titular": "El peso colombiano se fortalece tras una semana de presión cambiaria",
-  "resumen": "El dólar/peso colombiano baja hoy, mientras que los TES suben. El peso se fortalece tras una semana de presión cambiaria. Las acciones locales suben con apoyo de la cotización del dólar.",
+  "titular": "El peso colombiano se fortalece 0,7 % con el dólar a $3.388,03",
+  "resumen": "A esta hora, Wall Street sube por tercera sesión consecutiva, liderada por el Nasdaq 100. En Colombia, el peso se fortalece tras una jornada de presión cambiaria. El dólar/peso cierra a $3.388,03, con un retroceso del 0,7 %.",
   "parrafos": [
-   "TES: las tasas suben en el mercado interno, lo que implica que los bonos se desvalorizan. La curva de tasas se mantiene estable, con una pendiente moderada. El movimiento se debe a una subida en las tasas de los TES más negociados.",
-   "Dólar/peso colombiano: el peso se fortalece frente al dólar, con una caída del 0,87 % en la cotización de hoy. La presión cambiaria se mantiene al alza, pero el peso se fortalece tras una semana de ajustes.",
-   "Acciones colombianas: el índice COLCAP sube 1,39 %, con apoyo de la cotización del dólar. No hay noticia relevante sobre empresas locales."
-  ],
-  "implicaciones": [
-   {
-    "mercado": "acciones",
-    "texto": "Las acciones locales suben con apoyo de la cotización del dólar y una semana de ajustes positivos."
-   },
-   {
-    "mercado": "renta fija",
-    "texto": "Los bonos se desvalorizan por la subida en las tasas de los TES más negociados."
-   },
-   {
-    "mercado": "monedas",
-    "texto": "El peso colombiano se fortalece frente al dólar, con una caída del 0,87 % en la cotización de hoy."
-   },
-   {
-    "mercado": "colombia",
-    "texto": "El peso se fortalece tras una semana de presión cambiaria, mientras que los TES suben con una subida en las tasas."
-   }
+   "Los TES más negociados suben 11 puntos básicos, con el TES 2030 a 12,93 %, mientras la curva se mantiene estable. La tasa sube, lo que desvaloriza los bonos.",
+   "El dólar/peso cierra a $3.388,03, con un retroceso del 0,7 %, impulsado por la fortaleza del peso frente al dólar. El peso alcanza máximos de cinco semanas.",
+   "Las acciones colombianas suben 1,21 %, lideradas por Grupo Aval y Grupo Argos. El COLCAP cierra a 43,48, con un alza del 1,21 % en la jornada."
   ],
   "fuentes": [
    {
-    "n": 164,
-    "medio": "Noticias Caracol",
-    "titulo": "Precio del dólar en Colombia hoy: TRM vuelve a bajar este 24 de diciembre de 2026",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTF9QNTRGcFczZkxtTEZfZmdYVkd1UjI1WXR5N2RKQXY3ZEI2MjdZYmpIQ3NacG5KLTA4cEJQblMwR0VJQlNIZHFwbTBsSkdOV3dCNnFPcmlUcXl2ZVNpZEd1SEhhdl9lbWJSZXB1MndmN2xsUHBtRDFuUFZvY0NPbTlzdDdHdXFuY01INmtrQXU0dEJoRWRmMVBmYl9BWXFacW1NMEhVdUZJNVZfYXh5R1Y3Y1RycGpocjU1Z29Mc242eXlsal9nejg4ZDRlb2d6Q0tyYVBKUWxtSjZUZWlRZVpDX1JHeFQ1c1RzUNIB-gFBVV95cUxQdXAxaUk1TFN2YW41YXZhaUYzdFdwN2trc1FoZml1cWVpSjV5ZHRnZWt6a3dJclZvM1VObU1aaURHcVVQa09DX05PVW9WSElXVTRLWmVGcVE0U1ZwMFBtTTE4azhQcS1seVZBTURpYkw0TU5NZmVreGRBWm43LXFUeVJSSzdLTXVWQlR3Y3R4aXNUaFNZaXMwM0ZHdmdicHVuVVcyV1RNZmNPbTU0OXppRVJrejNjQzdNTEt4UThoWVpndFBDTDAyOWVSanV4bDc3dG1zRnlpREhncERjSHZjVGJOdWFMTnBOQlk3WHJvbmRMYUluYWJHQ0F3?oc=5",
-    "hora": "24/12 07:19"
-   },
-   {
-    "n": 165,
-    "medio": "Infobae",
-    "titulo": "Precio del dólar hoy en Colombia: cotización de apertura del 24 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2ZsRUZuUmk0QUNtSmhQVk5PR0RLZHMzd3BXYWV2WHVUNEpIRXZlT0tFYzFiVk9QbVhEYmpYOG5fZDlNdGNDQ1ZjZUVvTnBfQXJqU3Rrdi1xYUd1UDZqTXZ2c3lUSDBSaGdBUU9WT3l4WmJ3ZVBxbndSVG83WHFLWTZhQXlyQ1pVSllKNmNvNXpNbWtOSm0yTkt6aC1JS0FHTUloU3dnakd3cDJWTzRzZHNpTkNFQWdpbnZzZ9IB1wFBVV95cUxOWGU4b1dySEx3YVZjb082VDR0TWNaRmJNQXdqNUF2UzhKTDNtVkdjeXBfOEVyVnBRS3RhWkR6U29qVW5GWUNMZC1pY3lpbHZzRW5WVVk2eFltT1BOZTRwTGM0SWgtT29zODlwbWhVa1B4UnE5S29GWnFyLTFvelVzT2paT1RUanhqVjJqQjdjTnFhV0t6d3RPaGk5bGJuX3BuaWNURXdVV0FRQzlJdUNsQzN6eEVDRW1MbG90VDF3Uk9mUDhuaE11UTludGdxOGVnZGpNZ0dnNA?oc=5",
-    "hora": "24/12 08:01"
-   },
-   {
-    "n": 166,
+    "n": 162,
     "medio": "FXStreet",
     "titulo": "Precio del Dólar en Colombia hoy 24 de diciembre: El Peso colombiano sube a máximos de 5 semanas en la previa de las vacaciones navideñas",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZmhkYk5FbVpyTmRTaXlrNHlYMmQtZG9feVBBVHhSY2lDSmprYWJCaERCaDhuUDl3aWlCbTVyd3JQQjk0WU1xMlJTV3NNT2M4aG9SYm91VmQ1TVpfUFc5MnhJNDFpQ29ya3hOa21ZMTBZaEdWVGI5OVkzVmdqYTAzNEFvU0lFSmdmTFpQLUFMcjlWYkM1NnNNdEdKWmV3d3RjZmJGakR5ZVVvQnFXVlJzcmc3ajFrd2Z0R0JqMUk5MVNVLWNUTFFBZUNqLWZ4eWt6QmtvUDNDRHgxbG95RkhsU2Q1c3ctbFIwY1lXNEo5YzdDRWx4U19pMDI4b1BRZDRYby1FWXhtN3hHQQ?oc=5",
     "hora": "24/12 08:45"
    },
    {
-    "n": 167,
-    "medio": "Portafolio.co",
-    "titulo": "Los 7 eventos económicos que marcarán a Colombia en 2027: inflación, tasas y empleo bajo presión",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXR2NTBJb2QwTXRLVFhtR0t4eVUtWXZ3aUNfQW03a1BfTnA3djVleUZOSmdKdEc3eHVGY3VFTFFZOGVwdzdXalVhSGFzcHhxTWpDWU9NVE5PcHJ5TUwzaUJkV2hVeDRSUGJvd0NaZUtmbEdGVVowUmh2TGVIZEJFb3JSaE9BNExpajB3TUhza28tVFR5alctUEtOZUhCWFh0ZkRJV21VRjdVN0pTdkN0Z0Yyb0NVQ2MzMDlINnJfc0dlUU4teHVwb3VUWlBHbFNOeFlWWmRra3lUZGpOMHfSAeMBQVVfeXFMTXNzc01qVERUUWFnNTU0aTBCYTEwU3VEeGV4eXJRYlI2ZDlaQU9QNGp3TkUtcWdQWHdvZ2FYSHNLb19vTzhlaEMydzg3YmlJUUFXMDFlTkFnRFR5aC1sUUo4YVM4UTBiN1VfaC1udUh6dWFBX2E5bFlpYVFkSzhSWTZ3eHhHbTFYaWozcWhvZ21TX0E3SlNNVnlFV1N2TU53VFZxZlpaUWJsd3hvVWpIeVhhc3Rfc0VGWnBFcDFMVDJTVEpVM3o2T1p4RkN2Rmp6V2FGUU1kbzRVcFdmZmg0V0xwSlE?oc=5",
-    "hora": "23/12 14:28"
-   },
-   {
-    "n": 168,
-    "medio": "Teleantioquia",
-    "titulo": "Dólar hoy en Colombia: TRM del 24 de diciembre",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZXSGFnSVpVZjYzSkxtQnB3YnJpZWxEWUZNNTNYVnZQU285U24zdzR2TS1aTl9HTGJ2bXl5dDZMc1MtQWhQdEVCcGdTU0lOaDJBbXo1NlZkUjFOd3Y5NUhkbDRlMGJjaXRsQVhEY0JFZFhEaEU2Z3hQSkdjcTc3ZERMVENSQ1ZRX1FKWUctSXdobDFy0gGgAUFVX3lxTE1rMmF1elV0OF9TakI4TGZDZEhYSzFYVDVLbU9OMFdRM2tLZlNuWVZEaEhUWldRTDVIbFZkckxWb1NDQzNwWV82NVVqSXRNczJaZHdjNVowQ0RIYk9ldktCSzVnSjkzZGlBZ2VyN0FCdTF1S2RrRy1XaHFXX3Bka0hnblVxcjk3allIWV82dFhrUldFcXN4Y0RqY1NuaG9uT1o?oc=5",
-    "hora": "24/12 00:05"
+    "n": 165,
+    "medio": "Noticias RCN",
+    "titulo": "Dólar en Colombia cae en plena Navidad: así se cotiza este 24 de diciembre de 2026",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVpINXRWYjU2TUxnWVM5aG5hQmM1SUFKUjMxbWJrR3Q1U1NDT0QzZW5IZHRmNzNHa3p5NkJ0eTRDbmlqT290c2ZmaUxkb0xjRW9nZWZoX2trQXQ2Y2hENnZMc3dUWDR6NzB0MzNBcm1XMVpoTjFsUW9panRqMDZKVlAzd2R6NzRUa25mMTRqZnh1WWk0Mm9oNEFBb2dRRXNsTnNDTS1RMNIBpwFBVV95cUxORHRmeVdLczY5alhwSk1uOXUxa0ZCT0lzZWc1QUlZVTVhUzJ2Rlk1SEhNeUlab21xeHB6dmY0elVzamRYXy1XUTk1UkFFa29vZjlGWUtxcUszT1otNl81ZGIteEdFYkZjdE5SSU1JQkdYSjZyOEhGMWJSSVIzY3lrVXpWRDc5N0NBQnh0a3dpSWJveVd1MzdWck1NQmpYSkFDdzQ4Z2hTQQ?oc=5",
+    "hora": "24/12 08:54"
    },
    {
     "n": 169,
-    "medio": "Valora Analitik",
-    "titulo": "Dólar en Colombia se aleja de los $3.500 y cierra en $3.419",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX25TREhxRnZqNEhQTC1jLXpUV25GRWxiUHZLM2VvSFlNSDNXeEVndUx5Yl9RZ3pzd2dvNzB6ckkwTF9vMjVhcFhtNzFwVHdMZ0xHaGNWU2ZjLThXa1dkbWotQ3FjTnRGWm1CTE1fci15MUJwZkVJdHRDa1N0SjA3X3A1T29KcHVzRnVPOW9xQlNjUmfSAZgBQVVfeXFMT0UzWE9ySWVYdlc1U3lmWnV3Wm5icHQ1TmFxSDNyUFJkd2Y0Y1R2elMwa3FVWXhjWmJ0a2F6NnRjdlA1QVR5V3FQWmZqMWJBS1F4ekVFSDZrT3dSUDdZODVSb2ZrLVVrTzlpSFJyM3dJZHVBR1ZQWEhhTHlUUmZoZG5INUlGWmRLcFZKWERIaGdyNVJVVHVFRk8?oc=5",
-    "hora": "23/12 13:41"
-   },
-   {
-    "n": 170,
-    "medio": "La FM",
-    "titulo": "¿Dólar a $4.000 en Colombia? Exministro de Hacienda, Mauricio Cárdenas, explica qué puede pasar en 2027",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnJUMTJSbGVMY2VoZ0VPVElnTWJXRTFqekx5QUpKU05yZEdBUGJjelpaYkVMT0Jka1F3RU1xWHFPQzBldllKeUZVVXlQanNlNllXLTV3OXl2dTVka3JqMEVBTzZQUEo2YkhFVXVydnVtanpPVGtuTHFGMGF6VmR5amUtR1lsblJRbVZ3OVJzMWZ1YVg5M3dIaElCX0p3NWk1cEpN0gGjAUFVX3lxTE0xNjFSanlFNnFzamZRdWtSZm8ya3FnRjhVTjZGTTZoaEw5X0FJRWVlbzVjRlMtcEJRMnl2UTJSd1NvY0tBRnM4azJaYm9QaGd1YVhBUGhqTHZmVXlhQTE1WFFWUlVaVFQzejd3RW40SHBob1R0UjEwaHdhRl82VWlJWmVrMlpHTWtNZGhCUXlnb0djLWRvTmJvV290bEN5dlVVSms?oc=5",
-    "hora": "23/12 19:53"
-   },
-   {
-    "n": 171,
     "medio": "Revista Semana",
     "titulo": "Así empieza el dólar la jornada de hoy, 24 de diciembre: la moneda estadounidense está a la baja",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbHVuM2NWaldmTEJkU2hLZnBjLWt4RnBCUTBDU1Zfb0Y5ZHpORVFPakZzREdkalJabk1SS3NtcXhxY19LTEFETkV3ek93Z3hCZklTS2ZzZXllY3FJSS1MRTQzWG9PLUdMWTgwMGRDRmg3VGxjMS1OcFJqcmdia0hvZVIxS3NlNC1lYU5KUElqdTNjSkhPUkVTMEpMLThsVUNoR2JXaFNoa3c1N2RKZ1Vxd0x0TmtHZl9qR0V1a3h3QTYxN0lwaFVrMlRaMThYUHpvZ1FxQUpINHJLRkhrZEZSVzh4V3Zqd0VGc3hZeEt30gHzAUFVX3lxTE5Sb2FYb28xQ1Z6d3c1TkpvQXg5d1IxXzhjNUo5S3hqRk1pcGo5dDdYRnlwaDJVeFFia3drZk1kYWhCMl93dTVsQXM1XzY4T0ZfeEVVMzVyaDVVcFJqZklqdmZrRHg5Wm9PZW1kR0w0YzAwR3NVTjFtOXJlRno3WVFDWTJNNkVXUi12LUhoemdJcVJRNF9NX3o3VkFvaTJJSktKOFhWTFpvbi1OTzBrYXd6V2FrM2FQUlRoNFlRV0tRZHROZGQ4a2dHYTFfTjk1S05HYUVUd01HMUREOUlwa1dEUjFucGFFVko5ckFSb0d2a20yVQ?oc=5",
     "hora": "24/12 08:21"
+   },
+   {
+    "n": 173,
+    "medio": "LaRepublica.co",
+    "titulo": "El oro sube mientras los operadores sopesan la caída del petróleo y las tasas de la FED",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOG5Bdlp5eUxScmlrNk5HZjlqb2VwNHJZbWZMR09vb09KSGRsUndJT0s1WFg2QnFmemhpVnpfUE1mMkg3Uml1TE5rZzNtRk5yS2o1T21WUDJDbGUzeWl5T1B0eGRvc0ZnZTVxdTFpWlZiejFsejhwWW54czU2UzhQeDZld2dfUHJva2dMUXN1WGdqSkhja2Y5dXNjRHZkck5pY3UyeGs1blJFVGRFemdVaHFRdXNDZXRINHlZUHoyalcwa0V3R1dnUWRNc9IBywFBVV95cUxQUHdlc0VYNTNSdHNXNXVob2Rfa2NpblRBLUt3SUc4bDk0NGQ2VFpYMG5PcWdidTJqVGVwWjBrZnRCcHpYUW45a3NYZ3ZSdnlneU9IQU95TWl1cmpyaS1waTA3VklEQUl3RXJxaG1XVUM3Rmd4bFlrclNKRkZ0YWFmVHFmejZtd3F5SkxSOWFoV09RekVNM0VUSmdpQ3FWQmRSQ25GRjhrWU84WFd3WEY1N0FHaWs4YXozQzB4X19ockFRVWpfWFBqY0JpUQ?oc=5",
+    "hora": "24/12 07:46"
    }
   ],
   "porque": [
    {
-    "id": "dgs10",
-    "texto": "La tasa sube, lo que implica que los bonos se desvalorizan, acompañando a la tendencia del mercado.",
-    "chg": 2.0
-   },
-   {
     "id": "colo",
-    "texto": "El índice sube por apoyo de la cotización del dólar, acompañando a la tendencia del mercado.",
-    "chg": 1.39
+    "texto": "Las acciones suben por la confianza en el sector financiero y la estabilidad del peso",
+    "chg": 1.21
    },
    {
     "id": "spy",
-    "texto": "Los futuros del S&P 500 suben, acompañando a la tendencia del mercado.",
-    "chg": 0.18
+    "texto": "El S&P 500 sube por la mejora en el ambiente tecnológico y la confianza en el mercado",
+    "chg": 0.65
    },
    {
     "id": "qqq",
-    "texto": "Los futuros del Nasdaq 100 suben, acompañando a la tendencia del mercado.",
-    "chg": 0.03
+    "texto": "El Nasdaq 100 sube por el mejor desempeño de las tecnológicas",
+    "chg": 0.73
    },
    {
     "id": "dji",
-    "texto": "Los futuros del Dow Jones suben, acompañando a la tendencia del mercado.",
-    "chg": 0.32
+    "texto": "El Dow Jones sube por la mejora en el sector industrial",
+    "chg": 0.71
    },
    {
-    "id": "ewj",
-    "texto": "El índice del Nikkei 225 sube, acompañando a la tendencia del mercado.",
-    "chg": 0.7
-   },
-   {
-    "id": "ilf",
-    "texto": "El índice de Latinoamérica sube, acompañando a la tendencia del mercado.",
-    "chg": 0.61
+    "id": "brent",
+    "texto": "El petróleo Brent cae por la menor demanda global",
+    "chg": -0.64
    }
   ],
-  "locucion": "Esto es El mercado hoy, antes de la apertura. El peso colombiano se fortalece frente al dólar, con una caída del 0,87 % en la cotización de hoy. Mientras tanto, los TES suben, lo que implica que los bonos se desvalorizan. El índice COLCAP sube 1,39 %, con apoyo de la cotización del dólar. En Estados Unidos, los futuros del S&P 500 suben, acompañando a la tendencia del mercado. El Nasdaq 100 también sube, mientras que el Dow Jones sube con apoyo de la cotización del dólar. El índice del Nikkei 225 sube, acompañando a la tendencia del mercado. En Latinoamérica, el índice sube, con apoyo de la cotización del dólar. El peso colombiano se fortalece tras una semana de presión cambiaria, mientras que los TES suben con una subida en las tasas. Atentos a lo que viene: mañana cierran Nueva York y Colombia por Navidad; el jueves 31, tasa de desempleo en Colombia; el martes 5, PMI manufacturero ISM en Estados Unidos y el miércoles 6, empleo privado ADP en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy. A esta hora, Wall Street sube por tercera sesión consecutiva, liderada por el Nasdaq 100. El S&P 500 sube 0,65 %, mientras el Dow Jones avanza 0,71 %. En Colombia, el peso se fortalece 0,7 %, con el dólar a $3.388,03. El índice del peso cierra a $3.388,03, con un retroceso del 0,7 %. Las acciones colombianas suben 1,21 %, lideradas por Grupo Aval y Grupo Argos. El COLCAP cierra a 43,48, con un alza del 1,21 % en la jornada. Los TES más negociados suben 11 puntos básicos, con el TES 2030 a 12,93 %. El petróleo Brent cae 0,64 %, mientras el oro sube 1,17 %. El día se cierra con una mejora en el ambiente financiero, pero sin un catalizador claro para los mercados globales. Atentos a lo que viene: mañana cierran Nueva York y Colombia por Navidad; el jueves 31, tasa de desempleo en Colombia; el martes 5, PMI manufacturero ISM en Estados Unidos y el miércoles 6, empleo privado ADP en Estados Unidos.",
   "modelo": "Qwen3-8B",
-  "momento": "preapertura",
+  "momento": "apertura",
+  "implicaciones": [],
   "vigilar": [
    "Vie 25 dic · Festivo: Navidad (Bolsa de Nueva York, Bolsa de Colombia cerradas)",
    "Jue 31 dic, 10:00 a. m. · Tasa de desempleo · Colombia",
@@ -1175,28 +918,29 @@
   ],
   "ref": {
    "id": "colo",
-   "chg": 1.392
+   "chg": 1.21
   },
-  "generado": "2026-12-24T14:10:48Z",
+  "generado": "2026-12-24T15:27:24Z",
   "fuentes_rss": [
-   "BeInCrypto",
    "Bloomberg",
    "Bloomberg Línea",
-   "Bloomberg.com",
    "CNBC",
-   "Caracol Radio",
    "Coinbase",
+   "El Espectador",
    "El Nuevo Siglo",
+   "El Tiempo Latino",
    "FXStreet",
    "Infobae",
    "Investing.com",
    "La FM",
-   "MarketScreener España",
-   "Minuto30",
+   "LaRepublica.co",
    "Mises Institute",
    "Noticias Caracol",
+   "Noticias RCN",
+   "Noticiero 90 Minutos",
    "Portafolio.co",
    "Revista Semana",
+   "Rosario Finanzas",
    "Teleantioquia",
    "TradingView",
    "Valora Analitik",
@@ -1205,50 +949,46 @@
    "bolsadigital.org",
    "fomoera.com"
   ],
-  "seg_audio": 65.5,
-  "seg": 885.8
+  "seg_audio": 74.3,
+  "seg": 387.4
  },
- "generado": "2026-12-24T14:18:29Z",
+ "generado": "2026-12-24T15:42:05Z",
  "fuentes_rss": [
   "36Kr",
-  "ABC Noticias",
-  "AktienCheck.de",
   "Ambito",
-  "BNamericas",
+  "Avi-Go",
   "BeInCrypto",
   "BigGo Finance",
   "Bloomberg",
   "Bloomberg Línea",
   "Bloomberg.com",
-  "Business Insider",
-  "CIME",
   "CNBC",
-  "Caracol Radio",
   "China Daily",
   "China Labour Bulletin",
   "China-US Focus",
+  "Cinco Días",
   "Citywire",
   "Coinbase",
   "Daily Forex",
   "Dealroom",
+  "Dircomfidencial",
   "ECB Publishing, Inc.",
   "EL CEO",
   "El Boletín",
   "El Comercio Perú",
-  "El Debate",
   "El Economista",
+  "El Espectador",
   "El Financiero",
   "El Informador",
   "El Nuevo Siglo",
-  "Expreso",
+  "El Tiempo Latino",
   "FXStreet",
-  "FactMR",
   "Fana News -",
   "Financial Times",
   "Finimize",
-  "FintechExpert",
   "Forex.com",
   "Fortuna y Poder",
+  "Global Times",
   "HolaNews",
   "Idaho Statesman",
   "Infobae",
@@ -1258,33 +998,30 @@
   "Investing.com México - Finanzas, Bolsa y Forex",
   "LM Noticias",
   "La FM",
-  "LatinAmerican Post",
-  "LatinFinance",
+  "La Razón de México",
+  "LaRepublica.co",
   "MILENIO",
   "MarketScreener España",
   "Merca2.es",
-  "Mexico Business News",
-  "Minuto30",
   "Mises Institute",
-  "Monthly Review",
   "Nasdaq",
   "Newsquawk",
   "Noticias Caracol",
-  "Palco Noticias",
+  "Noticias RCN",
+  "Noticiero 90 Minutos",
+  "Oscar Mario Beteta",
   "Portafolio.co",
-  "REFORM.news",
   "Rankia",
+  "Real Estate Market & Lifestyle",
   "Reuters",
-  "Revista SUMMA",
   "Revista Semana",
   "Robin J Brooks | Substack",
   "Rosario Finanzas",
-  "Sacramento Bee",
-  "Seoul Economic Daily",
+  "Seeking Alpha",
   "South China Morning Post",
   "Taiwan News",
   "Teleantioquia",
-  "The East is Read",
+  "The Daily News | Texas' Oldest Newspaper",
   "The Edge Malaysia",
   "The Korea Herald",
   "TradingView",
@@ -1300,44 +1037,40 @@
   "investingLive",
   "laparadoja.com.mx",
   "marketscreener.com",
-  "news.sbs.co.kr",
-  "oscarmariobeteta.com",
-  "www.stonex.com",
-  "www.theconnectmoney.com",
   "وكالة سبأ"
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/global.mp3",
-   "seg": 80.1
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/global.mp3",
+   "seg": 57.0
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/us.mp3",
-   "seg": 88.4
-  },
-  "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/eu.mp3",
-   "seg": 67.2
-  },
-  "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/cn.mp3",
-   "seg": 56.4
-  },
-  "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/em.mp3",
-   "seg": 64.8
-  },
-  "latam": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/latam.mp3",
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/us.mp3",
    "seg": 62.4
   },
+  "eu": {
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/eu.mp3",
+   "seg": 62.2
+  },
+  "cn": {
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/cn.mp3",
+   "seg": 48.5
+  },
+  "em": {
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/em.mp3",
+   "seg": 64.9
+  },
+  "latam": {
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/latam.mp3",
+   "seg": 46.6
+  },
   "asia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/asia.mp3",
-   "seg": 58.9
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/asia.mp3",
+   "seg": 43.1
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/50363623193f8e6f9bf48aa2bfbce0a90d4d72e7/colombia.mp3",
-   "seg": 65.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/06c96fa3bb14ee397918633199dce3bc135aa597/colombia.mp3",
+   "seg": 74.3
   }
  }
 }
