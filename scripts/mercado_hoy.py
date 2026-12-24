@@ -368,7 +368,7 @@ def titulares():
 SISTEMA = """Eres el estratega jefe de mercados de una administradora de pensiones en Colombia. Escribes «El mercado hoy» para clientes de pensiones voluntarias e inversionistas: claro, sobrio, en español de Colombia, sin jerga innecesaria, en tercera persona y sin recomendar comprar o vender nada.
 Reglas:
 - Conecta las noticias con los movimientos: qué pasó, por qué pasó (las noticias o datos que lo explican) y qué implica para cada mercado.
-- Usa solo las cifras de MOVIMIENTOS (cópialas tal como están, con coma decimal) y los hechos de TITULARES, DATOS_PUBLICADOS y AGENDA. No inventes cifras, fechas, causas ni declaraciones. Si algo no está en los datos, no lo afirmes.
+- Usa solo las cifras de MOVIMIENTOS (cópialas tal como están, con coma decimal) y los hechos de TITULARES y DATOS_PUBLICADOS. No inventes cifras, fechas, causas ni declaraciones. Si algo no está en los datos, no lo afirmes.
 - Atribuye una causa solo si un titular la explica; si no, di que el movimiento acompaña a otro o que no hay una causa clara.
 - Ignora titulares que no tengan relación con los mercados financieros o la economía.
 - Orden de arriba hacia abajo: escribe los párrafos EXACTAMENTE en el orden de «parrafos» del esquema (primero acciones, luego renta fija y luego monedas; en Global, al final Colombia: TES, luego dólar/peso y por último acciones). La locución y las implicaciones siguen el mismo orden.
@@ -377,11 +377,9 @@ Reglas:
 - Cada mercado va solo en su párrafo: el dólar/peso colombiano y los TES van en el párrafo de Colombia, no en el de monedas globales.
 - Tasas y bonos: si la tasa sube, el precio de los bonos baja (se desvalorizan); si la tasa baja, los bonos se valorizan. Un dólar/peso que baja es un peso que se fortalece.
 - Si un dato salió «en línea» con lo esperado, no lo presentes como causa de un movimiento.
-- Si hoy es viernes, sábado o domingo, «vigilar» destaca los eventos más importantes de la SEMANA SIGUIENTE (con su día), empezando por los de mayor impacto.
 - TES: el movimiento de HOY lo dan los TES más negociados del SEN (línea [sen], con su cambio en pb). Las líneas [tes10] y [tescurva] son de la fecha que indican (el Banco de la República publica con días de rezago): úsalas para el nivel y la forma de la curva, no como el movimiento de hoy.
 - Las flechas «→» de MOVIMIENTOS ya dicen qué significa cada movimiento (qué moneda se fortalece, si los bonos se valorizan o se desvalorizan): respétalas al pie de la letra.
-- En «vigilar» y en el cierre de la locución no incluyas eventos «ya publicados»: solo lo que viene. Para cerrar la locución di «Atentos a…» (no uses «vigile», «vigila» ni «vigilemos»).
-- «vigilar»: lo más útil para los próximos días: los eventos de mayor impacto de la AGENDA que aún no salen (con día, hora de Colombia y dato esperado) y riesgos concretos de los titulares. No menciones el VIX: la app lo muestra en vivo.
+- No escribas eventos futuros, fechas de publicación ni «lo que hay que vigilar»: el sistema lo agrega al final desde el calendario. Termina la locución con la idea principal del día, sin «Atentos a», «vigile» ni «vigila». No menciones el VIX: la app lo muestra en vivo.
 - MOMENTO dice en qué parte del día estás (preapertura, apertura, sesión, cierre o fin de semana). Dilo siempre en el titular o en la primera frase, y en la locución: antes de la apertura («antes de la apertura, los futuros del S&P 500…»), en la primera hora («Wall Street abre al alza…»), en la sesión («a esta hora, el S&P 500 sube 0,6 %, tras abrir al alza…»), después del cierre («el S&P 500 cerró en 6.840 puntos, con un alza de 0,6 %»). Para Europa y Asia, di si la cifra es de su cierre o de su sesión en curso.
 - Cifras: habla de cambios porcentuales (en puntos básicos para las tasas). Da el nivel solo del S&P 500 (una vez); el de otro activo solo si es noticia (máximo histórico, cifra redonda o el mayor o menor nivel en meses); de una tasa (Tesoro, TES, Bund) puedes dar el nivel cuando aporte. No enumeres cifras: elige las que cuentan la historia.
 - «hoy» es la sesión en curso. Si una cifra de MOVIMIENTOS dice «cierre anterior», preséntala como el cierre de la sesión anterior, no como hoy. Las cifras «futuro, hoy» son los futuros en la preapertura de hoy.
@@ -394,10 +392,9 @@ ESQUEMA = """{
  "resumen": "2 o 3 frases (máximo 60 palabras) con lo esencial",
  "parrafos": __PARRAFOS__,
  "implicaciones": [{"mercado": "nombre corto", "texto": "una o dos frases"}] (en el mismo orden: acciones, renta fija, monedas; Colombia al final),
- "vigilar": ["evento de la AGENDA con día, hora y dato esperado, o riesgo concreto de los titulares (máximo 3)"],
  "fuentes": [números de los titulares usados],
  "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 25 palabras, respetando el signo de su variación (si es + subió, si es − bajó); si ningún titular lo explica, di que acompañó al mercado o que no hay una causa clara"}] (los 4 a 8 activos del enfoque con movimientos más notables),
- "locucion": "el mismo análisis contado en voz alta, como lo haría una presentadora de noticias económicas en Colombia, en unos 80 segundos (190 a 230 palabras). Conversacional y fluido, con conectores («mientras tanto», «por su parte», «en Colombia», «la razón»), frases de 10 a 20 palabras. Máximo una o dos cifras por frase y unas 8 en total, redondeadas a un decimal; escribe «por ciento» y «puntos básicos» (nunca % ni pb), sin signos + o −, sin siglas, barras ni paréntesis (di «Estados Unidos», «el dólar frente al peso», «el índice del dólar», «el S and P quinientos»). Empieza con «Esto es El mercado hoy» y el momento del día («al cierre de este martes…», «a esta hora…», «antes de la apertura…») y termina con lo que hay que vigilar, en una frase"
+ "locucion": "el mismo análisis contado en voz alta, como lo haría una presentadora de noticias económicas en Colombia, en unos 80 segundos (190 a 230 palabras). Conversacional y fluido, con conectores («mientras tanto», «por su parte», «en Colombia», «la razón»), frases de 10 a 20 palabras. Máximo una o dos cifras por frase y unas 8 en total, redondeadas a un decimal; escribe «por ciento» y «puntos básicos» (nunca % ni pb), sin signos + o −, sin siglas, barras ni paréntesis (di «Estados Unidos», «el dólar frente al peso», «el índice del dólar», «el S and P quinientos»). Empieza con «Esto es El mercado hoy» y el momento del día («al cierre de este martes…», «a esta hora…», «antes de la apertura…») y termina con la idea principal del día (sin agenda: la agrega el sistema)"
 }"""
 
 
@@ -467,7 +464,6 @@ def pedir(ambito, mov, agen, heads, nota=""):
         "MOMENTO": momento()["texto"],
         "enfoque": foco,
         "MOVIMIENTOS": mov,
-        "AGENDA": [x for x in agen if x.get("estado") != "ya publicado"],
         "DATOS_PUBLICADOS": [x for x in agen if x.get("estado") == "ya publicado"],
         "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
     }
@@ -626,6 +622,112 @@ def revisar():
     return 0
 
 
+# ---------------------------------------------------------------- «Atentos a…»: desde el calendario (23-dic-2026)
+# El modelo pequeño inventaba eventos y fechas cuando la agenda venía vacía; ahora la lista y la frase final de la
+# locución salen del calendario, por región.
+PAISES_REG = {"latam": {"BR", "MX", "CL", "PE", "AR"}, "asia": {"TW", "KR", "IN", "ID", "TH", "MY", "PH", "VN"}}
+REG_CAL = {"us": {"us"}, "eu": {"eu"}, "cn": {"cn"}, "em": {"em"}, "latam": {"em"}, "asia": {"em"}, "colombia": {"co", "us"}}
+REG_FEST = {"global": {"us", "co", "eu"}, "us": {"us"}, "eu": {"eu"}, "cn": {"cn"}, "em": {"em"}, "latam": {"em", "co"}, "asia": set(), "colombia": {"co", "us"}}
+NOM_REG = {"us": "Estados Unidos", "eu": "la zona euro", "cn": "China", "co": "Colombia", "em": "emergentes"}
+DIA_C = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+MES_C = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+def _hora12(f):
+    h = f.hour % 12 or 12
+    return f"{h}:{f.minute:02d} {'a. m.' if f.hour < 12 else 'p. m.'}"
+
+
+def _dia_voz(f, hoy):
+    d = (f.date() - hoy.date()).days
+    return "hoy" if d == 0 else "mañana" if d == 1 else f"el {DIAS_ES[f.weekday()]} {f.day}"
+
+
+def proximos(ambito, hoy=None):
+    """Hasta 3 eventos que vienen para la región (mayor impacto primero) y los festivos de sus bolsas en 3 días."""
+    try:
+        c = json.loads((RAIZ / "datos" / "calendario.json").read_text())
+    except Exception:  # noqa: BLE001
+        return [], []
+    hoy = hoy or dt.datetime.now(COT)
+    regs = REG_CAL.get(ambito)
+    ev = []
+    for e in c.get("eventos", []):
+        try:
+            f = dt.datetime.fromisoformat(e["fecha"]).astimezone(COT)
+        except Exception:  # noqa: BLE001
+            continue
+        dias = (f - hoy).total_seconds() / 86400
+        if dias <= 0 or dias > 14 or e.get("impacto") not in ("alto", "medio"):
+            continue
+        if regs and e.get("region") not in regs:
+            continue
+        if ambito in PAISES_REG and e.get("pais") not in PAISES_REG[ambito]:
+            continue
+        if ambito == "em" and e.get("pais") in PAISES_REG["latam"] | PAISES_REG["asia"] and e.get("impacto") != "alto":
+            continue
+        if ambito == "colombia" and e.get("region") == "us" and e.get("impacto") != "alto":
+            continue
+        if not regs and e.get("impacto") != "alto":
+            continue
+        ev.append((dias > 7, e.get("impacto") != "alto", f, e))
+    ev.sort(key=lambda x: (x[0], x[1], x[2]))
+    # Un mismo dato en versión mensual y anual cuenta una vez («Inflación (mensual y anual)»).
+    uno, vistos = [], {}
+    for x in ev:
+        t = x[3].get("titulo") or ""
+        base = re.sub(r"\s*\((mensual|anual|trimestral)\)", "", t)
+        k = (x[2].date(), x[3].get("pais"), base)
+        if k in vistos:
+            y = vistos[k]
+            if "(mensual y anual)" not in y[3]["titulo"] and re.search(r"\((mensual|anual)\)", t):
+                y[3]["titulo"] = re.sub(r"\s*\((mensual|anual)\)", " (mensual y anual)", y[3]["titulo"], count=1)
+            continue
+        x = (x[0], x[1], x[2], dict(x[3]))
+        vistos[k] = x
+        uno.append(x)
+    ev = sorted(uno[:3], key=lambda x: x[2])
+    fest = []
+    for x in c.get("festivos", []):
+        try:
+            f = dt.datetime.fromisoformat(x["fecha"] + "T12:00:00").replace(tzinfo=COT)
+        except Exception:  # noqa: BLE001
+            continue
+        if 0 <= (f.date() - hoy.date()).days <= 3 and x.get("region") in REG_FEST.get(ambito, set()):
+            fest.append((f, x))
+    return ev, fest
+
+
+def vigilar_de(ambito, hoy=None):
+    hoy = hoy or dt.datetime.now(COT)
+    ev, fest = proximos(ambito, hoy)
+    out, voz = [], []
+    por_dia = {}
+    for f, x in fest:
+        por_dia.setdefault((f.date(), x["nombre"]), []).append(x["mercado"])
+    for (d, nombre), mercados in sorted(por_dia.items()):
+        f = dt.datetime.combine(d, dt.time(12), COT)
+        out.append(f"{DIA_C[f.weekday()].capitalize()} {f.day} {MES_C[f.month - 1]} · Festivo: {nombre} ({', '.join(mercados)} cerrada{'s' if len(mercados) > 1 else ''})")
+        nm = [{"B3 de Brasil": "Brasil", "Bolsa Mexicana": "México"}.get(m, m.replace("Bolsa de ", "")) for m in mercados]
+        voz.append(f"{_dia_voz(f, hoy)} {'cierran' if len(nm) > 1 else 'cierra'} {(', '.join(nm[:-1]) + ' y ' + nm[-1]) if len(nm) > 1 else nm[0]} por {nombre}")
+    for _, _, f, e in ev:
+        pron = f" (esperado {e['pronostico']})" if e.get("pronostico") else ""
+        reg = NOM_REG.get(e.get("region"), "")
+        tit = e.get("titulo") or "Dato económico"
+        out.append(f"{DIA_C[f.weekday()].capitalize()} {f.day} {MES_C[f.month - 1]}, {_hora12(f)} · {tit}{'' if '·' in tit or not reg else ' · ' + reg}{pron}")
+        nom = tit.split(" · ")[-1] if " · " in tit else tit
+        donde = tit.split(" · ")[0] if " · " in tit else reg
+        nom = re.sub(r"\s*\([A-Z]{2,6}\)", "", nom)
+        nom = re.sub(r"\s*\(([^)]*)\)", r" \1", nom).replace(", preliminar", " preliminar")
+        if len(nom) > 1 and nom[1].islower():
+            nom = nom[0].lower() + nom[1:]
+        voz.append(f"{_dia_voz(f, hoy)}, {nom}{' en ' + donde if donde else ''}")
+    frase, voz = "", voz[:4]
+    if voz:
+        frase = "Atentos a lo que viene: " + ("; ".join(voz[:-1]) + " y " + voz[-1] if len(voz) > 1 else voz[0]) + "."
+    return out[:4], frase
+
+
 def _coma(t):
     return re.sub(r"(\d)\.(\d{1,2})(?=\s*(?:%|pb|puntos))", r"\1,\2", t) if isinstance(t, str) else t
 
@@ -636,10 +738,15 @@ def pulir(j):
     for k in ("titular", "resumen", "locucion"):
         j[k] = _coma(j.get(k))
     j["parrafos"] = [_coma(p) for p in (j.get("parrafos") or [])]
-    loc = re.sub(r"\b(?:Vigila|Vigile|Vigilemos|Vigilen)\s+(?:a\s+)?", "Atentos a ", j.get("locucion") or "")
-    j["locucion"] = re.sub(r"\ba el\b", "al", loc)
-    vig = [v for v in (j.get("vigilar") or []) if not re.search(r"\bpublicad[oa]s?\b|ya sali", v, re.I)]
-    j["vigilar"] = [_coma(v) for v in vig]
+    dia = DIAS_ES[dt.datetime.now(COT).weekday()]
+    fix = lambda t: re.sub(r"\b(este|esta)\s+(lunes|martes|miércoles|jueves|viernes|sábado|domingo)\b", f"este {dia}", t) if isinstance(t, str) else t  # noqa: E731
+    for k in ("titular", "resumen"):
+        j[k] = fix(j.get(k))
+    j["parrafos"] = [fix(p) for p in j["parrafos"]]
+    frases = re.split(r"(?<=[.!?])\s+", fix(j.get("locucion") or "").strip())
+    frases = [f for f in frases if not re.match(r"(?i)(atentos|vigil|hay que vigilar|para mañana|en los próximos días)", f)]
+    j["vigilar"], cierre = vigilar_de(j.get("_ambito") or "global")
+    j["locucion"] = " ".join(frases + ([cierre] if cierre else []))
 
 
 def una_region(ambito):
@@ -675,7 +782,9 @@ def una_region(ambito):
         if j.get("incoherente"):
             log(ambito, "sigue en sentido contrario: la app mostrará la lectura automática")
     j["momento"] = momento()["fase"]  # la app lo muestra junto a la hora: preapertura, apertura, sesión o cierre
+    j["_ambito"] = ambito
     pulir(j)
+    j.pop("_ambito", None)
     j["ref"] = {"id": rid, "chg": ref.get(rid)}
     j["generado"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     j["fuentes_rss"] = sorted({h["medio"] for h in heads if h["ambito"] in (ambito, "global")})
