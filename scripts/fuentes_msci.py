@@ -34,7 +34,16 @@ MSCI_ARCHIVO = {
             "1e6851ab-03b8-4504-b9f3-b8cb91509ede", "471d55eb-ca0b-43c8-882c-ee161de1c422", "255599/msci-usa-index-gross.pdf"],
     # v5.3 (23-dic-2026): Latinoamérica y Asia sin China, por nombre (capturas del Internet Archive).
     "EM_REG": ["255599/msci-emerging-markets-latin-america-index-usd-net.pdf",
-               "255599/msci-emerging-markets-asia-ex-china-index-usd-net.pdf"],
+               "255599/msci-emerging-markets-asia-ex-china-index-usd-net.pdf",
+               # 28-dic-2026: fichas con UUID de MSCI EM Latin America y de índices que la traen como comparador
+               # (ex Brasil, 10/40, Selection, ESG, Small Cap, IMI, alto dividendo), para completar su historia.
+               "099bb74e-4808-420f-b8b6-28efd0993ea6", "54c23c8a-995b-3dbb-c7b0-1159760837c2", "5b537e9c-ab98-49e4-88b5-bf0aed926b9b",
+               "6dd8441c-4916-44ca-8ca5-434ce11a50ac", "9bf2ad79-c7cc-4fc8-837f-de149c6cc773", "784ce921-96fd-4440-87f7-c022a7030672",
+               "be637d80-9b88-44cb-864a-0d53c0614d08", "86b47d6c-15bc-4db5-9559-fba460738db5", "cce8363b-5385-4557-867f-aa2fcec6876d",
+               "a2cd067c-1993-9961-e81f-6081eca393a3", "62b3ac2c-73e3-4c6d-8fe8-f4f8b069babb", "e296bcd5-2d0a-cb22-e0ed-d193c792bb49",
+               "492d554e-4a94-4089-a8cd-9596b9c9c97e", "f4ae9c26-89d5-4a6f-afa0-f72bb04ee212",
+               # MSCI EM Asia ex China y su versión 10/40 (que la trae como comparador).
+               "8f33501b-2547-4c27-9a0b-a3b0b1bc3b09", "91d29a90-41c8-cb4d-ec2a-a18e8038ecb8", "aecf93bd-deef-02c9-9b1d-f52a3332a4fd"],
     # Fichas con dirección fija (módulo Utilidades, dic-2026): EE.UU. y las de cada región por nombre.
     "Nombres": ["255599/msci-usa-index-usd-net.pdf", "255599/msci-usa-net.pdf", "255599/msci-acwi-net.pdf",
                 "255599/msci-emu-index-net.pdf", "255599/msci-china-index-usd-net.pdf",
