@@ -1208,7 +1208,8 @@ def cifras_txt(cf):
 
 
 EXPLICA = re.compile(r"(?i),?\s*(?:lo que|lo cual|esto|que)\s+(?:implica|significa|refleja|indica|desvaloriza|valoriza|presiona|favorece|"
-                     r"beneficia|perjudica|impulsa|afecta|sugiere|muestra|generó|genera|provocó|provoca|causó|llevó)[^.;]*")
+                     r"beneficia|perjudica|impulsa|afecta|sugiere|muestra|generó|genera|provocó|provoca|causó|llevó|presionó|afectó|impulsó|"
+                     r"favoreció|benefició|perjudicó|valorizó|desvalorizó|pone|puso|deja|dejó)[^.;]*")
 GENERICO = re.compile(r"(?i)^(?:los|las|el|la)?\s*(?:mercados?|inversionistas?|inversores|resultados|utilidades|señales|expectativas|"
                       r"tensiones|datos|temporada)\b")
 HECHO = re.compile(r"(?i)\d|\b(dijo|afirmó|anunció|reportó|publicó|informó|aprobó|decidió|recortó|subió la tasa|mantuvo|elevó|"
@@ -1325,6 +1326,31 @@ def _limpia(t):
     return re.sub(r"\s+([,.;])", r"\1", re.sub(r"\s{2,}", " ", t)).strip(" ,;")
 
 
+# 28-dic: notas de opinión («las narrativas occidentales ignoran su resiliencia») y construcciones internas de la app
+# («el promedio ponderado de bonos de Asia sin China») no son noticia.
+OPINION = re.compile(r"(?i)narrativa|resilien|transformaci|panorama|reflexi|columna|opinión|entra a 20\d\d|promedio ponderado")
+COL_RX = re.compile(r"(?i)colombi|COLCAP|\bpeso\b|\bdólar\b|\bTES\b|BanRep|Banco de la República|Ecopetrol|Bancolombia|\bGrupo |\bISA\b|"
+                    r"Nutresa|Petro\b|Hacienda|DANE|Fedesarrollo|Bogotá|Superfinanciera|Celsia|Davivienda|\bAval\b|Argos|Canacol|Corficolombiana")
+
+
+def _trivial(frase):
+    """Una frase cuyo único dato es un movimiento menor a 0,05 % («el yuan cayó 0,01 %») no es noticia."""
+    xs = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:,\d+)?)\s*%", frase)]
+    return bool(xs) and max(xs) < 0.05
+
+
+def _supero(t):
+    """«superó los $3.400, alcanzando $3.396,29»: quita «superó…» si el nivel dicho en la misma frase está por debajo."""
+    m = re.search(r"(?i),?\s*(?:y\s+)?super[óa]\s+(?:los\s+)?\$?\s?([\d.]+(?:,\d+)?)[^,.;]*", t)
+    if not m:
+        return t
+    tope = _num(m.group(1))
+    niveles = [_num(x) for x in re.findall(r"\$\s?([\d.]+(?:,\d+)?)", t[m.end():])]
+    if any(0 < n < tope for n in niveles):
+        t = t[:m.start()] + t[m.end():]
+    return t
+
+
 def _pais_errado(t):
     for rx, pais in MONEDA_PAIS:
         if re.search(rx, t, re.I) and pais not in t and any(p in t for p in PAISES if p != pais):
@@ -1363,14 +1389,17 @@ def armar(j, ambito, mov, fuentes=None):
         t = EXPLICA.sub("", t).strip()
         t = _sin_resultados(t)
         t = re.sub(r"^[A-ZÁÉÍÓÚ][^:.\d]{2,40}:\s+(?=[A-ZÁÉÍÓÚ])", "", t)
-        t = _limpia(t)
+        t = _supero(_limpia(t))
         frases = [f.strip() for f in re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚ])", t) if f.strip()]
-        buenas = [f for f in frases if anclada(f, fu)]
+        buenas = [f for f in frases if anclada(f, fu) and not _trivial(f) and not (OPINION.search(f) and not re.search(r"\d", f))]
         if len(buenas) < len(frases):
-            log(ambito, "cifra que no está en los datos, frase descartada:", " | ".join(f for f in frases if f not in buenas))
+            log(ambito, "frase descartada (cifra sin respaldo, movimiento trivial u opinión):", " | ".join(f for f in frases if f not in buenas))
         t = " ".join(f if f.endswith((".", "!", "?")) else f + "." for f in buenas)
         if _pais_errado(t):
             log(ambito, "país y moneda no coinciden, descartado:", t)
+            continue
+        if OPINION.search(t) or (ambito == "colombia" and not COL_RX.search(t + " " + tema)):
+            log(ambito, "opinión, dato interno o fuera de Colombia, descartado:", t)
             continue
         if not t or len(re.findall(r"\w+", t)) < 5:
             continue
@@ -1389,7 +1418,7 @@ def armar(j, ambito, mov, fuentes=None):
         if any(len(w & d) / max(1, min(len(w), len(d))) >= 0.5 for d in dichas):
             continue
         dichas.append(w)
-        solo_cifra = bool(PERF.search(t)) and not re.search(r"(?i)\b(dijo|anunció|publicó|aprobó|decidió|advirtió|firmó|prometió|"
+        solo_cifra = bool(PERF.search(t) or re.search(r"\d\s*(?:puntos? básicos?|pb)\b", t)) and not re.search(r"(?i)\b(dijo|anunció|publicó|aprobó|decidió|advirtió|firmó|prometió|"
                                                              r"esperad|frente a|ley|acuerdo|ataque|aranceles?|utilidad)", t)
         pts.append({"tema": tema or "Hoy", "texto": t, "fuente": x.get("fuente"), "_cifra": solo_cifra})
     # Solo una cifra de mercado suelta cuando hay noticias (28-dic: «hace una lista de todos los desempeños»).
