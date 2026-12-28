@@ -59,28 +59,40 @@ def ultimo(links, patron):
     return s, m, (u if u.startswith("http") else BASE + u)
 
 
-def grupo(path, fondo):
-    """Grupo de la app para una fila del portafolio (ruta = modalidad / clase / clasificación / tipo de título)."""
-    p = norm(path)
-    ext = bool(re.search(r"del exterior|extranjer|exterior|internacional|fondos de indice|fondos mutuos", p)) and not re.search(r"deuda publica externa emitid|nacion", p)
-    rv = bool(re.search(r"accion|participativ|capital privado|fondos? de indice|fondos? mutuos|fondos? bursatil|etf|commodit|inmobiliar|mixt", p))
-    if re.search(r"derivad|forward|swap|futuro|opcion", p):
+def grupo(niv, fondo):
+    """Grupo de la app para una fila del portafolio. niv = [modalidad, clase, clasificación, tipo de título]."""
+    mod, clase, clasif, tipo = (norm(x) for x in niv)
+    t = f"{clasif} / {tipo}"
+    cp = fondo == "ces_cp"
+    if "instrumentos financieros derivados" in clase:
         return None
-    if re.search(r"depositos a la vista|cuentas de ahorro|cuentas corrientes", p):
-        return "usd_caja" if ext or re.search(r"moneda extranjera", p) else "co_caja"
-    if ext:
-        if re.search(r"deuda|bono|renta fija|tesoro|titulos de|notas", p) and not rv:
+    if mod.startswith("otras inversiones"):
+        if "vista" in t:
+            return "usd_caja" if "exterior" in t else "co_caja"
+        return "co_caja"   # repos, simultáneas, depósitos remunerados del Banco de la República, contado
+    if "exterior" in mod:
+        # Se decide por el tipo de título (la clase dice «Títulos de deuda y Participaciones» para todo el exterior).
+        if re.search(r"accionari|en acciones|acciones emitidas|reits|inmobiliar", tipo):
+            return "ext_rv"
+        if re.search(r"renta fija|deuda|mercado monetario|monetari|tesoreria|bonos|estructurados|certificados de deposito", tipo):
             return "ext_rf"
-        return "ext_rv"
-    if re.search(r"carteras colectivas|fondos de inversion colectiva|simultane|repo|operaciones de liquidez", p) and not re.search(r"capital privado", p):
+        return "ext_rv"   # fondos de capital privado, activos alternativos, otros participativos
+    # emisores nacionales
+    if re.search(r"carteras colectivas abiertas sin pacto|mercado monetario", t):
         return "co_caja"
-    if rv:
-        return "co_rv"
-    if re.search(r"tesoreria|deuda publica|nacion|bonos pensionales|reduccion de deuda", p):
-        return "co_rf1" if fondo == "ces_cp" else "co_tes"
-    if re.search(r"certificados de deposito|aceptaciones|papeles comerciales|pagares|facturas|cdt", p):
-        return "co_rf1"
-    return "co_rf1" if fondo == "ces_cp" else "co_rf5"
+    if clase.startswith("titulos de deuda"):
+        if "carteras colectivas" in t:
+            return "co_caja"
+        if cp:
+            return "co_rf1"
+        if re.search(r"\bnacion\b|tesoreria|bonos pensionales|reduccion de deuda", t):
+            return "co_tes"
+        if re.search(r"certificados de deposito|aceptaciones|papeles comerciales|pagares|facturas", t):
+            return "co_rf1"
+        return "co_rf5"
+    if "capital privado de deuda" in t:
+        return "co_rf1" if cp else "co_rf5"
+    return "co_rv"
 
 
 def leer(b, fondo):
@@ -112,22 +124,10 @@ def leer(b, fondo):
             continue
         if any(norm(x).startswith("total") for x in labs) or any(norm(x).startswith("fuente") for x in labs):
             continue
-        # Las celdas combinadas llegan vacías: se completa con la etiqueta de arriba; la primera no vacía desde la
-        # derecha es el tipo de título y las de su izquierda se heredan.
-        k = max(j for j, x in enumerate(labs) if x)
-        nombres = [x for x in labs if x]
-        # las etiquetas se corren a la derecha cuando faltan columnas: el último nombre es el tipo de título
-        nuevo = carry[:]
-        for j in range(nlab):
-            if labs[j]:
-                nuevo[j] = labs[j]
-                for jj in range(j + 1, nlab):
-                    nuevo[jj] = ""
-        if len(nombres) == 1 and k < nlab - 1:
-            nuevo = carry[:-1] + [nombres[0]]
-        carry = nuevo
+        # Las celdas combinadas llegan vacías: cada columna hereda la etiqueta de la fila de arriba.
+        carry = [labs[j] or carry[j] for j in range(nlab)]
         ruta = " / ".join(x for x in carry if x)
-        g = grupo(ruta, fondo)
+        g = grupo(carry[:4] if nlab >= 4 else (carry + [''] * 4)[:4], fondo)
         for a, j in col.items():
             try:
                 v = float(r[j + 1])
