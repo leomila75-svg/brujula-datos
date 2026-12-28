@@ -1,76 +1,76 @@
-asia: movimientos 31 · agenda 9 · titulares 163 · empresas 3
-   [spy] S&P 500 (futuro): 7.481,25; futuro, hoy −0,17 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.202,75; futuro, hoy −0,25 %, 5 días +1,4 %, 1 mes +4,2 %
-   [dji] Dow Jones (futuro): 50.846,00; futuro, hoy −0,07 %, 5 días +2,6 %, 1 mes +0,0 %
+asia: movimientos 31 · agenda 9 · titulares 168 · empresas 3
+   [spy] S&P 500 (futuro): 7.484,25; futuro, hoy −0,13 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.203,00; futuro, hoy −0,25 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.873,00; futuro, hoy −0,01 %, 5 días +2,6 %, 1 mes +0,1 %
    [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
    [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
    [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
    [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,58 %), 5 días −0,4 %, 1 mes −13,7 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
    [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,57; hoy +5,06 %, 5 días −10,5 %, 1 mes −29,1 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
    [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,73; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,74; hoy +0,58 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
    [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,28 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.605,90; hoy −1,12 %, 5 días −2,0 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,57 %, 5 días +1,8 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.696,76; hoy −1,11 %, 5 días +3,6 %, 1 mes −17,9 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,25 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.719,89; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
    [bono] Bonos 10 años Asia sin China (promedio ponderado: ID, KR, TH) (dato del 2026-12-28): 3,69 %; día −2 pb, 5 días −5 pb → la tasa baja: los bonos se valorizan
-   [contexto] Taiwán (EWT) (hasta hoy): segunda sesión seguida al alza; a 35,7 % de su máximo de 12 meses; en diciembre −16,5 %; en 2026 +19,5 %
+   [contexto] Taiwán (EWT) (hasta hoy): segunda sesión seguida al alza; a 35,7 % de su máximo de 12 meses; en diciembre −16,5 %; en 2026 +19,4 %
    [empresa] SK Hynix: hoy −3,7 %
    [empresa] Samsung: hoy −2,7 %
    [empresa] MediaTek: hoy −1,1 %
-asia punto genérico descartado: EE.UU. atacó el programa de drones y misiles de Cuba, generando incertidumbre en los mercados emergentes. Wall Street cayó por el impacto de los ataques y las restricciones a chips.
-asia frase descartada (cifra sin respaldo, movimiento trivial u opinión): TSMC cae 3,7 %, mientras que Cathie Wood compró $9 millones en acciones de la empresa.
-asia · Qwen3-8B · El proyecto de ley sobre chips para China
+asia punto de otra región o contradictorio, descartado: EE.UU. atacó el programa de drones y misiles de Cuba. El S&P 500 cedió 0,16%, el Dow Jones perdió 57 puntos y el Nasdaq bajó 0,4%.
+asia punto de otra región o contradictorio, descartado: El proyecto de ley sobre chips para China generó preocupación, lo que sumó a la incertidumbre y afectó a bolsas de mercados emergentes. El dólar subió en América Latina.
+asia · Qwen3-8B · Cathie Wood compró $9 millones en acciones de TSMC
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-cn: movimientos 31 · agenda 9 · titulares 151 · empresas 5
-   [spy] S&P 500 (futuro): 7.481,00; futuro, hoy −0,18 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.206,50; futuro, hoy −0,23 %, 5 días +1,4 %, 1 mes +4,2 %
-   [dji] Dow Jones (futuro): 50.845,00; futuro, hoy −0,07 %, 5 días +2,6 %, 1 mes +0,0 %
+cn: movimientos 31 · agenda 9 · titulares 168 · empresas 5
+   [spy] S&P 500 (futuro): 7.484,00; futuro, hoy −0,14 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.202,75; futuro, hoy −0,25 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.873,00; futuro, hoy −0,01 %, 5 días +2,6 %, 1 mes +0,1 %
    [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
    [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
    [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
    [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,58 %), 5 días −0,4 %, 1 mes −13,7 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
    [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,60; hoy +5,26 %, 5 días −10,3 %, 1 mes −29,0 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
    [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,72; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,75; hoy +0,59 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
    [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,29 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.605,70; hoy −1,12 %, 5 días −2,0 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,57 %, 5 días +1,8 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.692,78; hoy −1,11 %, 5 días +3,6 %, 1 mes −17,9 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,25 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.718,75; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
@@ -78,94 +78,92 @@ cn: movimientos 31 · agenda 9 · titulares 151 · empresas 5
    [contexto] acciones chinas (MCHI) (hasta hoy): a 27,0 % de su máximo de 12 meses; en diciembre −1,8 %; en 2026 −21,9 %
    [empresa] Alibaba: hoy −3,0 %
    [empresa] Tencent: hoy −2,0 %
-   [empresa] Abc: hoy −1,6 %
+   [empresa] Abc: hoy −1,6 %; titulares 104
    [empresa] Catl: hoy +1,2 %
    [empresa] Bank Of China: hoy −1,1 %
-cn titular en sentido contrario al mercado: Ataques a Cuba y restricciones a chips hunden bolsas emergentes; dólar sube en América Latina (mchi -1.49 %); se pide de nuevo
-cn punto genérico descartado: EE.UU. atacó el programa de drones y misiles de Cuba, generando incertidumbre en los mercados. Wall Street cayó tras el incidente.
-cn punto de otra región o contradictorio, descartado: El dólar subió en América Latina tras el ataque de EE.UU. a Cuba, con monedas como el peso colombiano y el peso mexicano afectadas.
-cn · Qwen3-8B · El proyecto de ley sobre chips para China generó preocupación, hundiéndole las bolsas de mercados emergentes
+cn punto de otra región o contradictorio, descartado: EE.UU. atacó el programa de drones y misiles de Cuba. El S&P 500 cedió 0,16% y el Nasdaq bajó 0,4%.
+cn punto de otra región o contradictorio, descartado: EE.UU. impuso restricciones a la exportación de chips.
+cn punto de otra región o contradictorio, descartado: Un ejecutivo de Taiwan Semiconductor Manufacturing (TSM) compró 1.000 acciones por $64.500 a $64,46, lo que podría indicar confianza en el sector.
+cn · Qwen3-8B · Rhodium Group reportó que la economía china creció apenas en 2026 y podría empeorar en 2027
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-colombia: movimientos 30 · agenda 9 · titulares 163 · empresas 5
-   [spy] S&P 500 (futuro): 7.481,75; futuro, hoy −0,17 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.193,75; futuro, hoy −0,28 %, 5 días +1,3 %, 1 mes +4,2 %
-   [dji] Dow Jones (futuro): 50.853,00; futuro, hoy −0,05 %, 5 días +2,6 %, 1 mes +0,1 %
+colombia: movimientos 30 · agenda 9 · titulares 168 · empresas 3
+   [spy] S&P 500 (futuro): 7.484,00; futuro, hoy −0,14 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.203,75; futuro, hoy −0,24 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.873,00; futuro, hoy −0,01 %, 5 días +2,6 %, 1 mes +0,1 %
    [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
    [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
    [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
    [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,58 %), 5 días −0,4 %, 1 mes −13,7 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
    [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,56; hoy +4,99 %, 5 días −10,5 %, 1 mes −29,1 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
    [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,72; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,73; hoy +0,58 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
    [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,28 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.606,50; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,57 %, 5 días +1,8 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.668,51; hoy −1,16 %, 5 días +3,6 %, 1 mes −18,0 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,25 %, 5 días −0,2 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.718,75; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
-   [contexto] acciones colombianas (COLO) (hasta hoy): a 17,2 % de su máximo de 12 meses; en diciembre −0,3 %; en 2026 +20,0 %
-   [empresa] Grupo Sura: hoy −8,2 %; titulares 153
-   [empresa] Cementos Argos: hoy −2,9 %
-   [empresa] Grupo Argos: hoy +2,1 %; titulares 153
-   [empresa] Grupo Aval: hoy −1,8 %; titulares 153
+   [contexto] acciones colombianas (COLO) (hasta hoy): a 17,3 % de su máximo de 12 meses; en diciembre −0,3 %; en 2026 +19,9 %
+   [empresa] Grupo Sura: hoy −9,2 %; titulares 158
+   [empresa] Grupo Aval: hoy −1,8 %; titulares 158
    [empresa] Ecopetrol: hoy +1,4 %
-colombia opinión, dato interno o fuera de Colombia, descartado: Wall Street cayó tras los ataques de EE.UU. a Cuba y las restricciones a chips para China.
-colombia opinión, dato interno o fuera de Colombia, descartado: Los futuros del petróleo se estabilizaron tras un repunte provocado por el ataque de EE.UU. contra Cuba.
-colombia opinión, dato interno o fuera de Colombia, descartado: Bitcoin cayó por debajo de los US$50.000 tras el ataque de EE.UU. a Cuba.
-colombia · Qwen3-8B · El dólar en Colombia cerró en $3.419 tras el ataque de EE.UU. a Cuba
+colombia opinión, dato interno o fuera de Colombia, descartado: El S&P 500 cedió 0,16% y el Nasdaq bajó 0,4% tras el ataque de EE.UU. a Cuba, según El Tiempo Latino.
+colombia opinión, dato interno o fuera de Colombia, descartado: Los futuros del petróleo se estabilizaron tras un repunte provocado por el ataque de EE.UU. contra Cuba, según LaRepublica.co.
+colombia opinión, dato interno o fuera de Colombia, descartado: Bitcoin cayó por debajo de los $50.000 tras el ataque de EE.UU. a Cuba, según LaRepublica.co.
+colombia · Qwen3-8B · El dólar cerró en $3.406,7.UU. y Cuba, según El Nuevo Siglo
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-em: movimientos 31 · agenda 9 · titulares 170 · empresas 3
-   [spy] S&P 500 (futuro): 7.482,50; futuro, hoy −0,16 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.216,50; futuro, hoy −0,20 %, 5 días +1,4 %, 1 mes +4,3 %
-   [dji] Dow Jones (futuro): 50.848,00; futuro, hoy −0,06 %, 5 días +2,6 %, 1 mes +0,0 %
+em: movimientos 31 · agenda 9 · titulares 168 · empresas 3
+   [spy] S&P 500 (futuro): 7.484,25; futuro, hoy −0,13 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.203,00; futuro, hoy −0,25 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.873,00; futuro, hoy −0,01 %, 5 días +2,6 %, 1 mes +0,1 %
    [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
    [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
    [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
    [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,52 %), 5 días −0,4 %, 1 mes −13,7 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
    [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,60; hoy +5,26 %, 5 días −10,3 %, 1 mes −29,0 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
    [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,72; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,75; hoy +0,59 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
    [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,28 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.606,40; hoy −1,11 %, 5 días −1,9 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,56 %, 5 días +1,8 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.698,29; hoy −1,10 %, 5 días +3,6 %, 1 mes −17,9 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,25 %, 5 días −0,2 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.718,75; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
@@ -174,45 +172,43 @@ em: movimientos 31 · agenda 9 · titulares 170 · empresas 3
    [empresa] SK Hynix: hoy −3,7 %
    [empresa] Samsung: hoy −2,7 %
    [empresa] MediaTek: hoy −1,1 %
-em punto genérico descartado: EE.UU. atacó el programa de drones y misiles de Cuba. El dólar subió en América Latina.
-em punto de otra región o contradictorio, descartado: EE.UU. impuso restricciones a exportaciones de chips a China.
-em punto genérico descartado: Las bolsas de mercados emergentes, incluyendo Taiwán y Corea, cayeron.
-em · Qwen3-8B · Ataques a Cuba y restricciones a chips presionan a mercados emergentes; dólar sube en América Latina; oro cae; bolsas asiáticas y estadounidenses caen
+em punto genérico descartado: Las restricciones de EE.UU. a exportaciones de chips a China hundieron bolsas de mercados emergentes y golpearon futuros de Wall Street.
+em punto genérico descartado: Las bolsas asiáticas caen por restricciones de EE.UU. a exportaciones de chips a China, con Taiwán y Corea reportando pérdidas significativas.
+em · Qwen3-8B · Ataques a Cuba y restricciones a chips presionan a mercados emergentes; dólar sube en América Latina; bolsas asiáticas caen; peso mexicano retrocede
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-rss Google Noticias https://news.google.com/rss/search?q=BCE%20OR%20"zona%20euro 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=BCE%20OR%20%22zona%20euro%22%20OR%20%22bolsas%20europeas%22+when:1d&hl=es-419&gl=US&ceid=US:es-419
-eu: movimientos 31 · agenda 9 · titulares 152 · empresas 2
-   [spy] S&P 500 (futuro): 7.481,00; futuro, hoy −0,18 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.208,75; futuro, hoy −0,23 %, 5 días +1,4 %, 1 mes +4,2 %
-   [dji] Dow Jones (futuro): 50.842,00; futuro, hoy −0,07 %, 5 días +2,6 %, 1 mes +0,0 %
+eu: movimientos 31 · agenda 9 · titulares 168 · empresas 2
+   [spy] S&P 500 (futuro): 7.484,00; futuro, hoy −0,14 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.203,50; futuro, hoy −0,24 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.873,00; futuro, hoy −0,01 %, 5 días +2,6 %, 1 mes +0,1 %
    [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
    [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
    [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
    [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,52 %), 5 días −0,4 %, 1 mes −13,7 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
    [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,62; hoy +5,40 %, 5 días −10,2 %, 1 mes −28,9 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
    [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,73; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,73; hoy +0,58 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
    [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,26 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.607,00; hoy −1,09 %, 5 días −1,9 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,55 %, 5 días +1,9 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.704,83; hoy −1,09 %, 5 días +3,6 %, 1 mes −17,9 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,25 %, 5 días −0,2 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.718,75; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
@@ -220,140 +216,145 @@ eu: movimientos 31 · agenda 9 · titulares 152 · empresas 2
    [contexto] Euro Stoxx 50 (hasta hoy): sexta sesión seguida al alza; a 4,0 % de su máximo de 12 meses; en diciembre +3,3 %; en 2026 +8,5 %
    [empresa] Asml: hoy +2,1 %
    [empresa] Sap: hoy +1,0 %
-eu punto de otra región o contradictorio, descartado: EE.UU. atacó el programa de drones y misiles de Cuba. Wall Street cayó con el Dow Jones en -0,35%.
-eu punto de otra región o contradictorio, descartado: El proyecto de ley sobre chips para China generó más incertidumbre.
-eu punto de otra región o contradictorio, descartado: El dólar subió en América Latina tras el ataque de EE.UU. a Cuba, afectando monedas como el peso colombiano, que subió 0,85%.
-eu sin hechos concretos: se conserva el texto anterior
-global: movimientos 30 · agenda 9 · titulares 163 · empresas 4
-   [spy] S&P 500 (futuro): 7.481,50; futuro, hoy −0,17 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.210,50; futuro, hoy −0,22 %, 5 días +1,4 %, 1 mes +4,2 %
-   [dji] Dow Jones (futuro): 50.848,00; futuro, hoy −0,06 %, 5 días +2,6 %, 1 mes +0,0 %
-   [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
-   [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
-   [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
-   [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,52 %), 5 días −0,4 %, 1 mes −13,7 %
-   [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,60; hoy +5,26 %, 5 días −10,3 %, 1 mes −29,0 %
-   [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,72; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
-   [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,26 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.606,80; hoy −1,09 %, 5 días −1,9 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,56 %, 5 días +1,8 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.704,83; hoy −1,09 %, 5 días +3,6 %, 1 mes −17,9 %
-   [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
-   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
-   [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
-   [contexto] S&P 500 (hasta hoy): a 5,1 % de su máximo de 12 meses; en diciembre +1,0 %; en 2026 +8,4 %
-   [empresa] Micron: hoy −2,0 %
-   [empresa] Tesla: hoy −1,9 %; titulares 26, 103
-   [empresa] Broadcom: hoy +1,3 %; titulares 53
-   [empresa] Meta: hoy −1,1 %
-global · Qwen3-8B · EE.UU. ataca a Cuba; Wall Street cae; dólar sube en Latinoamérica
+eu punto genérico descartado: Los ataques de EE.UU. al programa de drones y misiles de Cuba generaron inquietud en los mercados, presionando Wall Street y bolsas de mercados emergentes.
+eu punto de otra región o contradictorio, descartado: El proyecto de ley de EE.UU. sobre chips para China generó incertidumbre, afectando especialmente a las tecnológicas y a los mercados emergentes.
+eu punto genérico descartado: Los rendimientos de los bonos de la zona euro subieron tras los ataques de EE.UU. en Cuba, reflejando preocupación por la estabilidad geopolítica.
+eu · Qwen3-8B · El Euro Stoxx 50 subió 0,53% al inicio de la última semana del año, apoyado por sectores defensivos y energía
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-latam: movimientos 31 · agenda 9 · titulares 163 · empresas 2
-   [spy] S&P 500 (futuro): 7.482,50; futuro, hoy −0,16 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.209,75; futuro, hoy −0,22 %, 5 días +1,4 %, 1 mes +4,2 %
-   [dji] Dow Jones (futuro): 50.847,00; futuro, hoy −0,06 %, 5 días +2,6 %, 1 mes +0,0 %
+global: movimientos 30 · agenda 9 · titulares 168 · empresas 4
+   [spy] S&P 500 (futuro): 7.484,00; futuro, hoy −0,14 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.203,75; futuro, hoy −0,24 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.873,00; futuro, hoy −0,01 %, 5 días +2,6 %, 1 mes +0,1 %
    [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
    [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
    [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
    [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,52 %), 5 días −0,4 %, 1 mes −13,7 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
    [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,60; hoy +5,26 %, 5 días −10,3 %, 1 mes −29,0 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
    [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,72; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,73; hoy +0,58 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
    [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,26 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.606,40; hoy −1,11 %, 5 días −1,9 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,56 %, 5 días +1,8 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.709,66; hoy −1,08 %, 5 días +3,6 %, 1 mes −17,9 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,25 %, 5 días −0,2 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.718,75; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
+   [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
+   [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
+   [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
+   [contexto] S&P 500 (hasta hoy): a 5,1 % de su máximo de 12 meses; en diciembre +1,0 %; en 2026 +8,4 %
+   [empresa] Tesla: hoy −2,1 %; titulares 27, 105
+   [empresa] Micron: hoy −2,0 %
+   [empresa] Broadcom: hoy +1,3 %; titulares 59
+   [empresa] Meta: hoy −1,2 %
+global · Qwen3-8B · Ataque a Cuba; Trump no vetará ley de chips; dólar sube en América Latina
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+latam: movimientos 31 · agenda 9 · titulares 168 · empresas 2
+   [spy] S&P 500 (futuro): 7.484,00; futuro, hoy −0,14 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.203,50; futuro, hoy −0,24 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.873,00; futuro, hoy −0,01 %, 5 días +2,6 %, 1 mes +0,1 %
+   [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
+   [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
+   [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
+   [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
+   [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
+   [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,73; hoy +0,58 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,25 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.718,75; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
    [bono] Bonos 10 años Latinoamérica (promedio ponderado: BR, CL, CO, MX) (dato del 2026-12-28): 12,13 %; día −0 pb, 5 días −6 pb
    [contexto] Latinoamérica (ILF) (hasta hoy): a 22,0 % de su máximo de 12 meses; en diciembre −6,1 %; en 2026 −2,1 %
    [empresa] Petrobras: hoy +1,4 %
-   [empresa] Banorte: hoy +1,3 %
-latam punto que solo lista desempeños, descartado: El S&P 500 (futuro) cerró en 7.482,50, con una caída del 0,16%, mientras el Dow Jones (futuro) bajó 0,06% y el Nasdaq 100 (futuro) cayó 0,22%.
-latam punto de otra región o contradictorio, descartado: El índice de mercados emergentes (EEM) cerró en 56,77, con una caída del 0,60%, mientras el índice de emergentes sin China (EMXC) bajó 0,40%.
-latam · Qwen3-8B · El ataque de Estados Unidos contra Cuba generó una depreciación del peso mexicano, que cerró en 19.90
+   [empresa] Banorte: hoy +1,4 %
+latam punto de otra región o contradictorio, descartado: El S&P 500 cedió 0,16%, el Dow Jones perdió 57 puntos y el Nasdaq bajó 0,4%.
+latam · Qwen3-8B · El ataque de Estados Unidos contra el programa de drones
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-us: movimientos 30 · agenda 9 · titulares 163 · empresas 4
-   [spy] S&P 500 (futuro): 7.482,00; futuro, hoy −0,16 %, 5 días +2,5 %, 1 mes +1,9 %
-   [qqq] Nasdaq 100 (futuro): 28.214,00; futuro, hoy −0,21 %, 5 días +1,4 %, 1 mes +4,2 %
-   [dji] Dow Jones (futuro): 50.847,00; futuro, hoy −0,06 %, 5 días +2,6 %, 1 mes +0,0 %
+us: movimientos 30 · agenda 9 · titulares 168 · empresas 4
+   [spy] S&P 500 (futuro): 7.484,00; futuro, hoy −0,14 %, 5 días +2,5 %, 1 mes +1,9 %
+   [qqq] Nasdaq 100 (futuro): 28.202,50; futuro, hoy −0,25 %, 5 días +1,4 %, 1 mes +4,2 %
+   [dji] Dow Jones (futuro): 50.872,00; futuro, hoy −0,02 %, 5 días +2,6 %, 1 mes +0,1 %
    [ezu] Euro Stoxx 50: 6.290,64; hoy +0,53 % (apertura −0,23 %), 5 días +4,0 %, 1 mes +3,3 %
    [ewj] Nikkei 225: 59.947,27; hoy −0,49 %, 5 días −0,9 %, 1 mes −0,2 %
    [eem] Emergentes (EEM): 56,77; hoy −0,60 % (apertura −1,49 %), 5 días −0,5 %, 1 mes −5,0 %
-   [emxc] Emergentes sin China (EMXC): 82,76; hoy −0,40 % (apertura −1,44 %), 5 días −0,9 %, 1 mes −6,1 %
+   [emxc] Emergentes sin China (EMXC): 82,74; hoy −0,42 % (apertura −1,44 %), 5 días −1,0 %, 1 mes −6,1 %
    [mchi] China (MCHI): 46,89; hoy −1,49 % (apertura −2,02 %), 5 días +1,0 %, 1 mes −1,8 %
-   [ilf] Latinoamérica (ILF): 29,81; hoy −0,20 % (apertura −0,70 %), 5 días +2,1 %, 1 mes −6,1 %
-   [ewt] Taiwán (EWT): 75,89; hoy +0,58 % (apertura −1,23 %), 5 días −3,4 %, 1 mes −16,5 %
-   [ewy] Corea (EWY): 124,85; hoy −1,45 % (apertura −2,52 %), 5 días −0,4 %, 1 mes −13,7 %
+   [ilf] Latinoamérica (ILF): 29,81; hoy −0,21 % (apertura −0,70 %), 5 días +2,0 %, 1 mes −6,1 %
+   [ewt] Taiwán (EWT): 76,08; hoy +0,83 % (apertura −1,23 %), 5 días −3,2 %, 1 mes −16,3 %
+   [ewy] Corea (EWY): 125,01; hoy −1,33 % (apertura −2,52 %), 5 días −0,3 %, 1 mes −13,6 %
    [inda] India (INDA): 51,74; hoy −0,39 % (apertura −0,77 %), 5 días −2,2 %, 1 mes −3,2 %
-   [colo] Colombia (COLO): 42,78; hoy −0,58 % (apertura +0,14 %), 5 días +1,3 %, 1 mes −0,3 %
-   [-] VIX: 15,60; hoy +5,26 %, 5 días −10,3 %, 1 mes −29,0 %
+   [colo] Colombia (COLO): 42,75; hoy −0,65 % (apertura +0,14 %), 5 días +1,2 %, 1 mes −0,3 %
+   [-] VIX: 15,43; hoy +4,12 %, 5 días −11,3 %, 1 mes −29,7 %
    [dgs10] Tesoro EE.UU. 10 años: 5,04 %; hoy +1 pb (apertura −0 pb), 5 días +6 pb, 1 mes +11 pb → la tasa sube: los bonos se desvalorizan
-   [broad] Dólar (DXY): 106,45; hoy +0,36 %, 5 días +0,1 %, 1 mes +2,0 % → el dólar se fortalece frente a las demás monedas
-   [usdcop] Dólar/peso colombiano: 3.410,49; hoy +0,85 %, 5 días −1,3 %, 1 mes +1,0 % → el peso colombiano se debilita frente al dólar
-   [eurusd] Euro/dólar: 1,07; hoy −0,32 %, 5 días −0,6 %, 1 mes −2,4 % → el euro baja frente al dólar
-   [usdcny] Dólar/yuan: 6,68; hoy +0,15 %, 5 días −0,4 %, 1 mes +0,3 % → el yuan se debilita frente al dólar
-   [usdjpy] Dólar/yen: 162,72; hoy +0,57 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
+   [broad] Dólar (DXY): 106,42; hoy +0,33 %, 5 días +0,1 %, 1 mes +1,9 % → el dólar se fortalece frente a las demás monedas
+   [usdcop] Dólar/peso colombiano: 3.413,49; hoy +0,94 %, 5 días −1,2 %, 1 mes +1,1 % → el peso colombiano se debilita frente al dólar
+   [eurusd] Euro/dólar: 1,07; hoy −0,30 %, 5 días −0,5 %, 1 mes −2,4 % → el euro baja frente al dólar
+   [usdcny] Dólar/yuan: 6,67; hoy −0,00 %, 5 días −0,5 %, 1 mes +0,1 % → el yuan se fortalece frente al dólar
+   [usdjpy] Dólar/yen: 162,75; hoy +0,59 %, 5 días +0,8 %, 1 mes +2,0 % → el yen se debilita frente al dólar
    [gbpusd] Libra/dólar: 1,28; hoy −0,17 %, 5 días −0,1 %, 1 mes −2,5 % → la libra baja frente al dólar
-   [usdmxn] Dólar/peso mexicano: 19,90; hoy +0,26 %, 5 días −0,1 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
-   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,70 %, 5 días +0,3 %, 1 mes +2,3 % → el real se debilita frente al dólar
-   [brent] Petróleo Brent: 88,20; hoy −0,02 %, 5 días −2,0 %, 1 mes −7,8 %
-   [gold] Oro: 3.606,90; hoy −1,09 %, 5 días −1,9 %, 1 mes −1,6 %
-   [copper] Cobre: 5,48; hoy −0,56 %, 5 días +1,8 %, 1 mes +0,4 %
-   [btc] Bitcoin: 48.698,29; hoy −1,10 %, 5 días +3,6 %, 1 mes −17,9 %
+   [usdmxn] Dólar/peso mexicano: 19,89; hoy +0,24 %, 5 días −0,2 %, 1 mes +1,3 % → el peso mexicano se debilita frente al dólar
+   [usdbrl] Dólar/real brasileño: 5,68; hoy +0,65 %, 5 días +0,3 %, 1 mes +2,2 % → el real se debilita frente al dólar
+   [brent] Petróleo Brent: 88,11; hoy −0,12 %, 5 días −2,1 %, 1 mes −7,9 %
+   [gold] Oro: 3.606,60; hoy −1,10 %, 5 días −1,9 %, 1 mes −1,6 %
+   [copper] Cobre: 5,47; hoy −0,71 %, 5 días +1,7 %, 1 mes +0,2 %
+   [btc] Bitcoin: 48.719,89; hoy −1,06 %, 5 días +3,7 %, 1 mes −17,9 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-18, NO de hoy: el movimiento de hoy lo da [sen]): 13,06 %; día −13 pb, 5 días −29 pb, 1 mes +7 pb → la tasa baja: los TES se valorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-18): 1 año 12,60 %, 5 años 12,76 %, 10 años 13,06 %; pendiente 10 menos 1 año 46 pb (+10 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,10 %, 10 años 6,32 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-28 frente a 2026-12-25): TES 2030 12,85 %; TES 2040 13,51 % (+11 pb); TES 2030 13,00 % → la tasa sube: los TES se desvalorizan
    [contexto] S&P 500 (hasta hoy): a 5,1 % de su máximo de 12 meses; en diciembre +1,0 %; en 2026 +8,4 %
+   [empresa] Tesla: hoy −2,1 %; titulares 27, 105
    [empresa] Micron: hoy −2,0 %
-   [empresa] Tesla: hoy −1,9 %; titulares 26, 103
-   [empresa] Broadcom: hoy +1,3 %; titulares 53
-   [empresa] Meta: hoy −1,1 %
-us punto genérico descartado: EE.UU. atacó el programa de drones y misiles de Cuba. El dólar subió en América Latina.
-us punto de otra región o contradictorio, descartado: Las bolsas de mercados emergentes, como el índice EEM, cayeron un 0,60 %, afectadas por el ataque a Cuba y las restricciones a chips.
-us · Qwen3-8B · El proyecto de ley sobre restricciones a chips generó incertidumbre en los mercados
+   [empresa] Broadcom: hoy +1,3 %; titulares 59
+   [empresa] Meta: hoy −1,2 %
+us punto de otra región o contradictorio, descartado: El proyecto de ley sobre restricciones a chips para China generó preocupación entre los inversionistas, afectando especialmente a mercados emergentes y bolsas de América Latina.
+us punto de otra región o contradictorio, descartado: El dólar subió en América Latina tras el ataque a Cuba, con el peso colombiano perdiendo valor frente al dólar.
+us · Qwen3-8B · El presidente de EE.UU., Donald Trump, anunció un ataque contra Cuba
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-regiones nuevas: 7 · audios: ['asia', 'cn', 'colombia', 'em', 'eu', 'global', 'latam', 'us']
+regiones nuevas: 8 · audios: ['asia', 'cn', 'colombia', 'em', 'eu', 'global', 'latam', 'us']
