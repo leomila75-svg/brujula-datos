@@ -1,40 +1,60 @@
-PATH /tpex_mainboard_peratio_analysis | 上櫃股票個股本益比、殖利率、股價淨值比
-PATH /tphd_constituents | 櫃買「高殖利率指數」當日成分股
-PATH /tphd_change | 櫃買「高殖利率指數」當日收盤指數
-PATH /tpex_dpsp_monthly_CBmcs007 | 可轉債資產交換ASO及ASW銀行承作餘額
-PATH /tpex_international_bond_quotes | 國際債券當日盤中報價行情表(含寶島債)
-PATH /tpex_international_bond_trade | 國際債券當日盤中成交行情表(含寶島債)
-PATH /tpex_international_bond_issue_investor | 國際債券(一般投資人)
-PATH /tpex_international_bond_issue_org | 國際債券(僅售予專業投資人者)
-PATH /BDdos216UTF | 美元固定利率不可贖回國際債券理論價格
-PATH /BDdos215UTF | 美元附息固定利率可贖回國際債券理論價格
-PATH /BDdos209UTF | 美元零息可贖回國際債券理論價格
-PATH /bond_cb_daily | 轉(交)換公司債買賣斷券商買賣日報表
-PATH /mopsfin_t187ap07_O_basi | 上櫃公司資產負債表(金融業)
-PATH /mopsfin_t187ap07_O_bd | 上櫃公司資產負債表(證券期貨業)
-PATH /mopsfin_t187ap07_O_ci | 上櫃公司資產負債表(一般業)
-PATH /mopsfin_t187ap07_O_fh | 上櫃公司資產負債表(金控業)
-PATH /mopsfin_t187ap07_O_ins | 上櫃公司資產負債表(保險業)
-PATH /mopsfin_t187ap07_O_mim | 上櫃公司資產負債表(異業)
-PATH /mopsfin_t187ap07_U_bd | 興櫃公司資產負債表-證券期貨業
-PATH /mopsfin_t187ap07_U_ci | 興櫃公司資產負債表-一般業
-PATH /mopsfin_t187ap07_U_fh | 興櫃公司資產負債表-金控業
-PATH /mopsfin_t187ap07_U_ins | 興櫃公司資產負債表-保險業
-PATH /mopsfin_t187ap07_U_mim | 興櫃公司資產負債表-異業
-PATH /mopsfin_t187ap07_U_basi | 興櫃公司資產負債表-金融業
-PATH /bond_ISSBD1_data | 公債發行資料下載
-PATH /bond_ISSBD2_data | 外國金融債發行資料下載
-PATH /bond_ISSBD3_data | 金融債發行資料下載
-PATH /bond_ISSBD4_data | 普通債發行資料下載
-PATH /bond_ISSBD5_data | 轉(交)換債發行資料下載
-PATH /bond_ISSBD6_data | 海外轉換債發行資料下載
-PATH /bond_ISSBD7_data | 附認股權公司債發行資料下載
-PATH /bond_ISSBD8_data | 海外附認股權公司債發行資料下載
-PATH /bond_ISSBD9_data | 海外普通債發行資料下載
-PATH /bond_ISSBD10_data | 國際債券(寶島債券)-本國發行人及第一、二上市(櫃)公司之外國發行人發行資料下載
-PATH /bond_ISSBD11_data | 國際債券(寶島債券)-外國發行人(在我國未公開發行股權商品者)發行資料下載
-PATH /tphd_index | 高殖利率指數歷史收盤指數
-URL https://www.tpex.org.tw/openapi/v1/bond_ISSBD5_data 200 application/json [ {"Date":"20261228","IssuerCode":"00009815","IssuerName":"史坦賽薾","BondCode":"","BondType":"5","SeriesNumber":"115","TrancheNumber":"1","IssueDate":"20260309","MaturityDate":"20360308","IssueAmount":"2000000","OutstandingAmount":"1500000","CouponRate":"0.000000","InterestBasis":"","CouponFrequency":"0","PaidFrequency":"0","BondRatingAgency":"","BondRating":"","IssuerRatingAgency":"","IssuerRating":"","GuarantorRatingAgency":"","GuarantorRating":"","ListingCountry":"1","PrincipalRepayment":"1","PrincipalRepaymentDescription":"","ShortName":"史坦私債一","ListingDate":"","TenorYear":"10","TenorMonth":"
-URL https://www.tpex.org.tw/openapi/v1/tpex_bond_benchmark 200 text/html <!DOCTYPE html><html lang="zh-Hant-tw"><head><title>è­å¸æ«æª¯è²·è³£ä¸­å¿</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no"><meta name="author" content=""><meta name="description" content="æ«è²·ä¸­å¿æ¯åå§ç¬¬ä¸åå½æ´åå§å¤éè¦ç¶ è²ç¸éæ¨ç« ï¼ä¸¦æ­ç¤ºä¸å¸æ«å¬å¸åå¾æ¨ç« æå½¢ä¹å¹³å°ï¼å¯ä½çºéèæ©æ§åæè³äººé²è¡æèè³æåèè³è¨ä¹éè¦ä¾æºã"><meta name="keywords" content=""><meta name="Resource-type" content="Document"><meta property="fb:app_id" content="
-URL https://www.tpex.org.tw/web/bond/tradeinfo/govbond/GovBondDaily_result.php?l=en-us&d=2026/12/24 200 text/html <!DOCTYPE html><html lang="zh-Hant-tw"><head><title>404 - è­å¸æ«æª¯è²·è³£ä¸­å¿</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no"><meta name="author" content=""><meta name="description" content="æ«è²·ä¸­å¿æ¯åå§ç¬¬ä¸åå½æ´åå§å¤éè¦ç¶ è²ç¸éæ¨ç« ï¼ä¸¦æ­ç¤ºä¸å¸æ«å¬å¸åå¾æ¨ç« æå½¢ä¹å¹³å°ï¼å¯ä½çºéèæ©æ§åæè³äººé²è¡æèè³æåèè³è¨ä¹éè¦ä¾æºã"><meta name="keywords" content=""><meta name="Resource-type" content="Document"><meta property="fb:app_id" con
-URL https://www.tpex.org.tw/web/bond/publish/govbond_benchmark/benchmark_result.php?l=en-us&d=2026/12/24 200 text/html <!DOCTYPE html><html lang="zh-Hant-tw"><head><title>404 - è­å¸æ«æª¯è²·è³£ä¸­å¿</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no"><meta name="author" content=""><meta name="description" content="æ«è²·ä¸­å¿æ¯åå§ç¬¬ä¸åå½æ´åå§å¤éè¦ç¶ è²ç¸éæ¨ç« ï¼ä¸¦æ­ç¤ºä¸å¸æ«å¬å¸åå¾æ¨ç« æå½¢ä¹å¹³å°ï¼å¯ä½çºéèæ©æ§åæè³äººé²è¡æèè³æåèè³è¨ä¹éè¦ä¾æºã"><meta name="keywords" content=""><meta name="Resource-type" content="Document"><meta property="fb:app_id" con
+URL https://www.tpex.org.tw/web/bond/tradeinfo/govbond/GovBondMonthly.php?l=en-us 200 text/html 11690
+   LINK //fonts.googleapis.com
+   LINK //fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&family=Noto+Serif+TC:wght@600;700&display=swap
+   LINK /rsrc/asset/js/global.js
+   LINK /rsrc/asset/js/gsap.min.js
+   LINK /rsrc/asset/js/jquery-3.7.1.min.js
+   LINK /rsrc/asset/js/jquery.cookie.min.js
+   LINK /rsrc/asset/js/jquery.mousewheel.min.js
+   LINK /rsrc/asset/js/jquery.session.js
+   LINK /rsrc/asset/js/jquery.simplePagination.js
+   LINK /rsrc/js/ie.js
+   LINK /rsrc/js/main.js
+   LINK /rsrc/js/tables.js
+URL https://www.tpex.org.tw/en-us/bond/info/statistics/benchmark.html 200 text/html 11504
+   LINK //fonts.googleapis.com
+   LINK //fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&family=Noto+Serif+TC:wght@600;700&display=swap
+   LINK /rsrc/asset/js/global.js
+   LINK /rsrc/asset/js/gsap.min.js
+   LINK /rsrc/asset/js/jquery-3.7.1.min.js
+   LINK /rsrc/asset/js/jquery.cookie.min.js
+   LINK /rsrc/asset/js/jquery.mousewheel.min.js
+   LINK /rsrc/asset/js/jquery.session.js
+   LINK /rsrc/asset/js/jquery.simplePagination.js
+   LINK /rsrc/js/ie.js
+   LINK /rsrc/js/main.js
+URL https://www.tpex.org.tw/zh-tw/bond/info/statistics/benchmark.html 200 text/html 11504
+   LINK //fonts.googleapis.com
+   LINK //fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&family=Noto+Serif+TC:wght@600;700&display=swap
+   LINK /rsrc/asset/js/global.js
+   LINK /rsrc/asset/js/gsap.min.js
+   LINK /rsrc/asset/js/jquery-3.7.1.min.js
+   LINK /rsrc/asset/js/jquery.cookie.min.js
+   LINK /rsrc/asset/js/jquery.mousewheel.min.js
+   LINK /rsrc/asset/js/jquery.session.js
+   LINK /rsrc/asset/js/jquery.simplePagination.js
+   LINK /rsrc/js/ie.js
+   LINK /rsrc/js/main.js
+URL https://www.tpex.org.tw/en-us/bond/info/market/ebts-cb/quote.html 200 text/html 11785
+   LINK //fonts.googleapis.com
+   LINK //fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&family=Noto+Serif+TC:wght@600;700&display=swap
+   LINK /rsrc/asset/js/global.js
+   LINK /rsrc/asset/js/gsap.min.js
+   LINK /rsrc/asset/js/jquery-3.7.1.min.js
+   LINK /rsrc/asset/js/jquery.cookie.min.js
+   LINK /rsrc/asset/js/jquery.mousewheel.min.js
+   LINK /rsrc/asset/js/jquery.session.js
+   LINK /rsrc/asset/js/jquery.simplePagination.js
+   LINK /rsrc/js/ie.js
+   LINK /rsrc/js/main.js
+   LINK /rsrc/js/tables.js
+URL https://www.tpex.org.tw/www/zh-tw/bond/benchmarkRate?date=2026/12/24&response=json 404 text/html;charset=UTF-8 1233
+     <html> <head><meta http-equiv="refresh" content="0; url=https://www.tpex.org.tw/errors"></head> <body><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7115dc53ffec9b5',t:'MTc5ODQ2OTMxMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=n
+URL https://www.tpex.org.tw/www/en-us/bond/benchmarkRate?date=2026/12/24&response=json 404 text/html;charset=UTF-8 1233
+     <html> <head><meta http-equiv="refresh" content="0; url=https://www.tpex.org.tw/errors"></head> <body><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7115dcd1841982f',t:'MTc5ODQ2OTMxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=n
+URL https://www.tpex.org.tw/www/zh-tw/bond/govBondBenchmark?date=2026/12/24&response=json 525 text/html; charset=UTF-8 7742
+    <!DOCTYPE html> <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]--> <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]--> <!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]--> <!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!--<![endif]--> <head>  <title>tpex.org.tw | 525: SSL handshake failed</title> <meta charset="UTF-8" 
+URL https://www.tpex.org.tw/web/bond/tradeinfo/govbond/GovBondBenchmark_result.php?l=en-us&d=115/12/24 200 text/html 11504
+    <!DOCTYPE html><html lang="zh-Hant-tw"><head><title>404 - è­å¸æ«æª¯è²·è³£ä¸­å¿</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no"><meta name="author" content=""><meta name="description" content="æ«è²·ä¸­å¿æ¯åå§ç¬¬ä¸åå½æ´åå§å¤éè¦ç¶ è²ç¸éæ¨ç« ï¼ä¸¦æ­ç¤ºä¸å¸æ«å¬å¸åå¾æ¨ç« æå½¢ä¹å
+URL https://www.tpex.org.tw/storage/bond_zone/tradeinfo/govbond/2026/202612/GovBond.20261224.xls 200 text/html 11504
+    <!DOCTYPE html><html lang="zh-Hant-tw"><head><title>404 - è­å¸æ«æª¯è²·è³£ä¸­å¿</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no"><meta name="author" content=""><meta name="description" content="æ«è²·ä¸­å¿æ¯åå§ç¬¬ä¸åå½æ´åå§å¤éè¦ç¶ è²ç¸éæ¨ç« ï¼ä¸¦æ­ç¤ºä¸å¸æ«å¬å¸åå¾æ¨ç« æå½¢ä¹å
