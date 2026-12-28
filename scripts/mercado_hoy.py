@@ -608,6 +608,8 @@ Qué escribir:
 - No expliques relaciones entre variables ni consecuencias («lo que implica», «lo que valoriza», «esto presiona», «porque las tasas…»).
 - No hagas listas del desempeño de índices, monedas o acciones: las cifras de mercado ya están en la app. Una cifra de mercado solo entra si es parte del hecho (por ejemplo, cuánto se mueve la acción que reportó).
 - Habla solo del ENFOQUE. En Global: lo más importante del mundo en este momento, sea de donde sea.
+- Empieza por los TITULARES marcados «principal»: son la noticia que cuentan varios medios a la vez.
+- No inventes causas: escribe por qué se movió algo solo si el titular lo dice. Nada de «expectativas», «apuestas» ni «tensiones» sin decir cuáles.
 - Si hay pocos hechos concretos, escribe menos puntos. Nunca rellenes ni repitas.
 - Con tus palabras y en español (muchos titulares están en inglés). Coma decimal.
 - Responde SOLO con un objeto JSON válido, sin texto adicional."""
@@ -676,18 +678,39 @@ def fecha_es(d):
     return f"{DIAS_ES[d.weekday()]} {d.day} de {MESES_ES[d.month - 1]} de {d.year}, {d:%H:%M}"
 
 
+STOP_T = set("that this with from after amid will says said over into more than their about como para pero sobre entre desde hasta tras ante "
+             "este esta estos estas según donde cuando también stocks shares market markets mercado mercados acciones bolsa".split())
+
+
+def _claves(t):
+    return {w[:6] for w in re.findall(r"[a-záéíóúñ]{4,}", t.lower()) if w not in STOP_T}
+
+
+def peso_titulares(heads):
+    """Cuántos medios distintos cuentan la misma noticia (comparten 2 o más palabras clave): la noticia del momento
+    es la que repiten varios medios (28-dic: Trump y la Fed, el ataque a Cuba, la ley de chips)."""
+    ks = [_claves(h["titulo"]) for h in heads]
+    for h, k in zip(heads, ks):
+        h["peso"] = len({o["medio"] for o, ko in zip(heads, ks) if o is not h and len(k & ko) >= 2})
+    return heads
+
+
 def pedir(ambito, mov, agen, heads, nota="", ctx=None, emp=None):
     foco = REGIONES[ambito][0]
-    propios = [h for h in heads if h["ambito"] == ambito]
-    hs = (propios + [h for h in heads if h["ambito"] == "global"])[:16] if ambito != "global" else propios[:16]
+    peso_titulares(heads)
+    orden = lambda xs: sorted(xs, key=lambda h: -h.get("peso", 0))  # noqa: E731
+    propios = orden([h for h in heads if h["ambito"] == ambito])
+    hs = orden(propios[:10] + orden([h for h in heads if h["ambito"] == "global"])[:6]) if ambito != "global" else propios[:16]
+    top = {h["id"] for h in hs[:5] if h.get("peso", 0) >= 2}
     datos = {
         "fecha_hora_colombia": fecha_es(dt.datetime.now(COT)),
         "MOMENTO": momento(ambito)["fase"],
         "enfoque": foco,
-        "MOVIMIENTOS": [re.sub(r"\s*→.*$", "", m) for m in mov if not m.startswith(("[tescurva]", "[contexto]"))],
+        "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"],
+                       **({"principal": True} if h["id"] in top else {})} for h in hs],
         "EMPRESAS": emp or ["(sin datos de empresas)"],
         "DATOS_PUBLICADOS": [x for x in agen if x.get("estado") == "ya publicado"],
-        "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
+        "MOVIMIENTOS": [re.sub(r"\s*→.*$", "", m) for m in mov if not m.startswith(("[tescurva]", "[contexto]"))],
     }
     esq = ESQUEMA
     prompt = (f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON "
@@ -1185,11 +1208,12 @@ def cifras_txt(cf):
 
 
 EXPLICA = re.compile(r"(?i),?\s*(?:lo que|lo cual|esto|que)\s+(?:implica|significa|refleja|indica|desvaloriza|valoriza|presiona|favorece|"
-                     r"beneficia|perjudica|impulsa|afecta|sugiere|muestra)[^.;]*")
+                     r"beneficia|perjudica|impulsa|afecta|sugiere|muestra|generó|genera|provocó|provoca|causó|llevó)[^.;]*")
 GENERICO = re.compile(r"(?i)^(?:los|las|el|la)?\s*(?:mercados?|inversionistas?|inversores|resultados|utilidades|señales|expectativas|"
                       r"tensiones|datos|temporada)\b")
 HECHO = re.compile(r"(?i)\d|\b(dijo|afirmó|anunció|reportó|publicó|informó|aprobó|decidió|recortó|subió la tasa|mantuvo|elevó|"
-                   r"redujo|firmó|prometió|advirtió|esperad[oa]s?|frente a|superó|por debajo|acuerdo|prórroga|aranceles?)\b")
+                   r"redujo|firmó|prometió|advirtió|esperad[oa]s?|frente a|superó|por debajo|acuerdo|prórroga|aranceles?|ley|leyes|ataque|"
+                   r"sanciones?|controles|dejó|llamó|ordenó|impuso|lanzó|renunció|nombró|vetó|demandó|compró|vendió|adquirió)\b")
 PERF = re.compile(r"\b(sube|subió|suben|baja|bajó|bajan|cae|cayó|caen|gana|ganó|pierde|perdió)\b[^.]{0,30}\d[\d,]*\s*%")
 CONECT = ["", "Además, ", "También, ", "Y "]
 
@@ -1221,7 +1245,7 @@ def _cifra_voz(c):
     v = _num(c["c"])
     pb = c["c"].endswith("pb")
     estable = abs(v) < (0.5 if pb else 0.05)
-    mag = f"{abs(v):.0f} puntos básicos" if pb else f"{abs(v):.1f}".replace(".", ",") + " %"
+    mag = (f"{abs(v):.0f} puntos básicos" if round(abs(v)) != 1 else "1 punto básico") if pb else f"{abs(v):.1f}".replace(".", ",") + " %"
     sube = v > 0
     plural = c["id"] == "colo"
     verbo = ("se mantienen estables" if plural else "se mantiene estable") if estable else (("suben " if plural else "sube ") if sube else ("bajan " if plural else "baja ")) + mag
@@ -1240,10 +1264,96 @@ def _cifra_voz(c):
 
 ARTIC = re.compile(r"^(El|La|Los|Las|Un|Una|En|Por|Con|Según|Tras|Hoy|Este|Esta)\b")
 
+# 28-dic: causas inventadas o vagas («impulsado por expectativas…», «tras la decisión del BCE y la expectativa…»,
+# «afectada por titulares…», «tras una caída en su valoración»). Se quita la cláusula; el hecho queda.
+CAUSA = re.compile(r"(?i),?\s*(?:(?:impulsad|presionad|afectad|motivad|arrastrad|lastrad|favorecid|golpead|apoyad)[oa]s?\s+(?:por|en)"
+                   r"|tras|debido a|ante|en medio de|por)\s+[^.;]*?(?=,\s|\.|;|$)")
+VAGO = re.compile(r"(?i)expectativ|apuesta|tensiones|titulares|valoraci|estrategia|sentimiento|incertidumbre|volatilidad|presiones|"
+                  r"factores|temores|nerviosismo|cautela|perspectiva|un dólar fuerte|preferencia")
+SEGUN = re.compile(r"(?i)\s*,?\s*según (?:los )?(?:titulares|reportes|informes|datos)(?: de [A-ZÁÉÍÓÚ][\w.]*(?: [A-ZÁÉÍÓÚ][\w.]*)?)?")
+# Monedas que delatan el país: «Taiwán… 20 trillones de wones» era un anuncio de Corea.
+MONEDA_PAIS = [(r"\bwon(?:es)?\b", "Corea"), (r"\byen(?:es)?\b", "Japón"), (r"\byuan(?:es)?\b", "China"), (r"\brupias?\b", "India"),
+               (r"\breales\b", "Brasil"), (r"dólares taiwaneses", "Taiwán")]
+PAISES = ["Corea", "Japón", "China", "India", "Brasil", "Taiwán", "México", "Chile", "Indonesia", "Tailandia"]
 
-def armar(j, ambito, mov):
-    """Limpia los puntos (solo hechos concretos, sin explicaciones, sin otra región, sin repetir) y arma el titular,
-    los campos que lee la app (puntos, cifras; y parrafos y resumen para la app 5.1), y la locución."""
+
+def _sin_tilde(t):
+    return t.translate(str.maketrans("áéíóúÁÉÍÓÚñÑ", "aeiouAEIOUnN"))
+
+
+def _nums(t):
+    """Todos los valores numéricos de un texto, leídos con coma o punto decimal (los titulares en inglés usan punto)."""
+    out = set()
+    for x in re.findall(r"\d+(?:[.,]\d+)*", t):
+        for v in (x.replace(".", "").replace(",", "."), x.replace(",", "")):
+            try:
+                out.add(round(float(v), 3))
+            except ValueError:
+                pass
+    return out
+
+
+def _propios(seg):
+    """Nombres propios de un tramo de frase (sin la primera palabra): «TSMC», «Taiwán», «EWT», «Alibaba»."""
+    ws = re.findall(r"[A-ZÁÉÍÓÚ][\w&.-]+", seg)
+    return {_sin_tilde(w).lower()[:5] for w in ws[1:] if len(w) > 2} | {_sin_tilde(w).lower()[:5] for w in re.findall(r"\b[A-Z]{3,}\b", seg)}
+
+
+def anclada(frase, fuentes):
+    """True si cada cifra en % de la frase está en los datos que recibió el modelo y, si la cifra va con un nombre propio
+    («La acción de TSMC cayó 1,49 %»), en una línea que nombre ese mismo actor (28-dic: el 1,49 % era de Taiwán, no de TSMC)."""
+    for m in re.finditer(r"(\d+(?:,\d+)?)\s*%", frase):
+        v = float(m.group(1).replace(",", "."))
+        cand = [f for f, ns in fuentes if any(abs(v - n) <= 0.06 for n in ns)]
+        if not cand:
+            return False
+        ini = max(frase.rfind(", ", 0, m.start()), frase.rfind("; ", 0, m.start()), frase.rfind(" mientras ", 0, m.start()), -1)
+        nombres = _propios(frase[ini + 1:m.start()]) - {"punto", "basic"}
+        if nombres and not any(any(n in _sin_tilde(f).lower() for n in nombres) for f in cand):
+            return False
+    return True
+
+
+def _limpia(t):
+    t = re.sub(r"(?i)\s*\(?\bfuente:?\s*\d+\)?\.?", "", t).strip()
+    t = SEGUN.sub("", t)
+    t = re.sub(r"(?i)\breportó una (?:caída|baja) del? (\d+(?:,\d+)?\s*%)(?: en su acción)?", r"cae \1", t)
+    t = re.sub(r"(?i)\breportaron (?:caídas|bajas) del? ", "caen ", t)
+    t = re.sub(r"(?i)\breportó (?:un )?(?:alza|aumento|avance) del? (\d+(?:,\d+)?\s*%)(?: en su acción)?", r"sube \1", t)
+    t = re.sub(r"(?i)\btrillones\b", "billones", t)   # trillion (inglés) = billón (español)
+    t = CAUSA.sub(lambda m: "" if VAGO.search(m.group(0)) else m.group(0), t)
+    return re.sub(r"\s+([,.;])", r"\1", re.sub(r"\s{2,}", " ", t)).strip(" ,;")
+
+
+def _pais_errado(t):
+    for rx, pais in MONEDA_PAIS:
+        if re.search(rx, t, re.I) and pais not in t and any(p in t for p in PAISES if p != pais):
+            return True
+    return False
+
+
+def _titular_de(texto):
+    """Titular desde un punto: la primera cláusula, sin «Bloomberg reporta que», entera si cabe en 20 palabras; si no, hasta
+    la última coma o conjunción antes de la palabra 14 y nunca terminada en preposición o artículo."""
+    c = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚ])", texto.strip())[0].rstrip(".")
+    c = re.sub(r"^(?:[A-Z][\w.]+ (?:reporta|informa|dice|señala) que)\s+", "", c)
+    c = re.split(r"[;:]\s|,\s(?:mientras|lo que|pero)", c)[0]
+    ws = c.split()
+    if len(ws) > 20:
+        corte = max((i + 1 for i, w in enumerate(ws[:15]) if w.endswith(",") and i >= 6), default=0) or \
+            max((i for i, w in enumerate(ws[:15]) if w in ("y", "mientras") and i >= 8), default=15)
+        ws = ws[:corte]
+    while ws and ws[-1].lower().strip(",") in ("de", "del", "la", "el", "los", "las", "a", "en", "y", "con", "por", "un", "una", "que", "sobre"):
+        ws.pop()
+    t = " ".join(ws).rstrip(",")
+    return t[0].upper() + t[1:] if t else t
+
+
+def armar(j, ambito, mov, fuentes=None):
+    """Limpia los puntos (solo hechos concretos, sin explicaciones, sin causas vagas, sin cifras que no estén en los datos,
+    sin otra región, sin repetir) y arma el titular, los campos que lee la app (puntos, cifras; y parrafos y resumen para
+    la app 5.1), y la locución."""
+    fu = [(f, _nums(f)) for f in (fuentes if fuentes is not None else mov)]
     pts, dichas = [], []
     for x in j.get("puntos") or []:
         if not isinstance(x, dict):
@@ -1253,6 +1363,15 @@ def armar(j, ambito, mov):
         t = EXPLICA.sub("", t).strip()
         t = _sin_resultados(t)
         t = re.sub(r"^[A-ZÁÉÍÓÚ][^:.\d]{2,40}:\s+(?=[A-ZÁÉÍÓÚ])", "", t)
+        t = _limpia(t)
+        frases = [f.strip() for f in re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚ])", t) if f.strip()]
+        buenas = [f for f in frases if anclada(f, fu)]
+        if len(buenas) < len(frases):
+            log(ambito, "cifra que no está en los datos, frase descartada:", " | ".join(f for f in frases if f not in buenas))
+        t = " ".join(f if f.endswith((".", "!", "?")) else f + "." for f in buenas)
+        if _pais_errado(t):
+            log(ambito, "país y moneda no coinciden, descartado:", t)
+            continue
         if not t or len(re.findall(r"\w+", t)) < 5:
             continue
         if not t.endswith((".", "!", "?")):
@@ -1270,17 +1389,30 @@ def armar(j, ambito, mov):
         if any(len(w & d) / max(1, min(len(w), len(d))) >= 0.5 for d in dichas):
             continue
         dichas.append(w)
-        pts.append({"tema": tema or "Hoy", "texto": t, "fuente": x.get("fuente")})
+        solo_cifra = bool(PERF.search(t)) and not re.search(r"(?i)\b(dijo|anunció|publicó|aprobó|decidió|advirtió|firmó|prometió|"
+                                                             r"esperad|frente a|ley|acuerdo|ataque|aranceles?|utilidad)", t)
+        pts.append({"tema": tema or "Hoy", "texto": t, "fuente": x.get("fuente"), "_cifra": solo_cifra})
+    # Solo una cifra de mercado suelta cuando hay noticias (28-dic: «hace una lista de todos los desempeños»).
+    if any(not p["_cifra"] for p in pts):
+        sueltas = [p for p in pts if p["_cifra"]][1:]
+        if sueltas:
+            log(ambito, "desempeños de sobra, descartados:", " | ".join(p["texto"] for p in sueltas))
+        pts = [p for p in pts if p not in sueltas]
+    else:
+        pts = pts[:2]
+    for p in pts:
+        p.pop("_cifra", None)
     pts = pts[: (3 if ambito == "global" else 4)]
     j["puntos"] = pts
     tit = _coma(str(j.get("titular") or "").strip().rstrip("."))
     tit = _sin_resultados(tit).rstrip(".") if tit else tit
     if not tit or RELLENO.search(tit) or not pts or any(_ajena(x, ambito) for x in tit.split(";")):
-        if pts:  # titular desde el primer punto: su primera cláusula, máximo 14 palabras
-            c1 = re.split(r"[,;:]\s", pts[0]["texto"].rstrip("."))[0]
-            tit = " ".join(c1.split()[:14])
+        if pts:  # titular desde el primer punto (y el segundo si el primero es corto)
+            tit = _titular_de(pts[0]["texto"])
         if len(pts) > 1 and len(tit.split()) < 9:
-            tit += "; " + " ".join(re.split(r"[,;:]\s", pts[1]["texto"].rstrip("."))[0].split()[:8])
+            t2 = _titular_de(pts[1]["texto"])
+            if len(t2.split()) <= 9:
+                tit += "; " + t2[0].lower() + t2[1:] if ARTIC.match(t2) else "; " + t2
     j["titular"] = tit
     cf = cifras_de(ambito, mov)
     j["cifras"] = cf
@@ -1350,7 +1482,7 @@ def una_region(ambito):
     if t2 and t2 != j.get("titular"):
         log(ambito, "titular sin resultados que lo respalden:", j["titular"], "→", t2)
         j["titular"] = t2.rstrip(".")
-    armar(j, ambito, mov)
+    armar(j, ambito, mov, fuentes=mov + ctx + emp + [f"{h['titulo']} {h['resumen']}" for h in heads])
     if not j["puntos"]:
         log(ambito, "sin hechos concretos: se conserva el texto anterior")
         return 0
