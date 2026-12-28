@@ -2,61 +2,61 @@
  "v": 2,
  "voz": "ef_dora",
  "global": {
-  "titular": "Ataque EE.UU. a Cuba; curbs en chips; acciones emergentes caen",
+  "titular": "EE.UU. ataca a Cuba; Wall Street cae; dólar sube",
   "puntos": [
    {
-    "tema": "Ataque EE.UU. a Cuba",
-    "texto": "EE.UU. lanzó un ataque contra Cuba. El presidente Trump anunció que permitirá restricciones a chips de IA.",
-    "fuente": 12
+    "tema": "Ataque de EE.UU. a Cuba",
+    "texto": "El gobierno de EE.UU. lanzó un ataque contra el programa de drones y misiles de Cuba.",
+    "fuente": 40
    },
    {
     "tema": "Acciones de mercados emergentes",
-    "texto": "Las acciones de mercados emergentes bajaron tras el ataque de EE.UU. a Cuba y las restricciones a chips de IA. El índice EEM cayó un 1,48%.",
-    "fuente": 38
+    "texto": "Las acciones de mercados emergentes cayeron por el ataque estadounidense a Cuba y por las restricciones a chips de inteligencia artificial.",
+    "fuente": 40
    },
    {
     "tema": "Nvidia",
-    "texto": "Nvidia cae 2,4% tras el anuncio de Trump sobre las restricciones a chips de IA.",
-    "fuente": 12
+    "texto": "Nvidia cae 1,6 % tras señales de que se permitirá limitar el acceso de China a chips de inteligencia artificial.",
+    "fuente": 13
    }
   ],
   "porque": [
    {
-    "id": "eem",
-    "texto": "Cayó por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -1.48
-   },
-   {
-    "id": "emxc",
-    "texto": "Cayó por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -1.3
-   },
-   {
-    "id": "ewy",
-    "texto": "Cayó por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -2.34
-   },
-   {
     "id": "spy",
-    "texto": "Cayó por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -0.58
+    "texto": "El ataque de EE.UU. a Cuba presionó los mercados",
+    "chg": -0.55
    },
    {
     "id": "qqq",
-    "texto": "Cayó por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -1.03
+    "texto": "Las restricciones a chips de IA afectaron a tecnologías",
+    "chg": -0.89
+   },
+   {
+    "id": "dji",
+    "texto": "El ataque generó inestabilidad en Wall Street",
+    "chg": -0.4
+   },
+   {
+    "id": "broad",
+    "texto": "El dólar subió por la tensión geopolítica",
+    "chg": 0.35
+   },
+   {
+    "id": "emxc",
+    "texto": "Los mercados emergentes se vieron afectados por el ataque",
+    "chg": -1.13
    }
   ],
   "fuentes": [
    {
-    "n": 38,
+    "n": 40,
     "medio": "Bloomberg Línea",
     "titulo": "Acciones de mercados emergentes caen por ataque de EE.UU. a Cuba y restricciones a chips de IA",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd25fX3phZkZydHBMZHBwcVNlWFJBaG41QXpJTkQyZF9ncWNvLS1XU19aT3JNQWVkRlVtX1Vpd0hYMFJLYUVjOWI4MC1rc3N1V2szVXBweTN3TVFWNy03Z2hhajduMWZ0UnFGWG42MnpuQi1FZjVhS1AtdEhnTnFmZGdIVW1mN0I4MU5kLUh1RkxKcjZ6UGtSSVd4dEEybGVnRTFmMUlOUERsazRPaVMtR0VGektDaFdjQTdOZXNWbUlONUhWNEpteFJoeFBDd9IB4gFBVV95cUxNcGZBeWx0R01BdmFRdE8zWm9ONUtnLVloRGRXOTUtcFFIb1I0SlRyWjFNQl9FVjRNX1N5V2RMQy1iZERKbHZCVGxxbE9FWkcwZHloVDgtNGpfelVIcVpNMmlMUzlyc3Rua0JaYVBVUUxFOHI5NEIwcjJaVzJ1MUZHbF9HRXNySks0cTA1eDk2QW40a000Y2JQMWxiVVc3d0xuazlzUzJLdnBEYlBLWHp6TnJCdi1SQms3YUdmeHhscG1pUVp3TVlUVEpCbVZTSTQtVGJ3cGZERmhoYUtOZl9nM0FR?oc=5",
     "hora": "28/12 07:27"
    },
    {
-    "n": 12,
+    "n": 13,
     "medio": "Bloomberg",
     "titulo": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
     "url": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
@@ -69,53 +69,53 @@
    {
     "id": "spy",
     "n": "S&P 500",
-    "v": "7.388,10",
-    "c": "−0,58 %",
+    "v": "7.389,99",
+    "c": "−0,55 %",
     "t": ""
    },
    {
     "id": "qqq",
     "n": "Nasdaq 100",
     "v": "",
-    "c": "−1,03 %",
+    "c": "−0,89 %",
     "t": ""
    },
    {
     "id": "dgs10",
     "n": "Tesoro 10 años",
     "v": "5,02 %",
-    "c": "−1 pb",
+    "c": "−0 pb",
     "t": ""
    },
    {
     "id": "broad",
     "n": "Dólar (DXY)",
     "v": "",
-    "c": "+0,28 %",
+    "c": "+0,35 %",
     "t": ""
    },
    {
     "id": "usdcop",
     "n": "Dólar/peso",
-    "v": "3.392,64",
-    "c": "+0,32 %",
+    "v": "3.396,29",
+    "c": "+0,43 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "+0,07 %",
+    "c": "−0,09 %",
     "t": ""
    }
   ],
-  "cifras_txt": "S&P 500 7.388,10 (−0,58 %) · Nasdaq 100 −1,03 % · Tesoro 10 años 5,02 % (−1 pb) · Dólar (DXY) +0,28 % · Dólar/peso 3.392,64 (+0,32 %) · Brent +0,07 %",
+  "cifras_txt": "S&P 500 7.389,99 (−0,55 %) · Nasdaq 100 −0,89 % · Tesoro 10 años 5,02 % (−0 pb) · Dólar (DXY) +0,35 % · Dólar/peso 3.396,29 (+0,43 %) · Brent −0,09 %",
   "parrafos": [
-   "Ataque EE.UU. a Cuba: EE.UU. lanzó un ataque contra Cuba. El presidente Trump anunció que permitirá restricciones a chips de IA.",
-   "Acciones de mercados emergentes: Las acciones de mercados emergentes bajaron tras el ataque de EE.UU. a Cuba y las restricciones a chips de IA. El índice EEM cayó un 1,48%.",
-   "Nvidia: Nvidia cae 2,4% tras el anuncio de Trump sobre las restricciones a chips de IA."
+   "Ataque de EE.UU. a Cuba: El gobierno de EE.UU. lanzó un ataque contra el programa de drones y misiles de Cuba.",
+   "Acciones de mercados emergentes: Las acciones de mercados emergentes cayeron por el ataque estadounidense a Cuba y por las restricciones a chips de inteligencia artificial.",
+   "Nvidia: Nvidia cae 1,6 % tras señales de que se permitirá limitar el acceso de China a chips de inteligencia artificial."
   ],
-  "resumen": "EE.UU. lanzó un ataque contra Cuba. El presidente Trump anunció que permitirá restricciones a chips de IA.",
+  "resumen": "El gobierno de EE.UU. lanzó un ataque contra el programa de drones y misiles de Cuba.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -123,12 +123,12 @@
    "Mié 30 dic, 2:00 p. m. · Minutas de la Fed · Estados Unidos",
    "Mié 30 dic, 8:30 p. m. · PMI manufacturero oficial (NBS) · China (esperado 49.5)"
   ],
-  "locucion": "Esto es El mercado hoy. EE.UU. lanzó un ataque contra Cuba. El presidente Trump anunció que permitirá restricciones a chips de IA. Además, las acciones de mercados emergentes bajaron tras el ataque de EE.UU. a Cuba y las restricciones a chips de IA. El índice EEM cayó un 1,48%. También, Nvidia cae 2,4% tras el anuncio de Trump sobre las restricciones a chips de IA. En las cifras, en la apertura: el S&P 500 baja 0,6 %; la tasa del Tesoro a 10 años está en 5,02 % y baja 1 punto básico y el dólar está en 3.393 pesos y sube 0,3 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Fráncfort por Fin de año; el miércoles 30, minutas de la Fed en Estados Unidos y el miércoles 30, PMI manufacturero oficial en China.",
+  "locucion": "Esto es El mercado hoy. El gobierno de EE.UU. lanzó un ataque contra el programa de drones y misiles de Cuba. Además, las acciones de mercados emergentes cayeron por el ataque estadounidense a Cuba y por las restricciones a chips de inteligencia artificial. También, Nvidia cae 1,6 % tras señales de que se permitirá limitar el acceso de China a chips de inteligencia artificial. En las cifras, en la apertura: el S&P 500 baja 0,6 %; la tasa del Tesoro a 10 años está en 5,02 % y el dólar está en 3.396 pesos y sube 0,4 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Fráncfort por Fin de año; el miércoles 30, minutas de la Fed en Estados Unidos y el miércoles 30, PMI manufacturero oficial en China.",
   "ref": {
    "id": "spy",
-   "chg": -0.576
+   "chg": -0.551
   },
-  "generado": "2026-12-28T14:53:55Z",
+  "generado": "2026-12-28T15:10:24Z",
   "fuentes_rss": [
    "Bloomberg",
    "Bloomberg Línea",
@@ -138,59 +138,59 @@
    "Euronews.com",
    "Expansión",
    "Forbes Colombia",
+   "HolaNews",
    "Incrypted",
    "Investing.com",
    "Univision",
-   "XTB.com",
    "Yahoo"
   ],
-  "seg_audio": 58.4,
-  "seg": 257.7
+  "seg_audio": 54.7,
+  "seg": 411.2
  },
  "us": {
-  "titular": "El presidente Trump anunció un ataque estadounidense contra Cuba",
+  "titular": "El gobierno de EE.UU. anunció ataques contra el programa de drones y misiles de Cuba",
   "puntos": [
    {
     "tema": "Ataque EE.UU. a Cuba",
-    "texto": "El presidente Trump anunció un ataque estadounidense contra Cuba. Bloomberg Línea y Yahoo reportaron el impacto.",
-    "fuente": 38
-   },
-   {
-    "tema": "Mercados emergentes",
-    "texto": "Las acciones de mercados emergentes cayeron debido al ataque de EE.UU. a Cuba y a las restricciones a chips de IA, según Bloomberg Línea.",
-    "fuente": 38
+    "texto": "El gobierno de EE.UU. anunció ataques contra el programa de drones y misiles de Cuba.",
+    "fuente": 33
    },
    {
     "tema": "Futuros de Wall Street",
-    "texto": "Los futuros de Wall Street cayeron antes de la apertura del mercado por el ataque estadounidense contra Cuba, según Yahoo.",
+    "texto": "Los futuros de Wall Street cayeron antes de la apertura del mercado debido al ataque estadounidense contra Cuba.",
     "fuente": 43
+   },
+   {
+    "tema": "Dólar",
+    "texto": "El dólar subió tras el anuncio del ataque de EE.UU. a Cuba, lo que presionó a los activos no estadounidenses.",
+    "fuente": 33
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "El S&P 500 abrió con una caída del 0,48% por el impacto del ataque de EE.UU. a Cuba.",
-    "chg": -0.57
+    "texto": "Cayó 0,55 % por el ataque estadounidense a Cuba y tensiones geopolíticas",
+    "chg": -0.55
    },
    {
     "id": "qqq",
-    "texto": "El Nasdaq 100 abrió con una caída del 0,67% tras el anuncio del ataque estadounidense contra Cuba.",
-    "chg": -1.03
+    "texto": "Bajó 0,88 % por el impacto del ataque de EE.UU. y restricciones a chips de IA",
+    "chg": -0.88
    },
    {
     "id": "dji",
-    "texto": "El Dow Jones abrió con una caída del 0,16% por el impacto geopolítico del ataque de EE.UU. a Cuba.",
-    "chg": -0.29
+    "texto": "Cayó 0,40 % por el clima de incertidumbre tras el ataque a Cuba",
+    "chg": -0.4
    },
    {
     "id": "eem",
-    "texto": "El índice de emergentes (EEM) abrió con una caída del 1,49% debido al ataque de EE.UU. a Cuba y restricciones a chips.",
-    "chg": -1.47
+    "texto": "Cayó 1,29 % por el impacto del ataque estadounidense y restricciones a chips",
+    "chg": -1.29
    },
    {
     "id": "emxc",
-    "texto": "El índice de emergentes sin China (EMXC) abrió con una caída del 1,44% por el ataque de EE.UU. a Cuba y restricciones a chips.",
-    "chg": -1.3
+    "texto": "Cayó 1,13 % por el ataque de EE.UU. a Cuba y presión del dólar",
+    "chg": -1.13
    }
   ],
   "fuentes": [
@@ -202,18 +202,18 @@
     "hora": "28/12 07:00"
    },
    {
-    "n": 38,
+    "n": 33,
+    "medio": "Euronews.com",
+    "titulo": "Wall Street cae y el dólar sube tras ataques de EE.UU. al programa de drones y misiles de Cuba",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOW9Wbmo1aGpOelR3WVA5VXpwSmd3bk01d3lVYWZmZDBDVDdpMzlmS0M0YVBNUFBIN0hRdVBSVWJVQnR3dWtMdDJueGhkcE8zRWNkSFIxZXlwSXBkbEhJYVJiOEM1b2RmdmUwUEFJRFBVTmVHTjYyYm92OHh2SUdTNDdBU0VEd3pmRFNSS0xYZW1wVTYxQ2lpUk80RDRUd0VVZ1ptV2dVRi1OLU45YzZ5dXNrRTFtODViTFRPRjVWbUhqMEk?oc=5",
+    "hora": "28/12 09:46"
+   },
+   {
+    "n": 40,
     "medio": "Bloomberg Línea",
     "titulo": "Acciones de mercados emergentes caen por ataque de EE.UU. a Cuba y restricciones a chips de IA",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd25fX3phZkZydHBMZHBwcVNlWFJBaG41QXpJTkQyZF9ncWNvLS1XU19aT3JNQWVkRlVtX1Vpd0hYMFJLYUVjOWI4MC1rc3N1V2szVXBweTN3TVFWNy03Z2hhajduMWZ0UnFGWG42MnpuQi1FZjVhS1AtdEhnTnFmZGdIVW1mN0I4MU5kLUh1RkxKcjZ6UGtSSVd4dEEybGVnRTFmMUlOUERsazRPaVMtR0VGektDaFdjQTdOZXNWbUlONUhWNEpteFJoeFBDd9IB4gFBVV95cUxNcGZBeWx0R01BdmFRdE8zWm9ONUtnLVloRGRXOTUtcFFIb1I0SlRyWjFNQl9FVjRNX1N5V2RMQy1iZERKbHZCVGxxbE9FWkcwZHloVDgtNGpfelVIcVpNMmlMUzlyc3Rua0JaYVBVUUxFOHI5NEIwcjJaVzJ1MUZHbF9HRXNySks0cTA1eDk2QW40a000Y2JQMWxiVVc3d0xuazlzUzJLdnBEYlBLWHp6TnJCdi1SQms3YUdmeHhscG1pUVp3TVlUVEpCbVZTSTQtVGJ3cGZERmhoYUtOZl9nM0FR?oc=5",
     "hora": "28/12 07:27"
-   },
-   {
-    "n": 12,
-    "medio": "Bloomberg",
-    "titulo": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
-    "hora": "28/12 09:28"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -222,65 +222,65 @@
    {
     "id": "spy",
     "n": "S&P 500",
-    "v": "7.388,34",
-    "c": "−0,57 %",
+    "v": "7.390,27",
+    "c": "−0,55 %",
     "t": ""
    },
    {
     "id": "qqq",
     "n": "Nasdaq 100",
     "v": "",
-    "c": "−1,03 %",
+    "c": "−0,88 %",
     "t": ""
    },
    {
     "id": "dji",
     "n": "Dow Jones",
     "v": "",
-    "c": "−0,29 %",
+    "c": "−0,40 %",
     "t": ""
    },
    {
     "id": "dgs10",
     "n": "Tesoro 10 años",
     "v": "5,02 %",
-    "c": "−1 pb",
+    "c": "−0 pb",
     "t": ""
    },
    {
     "id": "broad",
     "n": "Dólar (DXY)",
     "v": "",
-    "c": "+0,28 %",
+    "c": "+0,35 %",
     "t": ""
    },
    {
     "id": "eurusd",
     "n": "Euro/dólar",
     "v": "",
-    "c": "−0,28 %",
+    "c": "−0,30 %",
     "t": ""
    }
   ],
-  "cifras_txt": "S&P 500 7.388,34 (−0,57 %) · Nasdaq 100 −1,03 % · Dow Jones −0,29 % · Tesoro 10 años 5,02 % (−1 pb) · Dólar (DXY) +0,28 % · Euro/dólar −0,28 %",
+  "cifras_txt": "S&P 500 7.390,27 (−0,55 %) · Nasdaq 100 −0,88 % · Dow Jones −0,40 % · Tesoro 10 años 5,02 % (−0 pb) · Dólar (DXY) +0,35 % · Euro/dólar −0,30 %",
   "parrafos": [
-   "Ataque EE.UU. a Cuba: El presidente Trump anunció un ataque estadounidense contra Cuba. Bloomberg Línea y Yahoo reportaron el impacto.",
-   "Mercados emergentes: Las acciones de mercados emergentes cayeron debido al ataque de EE.UU. a Cuba y a las restricciones a chips de IA, según Bloomberg Línea.",
-   "Futuros de Wall Street: Los futuros de Wall Street cayeron antes de la apertura del mercado por el ataque estadounidense contra Cuba, según Yahoo."
+   "Ataque EE.UU. a Cuba: El gobierno de EE.UU. anunció ataques contra el programa de drones y misiles de Cuba.",
+   "Futuros de Wall Street: Los futuros de Wall Street cayeron antes de la apertura del mercado debido al ataque estadounidense contra Cuba.",
+   "Dólar: El dólar subió tras el anuncio del ataque de EE.UU. a Cuba, lo que presionó a los activos no estadounidenses."
   ],
-  "resumen": "El presidente Trump anunció un ataque estadounidense contra Cuba. Bloomberg Línea y Yahoo reportaron el impacto.",
+  "resumen": "El gobierno de EE.UU. anunció ataques contra el programa de drones y misiles de Cuba.",
   "implicaciones": [],
   "vigilar": [
    "Mar 29 dic, 10:00 a. m. · Confianza del consumidor · Estados Unidos",
    "Mié 30 dic, 2:00 p. m. · Minutas de la Fed · Estados Unidos",
    "Jue 31 dic, 8:30 a. m. · Solicitudes iniciales de subsidio por desempleo · Estados Unidos (esperado 185)"
   ],
-  "locucion": "Esto es El mercado hoy en Estados Unidos. El presidente Trump anunció un ataque estadounidense contra Cuba. Bloomberg Línea y Yahoo reportaron el impacto. Además, las acciones de mercados emergentes cayeron debido al ataque de EE.UU. a Cuba y a las restricciones a chips de IA, según Bloomberg Línea. También, los futuros de Wall Street cayeron antes de la apertura del mercado por el ataque estadounidense contra Cuba, según Yahoo. En las cifras, en la apertura: el S&P 500 baja 0,6 %; el Nasdaq 100 baja 1,0 % y la tasa del Tesoro a 10 años está en 5,02 % y baja 1 punto básico. Atentos a lo que viene: mañana, confianza del consumidor en Estados Unidos; el miércoles 30, minutas de la Fed en Estados Unidos y el jueves 31, solicitudes iniciales de subsidio por desempleo en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy en Estados Unidos. El gobierno de EE.UU. anunció ataques contra el programa de drones y misiles de Cuba. Además, los futuros de Wall Street cayeron antes de la apertura del mercado debido al ataque estadounidense contra Cuba. También, el dólar subió tras el anuncio del ataque de EE.UU. a Cuba, lo que presionó a los activos no estadounidenses. En las cifras, en la apertura: el S&P 500 baja 0,6 %; el Nasdaq 100 baja 0,9 % y la tasa del Tesoro a 10 años está en 5,02 %. Atentos a lo que viene: mañana, confianza del consumidor en Estados Unidos; el miércoles 30, minutas de la Fed en Estados Unidos y el jueves 31, solicitudes iniciales de subsidio por desempleo en Estados Unidos.",
   "ref": {
    "id": "spy",
-   "chg": -0.573
+   "chg": -0.547
   },
-  "generado": "2026-12-28T14:59:23Z",
+  "generado": "2026-12-28T15:10:28Z",
   "fuentes_rss": [
    "Bloomberg",
    "Bloomberg Línea",
@@ -290,61 +290,66 @@
    "Euronews.com",
    "Expansión",
    "Forbes Colombia",
+   "HolaNews",
    "Incrypted",
    "Investing.com",
    "Nasdaq",
    "Reuters",
    "Univision",
    "WSJ",
-   "XTB.com",
    "Yahoo"
   ],
-  "seg_audio": 53.9,
-  "seg": 603.0
+  "seg_audio": 48.4,
+  "seg": 421.4
  },
  "eu": {
-  "titular": "El presidente Trump anunció un ataque contra Cuba",
+  "titular": "Las bolsas europeas abrieron con alzas parciales, con el Euro Stoxx 50 subiendo 0,34% en la apertura",
   "puntos": [
    {
-    "tema": "Ataque de EE.UU. a Cuba",
-    "texto": "El presidente Trump anunció un ataque contra Cuba.",
-    "fuente": 34
+    "tema": "Bolsas europeas",
+    "texto": "Las bolsas europeas abrieron con alzas parciales, con el Euro Stoxx 50 subiendo 0,34% en la apertura, mientras que el sector energético compensaba las pérdidas del sector tecnológico.",
+    "fuente": 72
    },
    {
-    "tema": "Euro Stoxx 50",
-    "texto": "El Euro Stoxx 50 subió 0,27% en apertura, impulsado por el sector energético y la caída del tecnológico.",
-    "fuente": 72
+    "tema": "Bonos europeos",
+    "texto": "Los rendimientos de los bonos de la zona euro subieron tras los ataques de EE.UU. en Cuba, según informó MarketScreener España.",
+    "fuente": 74
    }
   ],
   "porque": [
    {
     "id": "ezu",
-    "texto": "Subió por alza del sector energético y caída del tecnológico",
-    "chg": 0.27
+    "texto": "por el alza del sector energético y la caída del tecnológico",
+    "chg": 0.34
    },
    {
     "id": "eem",
-    "texto": "Cayó por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -1.52
+    "texto": "por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
+    "chg": -1.28
+   },
+   {
+    "id": "dgs10",
+    "texto": "por el aumento de la demanda por bonos europeos tras el conflicto",
+    "chg": -0.0
+   },
+   {
+    "id": "eurusd",
+    "texto": "por el alza del dólar tras los ataques estadounidenses",
+    "chg": -0.3
    },
    {
     "id": "brent",
-    "texto": "Subió por alza en precios del petróleo tras tensiones geopolíticas",
-    "chg": 0.12
-   },
-   {
-    "id": "usdcop",
-    "texto": "Subió por alza del dólar frente al peso colombiano",
-    "chg": 0.32
+    "texto": "por la incertidumbre global tras el conflicto",
+    "chg": -0.11
    }
   ],
   "fuentes": [
    {
-    "n": 34,
-    "medio": "Yahoo",
-    "titulo": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del lunes tras el anuncio de Trump de un ataque estadounidense contra Cuba.",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzh2M19kd0x0U3llaVZ0aWY1RWRfbVlDTk9oZzdyUDIzQmNMX0tMRW9ObmlqYTYycUtiSnZIQzdWTWhwYmFVOE9GOUE1ak9aMkNoeTZRWFYxUmRING50M3NtRnF1WEJzMUlFcnRLOElIeHN5X3ZmVnljcHBPWmMtTUpGVGVoWU1OLUVfNjZBRFVNSU0?oc=5",
-    "hora": "28/12 08:23"
+    "n": 33,
+    "medio": "Euronews.com",
+    "titulo": "Wall Street cae y el dólar sube tras ataques de EE.UU. al programa de drones y misiles de Cuba",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOW9Wbmo1aGpOelR3WVA5VXpwSmd3bk01d3lVYWZmZDBDVDdpMzlmS0M0YVBNUFBIN0hRdVBSVWJVQnR3dWtMdDJueGhkcE8zRWNkSFIxZXlwSXBkbEhJYVJiOEM1b2RmdmUwUEFJRFBVTmVHTjYyYm92OHh2SUdTNDdBU0VEd3pmRFNSS0xYZW1wVTYxQ2lpUk80RDRUd0VVZ1ptV2dVRi1OLU45YzZ5dXNrRTFtODViTFRPRjVWbUhqMEk?oc=5",
+    "hora": "28/12 09:46"
    },
    {
     "n": 74,
@@ -354,7 +359,7 @@
     "hora": "28/12 06:15"
    },
    {
-    "n": 38,
+    "n": 40,
     "medio": "Bloomberg Línea",
     "titulo": "Acciones de mercados emergentes caen por ataque de EE.UU. a Cuba y restricciones a chips de IA",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd25fX3phZkZydHBMZHBwcVNlWFJBaG41QXpJTkQyZF9ncWNvLS1XU19aT3JNQWVkRlVtX1Vpd0hYMFJLYUVjOWI4MC1rc3N1V2szVXBweTN3TVFWNy03Z2hhajduMWZ0UnFGWG42MnpuQi1FZjVhS1AtdEhnTnFmZGdIVW1mN0I4MU5kLUh1RkxKcjZ6UGtSSVd4dEEybGVnRTFmMUlOUERsazRPaVMtR0VGektDaFdjQTdOZXNWbUlONUhWNEpteFJoeFBDd9IB4gFBVV95cUxNcGZBeWx0R01BdmFRdE8zWm9ONUtnLVloRGRXOTUtcFFIb1I0SlRyWjFNQl9FVjRNX1N5V2RMQy1iZERKbHZCVGxxbE9FWkcwZHloVDgtNGpfelVIcVpNMmlMUzlyc3Rua0JaYVBVUUxFOHI5NEIwcjJaVzJ1MUZHbF9HRXNySks0cTA1eDk2QW40a000Y2JQMWxiVVc3d0xuazlzUzJLdnBEYlBLWHp6TnJCdi1SQms3YUdmeHhscG1pUVp3TVlUVEpCbVZTSTQtVGJ3cGZERmhoYUtOZl9nM0FR?oc=5",
@@ -375,37 +380,37 @@
     "id": "ezu",
     "n": "Euro Stoxx 50",
     "v": "",
-    "c": "+0,27 %",
+    "c": "+0,34 %",
     "t": ""
    },
    {
     "id": "eurusd",
     "n": "Euro/dólar",
     "v": "",
-    "c": "−0,28 %",
+    "c": "−0,30 %",
     "t": ""
    },
    {
     "id": "gbpusd",
     "n": "Libra/dólar",
     "v": "",
-    "c": "−0,15 %",
+    "c": "−0,14 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "+0,12 %",
+    "c": "−0,11 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Euro Stoxx 50 +0,27 % · Euro/dólar −0,28 % · Libra/dólar −0,15 % · Brent +0,12 %",
+  "cifras_txt": "Euro Stoxx 50 +0,34 % · Euro/dólar −0,30 % · Libra/dólar −0,14 % · Brent −0,11 %",
   "parrafos": [
-   "Ataque de EE.UU. a Cuba: El presidente Trump anunció un ataque contra Cuba.",
-   "Euro Stoxx 50: El Euro Stoxx 50 subió 0,27% en apertura, impulsado por el sector energético y la caída del tecnológico."
+   "Bolsas europeas: Las bolsas europeas abrieron con alzas parciales, con el Euro Stoxx 50 subiendo 0,34% en la apertura, mientras que el sector energético compensaba las pérdidas del sector tecnológico.",
+   "Bonos europeos: Los rendimientos de los bonos de la zona euro subieron tras los ataques de EE.UU. en Cuba, según informó MarketScreener España."
   ],
-  "resumen": "El presidente Trump anunció un ataque contra Cuba.",
+  "resumen": "Las bolsas europeas abrieron con alzas parciales, con el Euro Stoxx 50 subiendo 0,34% en la apertura, mientras que el sector energético compensaba las pérdidas del sector tecnológico.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Fin de año (Bolsa de Fráncfort cerrada)",
@@ -413,12 +418,12 @@
    "Lun 4 ene, 3:15 a. m. · España · PMI manufacturero",
    "Lun 4 ene, 3:45 a. m. · Italia · PMI manufacturero"
   ],
-  "locucion": "Esto es El mercado hoy en la zona euro. El presidente Trump anunció un ataque contra Cuba. Además, el Euro Stoxx 50 subió 0,27% en apertura, impulsado por el sector energético y la caída del tecnológico. En las cifras, en Europa: el Euro Stoxx 50 sube 0,3 %. Atentos a lo que viene: el jueves 31 cierra Fráncfort por Fin de año; el miércoles 30, inflación anual preliminar en España; el lunes 4, PMI manufacturero en España y el lunes 4, PMI manufacturero en Italia.",
+  "locucion": "Esto es El mercado hoy en la zona euro. Las bolsas europeas abrieron con alzas parciales, con el Euro Stoxx 50 subiendo 0,34% en la apertura, mientras que el sector energético compensaba las pérdidas del sector tecnológico. Además, los rendimientos de los bonos de la zona euro subieron tras los ataques de EE.UU. en Cuba, según informó MarketScreener España. En las cifras, en Europa: el Euro Stoxx 50 sube 0,3 %. Atentos a lo que viene: el jueves 31 cierra Fráncfort por Fin de año; el miércoles 30, inflación anual preliminar en España; el lunes 4, PMI manufacturero en España y el lunes 4, PMI manufacturero en Italia.",
   "ref": {
    "id": "ezu",
-   "chg": 0.268
+   "chg": 0.342
   },
-  "generado": "2026-12-28T14:56:45Z",
+  "generado": "2026-12-28T15:10:48Z",
   "fuentes_rss": [
    "Bloomberg",
    "Bloomberg Línea",
@@ -441,6 +446,7 @@
    "Forbes Colombia",
    "Forex.com",
    "Geo News",
+   "HolaNews",
    "Howl.Link",
    "Incrypted",
    "Investing.com",
@@ -450,71 +456,77 @@
    "Negocios.com",
    "TradingView",
    "Univision",
-   "XTB.com",
    "Yahoo",
    "Yahoo Finanzas",
    "investingLive",
    "marketscreener.com",
    "وكالة سبأ"
   ],
-  "seg_audio": 33.5,
-  "seg": 412.2
+  "seg_audio": 42.9,
+  "seg": 429.9
  },
  "cn": {
-  "titular": "El índice MCHI de China cerró en 46,67, con una caída del 1,96% en la apertura",
+  "titular": "El yuan cayó 0,01% frente al dólar",
   "puntos": [
    {
-    "tema": "Acciones chinas",
-    "texto": "El índice MCHI de China cerró en 46,67, con una caída del 1,96% en la apertura. Moomoo reportó que una empresa educativa cayó por debajo de 1 yuan.",
-    "fuente": 91
+    "tema": "Yuan chino",
+    "texto": "El yuan cayó 0,01% frente al dólar, mientras que una empresa china de educación reportó que su precio cerró por debajo de 1 yuan, lo que pone en riesgo su delisting.",
+    "fuente": 90
    },
    {
-    "tema": "Yuan",
-    "texto": "El dólar/yuan se mantuvo en 6,67, con una caída mínima del 0,01%, mientras que el dólar/peso colombiano subió un 0,83% en la apertura.",
-    "fuente": 0
+    "tema": "Economía china",
+    "texto": "El economista italiano señaló que las narrativas occidentales sobre la economía china ignoran su resiliencia y transformación, mientras que un medio local destacó que la economía china entra a 2027 con consumidores que no gastan.",
+    "fuente": 84
    }
   ],
   "porque": [
    {
     "id": "mchi",
-    "texto": "Caida por tensiones geopoliticas y economia china",
-    "chg": -1.96
+    "texto": "Cáida en acciones chinas por el ataque de EE.UU. a Cuba y tensiones geopolíticas",
+    "chg": -2.0
    },
    {
     "id": "spy",
-    "texto": "Baja por ataque EE.UU. a Cuba y tensiones",
-    "chg": -0.59
+    "texto": "Bajada en el S&P 500 por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
+    "chg": -0.56
    },
    {
     "id": "qqq",
-    "texto": "Baja por ataque EE.UU. a Cuba y tensiones",
-    "chg": -1.03
+    "texto": "Caída en Nasdaq por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
+    "chg": -0.88
    },
    {
     "id": "eem",
-    "texto": "Baja por ataque EE.UU. a Cuba y tensiones",
-    "chg": -1.44
+    "texto": "Bajada en emergentes por el ataque de EE.UU. a Cuba y restricciones a chips de IA",
+    "chg": -1.23
    },
    {
-    "id": "ewj",
-    "texto": "Baja por ataque EE.UU. a Cuba y tensiones",
-    "chg": -0.49
+    "id": "usdcny",
+    "texto": "Pérdida del yuan frente al dólar por el ataque de EE.UU. a Cuba y tensiones geopolíticas",
+    "chg": -0.01
    }
   ],
   "fuentes": [
    {
-    "n": 34,
-    "medio": "Yahoo",
-    "titulo": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del lunes tras el anuncio de Trump de un ataque estadounidense contra Cuba.",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzh2M19kd0x0U3llaVZ0aWY1RWRfbVlDTk9oZzdyUDIzQmNMX0tMRW9ObmlqYTYycUtiSnZIQzdWTWhwYmFVOE9GOUE1ak9aMkNoeTZRWFYxUmRING50M3NtRnF1WEJzMUlFcnRLOElIeHN5X3ZmVnljcHBPWmMtTUpGVGVoWU1OLUVfNjZBRFVNSU0?oc=5",
-    "hora": "28/12 08:23"
+    "n": 42,
+    "medio": "El Tiempo Latino",
+    "titulo": "Ataque de EE.UU. a Cuba y ley de chips: Nasdaq cae cerca de 0.7%, S&P 500 cede 0.4% y Dow Jones retrocede más de 80 puntos en la apertura",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMFltcUhxSmEyelBXQ2Y4Y091NG5jUHQ5eHduT1RoZTdSc2xfdU1IWlNuNHVoS3dUOFo3UmxTLVJxc2F1NFRWMGZubmREZURtekJxeTFWWGZqa2hmYzhYR20zams4cnpadkF6UERhZDgwQThJTkU0MTdiM1NJXzJBWDhaZlAyQk5kUFhtMVp6TXJndnJUaGt4Z01PYmZzYXNmcjVpeHBpa25vRVFBWkpqbElWV29hMl9NRk1HMGdTWG9UekljZ0I5VURJZW13MkZxLU1sVmp0ZXl3TjEwSXNYcTVWeENsT2JJN2xtemNzdkxoM3IxemJwblBHV29PV3hzeFFXV1k0aG1ocnRJ?oc=5",
+    "hora": "28/12 09:50"
    },
    {
-    "n": 91,
+    "n": 90,
     "medio": "Moomoo",
     "titulo": "Closing price falls below 1 yuan for the first time! RMB 5.6 billion education stock flags delisting risk | Post-market announcement roundup",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWY0UktKWlFxaU8zM2RxNE9xb0JJRmVRNzRqNmRSbVVNLXJ3ZkZtX2Jpb3BKZldITVF6bi1aam0zN21jYWRXOEk3cm1iWkNFUzhfS2lNZmZpWUJWaG13QmdxazhpQUNWc3pJT28yaDBhbjROYVpsRkdNcC1HTlk3ZFlaVGJQVVVQd0Nya3RPMVV3WElMd21RcU44OA?oc=5",
     "hora": "28/12 07:12"
+   },
+   {
+    "n": 84,
+    "medio": "Global Times",
+    "titulo": "Western narratives about China’s economy overlook its resilience and transformation: Italian economist",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JQnlLUE1lRU5kcHU1WGdsclRpQk15OENBQjRJcGpXZGVtOXh6WUpxam9WakdXQkZhWFZYaVVkcGxCNHZpZG8wcWVCNkF1em1lM0huaWpaNWpsY0JsQ2hsZ1lR?oc=5",
+    "hora": "28/12 08:50"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -524,7 +536,7 @@
     "id": "mchi",
     "n": "China (MCHI)",
     "v": "",
-    "c": "−1,96 %",
+    "c": "−2,00 %",
     "t": ""
    },
    {
@@ -538,28 +550,28 @@
     "id": "copper",
     "n": "Cobre",
     "v": "",
-    "c": "−1,17 %",
+    "c": "−1,13 %",
     "t": ""
    }
   ],
-  "cifras_txt": "China (MCHI) −1,96 % · Dólar/yuan −0,01 % · Cobre −1,17 %",
+  "cifras_txt": "China (MCHI) −2,00 % · Dólar/yuan −0,01 % · Cobre −1,13 %",
   "parrafos": [
-   "Acciones chinas: El índice MCHI de China cerró en 46,67, con una caída del 1,96% en la apertura. Moomoo reportó que una empresa educativa cayó por debajo de 1 yuan.",
-   "Yuan: El dólar/yuan se mantuvo en 6,67, con una caída mínima del 0,01%, mientras que el dólar/peso colombiano subió un 0,83% en la apertura."
+   "Yuan chino: El yuan cayó 0,01% frente al dólar, mientras que una empresa china de educación reportó que su precio cerró por debajo de 1 yuan, lo que pone en riesgo su delisting.",
+   "Economía china: El economista italiano señaló que las narrativas occidentales sobre la economía china ignoran su resiliencia y transformación, mientras que un medio local destacó que la economía china entra a 2027 con consumidores que no gastan."
   ],
-  "resumen": "El índice MCHI de China cerró en 46,67, con una caída del 1,96% en la apertura. Moomoo reportó que una empresa educativa cayó por debajo de 1 yuan.",
+  "resumen": "El yuan cayó 0,01% frente al dólar, mientras que una empresa china de educación reportó que su precio cerró por debajo de 1 yuan, lo que pone en riesgo su delisting.",
   "implicaciones": [],
   "vigilar": [
    "Mié 30 dic, 8:30 p. m. · PMI manufacturero oficial (NBS) · China (esperado 49.5)",
    "Mié 30 dic, 8:30 p. m. · PMI no manufacturero oficial (NBS) · China (esperado 49.7)",
    "Dom 3 ene, 8:45 p. m. · PMI manufacturero · China"
   ],
-  "locucion": "Esto es El mercado hoy en China. El índice MCHI de China cerró en 46,67, con una caída del 1,96% en la apertura. Moomoo reportó que una empresa educativa cayó por debajo de 1 yuan. Además, el dólar/yuan se mantuvo en 6,67, con una caída mínima del 0,01%, mientras que el dólar/peso colombiano subió un 0,83% en la apertura. En las cifras, al cierre en Asia: las acciones chinas bajan 2,0 %. Atentos a lo que viene: el miércoles 30, PMI manufacturero oficial en China; el miércoles 30, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
+  "locucion": "Esto es El mercado hoy en China. El yuan cayó 0,01% frente al dólar, mientras que una empresa china de educación reportó que su precio cerró por debajo de 1 yuan, lo que pone en riesgo su delisting. Además, el economista italiano señaló que las narrativas occidentales sobre la economía china ignoran su resiliencia y transformación, mientras que un medio local destacó que la economía china entra a 2027 con consumidores que no gastan. En las cifras, al cierre en Asia: las acciones chinas bajan 2,0 %. Atentos a lo que viene: el miércoles 30, PMI manufacturero oficial en China; el miércoles 30, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
   "ref": {
    "id": "mchi",
-   "chg": -1.964
+   "chg": -1.996
   },
-  "generado": "2026-12-28T14:59:06Z",
+  "generado": "2026-12-28T15:13:47Z",
   "fuentes_rss": [
    "Al Jazeera",
    "Bloomberg",
@@ -570,6 +582,7 @@
    "DW.com",
    "Dealroom",
    "EL PAÍS",
+   "El Tiempo Latino",
    "Euronews.com",
    "Expansión",
    "Forbes Colombia",
@@ -585,68 +598,76 @@
    "XTB.com",
    "Yahoo"
   ],
-  "seg_audio": 42.9,
-  "seg": 596.4
+  "seg_audio": 44.3,
+  "seg": 611.0
  },
  "em": {
-  "titular": "EE.UU. anunció restricciones a exportaciones de chips a China",
+  "titular": "Ataque a Cuba; restricciones a chips; bolsas emergentes caen; dólar sube",
   "puntos": [
    {
-    "tema": "Restricciones a chips",
-    "texto": "EE.UU. anunció restricciones a exportaciones de chips a China, lo que afectó a empresas como SK Hynix y Samsung.",
-    "fuente": 94
+    "tema": "Restricciones a exportaciones de chips",
+    "texto": "EE.UU. impuso restricciones a exportaciones de chips a China, lo que afectó a las bolsas de Corea y Taiwán, que cayeron más del 1,9% y 0,9%, respectivamente.",
+    "fuente": 106
+   },
+   {
+    "tema": "Bolsas emergentes sin China",
+    "texto": "El índice EMXC, que representa a mercados emergentes sin China, cayó un 1,12% en la apertura, presionado por el impacto del ataque a Cuba y las restricciones a chips.",
+    "fuente": 108
+   },
+   {
+    "tema": "Acciones de empresas tecnológicas",
+    "texto": "SK Hynix bajó un 3,7%, Samsung un 2,7% y MediaTek un 1,1%, afectadas por las restricciones a chips de EE.UU.",
+    "fuente": 0
    }
   ],
   "porque": [
    {
     "id": "emxc",
-    "texto": "Bolsas emergentes sin China caen 1,30% por el ataque a Cuba y restricciones a chips",
-    "chg": -1.3
+    "texto": "Cayó 1,12% por ataque a Cuba y restricciones a chips",
+    "chg": -1.12
    },
    {
     "id": "ewt",
-    "texto": "Taiwán cae 1,38% por restricciones a chips y caída del sector tecnológico",
-    "chg": -1.38
+    "texto": "Cayó 0,90% por restricciones a chips de EE.UU.",
+    "chg": -0.9
    },
    {
     "id": "ewy",
-    "texto": "Corea cae 2,37% por restricciones a chips y presión del dólar",
-    "chg": -2.37
+    "texto": "Cayó 1,97% por restricciones a chips de EE.UU.",
+    "chg": -1.97
    },
    {
-    "id": "btc",
-    "texto": "Bitcoin cae 1,45% por caída de bolsas asiáticas y tensiones geopolíticas",
-    "chg": -1.45
+    "id": "spy",
+    "texto": "Cayó 0,56% por tensiones geopolíticas y restricciones a chips",
+    "chg": -0.56
+   },
+   {
+    "id": "dji",
+    "texto": "Cayó 0,43% por tensiones geopolíticas y restricciones a chips",
+    "chg": -0.43
    }
   ],
   "fuentes": [
    {
-    "n": 93,
+    "n": 43,
     "medio": "Yahoo",
-    "titulo": "Ataque a Cuba y restricciones a chips hunden bolsas de mercados emergentes",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXN0SkpRaHFNY3F2MC04MWFlMFRiTXBDM3VhSkM5djFtVTBBSThvQ1NaVnFPWUZHNXU0SWNSMDBvdEc1ZVZNM2hmZFdWZm9ERDJTUXVnYVdhMm12NEt3bXRMNFJqVFRJYVA5ZzhtQnd0Z3l5dDk3UjJ2d3lzMmRtM0I1ejNTTWphQllGb1NxU3djMTBCRGc?oc=5",
-    "hora": "28/12 07:06"
+    "titulo": "Los futuros de Wall Street cayeron el lunes antes de la apertura del mercado, mientras el ataque estadounidense contra Cuba avivaba las tensiones geopolíticas.",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3E1Y21xRHppSlkyeVQ0eWtRQ2Ruc0ladTJ1SkV1VUhhcUdEODNwTUtQZm9UTVRwUGlERkNtYV9ucEs1cjBTT1IxaHIteW1yTjl3MWgtYVU3d0FUc2hiSGF5bnhESDFaYjRlLXlTald3NEhSb3dWZXZBRFgxdHdwbXVSdjJha2ZkUHhVRmJpUQ?oc=5",
+    "hora": "28/12 07:00"
    },
    {
-    "n": 27,
-    "medio": "Investing.com",
-    "titulo": "Wall St opens lower as China chips bill, Cuba strikes weigh",
-    "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-china-chips-bill-cuba-strikes-weigh-5104739",
-    "hora": ""
-   },
-   {
-    "n": 94,
+    "n": 106,
     "medio": "Bloomberg Línea",
     "titulo": "Bolsas asiáticas caen por restricciones de EE.UU. a exportaciones de chips a China y golpean futuros de Wall Street",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVA2V2dzb0NWX241bUhPV1lBcHhTUGxJR1dPXzRCTXhKMnMwUkp5OHM2Y0xKaFc0emJrMDA5RDhwVUtrMnVLOGdxTC1oVnNuMTRfRTV5YThiUUlBNlk2STA4WnZtclJqTWxyZGpKV2JrUXRkTU9TRUE1d1FnWWN0YzNZQ213S3RGdC1BaGhPRXBpekh5akFnMFNYallpOF9BVjA3VVFvcE1BMjFER3BsaUU0SXZ5ZTdTS1NycjB30gHSAUFVX3lxTE5PQTB5QUZRWktMRnFfeVRlSGZmNnQtaWRad1QwRkwzOTlqU2lUaVgtaC1rQUFtR2VJc0hJdVltT0pYWEoya1lCYmxXdWJFSFZ3ODVKV0sxWU1TRy13N1hTUVRzUi1hWFFuUDZTbEkwcU0tT1dpc2IxSkl2WkwyOV9HWWhRcU5WQkxTbWtuZFdRUks4WXN2aUk1WjlaSHQwSzBOSkdkZ1N2Slh3eUpMT0JsZDR2Sk1BVndOWmZOczRJT1UweUdRYTQ3V0FTVy0yYlZCdw?oc=5",
     "hora": "28/12 02:11"
    },
    {
-    "n": 95,
-    "medio": "Bloomberg Línea",
-    "titulo": "El bitcoin cae junto con las bolsas asiáticas ante restricciones de EE.UU. a exportaciones de chips a China",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOTEwZy1sUVZwOFdFa3NhVFlON1pCWUhoQWgwRFByQzQxUFA5SWt4bVJDWWhncnMzVVlaaFl0a2tzZGtGQWlzZGxEQUppcDN3ZC1zcTJFRVpDLWxCLV92eXRna3R4dTdlbVEyQ2JmOWx0SUFtOU5GUExLZkx6d095djJYSV83ODRvY2hfQ3lCcFZtb1MzckxaejR2R0Jid0VLdExjajRUUl9PbXVmYUF2bmpVVEszLUtGNFFDS0kxVHM3dW42bFRDSENhcHhreUpxdlBXTFRoM2VQbUI10gHwAUFVX3lxTE5RMEt4VmR1LWNVdUYwVExmQkJBSGU1Tkdvb3hxQ0kxZzBGdkNweVB6V3ZXSTUxWDkyMWZRVVBqMTctcXBjX3JQRFUyNUlPcW5nRFVGaXE2T0lYZXpEMzFiNUFRcENDMFhobE8zMHdTa1ZrT2ZoZThLamlma3lPcEhGcThYckRsTEt3MGlGTWR6b2F4YUwtSTVtUWNRX1JpYmF0aEZOWElfT1pySE5oenVCS0FhdDNON3NTWUYxNDBXMjB5T0ZPUFRqR2RkVVdoYmtQa3RFYVM3RlMtZVB1aGNrQW1qWmVnQk85SElKWVNLMQ?oc=5",
-    "hora": "28/12 03:45"
+    "n": 108,
+    "medio": "Gestión",
+    "titulo": "Mercados e indicadores – Hoy lunes 28 de diciembre",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUxUMFZ3cUpaQkhHMmZRLVVhZHFDdkllcHpNeVY2ZGxlbHN1cFZYUUhxSW5jTVk5RGk1azlzTmMyN3VpZTVMYVRBOVdPbW5FS25yVGVOM2dOdzBzT1ZVekpMNEo5WWxLV0tuZS1VT1Iyb3VHTGxUa0VFcVVVdkpXblNnek8yTjVVTHc5c05USGhrVmRFQ2hkZkh0bw?oc=5",
+    "hora": "28/12 05:30"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -656,56 +677,65 @@
     "id": "emxc",
     "n": "EM sin China",
     "v": "",
-    "c": "−1,30 %",
+    "c": "−1,12 %",
     "t": ""
    },
    {
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "−0,40 %",
+    "c": "−0,37 %",
     "t": ""
    },
    {
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,15 %",
+    "c": "+0,23 %",
     "t": ""
    },
    {
     "id": "usdbrl",
     "n": "Dólar/real",
     "v": "",
-    "c": "+0,69 %",
+    "c": "+0,48 %",
     "t": ""
    }
   ],
-  "cifras_txt": "EM sin China −1,30 % · Latam (ILF) −0,40 % · Dólar/peso mexicano +0,15 % · Dólar/real +0,69 %",
+  "cifras_txt": "EM sin China −1,12 % · Latam (ILF) −0,37 % · Dólar/peso mexicano +0,23 % · Dólar/real +0,48 %",
   "parrafos": [
-   "Restricciones a chips: EE.UU. anunció restricciones a exportaciones de chips a China, lo que afectó a empresas como SK Hynix y Samsung."
+   "Restricciones a exportaciones de chips: EE.UU. impuso restricciones a exportaciones de chips a China, lo que afectó a las bolsas de Corea y Taiwán, que cayeron más del 1,9% y 0,9%, respectivamente.",
+   "Bolsas emergentes sin China: El índice EMXC, que representa a mercados emergentes sin China, cayó un 1,12% en la apertura, presionado por el impacto del ataque a Cuba y las restricciones a chips.",
+   "Acciones de empresas tecnológicas: SK Hynix bajó un 3,7%, Samsung un 2,7% y MediaTek un 1,1%, afectadas por las restricciones a chips de EE.UU."
   ],
-  "resumen": "EE.UU. anunció restricciones a exportaciones de chips a China, lo que afectó a empresas como SK Hynix y Samsung.",
+  "resumen": "EE.UU. impuso restricciones a exportaciones de chips a China, lo que afectó a las bolsas de Corea y Taiwán, que cayeron más del 1,9% y 0,9%, respectivamente.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Último día hábil del año (B3 de Brasil cerrada)",
    "Lun 4 ene, 2:00 a. m. · Turquía · Inflación (mensual y anual) (esperado 0.7%)",
    "Lun 4 ene, 2:00 a. m. · Turquía · Precios al productor (mensual y anual)"
   ],
-  "locucion": "Esto es El mercado hoy en los emergentes. EE.UU. anunció restricciones a exportaciones de chips a China, lo que afectó a empresas como SK Hynix y Samsung. En las cifras, en la apertura: los emergentes sin China bajan 1,3 % y las acciones latinoamericanas bajan 0,4 %. Atentos a lo que viene: el jueves 31 cierra Brasil por Último día hábil del año; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
+  "locucion": "Esto es El mercado hoy en los emergentes. EE.UU. impuso restricciones a exportaciones de chips a China, lo que afectó a las bolsas de Corea y Taiwán, que cayeron más del 1,9% y 0,9%, respectivamente. Además, el índice EMXC, que representa a mercados emergentes sin China, cayó un 1,12% en la apertura, presionado por el impacto del ataque a Cuba y las restricciones a chips. También, SK Hynix bajó un 3,7%, Samsung un 2,7% y MediaTek un 1,1%, afectadas por las restricciones a chips de EE.UU. En las cifras, en la apertura: los emergentes sin China bajan 1,1 % y las acciones latinoamericanas bajan 0,4 %. Atentos a lo que viene: el jueves 31 cierra Brasil por Último día hábil del año; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
   "ref": {
    "id": "emxc",
-   "chg": -1.3
+   "chg": -1.119
   },
-  "generado": "2026-12-28T14:56:24Z",
+  "generado": "2026-12-28T15:09:52Z",
   "fuentes_rss": [
    "BigGo Finance",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
+   "DW.com",
+   "EL PAÍS",
+   "Euronews.com",
+   "Expansión",
    "Finect",
+   "Forbes Colombia",
    "Gestión",
+   "HolaNews",
+   "Incrypted",
    "Investing.com",
    "Nasdaq",
    "Seeking Alpha",
@@ -713,82 +743,76 @@
    "The Killeen Daily Herald",
    "The Korea Herald",
    "The Times of India",
+   "Univision",
    "Yahoo",
    "Yahoo Finance",
    "www.marketscreener.com"
   ],
-  "seg_audio": 31.9,
-  "seg": 402.2
+  "seg_audio": 57.9,
+  "seg": 411.9
  },
  "latam": {
-  "titular": "El presidente de Estados Unidos, Donald Trump, anunció un ataque contra Cuba",
+  "titular": "El peso mexicano se deprecia frente al dólar, con un tipo de cambio de 19,89 del mercado",
   "puntos": [
    {
-    "tema": "Ataque de Trump a Cuba",
-    "texto": "El presidente de Estados Unidos, Donald Trump, anunció un ataque contra Cuba. El peso mexicano perdió terreno frente al dólar.",
-    "fuente": 87
+    "tema": "Peso mexicano",
+    "texto": "El peso mexicano se deprecia frente al dólar, con un tipo de cambio de 19,89 del mercado. El peso perdió terreno tras el anuncio del ataque estadounidense contra Cuba.",
+    "fuente": 109
    },
    {
-    "tema": "Peso mexicano",
-    "texto": "El peso mexicano se deprecia alrededor de 0,10% en la apertura del mercado asiático, mientras el dólar se mantiene cerca de los 20 pesos.",
-    "fuente": 89
+    "tema": "Banorte",
+    "texto": "Banorte sube 0,9% en la apertura del mercado.",
+    "fuente": 0
    }
   ],
   "porque": [
    {
     "id": "ilf",
-    "texto": "Índice de mercados emergentes latinoamericanos cae 0.42% por el impacto del ataque de EE.UU.",
-    "chg": -0.42
+    "texto": "Índice de acciones latinoamericanas cayó 0,35% tras el ataque de EE.UU. a Cuba",
+    "chg": -0.35
    },
    {
     "id": "emxc",
-    "texto": "Índice de mercados emergentes sin China cae 1.32% por el impacto del ataque de EE.UU.",
-    "chg": -1.32
-   },
-   {
-    "id": "eem",
-    "texto": "Índice de mercados emergentes cae 1.44% por el impacto del ataque de EE.UU.",
-    "chg": -1.44
+    "texto": "Índice de emergentes sin China bajó 1,13% por el conflicto geopolítico",
+    "chg": -1.13
    },
    {
     "id": "usdmxn",
-    "texto": "Dólar/peso mexicano sube 0.15% por la depreciación del peso tras el anuncio del ataque de EE.UU.",
-    "chg": 0.15
+    "texto": "Dólar/peso mexicano subió 0,23% tras el anuncio del ataque estadounidense",
+    "chg": 0.23
+   },
+   {
+    "id": "eem",
+    "texto": "Índice de mercados emergentes cayó 1,29% por el conflicto y restricciones a chips",
+    "chg": -1.29
    },
    {
     "id": "usdbrl",
-    "texto": "Dólar/real brasileño sube 0.67% por la depreciación del peso mexicano y el impacto del ataque de EE.UU.",
-    "chg": 0.67
+    "texto": "Dólar/real brasileño subió 0,47% ante la volatilidad global",
+    "chg": 0.47
    }
   ],
   "fuentes": [
    {
-    "n": 87,
+    "n": 111,
     "medio": "El Financiero",
     "titulo": "Ataque de Donald Trump a Cuba deprecia al peso mexicano y ‘tira’ Wall Street: Así reaccionaron los mercados",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajN0bGJYbXpreTdpdzZ3eXE2SkNuXzRxTGRlb0lXTEl4SGRSVERYaEttNlhtdEJMOHoxSGE1a1VMMFFhQ1NTRVcxbkxOMjI1NndCOU9EalFnczVJeTVtbnZaRkxXWi14Mmt0V3JSbm1WTXRHTllGMm84UG5obXlOWDZSMXpCb3BsSm5YaEpkVEMwUll5aG8weEppZkhORnpzUXdXN2J5LTZ6d3lGWG1Gd2NfaTdMN1lFNDNWMnM0VGNDQ2doZkh5MXpvaw?oc=5",
     "hora": "28/12 03:21"
    },
    {
-    "n": 38,
+    "n": 109,
+    "medio": "EL CEO",
+    "titulo": "Peso mexicano pierde terreno frente al dólar tras ataque de Estados Unidos contra Cuba",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50V1RJNFZIUEZpTW5mVG9IaFBsd1JYTXhUc3RVaVd3RVZ1MXhubVFjZlR4TV9WQnlzWlNNNVgtOENYeHRNdnhMYl83QjJVUHF3V05abm5qMzhmNnRqTHJHUHlkMUlkMXRDek43N0hIb1U0VVY2LV94N3dyWXU?oc=5",
+    "hora": "28/12 08:57"
+   },
+   {
+    "n": 40,
     "medio": "Bloomberg Línea",
     "titulo": "Acciones de mercados emergentes caen por ataque de EE.UU. a Cuba y restricciones a chips de IA",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd25fX3phZkZydHBMZHBwcVNlWFJBaG41QXpJTkQyZF9ncWNvLS1XU19aT3JNQWVkRlVtX1Vpd0hYMFJLYUVjOWI4MC1rc3N1V2szVXBweTN3TVFWNy03Z2hhajduMWZ0UnFGWG42MnpuQi1FZjVhS1AtdEhnTnFmZGdIVW1mN0I4MU5kLUh1RkxKcjZ6UGtSSVd4dEEybGVnRTFmMUlOUERsazRPaVMtR0VGektDaFdjQTdOZXNWbUlONUhWNEpteFJoeFBDd9IB4gFBVV95cUxNcGZBeWx0R01BdmFRdE8zWm9ONUtnLVloRGRXOTUtcFFIb1I0SlRyWjFNQl9FVjRNX1N5V2RMQy1iZERKbHZCVGxxbE9FWkcwZHloVDgtNGpfelVIcVpNMmlMUzlyc3Rua0JaYVBVUUxFOHI5NEIwcjJaVzJ1MUZHbF9HRXNySks0cTA1eDk2QW40a000Y2JQMWxiVVc3d0xuazlzUzJLdnBEYlBLWHp6TnJCdi1SQms3YUdmeHhscG1pUVp3TVlUVEpCbVZTSTQtVGJ3cGZERmhoYUtOZl9nM0FR?oc=5",
     "hora": "28/12 07:27"
-   },
-   {
-    "n": 88,
-    "medio": "Bloomberg Línea",
-    "titulo": "El dólar sube ante búsqueda de activos refugio tras ataque de EE.UU. contra Cuba",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNakxvanBpb2NlLWQ4cXdubDZRRWZjTUw4ay1vYTR1dFBHdkNvMEU5TnZrbTFacm5GTDR0cnFYRU4xY3BTZWZHazNlM1pPQnU0dF9FYWo0SXZ5U2VSbl9UazhQSU5tT0NzSnZOZjRZM2xTWUo4cVFnZEdxX0JuU2FpUVV3THZRUGpwamxNY0JyZHl1OXhpTXJ3SHUxVm5zRTNDdmNFQmp0TVYwVmR0bHF2YXp5cm9wSllzUC1F0gHPAUFVX3lxTE5YZlZJeUJIUTFmRnNDSFdmMDdLUlpuU285dTl3T1g5ckQ4OEFzQjFYR2FSRzlrZnh4WVdrcE9hZXEzc1UweUFLMEx6dE56aTZzdkMwMGZfbEt2alRmeEk3N3JJV0pTcnFLbnJRNkNJNHFneHl4VzFzazVHNElENDRtMEJkZ0hpd2ZFd29IeV9BZjlrVlhWOEx3S255bVc4d0VzX3ZwbTJfSTBIbXp5T1dvQVIyR244VGh3bC1zTFlGM2lzcW9aZkNhQzJBMmo2bw?oc=5",
-    "hora": "28/12 04:22"
-   },
-   {
-    "n": 89,
-    "medio": "Yucatán a la mano",
-    "titulo": "Peso mexicano se deprecia 0.10% en la apertura del mercado asiático",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkFhNlVhc09Ha29DZTVkVTNnVzlPbms4RHdDTi16b0llNjRMUFlBc21SR0ZzSkwzSkxGd2FyaUNOZmZiZ3RSUEZoSzQxaHhQUHRhNElla0tWTmNMZjZVMWtGaUhfQW15UUFKa0Y3dmRSOEEzYkN0RWxoRDhCc3JTZWZsY1phOUd6Q2pBLVZZTEVyTF9pMGRyU2N3?oc=5",
-    "hora": "28/12 06:16"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -798,37 +822,37 @@
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "−0,42 %",
+    "c": "−0,35 %",
     "t": ""
    },
    {
     "id": "usdbrl",
     "n": "Dólar/real",
     "v": "",
-    "c": "+0,67 %",
+    "c": "+0,47 %",
     "t": ""
    },
    {
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,15 %",
+    "c": "+0,23 %",
     "t": ""
    },
    {
     "id": "copper",
     "n": "Cobre",
     "v": "",
-    "c": "−1,17 %",
+    "c": "−1,12 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Latam (ILF) −0,42 % · Dólar/real +0,67 % · Dólar/peso mexicano +0,15 % · Cobre −1,17 %",
+  "cifras_txt": "Latam (ILF) −0,35 % · Dólar/real +0,47 % · Dólar/peso mexicano +0,23 % · Cobre −1,12 %",
   "parrafos": [
-   "Ataque de Trump a Cuba: El presidente de Estados Unidos, Donald Trump, anunció un ataque contra Cuba. El peso mexicano perdió terreno frente al dólar.",
-   "Peso mexicano: El peso mexicano se deprecia alrededor de 0,10% en la apertura del mercado asiático, mientras el dólar se mantiene cerca de los 20 pesos."
+   "Peso mexicano: El peso mexicano se deprecia frente al dólar, con un tipo de cambio de 19,89 del mercado. El peso perdió terreno tras el anuncio del ataque estadounidense contra Cuba.",
+   "Banorte: Banorte sube 0,9% en la apertura del mercado."
   ],
-  "resumen": "El presidente de Estados Unidos, Donald Trump, anunció un ataque contra Cuba. El peso mexicano perdió terreno frente al dólar.",
+  "resumen": "El peso mexicano se deprecia frente al dólar, con un tipo de cambio de 19,89 del mercado. El peso perdió terreno tras el anuncio del ataque estadounidense contra Cuba.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -836,13 +860,14 @@
    "Vie 8 ene, 6:00 a. m. · Chile · Inflación (mensual)",
    "Vie 8 ene, 6:00 a. m. · Chile · Inflación básica (mensual)"
   ],
-  "locucion": "Esto es El mercado hoy en Latinoamérica. El presidente de Estados Unidos, Donald Trump, anunció un ataque contra Cuba. El peso mexicano perdió terreno frente al dólar. Además, el peso mexicano se deprecia alrededor de 0,10% en la apertura del mercado asiático, mientras el dólar se mantiene cerca de los 20 pesos. En las cifras, en la apertura: las acciones latinoamericanas bajan 0,4 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Brasil por Último día hábil del año; el viernes 8, inflación mensual en Chile y el viernes 8, inflación básica mensual en Chile.",
+  "locucion": "Esto es El mercado hoy en Latinoamérica. El peso mexicano se deprecia frente al dólar, con un tipo de cambio de 19,89 del mercado. El peso perdió terreno tras el anuncio del ataque estadounidense contra Cuba. Además, Banorte sube 0,9% en la apertura del mercado. En las cifras, en la apertura: las acciones latinoamericanas bajan 0,3 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Brasil por Último día hábil del año; el viernes 8, inflación mensual en Chile y el viernes 8, inflación básica mensual en Chile.",
   "ref": {
    "id": "ilf",
-   "chg": -0.418
+   "chg": -0.352
   },
-  "generado": "2026-12-28T14:56:09Z",
+  "generado": "2026-12-28T15:10:52Z",
   "fuentes_rss": [
+   "BNamericas",
    "Bloomberg",
    "Bloomberg Línea",
    "CNBC",
@@ -850,84 +875,92 @@
    "EL CEO",
    "EL PAÍS",
    "El Comercio Perú",
+   "El Economista",
    "El Financiero",
-   "El Imparcial",
    "Energía Estratégica",
    "Euronews.com",
    "Expansión",
    "Forbes Colombia",
+   "HolaNews",
+   "Hypebot",
    "Incrypted",
    "Investing.com",
-   "JNS",
+   "La Jornada",
    "N+",
    "Quintana Roo Hoy",
    "Univision",
-   "XTB.com",
    "Yahoo",
    "Yucatán a la mano",
    "reporteagricola.cl"
   ],
-  "seg_audio": 42.0,
-  "seg": 403.6
+  "seg_audio": 39.9,
+  "seg": 437.9
  },
  "asia": {
-  "titular": "El presidente Trump anunció un ataque preciso contra Cuba",
+  "titular": "Las acciones de TSMC cayeron un 8% en un día tras palabras de Trump sobre Taiwán",
   "puntos": [
    {
-    "tema": "Ataque EE.UU. a Cuba",
-    "texto": "El presidente Trump anunció un ataque preciso contra Cuba.",
-    "fuente": 124
-   },
-   {
     "tema": "TSMC",
-    "texto": "La acción de TSMC cayó 8 % en un día tras declaraciones de Trump sobre posibles restricciones a chips de IA, afectando su desempeño en el mercado.",
-    "fuente": 124
+    "texto": "Las acciones de TSMC cayeron un 8% en un día tras palabras de Trump sobre Taiwán.",
+    "fuente": 123
    },
    {
     "tema": "Bonos Asia sin China",
-    "texto": "Los bonos de Asia sin China bajaron 2 puntos básicos, con un promedio ponderado de 3,69 %, tras el impacto del anuncio del ataque estadounidense.",
-    "fuente": 131
-   },
-   {
-    "tema": "Acciones de mercados emergentes",
-    "texto": "Las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por las restricciones a chips de IA, afectando especialmente a Corea e India.",
-    "fuente": 38
+    "texto": "El promedio ponderado de bonos 10 años de Asia sin China cayó 2 puntos básicos.",
+    "fuente": 132
    }
   ],
   "porque": [
    {
-    "id": "ewy",
-    "texto": "Baja por el impacto del ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -2.34
+    "id": "ewt",
+    "texto": "Índice taiwanés cayó 1,23% por inestabilidad geopolítica y política",
+    "chg": -0.78
    },
    {
-    "id": "ewt",
-    "texto": "Baja por el impacto del ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -1.35
+    "id": "ewy",
+    "texto": "Corea cayó 2,58% por el impacto del ataque a Cuba y restricciones a chips",
+    "chg": -1.89
    },
    {
     "id": "inda",
-    "texto": "Baja por el impacto del ataque de EE.UU. a Cuba y restricciones a chips de IA",
-    "chg": -0.51
+    "texto": "India cayó 0,77% por nerviosismo tras el ataque de EE.UU. a Cuba",
+    "chg": -0.47
+   },
+   {
+    "id": "emxc",
+    "texto": "Emergentes sin China cayeron 1,44% por inestabilidad global",
+    "chg": -1.07
+   },
+   {
+    "id": "brent",
+    "texto": "Petróleo Brent bajó 0,10% por presión de la volatilidad global",
+    "chg": -0.1
    }
   ],
   "fuentes": [
    {
-    "n": 38,
+    "n": 43,
+    "medio": "Yahoo",
+    "titulo": "Los futuros de Wall Street cayeron el lunes antes de la apertura del mercado, mientras el ataque estadounidense contra Cuba avivaba las tensiones geopolíticas.",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3E1Y21xRHppSlkyeVQ0eWtRQ2Ruc0ladTJ1SkV1VUhhcUdEODNwTUtQZm9UTVRwUGlERkNtYV9ucEs1cjBTT1IxaHIteW1yTjl3MWgtYVU3d0FUc2hiSGF5bnhESDFaYjRlLXlTald3NEhSb3dWZXZBRFgxdHdwbXVSdjJha2ZkUHhVRmJpUQ?oc=5",
+    "hora": "28/12 07:00"
+   },
+   {
+    "n": 40,
     "medio": "Bloomberg Línea",
     "titulo": "Acciones de mercados emergentes caen por ataque de EE.UU. a Cuba y restricciones a chips de IA",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd25fX3phZkZydHBMZHBwcVNlWFJBaG41QXpJTkQyZF9ncWNvLS1XU19aT3JNQWVkRlVtX1Vpd0hYMFJLYUVjOWI4MC1rc3N1V2szVXBweTN3TVFWNy03Z2hhajduMWZ0UnFGWG42MnpuQi1FZjVhS1AtdEhnTnFmZGdIVW1mN0I4MU5kLUh1RkxKcjZ6UGtSSVd4dEEybGVnRTFmMUlOUERsazRPaVMtR0VGektDaFdjQTdOZXNWbUlONUhWNEpteFJoeFBDd9IB4gFBVV95cUxNcGZBeWx0R01BdmFRdE8zWm9ONUtnLVloRGRXOTUtcFFIb1I0SlRyWjFNQl9FVjRNX1N5V2RMQy1iZERKbHZCVGxxbE9FWkcwZHloVDgtNGpfelVIcVpNMmlMUzlyc3Rua0JaYVBVUUxFOHI5NEIwcjJaVzJ1MUZHbF9HRXNySks0cTA1eDk2QW40a000Y2JQMWxiVVc3d0xuazlzUzJLdnBEYlBLWHp6TnJCdi1SQms3YUdmeHhscG1pUVp3TVlUVEpCbVZTSTQtVGJ3cGZERmhoYUtOZl9nM0FR?oc=5",
     "hora": "28/12 07:27"
    },
    {
-    "n": 131,
+    "n": 132,
     "medio": "BigGo Finance",
-    "titulo": "Trump Lets Chip Controls Take Effect Automatically; US Chip Stocks Reverse Lower in Night Session, Adding Year-End Uncertainty for Taiwan Stocks",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1dk1EOTdsSFN0b0hqRDVVcWhVLVVsNGl5dXprbW1RMTJoLWYwbnZMRXNGT3p5R0k4N01jYm1pcXlXMl8xbHBPenBzZ2pCNjNvd0ljS0ExeURLWE5rMmdEVmFXeURpNUlDSTBNN1VBWWk0TjFrT0E?oc=5",
-    "hora": "27/12 21:55"
+    "titulo": "Trump Announces Precision U.S. Military Strike on Cuba; Taiwan Index Futures Night Session Turns Negative, Plunging Nearly 500 Points",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZWRIb3EyaWZJZFlWSVdjeWx0N1BRenFaMElFc2JBV2N6SklVSG9PTHkwUDBOZVoyVzZ1UFlDSkQ4NzFfRGZmNHl0Q0dta29oVVRwZUt2T0VuZXdSYzRVWkxZQ1hPazc5M0ZmWGhJZVdlcTl2MXc?oc=5",
+    "hora": "28/12 03:55"
    },
    {
-    "n": 124,
+    "n": 123,
     "medio": "Trefis",
     "titulo": "Trump’s Words About Taiwan Once Cost TSMC Stock 8% In A Day. Should You Sell It Now?",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbG01TE9ha3pvekdiWUlfSmRNMVBsRTZkWkNLbEpEeklKTmNhX2xDZ2JSUmk3UGswLXB4RDh5SE80WmJITnF1c2RzMDdqNS1mRDRxZ2ltY0hBbUJyMWFLbFpKRVJmaHZfaWJTTmQ5bGFySTBhWFhGN2RYNGRGVlpZWW9CS1BHR29FSERpaW9lMFNIdlJHWjJlWlcxQ0VjcEg5XzZtdmYxcWs5US0yX0lLYi04aGd2LW9INEFNZjNLZXprWFdiQy1ueTByTFgyTERBcF9jM3hCRUw?oc=5",
@@ -941,50 +974,48 @@
     "id": "ewt",
     "n": "Taiwán (EWT)",
     "v": "",
-    "c": "−1,35 %",
+    "c": "−0,78 %",
     "t": ""
    },
    {
     "id": "ewy",
     "n": "Corea (EWY)",
     "v": "",
-    "c": "−2,34 %",
+    "c": "−1,89 %",
     "t": ""
    },
    {
     "id": "inda",
     "n": "India (INDA)",
     "v": "",
-    "c": "−0,51 %",
+    "c": "−0,47 %",
     "t": ""
    },
    {
     "id": "usdjpy",
     "n": "Dólar/yen",
     "v": "",
-    "c": "+0,48 %",
+    "c": "+0,49 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Taiwán (EWT) −1,35 % · Corea (EWY) −2,34 % · India (INDA) −0,51 % · Dólar/yen +0,48 %",
+  "cifras_txt": "Taiwán (EWT) −0,78 % · Corea (EWY) −1,89 % · India (INDA) −0,47 % · Dólar/yen +0,49 %",
   "parrafos": [
-   "Ataque EE.UU. a Cuba: El presidente Trump anunció un ataque preciso contra Cuba.",
-   "TSMC: La acción de TSMC cayó 8 % en un día tras declaraciones de Trump sobre posibles restricciones a chips de IA, afectando su desempeño en el mercado.",
-   "Bonos Asia sin China: Los bonos de Asia sin China bajaron 2 puntos básicos, con un promedio ponderado de 3,69 %, tras el impacto del anuncio del ataque estadounidense.",
-   "Acciones de mercados emergentes: Las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por las restricciones a chips de IA, afectando especialmente a Corea e India."
+   "TSMC: Las acciones de TSMC cayeron un 8% en un día tras palabras de Trump sobre Taiwán.",
+   "Bonos Asia sin China: El promedio ponderado de bonos 10 años de Asia sin China cayó 2 puntos básicos."
   ],
-  "resumen": "El presidente Trump anunció un ataque preciso contra Cuba.",
+  "resumen": "Las acciones de TSMC cayeron un 8% en un día tras palabras de Trump sobre Taiwán.",
   "implicaciones": [],
   "vigilar": [
    "Mié 30 dic, 6:00 p. m. · Corea · Inflación (mensual y anual)",
    "Dom 3 ene, 11:00 p. m. · Indonesia · Inflación básica (anual)"
   ],
-  "locucion": "Esto es El mercado hoy en Asia. El presidente Trump anunció un ataque preciso contra Cuba. Además, la acción de TSMC cayó 8 % en un día tras declaraciones de Trump sobre posibles restricciones a chips de IA, afectando su desempeño en el mercado. También, los bonos de Asia sin China bajaron 2 puntos básicos, con un promedio ponderado de 3,69 %, tras el impacto del anuncio del ataque estadounidense. Y las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por las restricciones a chips de IA, afectando especialmente a Corea e India. En las cifras, al cierre en Asia: Taiwán baja 1,4 %; Corea baja 2,3 % y India baja 0,5 %. Atentos a lo que viene: el miércoles 30, inflación mensual y anual en Corea y el domingo 3, inflación básica anual en Indonesia.",
+  "locucion": "Esto es El mercado hoy en Asia. Las acciones de TSMC cayeron un 8% en un día tras palabras de Trump sobre Taiwán. Además, el promedio ponderado de bonos 10 años de Asia sin China cayó 2 puntos básicos. En las cifras, al cierre en Asia: Taiwán baja 0,8 %; Corea baja 1,9 % y India baja 0,5 %. Atentos a lo que viene: el miércoles 30, inflación mensual y anual en Corea y el domingo 3, inflación básica anual en Indonesia.",
   "ref": {
    "id": "ewt",
-   "chg": -1.352
+   "chg": -0.782
   },
-  "generado": "2026-12-28T14:59:59Z",
+  "generado": "2026-12-28T15:10:49Z",
   "fuentes_rss": [
    "BigGo Finance",
    "Bloomberg",
@@ -995,79 +1026,75 @@
    "Euronews.com",
    "Expansión",
    "Forbes Colombia",
+   "HolaNews",
    "Incrypted",
    "Investing.com",
    "Nacionale",
    "The Independent",
    "Trefis",
    "Univision",
-   "XTB.com",
    "Yahoo",
+   "Yahoo Finance UK",
    "매일경제"
   ],
-  "seg_audio": 54.0,
-  "seg": 626.1
+  "seg_audio": 31.1,
+  "seg": 395.6
  },
  "colombia": {
-  "titular": "El ataque estadounidense contra Cuba avivó las tensiones geopolíticas y presionó a los mercados globales",
+  "titular": "El dólar abrió al alza y superó los $3.400, alcanzando un nivel de $3.396,29, con un incremento del 0,43%",
   "puntos": [
    {
-    "tema": "Ataque de EE.UU. a Cuba",
-    "texto": "El ataque estadounidense contra Cuba avivó las tensiones geopolíticas y presionó a los mercados globales. Los futuros de Wall Street cayeron antes de la apertura.",
-    "fuente": 43
-   },
-   {
     "tema": "Dólar en Colombia",
-    "texto": "El dólar abrió al alza y superó los $3.400, luego cayó a mínimos de dos días tras el conflicto. La cotización de apertura se registró a la baja.",
-    "fuente": 143
+    "texto": "El dólar abrió al alza y superó los $3.400, alcanzando un nivel de $3.396,29, con un incremento del 0,43%.",
+    "fuente": 142
    },
    {
     "tema": "Acciones emergentes",
-    "texto": "Las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por restricciones a chips de IA. El índice de emergentes (EEM) bajó 1,51%.",
-    "fuente": 38
+    "texto": "Las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por restricciones a chips de IA.",
+    "fuente": 40
    }
   ],
   "porque": [
    {
     "id": "colo",
-    "texto": "Acciones de Colombia subieron 0,14% por estabilidad local y apertura positiva",
-    "chg": 0.14
+    "texto": "Acciones de Colombia cayeron 0,77% por el clima de incertidumbre global",
+    "chg": -0.77
    },
    {
     "id": "eem",
-    "texto": "Índice de emergentes cayó 1,51% por tensión geopolítica y restricciones tecnológicas",
-    "chg": -1.51
-   },
-   {
-    "id": "btc",
-    "texto": "Bitcoin bajó 1,52% por impacto del conflicto internacional",
-    "chg": -1.52
-   },
-   {
-    "id": "spy",
-    "texto": "S&P 500 bajó 0,60% por nerviosismo global tras el ataque a Cuba",
-    "chg": -0.6
+    "texto": "Índice de emergentes bajó 1,29% por el impacto del ataque estadounidense",
+    "chg": -1.29
    },
    {
     "id": "emxc",
-    "texto": "Emergentes sin China cayeron 1,38% por riesgo geopolítico",
+    "texto": "Emergentes sin China cayeron 1,13% por el contexto geopolítico",
+    "chg": -1.13
+   },
+   {
+    "id": "btc",
+    "texto": "Bitcoin bajó 1,38% tras el ataque de EE.UU. a Cuba",
     "chg": -1.38
+   },
+   {
+    "id": "usdcop",
+    "texto": "Dólar/peso subió 0,43% por el impacto del conflicto internacional",
+    "chg": 0.43
    }
   ],
   "fuentes": [
    {
-    "n": 143,
-    "medio": "FXStreet",
-    "titulo": "Precio del Dólar en Colombia hoy 28 de diciembre: El Peso colombiano cae a mínimos de dos días ante el ataque de EE.UU. a Cuba",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQ2NnTnVMU21JRHdFUkhIQXdQdVRGVFNITVE1YURZYUc4OVoyYy1HbDBzal9TNnZHYUxicFUxQWRxWnFmdlVkRlZVSXFVcm1scWdIMDBiWnB6R1JlOVV1S1Bad2diZl9ZcEhSTjlIMkxVeHFpeGRMLWdlX25zc3hhenZkYnNwcXRqS1NWaFZ1ekFoaHUxa2tUdy1McFRfU1BMZkpsYU9COUEteTVnbWM2SnRuOHF4NlNWYS1ESldqWDc3dzlZcm5uZHFVSGltWjl4Ry0zZUJzOVI5QXpSMk80SVRmai1SVFVRSko5d1NHX2VUSWw5T1F6cQ?oc=5",
-    "hora": "28/12 09:28"
+    "n": 35,
+    "medio": "Yahoo",
+    "titulo": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del lunes tras el anuncio de Trump de un ataque estadounidense contra Cuba.",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzh2M19kd0x0U3llaVZ0aWY1RWRfbVlDTk9oZzdyUDIzQmNMX0tMRW9ObmlqYTYycUtiSnZIQzdWTWhwYmFVOE9GOUE1ak9aMkNoeTZRWFYxUmRING50M3NtRnF1WEJzMUlFcnRLOElIeHN5X3ZmVnljcHBPWmMtTUpGVGVoWU1OLUVfNjZBRFVNSU0?oc=5",
+    "hora": "28/12 08:23"
    },
    {
-    "n": 43,
-    "medio": "Yahoo",
-    "titulo": "Los futuros de Wall Street cayeron el lunes antes de la apertura del mercado, mientras el ataque estadounidense contra Cuba avivaba las tensiones geopolíticas.",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3E1Y21xRHppSlkyeVQ0eWtRQ2Ruc0ladTJ1SkV1VUhhcUdEODNwTUtQZm9UTVRwUGlERkNtYV9ucEs1cjBTT1IxaHIteW1yTjl3MWgtYVU3d0FUc2hiSGF5bnhESDFaYjRlLXlTald3NEhSb3dWZXZBRFgxdHdwbXVSdjJha2ZkUHhVRmJpUQ?oc=5",
-    "hora": "28/12 07:00"
+    "n": 142,
+    "medio": "El Comercio Perú",
+    "titulo": "Precio del Dólar en Colombia hoy, lunes 28 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZDkwWWVtRmlUNFQ5cFVPMEctdm96Y2xGZktGMUlYUGw5MGJvYnRITlJPN0VOVHVFMkxwdlJTN1hnYnhqLWZ2bDdZdU9iWFU5VlV0bTc5OHZGMElzUFp1VGp1RXBqemtFZFVER1ZybFA4bzFmWWxoX2E0LUpIOVJQazkyTnozNU0xYjh3XzlYUkFhTnBaQ2hWQ2Vob2ZOSWlCRnNzOWhuTXFiSjBIVUo2VGhHRExsU2d2YlJwQVdFeGVPTG1CV0tuWk9GU1NOU2xfR3loWmRGMXY0U1d1SEFzN1F0Rm9Bb0ZoR3E1YkRxTHJKc0lW?oc=5",
+    "hora": "28/12 08:00"
    },
    {
     "n": 151,
@@ -1077,7 +1104,7 @@
     "hora": "28/12 07:47"
    },
    {
-    "n": 38,
+    "n": 40,
     "medio": "Bloomberg Línea",
     "titulo": "Acciones de mercados emergentes caen por ataque de EE.UU. a Cuba y restricciones a chips de IA",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd25fX3phZkZydHBMZHBwcVNlWFJBaG41QXpJTkQyZF9ncWNvLS1XU19aT3JNQWVkRlVtX1Vpd0hYMFJLYUVjOWI4MC1rc3N1V2szVXBweTN3TVFWNy03Z2hhajduMWZ0UnFGWG42MnpuQi1FZjVhS1AtdEhnTnFmZGdIVW1mN0I4MU5kLUh1RkxKcjZ6UGtSSVd4dEEybGVnRTFmMUlOUERsazRPaVMtR0VGektDaFdjQTdOZXNWbUlONUhWNEpteFJoeFBDd9IB4gFBVV95cUxNcGZBeWx0R01BdmFRdE8zWm9ONUtnLVloRGRXOTUtcFFIb1I0SlRyWjFNQl9FVjRNX1N5V2RMQy1iZERKbHZCVGxxbE9FWkcwZHloVDgtNGpfelVIcVpNMmlMUzlyc3Rua0JaYVBVUUxFOHI5NEIwcjJaVzJ1MUZHbF9HRXNySks0cTA1eDk2QW40a000Y2JQMWxiVVc3d0xuazlzUzJLdnBEYlBLWHp6TnJCdi1SQms3YUdmeHhscG1pUVp3TVlUVEpCbVZTSTQtVGJ3cGZERmhoYUtOZl9nM0FR?oc=5",
@@ -1097,32 +1124,31 @@
    {
     "id": "usdcop",
     "n": "Dólar/peso",
-    "v": "3.392,72",
-    "c": "+0,32 %",
+    "v": "3.396,29",
+    "c": "+0,43 %",
     "t": ""
    },
    {
     "id": "colo",
     "n": "Acciones Colombia (COLO)",
     "v": "",
-    "c": "+0,14 %",
+    "c": "−0,77 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "+0,11 %",
+    "c": "−0,09 %",
     "t": ""
    }
   ],
-  "cifras_txt": "TES 2040 13,40 % (0 pb) · Dólar/peso 3.392,72 (+0,32 %) · Acciones Colombia (COLO) +0,14 % · Brent +0,11 %",
+  "cifras_txt": "TES 2040 13,40 % (0 pb) · Dólar/peso 3.396,29 (+0,43 %) · Acciones Colombia (COLO) −0,77 % · Brent −0,09 %",
   "parrafos": [
-   "Ataque de EE.UU. a Cuba: El ataque estadounidense contra Cuba avivó las tensiones geopolíticas y presionó a los mercados globales. Los futuros de Wall Street cayeron antes de la apertura.",
-   "Dólar en Colombia: El dólar abrió al alza y superó los $3.400, luego cayó a mínimos de dos días tras el conflicto. La cotización de apertura se registró a la baja.",
-   "Acciones emergentes: Las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por restricciones a chips de IA. El índice de emergentes (EEM) bajó 1,51%."
+   "Dólar en Colombia: El dólar abrió al alza y superó los $3.400, alcanzando un nivel de $3.396,29, con un incremento del 0,43%.",
+   "Acciones emergentes: Las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por restricciones a chips de IA."
   ],
-  "resumen": "El ataque estadounidense contra Cuba avivó las tensiones geopolíticas y presionó a los mercados globales. Los futuros de Wall Street cayeron antes de la apertura.",
+  "resumen": "El dólar abrió al alza y superó los $3.400, alcanzando un nivel de $3.396,29, con un incremento del 0,43%.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -1130,12 +1156,12 @@
    "Jue 31 dic, 10:00 a. m. · Tasa de desempleo · Colombia",
    "Mar 5 ene, 10:00 a. m. · PMI manufacturero ISM · Estados Unidos"
   ],
-  "locucion": "Esto es El mercado hoy en Colombia. El ataque estadounidense contra Cuba avivó las tensiones geopolíticas y presionó a los mercados globales. Los futuros de Wall Street cayeron antes de la apertura. Además, el dólar abrió al alza y superó los $3.400, luego cayó a mínimos de dos días tras el conflicto. La cotización de apertura se registró a la baja. También, las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por restricciones a chips de IA. El índice de emergentes (EEM) bajó 1,51%. En las cifras, a esta hora: la tasa del TES 2040 está en 13,40 %; el dólar está en 3.393 pesos y sube 0,3 % y las acciones colombianas suben 0,1 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el miércoles 30, minutas de la Fed en Estados Unidos; el jueves 31, tasa de desempleo en Colombia y el martes 5, PMI manufacturero ISM en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy en Colombia. El dólar abrió al alza y superó los $3.400, alcanzando un nivel de $3.396,29, con un incremento del 0,43%. Además, las acciones de mercados emergentes cayeron por el ataque de EE.UU. a Cuba y por restricciones a chips de IA. En las cifras, a esta hora: la tasa del TES 2040 está en 13,40 %; el dólar está en 3.396 pesos y sube 0,4 % y las acciones colombianas bajan 0,8 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el miércoles 30, minutas de la Fed en Estados Unidos; el jueves 31, tasa de desempleo en Colombia y el martes 5, PMI manufacturero ISM en Estados Unidos.",
   "ref": {
    "id": "colo",
-   "chg": 0.139
+   "chg": -0.765
   },
-  "generado": "2026-12-28T14:58:04Z",
+  "generado": "2026-12-28T15:10:36Z",
   "fuentes_rss": [
    "Bloomberg",
    "Bloomberg Línea",
@@ -1149,6 +1175,7 @@
    "Expansión",
    "FXStreet",
    "Forbes Colombia",
+   "HolaNews",
    "Incrypted",
    "Infobae",
    "Investing.com",
@@ -1160,15 +1187,15 @@
    "Secretaría de Integración Social",
    "Univision",
    "Valora Analitik",
-   "XTB.com",
    "Yahoo"
   ],
-  "seg_audio": 65.1,
-  "seg": 499.1
+  "seg_audio": 51.5,
+  "seg": 433.9
  },
- "generado": "2026-12-28T14:59:59Z",
+ "generado": "2026-12-28T15:13:47Z",
  "fuentes_rss": [
   "Al Jazeera",
+  "BNamericas",
   "BigGo Finance",
   "Bloomberg",
   "Bloomberg Línea",
@@ -1191,8 +1218,8 @@
   "El Economista",
   "El Espectador",
   "El Financiero",
-  "El Imparcial",
   "El Independiente",
+  "El Tiempo Latino",
   "Energía Estratégica",
   "England and Wales Cricket Board (ECB)",
   "Euronews.com",
@@ -1206,11 +1233,13 @@
   "Geo News",
   "Gestión",
   "Global Times",
+  "HolaNews",
   "Howl.Link",
+  "Hypebot",
   "Incrypted",
   "Infobae",
   "Investing.com",
-  "JNS",
+  "La Jornada",
   "LaRepublica.co",
   "MARCA",
   "MLQ.ai",
@@ -1244,6 +1273,7 @@
   "XTB.com",
   "Yahoo",
   "Yahoo Finance",
+  "Yahoo Finance UK",
   "Yahoo Finanzas",
   "Yucatán a la mano",
   "investingLive",
@@ -1255,36 +1285,36 @@
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/global.mp3",
-   "seg": 58.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/global.mp3",
+   "seg": 54.7
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/us.mp3",
-   "seg": 53.9
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/us.mp3",
+   "seg": 48.4
   },
   "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/eu.mp3",
-   "seg": 33.5
-  },
-  "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/cn.mp3",
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/eu.mp3",
    "seg": 42.9
   },
+  "cn": {
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/cn.mp3",
+   "seg": 44.3
+  },
   "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/em.mp3",
-   "seg": 31.9
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/em.mp3",
+   "seg": 57.9
   },
   "latam": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/latam.mp3",
-   "seg": 42.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/latam.mp3",
+   "seg": 39.9
   },
   "asia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/asia.mp3",
-   "seg": 54.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/asia.mp3",
+   "seg": 31.1
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/c202e6fca0a291e76d180c9cf5656cc48ea26409/colombia.mp3",
-   "seg": 65.1
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/475fb681246715566a491314689064b766a343c3/colombia.mp3",
+   "seg": 51.5
   }
  }
 }
