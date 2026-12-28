@@ -415,7 +415,8 @@ def construir():
             "nombre": nombres[r],
             "rv": comp(idx + (" · P/U estimado del año fiscal" if r == "co" else " · P/U adelantado 12m"), serie, +1, "x", fuente, dec=2,
                        extra={"obs": [[d, v] for d, v in sorted(obs.items())][-160:], "n_obs": len(obs),
-                              **({"en_construccion": True, "detalle": pc.get("_ultimo")} if r == "co" else {})}),
+                              **({"detalle": pc.get("_ultimo")} if r == "co" else {}),
+                              **({"en_construccion": True} if r == "co" and (not serie or min(serie) > (dt.date.today() - dt.timedelta(days=3 * 365)).isoformat()) else {})}),
             "bono": comp(nb, sb, -1, "%", fb, dec=3, extra=({"empalme": emp} if r == "co" and emp else None)),
             "fx": {"nominal": comp(nm_fx, nom, sg, "", fu_fx, dec=5),
                    "real": comp(nm_fx + " real", real, sg, "", fu_fx + " e IPC del BIS",
@@ -529,6 +530,30 @@ def regiones_em(ms, bon, ecb, usd, twd, trm, tes_co, cpi, limpio):
         ff = asof_factory(fxn, 5)
         px_loc = {d: v / ff(d) * 100 for d, v in px_usd.items() if ff(d)}
         obs = {d: x["pef"] for d, x in ms.get(r, {}).items()}
+        fuente_rv = f"Fichas MSCI {cfg['msci']} y precio diario del índice en monedas locales"
+        # 28-dic-2026: con pocas fichas propias (Asia sin China), entre ellas se usa la ficha de MSCI EM sin China
+        # (casi mensual: MSCI EM) multiplicada por la razón propia / EM interpolada (como EM sin China con MSCI EM).
+        emx_p = {d: x["pef"] for d, x in ms.get("em", {}).items()}   # MSCI EM: ficha casi mensual
+        emx_a = asof_factory(emx_p, 25)
+        rz = sorted((fecha(d), v / emx_a(d)) for d, v in obs.items() if emx_a(d))
+        if len(obs) < 12 and len(rz) >= 3:
+            dens = dict(obs)
+            for d, v in emx_p.items():
+                t = fecha(d)
+                if d in dens or t < rz[0][0] - dt.timedelta(days=45):
+                    continue
+                prev = [x for x in rz if x[0] <= t]
+                nxt = [x for x in rz if x[0] > t]
+                if prev and nxt:
+                    a, b = prev[-1], nxt[0]
+                    w = (t - a[0]).days / max(1, (b[0] - a[0]).days)
+                    k = a[1] * (1 - w) + b[1] * w
+                else:
+                    k = (prev[-1] if prev else nxt[0])[1]
+                dens[d] = round(v * k, 3)
+            log(f"P/U {r}: {len(obs)} fichas propias + {len(dens) - len(obs)} de MSCI EM con la razón interpolada")
+            obs = dens
+            fuente_rv = f"Fichas MSCI {cfg['msci']} (y MSCI EM entre fichas, con la razón interpolada) y precio diario del índice en monedas locales"
         pe_d = pe_diario(obs, px_loc)
         # bono a 10 años: promedio ponderado de los países con datos (Colombia: TES 10 años)
         ser = {c: limpio(bon.get("em_" + c, {})) for c in cfg["bono"] if c != "CO" and bon.get("em_" + c)}
@@ -546,8 +571,7 @@ def regiones_em(ms, bon, ecb, usd, twd, trm, tes_co, cpi, limpio):
         nb = f"Bonos 10 años {cfg['nombre']} (promedio ponderado: " + ", ".join(sorted(ser)) + ")"
         out[r] = {
             "nombre": cfg["nombre"],
-            "rv": comp(cfg["msci"] + " · P/U adelantado 12m", pe_d, +1, "x",
-                       f"Fichas MSCI {cfg['msci']} y precio diario del índice en monedas locales", dec=2,
+            "rv": comp(cfg["msci"] + " · P/U adelantado 12m", pe_d, +1, "x", fuente_rv, dec=2,
                        extra={"obs": [[d, v] for d, v in sorted(obs.items())][-160:], "n_obs": len(obs),
                               **({"en_construccion": True} if len(obs) < 12 else {})}),
             "bono": comp(nb, b10, -1, "%", "CNBC" + (" y Banco de la República (TES)" if "CO" in ser else ""), dec=3),
