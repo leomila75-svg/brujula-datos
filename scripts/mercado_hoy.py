@@ -1442,6 +1442,10 @@ def armar(j, ambito, mov, fuentes=None):
             t2 = _titular_de(pts[1]["texto"])
             if len(t2.split()) <= 9:
                 tit += "; " + t2[0].lower() + t2[1:] if ARTIC.match(t2) else "; " + t2
+    if ambito == "colombia" and tit:  # 28-dic: el titular de Colombia sin «acciones emergentes caen» ni otros mercados
+        partes = [x.strip() for x in tit.split(";") if x.strip() and not re.search(r"(?i)emergentes|wall street|nasdaq|s&p|asia|europ|china|jap", x)]
+        tit = "; ".join(partes) if partes else (_titular_de(pts[0]["texto"]) if pts else tit)
+        tit = tit[0].upper() + tit[1:] if tit else tit
     j["titular"] = tit
     cf = cifras_de(ambito, mov)
     j["cifras"] = cf
