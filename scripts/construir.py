@@ -256,6 +256,23 @@ def construir():
             else:
                 k = (prev[-1] if prev else nxt[0])[1]
             obs_emx[d] = round(v * k, 3)
+    # Colombia (28-dic-2026): la serie del COLCAP (TradingView) empezó el 27-nov-2026; para tener historia, antes de esa
+    # fecha se usa el P/U adelantado de las fichas MSCI Colombia (2020-2026) con el precio diario del COLCAP entre
+    # fichas, multiplicado por la razón COLCAP / MSCI Colombia del primer día con los dos datos.
+    pe_co = dict(pe_colcap)
+    try:
+        co_msci = {d: x["pef"] for d, x in ms.get("co", {}).items() if x.get("pef")}
+        if pe_colcap and len(co_msci) >= 4 and pre.get("COLCAP"):
+            msci_d = pe_diario(co_msci, pre["COLCAP"])
+            ini = min(pe_colcap)
+            base = [d for d in sorted(msci_d) if d <= ini]
+            if base:
+                k = pe_colcap[ini] / msci_d[base[-1]]
+                if 0.6 < k < 1.6:
+                    pe_co = {**{d: round(v * k, 3) for d, v in msci_d.items() if d < ini}, **pe_colcap}
+                    log(f"P/U Colombia: historia MSCI desde {min(pe_co)} (razón {k:.3f})")
+    except Exception as e:  # noqa
+        log("P/U Colombia con MSCI:", e)
     obs_us = {}
     for rep, x in fs.items():
         if not rep.startswith("_") and x.get("pe"):
@@ -273,9 +290,10 @@ def construir():
                "Ficha mensual MSCI China y precio diario de MCHI"),
         "em": (pe_diario(obs_emx, emxc_local), obs_emx, "MSCI EM sin China",
                "Fichas MSCI EM ex China (y MSCI EM entre fichas) y precio diario de EMXC en monedas locales"),
-        "co": (pe_colcap, pe_colcap, "COLCAP",
-               "Estimados de analistas por empresa (TradingView), ponderados por capitalización flotante; historia desde el " +
-               (fecha(min(pe_colcap)).strftime("%d-%m-%Y") if pe_colcap else "inicio")),
+        "co": (pe_co, pe_colcap, "COLCAP",
+               "Estimados de analistas por empresa (TradingView), ponderados por capitalización flotante, desde el " +
+               (fecha(min(pe_colcap)).strftime("%d-%m-%Y") if pe_colcap else "inicio") +
+               ("; antes, fichas MSCI Colombia con el precio diario del COLCAP, llevadas al nivel del COLCAP" if len(pe_co) > len(pe_colcap) else "")),
     }
 
     # --- bono de Emergentes sin China: promedio ponderado (pesos MSCI) de los 10A locales con datos.
