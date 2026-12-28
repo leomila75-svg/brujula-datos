@@ -1,7 +1,8 @@
 name: El mercado hoy (síntesis con IA y voz)
-# Un texto y un audio por región (Global, EE.UU., Zona euro, China, Emergentes sin China y Colombia), escritos en
-# paralelo. GitHub no garantiza las corridas programadas, por eso se programa cada hora: la primera tarea revisa si el
-# último texto tiene más de 50 minutos y, si no, no corre nada más.
+# Un texto y un audio por región, escritos en paralelo. GitHub no garantiza las corridas programadas (en diciembre de
+# 2026 solo hizo unas 2 de las 12 diarias), por eso, además de programarlas cada hora, cada corrida deja lanzada la
+# siguiente (tarea «siguiente»: espera al minuto 41 de la próxima hora, de 5:41 a. m. a 4:41 p. m. de Bogotá en días
+# hábiles, y la lanza si no hay otra en cola). La primera tarea revisa si el último texto tiene más de 50 minutos.
 on:
   schedule:
     - cron: "41 10-21 * * 1-5"   # cada hora de 5:41 a. m. a 4:41 p. m. de Bogotá, de lunes a viernes
@@ -136,3 +137,32 @@ jobs:
             git rebase --abort 2>/dev/null || true
             sleep 15
           done
+
+  # La corrida siguiente, sin depender del programador de GitHub (workflow_dispatch con el token de la corrida).
+  siguiente:
+    needs: [revisar, region, unir]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Esperar la próxima hora y lanzar
+        run: |
+          S=$(python3 -c "
+          import datetime as dt
+          cot = dt.timezone(dt.timedelta(hours=-5)); n = dt.datetime.now(cot)
+          t = n.replace(minute=41, second=0, microsecond=0)
+          if t <= n + dt.timedelta(minutes=8): t += dt.timedelta(hours=1)
+          ok = n.weekday() < 5 and t.weekday() == n.weekday() and (5, 41) <= (t.hour, t.minute) <= (16, 41)
+          print(int((t - n).total_seconds()) if ok else -1)")
+          echo "espera: $S s"
+          [ "$S" -lt 0 ] && exit 0
+          sleep "$S"
+          N=$(gh run list --workflow mercado-hoy.yml --limit 20 --json status,databaseId -q "[.[] | select(.databaseId != ${{ github.run_id }} and (.status == \"queued\" or .status == \"in_progress\" or .status == \"pending\" or .status == \"waiting\" or .status == \"requested\"))] | length")
+          echo "otras corridas en cola o en curso: $N"
+          [ "$N" -gt 0 ] && exit 0
+          gh workflow run mercado-hoy.yml -f forzar=true

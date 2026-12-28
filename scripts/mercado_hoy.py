@@ -574,7 +574,7 @@ def titulares():
                 fuente = src.text.strip()
                 t = re.sub(r"\s+-\s+[^-]+$", "", t)
             desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
-            desc = re.sub(r"\s+", " ", desc).strip()[:160]
+            desc = re.sub(r"\s+", " ", desc).strip()[:280]
             pub = it.findtext("pubDate") or ""
             try:
                 fp = dt.datetime.strptime(pub[:25].strip(), "%a, %d %b %Y %H:%M:%S")
@@ -596,33 +596,26 @@ def titulares():
 
 
 # ------------------------------------------------------------------ modelo de lenguaje (GitHub Models)
-SISTEMA = """Eres el editor de mercados de una administradora de pensiones en Colombia. Escribes «El mercado hoy» como CNBC y el Markets Wrap de Bloomberg: directo, con una historia clara desde la primera frase y con hechos concretos. Español de Colombia, tercera persona, sin recomendar comprar o vender nada.
-Cómo se cuenta:
-1. Primero la noticia. El titular y la primera frase dicen QUÉ se movió y POR QUÉ, con nombre propio: la empresa, el dato, el banco central o la decisión de gobierno. Forma: «[mercado] [sube/baja] [cifra o racha del CONTEXTO], [por/con/tras] [causa con nombre propio]». Llena los corchetes SOLO con los datos de hoy; nunca copies este molde ni inventes la racha (está en CONTEXTO).
-2. Luego la prueba: las cifras y las empresas que lo explican (EMPRESAS: cuánto se mueve cada una y, si publicó resultados, qué reportó frente a lo esperado).
-3. Después lo demás que se movió, de mayor a menor importancia.
-4. Cada frase dice algo nuevo: no repitas una idea, una cifra ni una causa en otra frase ni en otro párrafo.
-Reglas:
-- Resultados de empresas: si los mencionas, di cuál empresa, qué reportó frente a lo esperado (superó o quedó por debajo, y por cuánto) y cómo reaccionó su acción. Si no hay resultados en EMPRESAS ni en TITULARES, no hables de resultados.
-- Datos económicos: si un dato explica el movimiento, di cuál, su cifra observada frente a la esperada y si sorprendió (DATOS_PUBLICADOS). Un dato «en línea» no explica un movimiento.
-- Causa solo si un titular o un dato la respalda (cita su número en «fuentes»). Si no hay causa clara, dilo en pocas palabras («sin un catalizador claro») y apóyate en el CONTEXTO: racha, máximo, festivo, poco volumen.
-- Prohibido el relleno: «jornada mixta», «ambiente económico», «expectativas positivas», «datos mixtos», «dinamismo», «en un contexto de», «los inversionistas están atentos», «se ajusta a la tendencia», «movimientos relevantes». Cámbialo por el hecho concreto o quítalo.
-- Cada mercado va solo en su párrafo (en Global, los TES y el dólar/peso van en el de Colombia). Habla solo de los mercados del ENFOQUE; fuera de Global y EE.UU., no empieces por Wall Street. Si un mercado no tiene cifra en MOVIMIENTOS (por ejemplo, el Bund), nómbralo sin cifra o no lo menciones: nunca le pongas la cifra de otro activo. Otra región o Colombia, solo si un titular dice que causó el movimiento.
-- Cifras: solo las de MOVIMIENTOS, CONTEXTO y EMPRESAS, copiadas con coma decimal. Cambios en % (las tasas en puntos básicos). El nivel, solo del índice principal (una vez) o si es noticia. Máximo dos cifras por frase.
-- Tasas: si la tasa sube, los bonos se desvalorizan; si baja, se valorizan. Un dólar/peso que baja es un peso que se fortalece. Respeta las flechas «→» de MOVIMIENTOS.
-- TES: el movimiento de hoy lo da la línea [sen]; [tes10] y [tescurva] son de días anteriores (sirven para el nivel y la forma de la curva).
-- MOMENTO: di en el titular o en la primera frase si es antes de la apertura (futuros), la apertura, «a esta hora» o el cierre. Una cifra de «cierre anterior» es del cierre anterior, no de hoy.
-- No escribas la agenda ni «lo que hay que vigilar» (lo agrega el sistema). No menciones el VIX. No opines sobre valoración, tendencia, apetito por riesgo ni nivel de riesgo (la app los muestra).
-- Escribe con tus palabras: no copies titulares (muchos están en inglés; explícalos en español).
+# 28-dic (Leonardo): «El mercado hoy» dice qué está pasando exactamente ahora (qué dijo la Fed, qué dato salió, qué
+# resultados), mucho más corto, sin repetir, sin temas genéricos, sin explicar relaciones entre variables y sin listar el
+# desempeño de cada activo. Formato de «5 things to know» (CNBC) y «Five Things You Need to Know» (Bloomberg): un
+# titular con los 2 o 3 hechos del momento y de 1 a 4 puntos, cada uno con un hecho concreto. Las cifras de mercado van
+# aparte, armadas por código; la locución también la arma el código con los puntos (no se repite nada).
+SISTEMA = """Eres el editor de mercados de una administradora de pensiones en Colombia. Escribes «El mercado hoy» como «5 things to know» de CNBC y «Five Things You Need to Know» de Bloomberg: los hechos concretos que están moviendo los mercados en este momento. Español de Colombia, sin recomendar comprar o vender nada.
+Qué escribir:
+- De 1 a 4 puntos, del más al menos importante. Cada punto es UN hecho concreto de las últimas horas, tomado de TITULARES, DATOS_PUBLICADOS o EMPRESAS: quién hizo o dijo qué, con su cifra o su frase. Niveles de detalle que sirven (forma, no contenido): «[funcionario] dijo que [frase concreta]»; «[dato] fue [cifra], frente a [cifra] esperada»; «[empresa] reportó utilidad por acción de [cifra] frente a [cifra] esperada y su acción [sube/baja] [cifra]»; «[gobierno] anunció [medida concreta]».
+- Si de un tema solo sabes algo general («la Fed», «la inflación», «los resultados», «las tensiones comerciales», «los inversionistas») sin qué pasó exactamente, NO lo escribas.
+- No expliques relaciones entre variables ni consecuencias («lo que implica», «lo que valoriza», «esto presiona», «porque las tasas…»).
+- No hagas listas del desempeño de índices, monedas o acciones: las cifras de mercado ya están en la app. Una cifra de mercado solo entra si es parte del hecho (por ejemplo, cuánto se mueve la acción que reportó).
+- Habla solo del ENFOQUE. En Global: lo más importante del mundo en este momento, sea de donde sea.
+- Si hay pocos hechos concretos, escribe menos puntos. Nunca rellenes ni repitas.
+- Con tus palabras y en español (muchos titulares están en inglés). Coma decimal.
 - Responde SOLO con un objeto JSON válido, sin texto adicional."""
 
 ESQUEMA = """{
- "titular": "máximo 12 palabras: qué se movió y por qué, con nombre propio",
- "resumen": "la entrada, como la de Bloomberg: 2 frases cortas (máximo 40 palabras) con la historia del día y su prueba principal; no repitas el titular",
- "parrafos": __PARRAFOS__ (un párrafo por elemento, en ese orden; cada uno de 2 o 3 frases y máximo 55 palabras; empieza por el hecho más importante, sin copiar el nombre de la sección),
- "fuentes": [números de los titulares usados],
- "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 20 palabras y con nombre propio, respetando el signo de su variación; si nada lo explica, «sin un catalizador claro»"}] (los 3 a 6 activos del enfoque con movimientos más notables),
- "locucion": "la misma historia contada en voz alta por una presentadora de noticias económicas en Colombia, en __LOC__. Arranca con «Esto es El mercado hoy.» y sigue de inmediato con el momento del día y la noticia principal de hoy. Frases de 10 a 20 palabras, conversacionales, con conectores («mientras tanto», «la razón», «en Colombia»). Sin repetir ideas. Máximo una cifra por frase y unas 6 en total, redondeadas a un decimal; escribe «por ciento» y «puntos básicos» (nunca % ni pb), sin signos + o −, siglas, barras ni paréntesis (di «el índice del dólar», «el dólar frente al peso», «el S and P quinientos»). Termina con una frase que resuma el día, sin agenda"
+ "titular": "máximo 14 palabras: los 2 o 3 hechos principales del momento, con nombre propio, separados por punto y coma",
+ "puntos": [{"tema": "2 a 4 palabras (quién o qué: «Reserva Federal», «Nvidia», «Inflación de Japón»)", "texto": "1 o 2 frases, máximo 35 palabras: el hecho exacto con su cifra o frase", "fuente": "número del titular (0 si viene de DATOS_PUBLICADOS o EMPRESAS)"}],
+ "porque": [{"id": "código entre corchetes de MOVIMIENTOS (por ejemplo spy)", "texto": "por qué se movió hoy, en máximo 18 palabras y con nombre propio; si nada lo explica, «sin un catalizador claro»"}] (los 3 a 5 activos del enfoque que más se movieron)
 }"""
 
 
@@ -689,17 +682,16 @@ def pedir(ambito, mov, agen, heads, nota="", ctx=None, emp=None):
     hs = (propios + [h for h in heads if h["ambito"] == "global"])[:16] if ambito != "global" else propios[:16]
     datos = {
         "fecha_hora_colombia": fecha_es(dt.datetime.now(COT)),
-        "MOMENTO": momento(ambito)["texto"],
+        "MOMENTO": momento(ambito)["fase"],
         "enfoque": foco,
-        "MOVIMIENTOS": mov,
-        "CONTEXTO": ctx or [],
+        "MOVIMIENTOS": [re.sub(r"\s*→.*$", "", m) for m in mov if not m.startswith(("[tescurva]", "[contexto]"))],
         "EMPRESAS": emp or ["(sin datos de empresas)"],
         "DATOS_PUBLICADOS": [x for x in agen if x.get("estado") == "ya publicado"],
         "TITULARES": [{"n": h["id"], "medio": h["medio"], "hora": h["hora"], "titulo": h["titulo"], "resumen": h["resumen"]} for h in hs],
     }
-    esq = ESQUEMA.replace("__PARRAFOS__", json.dumps(ORDEN[ambito], ensure_ascii=False)).replace("__LOC__", LOC.get(ambito, LOC_REG))
-    prompt = (f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON (un párrafo por cada "
-              f"elemento de «parrafos», en ese orden):\n{esq}\n\n"
+    esq = ESQUEMA
+    prompt = (f"Datos:\n{json.dumps(datos, ensure_ascii=False)}\n\nEscribe El mercado hoy con este esquema JSON "
+              f"({'máximo 3 puntos' if ambito == 'global' else 'máximo 4 puntos'}):\n{esq}\n\n"
               "IMPORTANTE: escribe TODOS los textos en español de Colombia. Muchos titulares están en inglés: no los copies, "
               "explica su contenido en español con tus palabras. Solo los nombres propios y de índices quedan como son." + nota)
     ultimo = None
@@ -721,11 +713,11 @@ def pedir(ambito, mov, agen, heads, nota="", ctx=None, emp=None):
                 txt = re.sub(r"<think>.*?</think>", "", txt, flags=re.S)
                 txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
                 j = json.loads(txt)
-                if not j.get("titular") or not j.get("locucion"):
+                if not j.get("titular") or not isinstance(j.get("puntos"), list) or not j["puntos"]:
                     raise ValueError("respuesta incompleta")
-                if ingles(j["titular"] + " " + j.get("resumen", "") + " " + j["locucion"][:400]):
+                if ingles(j["titular"] + " " + " ".join(str(x.get("texto", "")) for x in j["puntos"] if isinstance(x, dict))[:400]):
                     raise ValueError("respondió en inglés: " + j["titular"][:80])
-                usados = {int(x) for x in j.get("fuentes", []) if str(x).isdigit()}
+                usados = {int(str(x.get("fuente"))) for x in j["puntos"] if isinstance(x, dict) and str(x.get("fuente", "")).isdigit()}
                 j["fuentes"] = [{"n": h["id"], "medio": h["medio"], "titulo": h["titulo"], "url": h["url"], "hora": h["hora"]} for h in hs if h["id"] in usados][:8]
                 ids = {a[3] for a in ACTIVOS if a[3]}
                 j["porque"] = [{"id": str(x.get("id", "")).strip("[] ").lower(), "texto": str(x.get("texto", "")).strip()}
@@ -1144,6 +1136,178 @@ def pulir(j):
     j["locucion"] = " ".join(frases + ([cierre] if cierre else []))
 
 
+# ------------------------------------------------------------------ 28-dic: puntos concretos, cifras y locución
+# Cifras de mercado por región (las arma el código; el modelo no las lista). Nombre corto para la línea de cifras.
+CIFRAS = {
+    "global": ["spy", "qqq", "dgs10", "broad", "usdcop", "brent"],
+    "us": ["spy", "qqq", "dji", "dgs10", "broad", "eurusd"],
+    "eu": ["ezu", "bono", "eurusd", "gbpusd", "brent"],
+    "cn": ["mchi", "bono", "usdcny", "copper"],
+    "em": ["emxc", "ilf", "bono", "usdmxn", "usdbrl"],
+    "latam": ["ilf", "bono", "usdbrl", "usdmxn", "copper"],
+    "asia": ["ewt", "ewy", "inda", "bono", "usdjpy"],
+    "colombia": ["sen", "usdcop", "colo", "brent"],
+}
+CORTO = {"spy": "S&P 500", "qqq": "Nasdaq 100", "dji": "Dow Jones", "dgs10": "Tesoro 10 años", "broad": "Dólar (DXY)",
+         "usdcop": "Dólar/peso", "eurusd": "Euro/dólar", "gbpusd": "Libra/dólar", "usdcny": "Dólar/yuan", "usdmxn": "Dólar/peso mexicano",
+         "usdbrl": "Dólar/real", "usdjpy": "Dólar/yen", "brent": "Brent", "gold": "Oro", "copper": "Cobre", "btc": "Bitcoin",
+         "ezu": "Euro Stoxx 50", "mchi": "China (MCHI)", "emxc": "EM sin China", "ilf": "Latam (ILF)", "ewt": "Taiwán (EWT)",
+         "ewy": "Corea (EWY)", "inda": "India (INDA)", "colo": "Acciones Colombia (COLO)"}
+NIVEL = {"spy", "dgs10", "usdcop", "bono", "sen"}  # cifras que muestran nivel (las demás, solo el cambio)
+
+
+def cifras_de(ambito, mov):
+    out = []
+    for ida in CIFRAS.get(ambito, []):
+        linea = next((m for m in mov if m.startswith(f"[{ida}]")), "")
+        if not linea:
+            continue
+        if ida == "sen":  # TES más negociados en el SEN: el de plazo más largo
+            xs = re.findall(r"TES (\d{4}) ([\d.,]+) % \(([+−-]?\d+) pb\)", linea)
+            if not xs:
+                continue
+            meta = dt.datetime.now(COT).year + 10
+            ano, nv, ch = min(xs, key=lambda x: abs(int(x[0]) - meta))
+            out.append({"id": "sen", "n": f"TES {ano}", "v": f"{nv} %", "c": f"{'+' if not ch.startswith(('-', '−')) and ch != '0' else ''}{ch.replace('-', '−')} pb", "t": "SEN"})
+            continue
+        m = re.match(r"\[\w+\] ([^:]+?)(?: \([^)]*\))?: ([^;]+); ([a-zñ ,]*?)\s*([+−-]?[\d.,]+) (%|pb)", linea)
+        if not m:
+            continue
+        nom, nivel, etq, ch, u = m.groups()
+        n = CORTO.get(ida) or (re.sub(r"\s*\(.*", "", nom) if ida == "bono" else nom)
+        out.append({"id": ida, "n": n, "v": nivel.strip() if ida in NIVEL else "", "c": f"{ch} {u}".replace("-", "−"),
+                    "t": "cierre ant." if "anterior" in etq else ("futuro" if "(futuro)" in linea else "")})
+    return out
+
+
+def cifras_txt(cf):
+    return " · ".join(f"{c['n']} {c['v'] + ' ' if c['v'] else ''}{'(' + c['c'] + ')' if c['v'] else c['c']}" for c in cf)
+
+
+EXPLICA = re.compile(r"(?i),?\s*(?:lo que|lo cual|esto|que)\s+(?:implica|significa|refleja|indica|desvaloriza|valoriza|presiona|favorece|"
+                     r"beneficia|perjudica|impulsa|afecta|sugiere|muestra)[^.;]*")
+GENERICO = re.compile(r"(?i)^(?:los|las|el|la)?\s*(?:mercados?|inversionistas?|inversores|resultados|utilidades|señales|expectativas|"
+                      r"tensiones|datos|temporada)\b")
+HECHO = re.compile(r"(?i)\d|\b(dijo|afirmó|anunció|reportó|publicó|informó|aprobó|decidió|recortó|subió la tasa|mantuvo|elevó|"
+                   r"redujo|firmó|prometió|advirtió|esperad[oa]s?|frente a|superó|por debajo|acuerdo|prórroga|aranceles?)\b")
+PERF = re.compile(r"\b(sube|subió|suben|baja|bajó|bajan|cae|cayó|caen|gana|ganó|pierde|perdió)\b[^.]{0,30}\d[\d,]*\s*%")
+CONECT = ["", "Además, ", "También, ", "Y "]
+
+
+VOZ_CIFRAS = {"global": ["spy", "dgs10", "usdcop"], "us": ["spy", "qqq", "dgs10"], "eu": ["ezu", "bono"], "cn": ["mchi", "bono"],
+              "em": ["emxc", "ilf"], "latam": ["ilf", "bono"], "asia": ["ewt", "ewy", "inda"], "colombia": ["sen", "usdcop", "colo"]}
+
+
+def _fase_voz(ambito, fase):
+    if ambito in ("cn", "asia"):
+        return "al cierre en Asia"
+    if ambito == "eu":
+        return "en Europa"
+    if ambito == "colombia":
+        h = dt.datetime.now(COT)
+        hc = h.hour + h.minute / 60
+        return "antes de la apertura" if hc < 9 else ("a esta hora" if hc < 16 else "al cierre")
+    return {"preapertura": "antes de la apertura", "apertura": "en la apertura", "sesión": "a esta hora", "cierre": "al cierre"}.get(fase, "")
+
+
+def _num(txt):
+    try:
+        return float(re.sub(r"[^\d,.-]", "", txt.replace("−", "-")).replace(".", "").replace(",", "."))
+    except ValueError:
+        return 0.0
+
+
+def _cifra_voz(c):
+    v = _num(c["c"])
+    pb = c["c"].endswith("pb")
+    estable = abs(v) < (0.5 if pb else 0.05)
+    mag = f"{abs(v):.0f} puntos básicos" if pb else f"{abs(v):.1f}".replace(".", ",") + " %"
+    sube = v > 0
+    plural = c["id"] == "colo"
+    verbo = ("se mantienen estables" if plural else "se mantiene estable") if estable else (("suben " if plural else "sube ") if sube else ("bajan " if plural else "baja ")) + mag
+    if c["id"] in ("dgs10", "sen", "bono"):
+        nom = {"dgs10": "la tasa del Tesoro a 10 años", "sen": f"la tasa del {c['n']}", "bono": "la tasa del " + c["n"][0].lower() + c["n"][1:]}[c["id"]]
+        return f"{nom} está en {c['v']}" + ("" if estable else f" y {'sube' if sube else 'baja'} {mag}")
+    if c["id"] == "usdcop":
+        return f"el dólar está en {round(_num(c['v'])):,} pesos".replace(",", ".") + ("" if estable else f" y {'sube' if sube else 'baja'} {mag}")
+    nom = {"spy": "el S&P 500", "qqq": "el Nasdaq 100", "dji": "el Dow Jones", "ezu": "el Euro Stoxx 50", "broad": "el índice del dólar",
+           "brent": "el petróleo Brent", "colo": "las acciones colombianas", "mchi": "las acciones chinas", "emxc": "los emergentes sin China",
+           "ilf": "las acciones latinoamericanas", "ewt": "Taiwán", "ewy": "Corea", "inda": "India"}.get(c["id"], c["n"])
+    if c["id"] in ("mchi", "emxc", "ilf"):
+        verbo = "se mantienen estables" if estable else ("suben " if sube else "bajan ") + mag
+    return f"{nom} {verbo}"
+
+
+ARTIC = re.compile(r"^(El|La|Los|Las|Un|Una|En|Por|Con|Según|Tras|Hoy|Este|Esta)\b")
+
+
+def armar(j, ambito, mov):
+    """Limpia los puntos (solo hechos concretos, sin explicaciones, sin otra región, sin repetir) y arma el titular,
+    los campos que lee la app (puntos, cifras; y parrafos y resumen para la app 5.1), y la locución."""
+    pts, dichas = [], []
+    for x in j.get("puntos") or []:
+        if not isinstance(x, dict):
+            continue
+        tema = _coma(str(x.get("tema", "")).strip().rstrip(":."))[:40]
+        t = _coma(re.sub(r"\s+", " ", str(x.get("texto", ""))).strip())
+        t = EXPLICA.sub("", t).strip()
+        t = _sin_resultados(t)
+        t = re.sub(r"^[A-ZÁÉÍÓÚ][^:.\d]{2,40}:\s+(?=[A-ZÁÉÍÓÚ])", "", t)
+        if not t or len(re.findall(r"\w+", t)) < 5:
+            continue
+        if not t.endswith((".", "!", "?")):
+            t += "."
+        if RELLENO.search(t) or not HECHO.search(t) or (GENERICO.search(t) and not re.search(r"\d", t)):
+            log(ambito, "punto genérico descartado:", t)
+            continue
+        if len(PERF.findall(t)) >= 2 and not re.search(r"(?i)\b(dijo|anunció|reportó|publicó|esperad)", t):
+            log(ambito, "punto que solo lista desempeños, descartado:", t)
+            continue
+        if _ajena(t, ambito) or _contradice(t):
+            log(ambito, "punto de otra región o contradictorio, descartado:", t)
+            continue
+        w = _palabras(t + " " + tema)
+        if any(len(w & d) / max(1, min(len(w), len(d))) >= 0.5 for d in dichas):
+            continue
+        dichas.append(w)
+        pts.append({"tema": tema or "Hoy", "texto": t, "fuente": x.get("fuente")})
+    pts = pts[: (3 if ambito == "global" else 4)]
+    j["puntos"] = pts
+    tit = _coma(str(j.get("titular") or "").strip().rstrip("."))
+    tit = _sin_resultados(tit).rstrip(".") if tit else tit
+    if not tit or RELLENO.search(tit) or not pts or any(_ajena(x, ambito) for x in tit.split(";")):
+        if pts:  # titular desde el primer punto: su primera cláusula, máximo 14 palabras
+            c1 = re.split(r"[,;:]\s", pts[0]["texto"].rstrip("."))[0]
+            tit = " ".join(c1.split()[:14])
+        if len(pts) > 1 and len(tit.split()) < 9:
+            tit += "; " + " ".join(re.split(r"[,;:]\s", pts[1]["texto"].rstrip("."))[0].split()[:8])
+    j["titular"] = tit
+    cf = cifras_de(ambito, mov)
+    j["cifras"] = cf
+    j["cifras_txt"] = cifras_txt(cf)
+    # Compatibilidad con la app 5.1: un párrafo por punto y el primer punto como resumen.
+    j["parrafos"] = [f"{p['tema']}: {p['texto']}" for p in pts]
+    j["resumen"] = pts[0]["texto"] if pts else (j["cifras_txt"] or tit)
+    j["implicaciones"] = []
+    j["vigilar"], cierre = vigilar_de(ambito)
+    fase = momento(ambito)["fase"]
+    reg = {"global": "", "us": " en Estados Unidos", "eu": " en la zona euro", "cn": " en China", "em": " en los emergentes",
+           "latam": " en Latinoamérica", "asia": " en Asia", "colombia": " en Colombia"}[ambito]
+    # El titular no se lee: los puntos ya dicen lo mismo con detalle (sin repetir).
+    voz = [f"Esto es El mercado hoy{reg}."]
+    voz += [CONECT[min(i, 3)] + (p["texto"][0].lower() + p["texto"][1:] if i and ARTIC.match(p["texto"]) else p["texto"])
+            for i, p in enumerate(pts)]
+    cv = [c for k in VOZ_CIFRAS.get(ambito, []) for c in cf if c["id"] == k]
+    if cv:
+        fv = _fase_voz(ambito, fase)
+        partes = [_cifra_voz(c) for c in cv]
+        voz.append(f"En las cifras{', ' + fv if fv else ''}: " + "; ".join(partes[:-1]) + (" y " if len(partes) > 1 else "") + partes[-1] + ".")
+    if cierre:
+        voz.append(cierre)
+    j["locucion"] = " ".join(v for v in voz if v)
+    return j
+
+
 def una_region(ambito):
     t0 = time.time()
     mov, ref = cotizaciones()
@@ -1186,9 +1350,10 @@ def una_region(ambito):
     if t2 and t2 != j.get("titular"):
         log(ambito, "titular sin resultados que lo respalden:", j["titular"], "→", t2)
         j["titular"] = t2.rstrip(".")
-    j["_ambito"] = ambito
-    pulir(j)
-    j.pop("_ambito", None)
+    armar(j, ambito, mov)
+    if not j["puntos"]:
+        log(ambito, "sin hechos concretos: se conserva el texto anterior")
+        return 0
     j["ref"] = {"id": rid, "chg": ref.get(rid)}
     j["generado"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     j["fuentes_rss"] = sorted({h["medio"] for h in heads if h["ambito"] in (ambito, "global")})
