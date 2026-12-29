@@ -2,63 +2,51 @@
  "v": 2,
  "voz": "ef_dora",
  "global": {
-  "titular": "Wall Street opera con cautela tras ataque a Cuba; Sherritt sube 90% por el conflicto; minutas Fed en espera",
+  "titular": "Wall Street baja por ataque a Cuba y tensiones con China; Sherritt sube 90% por el conflicto; minutas Fed en espera",
   "puntos": [
    {
     "tema": "Ataque a Cuba",
-    "texto": "El ataque a Cuba generó reacciones en Wall Street, con el S&P 500 mostrando una respuesta limitada ante nueve conflictos militares. El oro cayó al tiempo que los rendimientos del Tesoro subieron por preocupaciones sobre el impacto fiscal de la acción estadounidense.",
-    "fuente": 43
-   },
-   {
-    "tema": "Sherritt",
-    "texto": "La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba.",
-    "fuente": 50
+    "texto": "La minera canadiense Sherritt subió un 90% en bolsa tras el ataque estadounidense a Cuba. El impacto financiero directo es limitado, ya que Cuba no es un productor relevante de petróleo ni tiene peso en el comercio mundial.",
+    "fuente": 52
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "S&P 500 cayó 0,36% por inestabilidad geopolítica y expectativas sobre política monetaria",
-    "chg": -0.36
+    "texto": "S&P 500 cerró con una caída del 0,37% por inquietud sobre el impacto del ataque a Cuba y riesgo de represalias de China.",
+    "chg": -0.37
    },
    {
     "id": "qqq",
-    "texto": "Nasdaq 100 bajó 0,63% por preocupaciones sobre exportaciones de chips y tensiones comerciales",
-    "chg": -0.63
+    "texto": "Nasdaq 100 cerró con una caída del 0,64% por preocupación sobre la situación geopolítica y restricciones a chips.",
+    "chg": -0.64
    },
    {
     "id": "dji",
-    "texto": "Dow Jones bajó 0,03% por inestabilidad en el sector tecnológico y expectativas sobre política monetaria",
-    "chg": -0.03
+    "texto": "Dow Jones cerró con una caída del 0,04% por inestabilidad en los mercados globales y expectativas sobre la Fed.",
+    "chg": -0.04
    },
    {
-    "id": "ezu",
-    "texto": "Euro Stoxx 50 subió 0,10% por fortaleza en energía y banca europea",
-    "chg": 0.1
+    "id": "eem",
+    "texto": "Emergentes cerraron con una caída del 0,19% por nerviosismo en los mercados internacionales.",
+    "chg": -0.19
    },
    {
-    "id": "mchi",
-    "texto": "China (MCHI) cayó 0,63% por inestabilidad en el sector tecnológico y tensiones comerciales",
-    "chg": -0.63
+    "id": "dgs10",
+    "texto": "Rendimiento del Tesoro a 10 años subió 3 puntos básicos al 5,06% por preocupación sobre inflación y gasto fiscal.",
+    "chg": 3.0
    }
   ],
   "fuentes": [
    {
-    "n": 43,
-    "medio": "Bloomberg Línea",
-    "titulo": "Wall Street opera con pocos cambios tras ataque a Cuba y tensiones comerciales con China",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2R3ZjF1eG9LWDBaSnRCWlNUaDhDQWhLcUVuWlFuNFFkNzQ1ekxRdTc5cXNBMEtkSjZ3bjVZWDM1RVppLVlUQlY0b3ZLY3JoajQyNlpQNlJiT3ZMcm9CSVViM194UUhTSlowM0ZDX09YeWlHZXZMeU4tNnZNWE5xc3NFel9HYThzbHZLQk1ZOXJXWUtENk1xeXdpNm1FTWg4NTN1MG1ScGFKUXJvVUhNZl9SeWFIWEtCTmdwbVlfYm5Td19wdzYtZ9IB3AFBVV95cUxPWnJjNHcyWjdUNXgwaWlrZjB5N3dJXzlOd3hlcW9PQ1NqWFFzX194UVZqZ3lVUHRaR0ZHZWdUeVVLenEtbEpfSGJjeXAxckI5UjVXQzNWekdzbWc5ekluekc2WXU3VHdqNG00UUxQWWlDbHhPcXQxVG1zU0VxNENxTWYwa2xUck1oY3lOUXg2bGRBLW5tWG5LRmdBRE8tQ2lqdDB4U3ZtZ0NxYWdQVDNoOTBFSDVxTFVlRXZzX3BsYkY1YzQwcC1sRFZNb2ZCa3liYXp3SFhDOWhfZ3pi?oc=5",
-    "hora": "29/12 09:44"
-   },
-   {
-    "n": 47,
+    "n": 49,
     "medio": "Rosario Finanzas",
     "titulo": "Wall Street opera con cautela por tensiones comerciales con China y ataque a Cuba, a la espera de las minutas de la Fed",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnI0RUd0dnp3VG5NcnFGRkJwVEdGWUJBQ0hZUEpOczhIWjV5UVFjVUxTX3BQRmNPb0J0b1Q0ZHpOYnJRN1dDS3Q3ZDRCNmVHY2lpMHB1WGtVX2hQQXlmOE1iQUE3UEFvZi1ZSlpDcGpQa09POVRyekhhenJ0bHV4cHd6X2wxRzgtbU1hQVZpTld5Tlh5Smg4X083RkxHaEpGNDdBaWRfVjI2cEdNX0VOM2RWWmVGcXcxbm05LVZSYS1PUzV0RHZIX0V6ektfdTh4d280RHpwc2tmNnY1eHAyT2UxTVptaXlyUHc?oc=5",
     "hora": "29/12 09:44"
    },
    {
-    "n": 50,
+    "n": 52,
     "medio": "Yahoo",
     "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
@@ -66,21 +54,21 @@
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "spy",
     "n": "S&P 500",
-    "v": "7.392,24",
-    "c": "−0,36 %",
-    "t": ""
+    "v": "7.452,25",
+    "c": "−0,37 %",
+    "t": "futuro"
    },
    {
     "id": "qqq",
     "n": "Nasdaq 100",
     "v": "",
-    "c": "−0,63 %",
-    "t": ""
+    "c": "−0,64 %",
+    "t": "futuro"
    },
    {
     "id": "dgs10",
@@ -93,30 +81,29 @@
     "id": "broad",
     "n": "Dólar (DXY)",
     "v": "",
-    "c": "+0,38 %",
+    "c": "+0,37 %",
     "t": ""
    },
    {
     "id": "usdcop",
     "n": "Dólar/peso",
-    "v": "3.412,76",
-    "c": "−0,05 %",
+    "v": "3.414,48",
+    "c": "+0,00 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "−1,19 %",
+    "c": "−1,28 %",
     "t": ""
    }
   ],
-  "cifras_txt": "S&P 500 7.392,24 (−0,36 %) · Nasdaq 100 −0,63 % · Tesoro 10 años 5,06 % (+3 pb) · Dólar (DXY) +0,38 % · Dólar/peso 3.412,76 (−0,05 %) · Brent −1,19 %",
+  "cifras_txt": "S&P 500 7.452,25 (−0,37 %) · Nasdaq 100 −0,64 % · Tesoro 10 años 5,06 % (+3 pb) · Dólar (DXY) +0,37 % · Dólar/peso 3.414,48 (+0,00 %) · Brent −1,28 %",
   "parrafos": [
-   "Ataque a Cuba: El ataque a Cuba generó reacciones en Wall Street, con el S&P 500 mostrando una respuesta limitada ante nueve conflictos militares. El oro cayó al tiempo que los rendimientos del Tesoro subieron por preocupaciones sobre el impacto fiscal de la acción estadounidense.",
-   "Sherritt: La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba."
+   "Ataque a Cuba: La minera canadiense Sherritt subió un 90% en bolsa tras el ataque estadounidense a Cuba. El impacto financiero directo es limitado, ya que Cuba no es un productor relevante de petróleo ni tiene peso en el comercio mundial."
   ],
-  "resumen": "El ataque a Cuba generó reacciones en Wall Street, con el S&P 500 mostrando una respuesta limitada ante nueve conflictos militares. El oro cayó al tiempo que los rendimientos del Tesoro subieron por preocupaciones sobre el impacto fiscal de la acción estadounidense.",
+  "resumen": "La minera canadiense Sherritt subió un 90% en bolsa tras el ataque estadounidense a Cuba. El impacto financiero directo es limitado, ya que Cuba no es un productor relevante de petróleo ni tiene peso en el comercio mundial.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -124,100 +111,96 @@
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Nueva York, Bolsa de Colombia, Bolsa de Fráncfort cerradas)",
    "Mié 30 dic, 2:00 p. m. · Minutas de la Fed · Estados Unidos"
   ],
-  "locucion": "Esto es El mercado hoy. El ataque a Cuba generó reacciones en Wall Street, con el S&P 500 mostrando una respuesta limitada ante nueve conflictos militares. El oro cayó al tiempo que los rendimientos del Tesoro subieron por preocupaciones sobre el impacto fiscal de la acción estadounidense. Además, la minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba. En las cifras, a esta hora: el S&P 500 baja 0,4 %; la tasa del Tesoro a 10 años está en 5,06 % y sube 3 puntos básicos y el dólar está en 3.413 pesos y baja 0,1 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Fráncfort por Fin de año; el viernes 1 cierran Nueva York, Colombia y Fráncfort por Año Nuevo y mañana, minutas de la Fed en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy. La minera canadiense Sherritt subió un 90% en bolsa tras el ataque estadounidense a Cuba. El impacto financiero directo es limitado, ya que Cuba no es un productor relevante de petróleo ni tiene peso en el comercio mundial. En las cifras, al cierre: el S&P 500 baja 0,4 %; la tasa del Tesoro a 10 años está en 5,06 % y sube 3 puntos básicos y el dólar está en 3.414 pesos. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Fráncfort por Fin de año; el viernes 1 cierran Nueva York, Colombia y Fráncfort por Año Nuevo y mañana, minutas de la Fed en Estados Unidos.",
   "ref": {
    "id": "spy",
-   "chg": -0.36
+   "chg": -0.374
   },
-  "generado": "2026-12-29T20:49:54Z",
+  "generado": "2026-12-29T21:51:11Z",
   "fuentes_rss": [
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
-   "EL CEO",
+   "DiarioBitcoin",
    "Facebook",
    "Investing.com",
    "Rosario Finanzas",
    "VanEck",
    "XTB.com",
    "Yahoo",
-   "Yahoo Finanzas"
+   "Yahoo Finanzas",
+   "investingLive"
   ],
-  "seg_audio": 54.5,
-  "seg": 360.7
+  "seg_audio": 45.0,
+  "seg": 457.1
  },
  "us": {
-  "titular": "Wall Street opera con cautela por ataque a Cuba; minutas Fed y Sherritt sube 90%; rendimientos Tesoro superan 5%",
+  "titular": "Reserva Federal, ataques a petroleros y tensiones con China; bono a 10 años supera 5%; acciones caen levemente",
   "puntos": [
    {
-    "tema": "Ataque a Cuba",
-    "texto": "El ataque a Cuba generó una reacción inmediata en los mercados, con la minera canadiense Sherritt subiendo un 90% en bolsa.",
-    "fuente": 50
+    "tema": "Rendimientos del Tesoro",
+    "texto": "Los rendimientos del bono a 10 años de EE.UU. subieron a 5,06%, superando el umbral de 5%.",
+    "fuente": 59
    },
    {
-    "tema": "Rendimientos Tesoro",
-    "texto": "Los rendimientos del Tesoro a 10 años superaron el 5%, al subir 3 puntos básicos en la sesión.",
-    "fuente": 56
-   },
-   {
-    "tema": "Tasa de interés",
-    "texto": "Un estrategista del Nasdaq predijo que la Fed podría subir las tasas en 2027, lo que ha generado preocupación.",
-    "fuente": 53
+    "tema": "Ataques a petroleros",
+    "texto": "El petróleo Brent bajó un 1,32% tras ataques a dos petroleros en el estrecho de Ormuz.",
+    "fuente": 52
    }
   ],
   "porque": [
    {
-    "id": "spy",
-    "texto": "S&P 500 cayó 0,36% por preocupación por rendimientos y geopolítica",
-    "chg": -0.36
-   },
-   {
-    "id": "qqq",
-    "texto": "Nasdaq 100 bajó 0,62% por temor a riesgos geopolíticos y rendimientos",
-    "chg": -0.62
-   },
-   {
-    "id": "dji",
-    "texto": "Dow Jones cayó 0,03% por inestabilidad en los mercados globales",
-    "chg": -0.03
-   },
-   {
     "id": "dgs10",
-    "texto": "Tesoro a 10 años subió a 5,06% por expectativas de políticas monetarias",
+    "texto": "Por el aumento en los rendimientos del Tesoro",
     "chg": 3.0
    },
    {
-    "id": "broad",
-    "texto": "Índice dólar subió 0,38% por expectativas de ajustes en la Fed",
-    "chg": 0.38
+    "id": "brent",
+    "texto": "Por los ataques a petroleros en el estrecho de Ormuz",
+    "chg": -1.32
+   },
+   {
+    "id": "spy",
+    "texto": "Por la expectativa de minutas de la Reserva Federal",
+    "chg": -0.37
+   },
+   {
+    "id": "qqq",
+    "texto": "Por la preocupación sobre inteligencia artificial y tasas altas",
+    "chg": -0.66
+   },
+   {
+    "id": "dji",
+    "texto": "Por la cautela ante tensiones comerciales y geopolíticas",
+    "chg": -0.04
    }
   ],
   "fuentes": [
    {
-    "n": 47,
+    "n": 49,
     "medio": "Rosario Finanzas",
     "titulo": "Wall Street opera con cautela por tensiones comerciales con China y ataque a Cuba, a la espera de las minutas de la Fed",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnI0RUd0dnp3VG5NcnFGRkJwVEdGWUJBQ0hZUEpOczhIWjV5UVFjVUxTX3BQRmNPb0J0b1Q0ZHpOYnJRN1dDS3Q3ZDRCNmVHY2lpMHB1WGtVX2hQQXlmOE1iQUE3UEFvZi1ZSlpDcGpQa09POVRyekhhenJ0bHV4cHd6X2wxRzgtbU1hQVZpTld5Tlh5Smg4X083RkxHaEpGNDdBaWRfVjI2cEdNX0VOM2RWWmVGcXcxbm05LVZSYS1PUzV0RHZIX0V6ektfdTh4d280RHpwc2tmNnY1eHAyT2UxTVptaXlyUHc?oc=5",
     "hora": "29/12 09:44"
    },
    {
-    "n": 50,
-    "medio": "Yahoo",
-    "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
-    "hora": "29/12 14:31"
+    "n": 52,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Futuros de Wall Street bajan levemente; el petróleo sube por ataques a dos petroleros en Ormuz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUtHVjRhNUQ1NnBpNmlEWDJ4d3dzSHBXWEpwbkhKMFdIU0ZBSG1oU29WSHAybWw3UnNpMTlISE1SZTZ4S0FxWFVMbG1PTWpqSGp1b0p3WWd5N2pvWUl2c3NDTF8wTTNxTXYzQWJvSDdFLUp5bFNiTTRMNDBqeXV3V0ZXc2tLTFdaZTl4V1J3cUNMM3RBV2xF?oc=5",
+    "hora": "29/12 06:30"
    },
    {
-    "n": 56,
+    "n": 59,
     "medio": "CNBC",
     "titulo": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
     "hora": "29/12 04:23"
    },
    {
-    "n": 53,
+    "n": 58,
     "medio": "Nasdaq",
     "titulo": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now.",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
@@ -225,28 +208,28 @@
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "spy",
     "n": "S&P 500",
-    "v": "7.391,98",
-    "c": "−0,36 %",
-    "t": ""
+    "v": "7.452,25",
+    "c": "−0,37 %",
+    "t": "futuro"
    },
    {
     "id": "qqq",
     "n": "Nasdaq 100",
     "v": "",
-    "c": "−0,62 %",
-    "t": ""
+    "c": "−0,66 %",
+    "t": "futuro"
    },
    {
     "id": "dji",
     "n": "Dow Jones",
     "v": "",
-    "c": "−0,03 %",
-    "t": ""
+    "c": "−0,04 %",
+    "t": "futuro"
    },
    {
     "id": "dgs10",
@@ -259,7 +242,7 @@
     "id": "broad",
     "n": "Dólar (DXY)",
     "v": "",
-    "c": "+0,38 %",
+    "c": "+0,37 %",
     "t": ""
    },
    {
@@ -270,13 +253,12 @@
     "t": ""
    }
   ],
-  "cifras_txt": "S&P 500 7.391,98 (−0,36 %) · Nasdaq 100 −0,62 % · Dow Jones −0,03 % · Tesoro 10 años 5,06 % (+3 pb) · Dólar (DXY) +0,38 % · Euro/dólar −0,44 %",
+  "cifras_txt": "S&P 500 7.452,25 (−0,37 %) · Nasdaq 100 −0,66 % · Dow Jones −0,04 % · Tesoro 10 años 5,06 % (+3 pb) · Dólar (DXY) +0,37 % · Euro/dólar −0,44 %",
   "parrafos": [
-   "Ataque a Cuba: El ataque a Cuba generó una reacción inmediata en los mercados, con la minera canadiense Sherritt subiendo un 90% en bolsa.",
-   "Rendimientos Tesoro: Los rendimientos del Tesoro a 10 años superaron el 5%, al subir 3 puntos básicos en la sesión.",
-   "Tasa de interés: Un estrategista del Nasdaq predijo que la Fed podría subir las tasas en 2027, lo que ha generado preocupación."
+   "Rendimientos del Tesoro: Los rendimientos del bono a 10 años de EE.UU. subieron a 5,06%, superando el umbral de 5%.",
+   "Ataques a petroleros: El petróleo Brent bajó un 1,32% tras ataques a dos petroleros en el estrecho de Ormuz."
   ],
-  "resumen": "El ataque a Cuba generó una reacción inmediata en los mercados, con la minera canadiense Sherritt subiendo un 90% en bolsa.",
+  "resumen": "Los rendimientos del bono a 10 años de EE.UU. subieron a 5,06%, superando el umbral de 5%.",
   "implicaciones": [],
   "vigilar": [
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Nueva York cerrada)",
@@ -284,19 +266,19 @@
    "Jue 31 dic, 8:30 a. m. · Solicitudes iniciales de subsidio por desempleo · Estados Unidos (esperado 185)",
    "Mar 5 ene, 10:00 a. m. · PMI manufacturero ISM · Estados Unidos"
   ],
-  "locucion": "Esto es El mercado hoy en Estados Unidos. El ataque a Cuba generó una reacción inmediata en los mercados, con la minera canadiense Sherritt subiendo un 90% en bolsa. Además, los rendimientos del Tesoro a 10 años superaron el 5%, al subir 3 puntos básicos en la sesión. También, un estrategista del Nasdaq predijo que la Fed podría subir las tasas en 2027, lo que ha generado preocupación. En las cifras, a esta hora: el S&P 500 baja 0,4 %; el Nasdaq 100 baja 0,6 % y la tasa del Tesoro a 10 años está en 5,06 % y sube 3 puntos básicos. Atentos a lo que viene: el viernes 1 cierra Nueva York por Año Nuevo; mañana, minutas de la Fed en Estados Unidos; el jueves 31, solicitudes iniciales de subsidio por desempleo en Estados Unidos y el martes 5, PMI manufacturero ISM en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy en Estados Unidos. Los rendimientos del bono a 10 años de EE.UU. subieron a 5,06%, superando el umbral de 5%. Además, el petróleo Brent bajó un 1,32% tras ataques a dos petroleros en el estrecho de Ormuz. En las cifras, al cierre: el S&P 500 baja 0,4 %; el Nasdaq 100 baja 0,7 % y la tasa del Tesoro a 10 años está en 5,06 % y sube 3 puntos básicos. Atentos a lo que viene: el viernes 1 cierra Nueva York por Año Nuevo; mañana, minutas de la Fed en Estados Unidos; el jueves 31, solicitudes iniciales de subsidio por desempleo en Estados Unidos y el martes 5, PMI manufacturero ISM en Estados Unidos.",
   "ref": {
    "id": "spy",
-   "chg": -0.364
+   "chg": -0.374
   },
-  "generado": "2026-12-29T20:52:01Z",
+  "generado": "2026-12-29T21:47:13Z",
   "fuentes_rss": [
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
-   "EL CEO",
+   "DiarioBitcoin",
    "Facebook",
    "Federal Reserve Bank of St. Louis",
    "Investing.com",
@@ -306,70 +288,70 @@
    "VanEck",
    "WSJ",
    "XTB.com",
-   "Yahoo",
-   "Yahoo Finanzas"
+   "Yahoo Finanzas",
+   "investingLive"
   ],
-  "seg_audio": 56.0,
-  "seg": 565.5
+  "seg_audio": 46.9,
+  "seg": 259.1
  },
  "eu": {
-  "titular": "Cuba decidió no tomar represalias contra los ataques estadounidenses",
+  "titular": "Bolsas europeas suben tras ataques a Cuba; euro cae a mínimos; Sherritt sube 90% en bolsa",
   "puntos": [
    {
-    "tema": "Decisión de Cuba",
-    "texto": "Cuba decidió no tomar represalias contra los ataques estadounidenses.",
-    "fuente": "87"
+    "tema": "Ataque a Cuba",
+    "texto": "Las bolsas europeas subieron tras la falta de represalias de Cuba tras el ataque de EE.UU., según TradingView. El euro se hundió a mínimos de 21 meses frente al dólar, según Cinco Días.",
+    "fuente": 78
    },
    {
     "tema": "Sherritt",
-    "texto": "La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba.",
-    "fuente": "50"
+    "texto": "La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, según Yahoo.",
+    "fuente": 52
+   },
+   {
+    "tema": "Euro Stoxx 50",
+    "texto": "El Euro Stoxx 50 cerró en 6.296,88, con un incremento del 0,10% en el día.",
+    "fuente": 0
    }
   ],
   "porque": [
    {
     "id": "ezu",
-    "texto": "Euro Stoxx 50 subió 0,10 % tras el alza en bolsas europeas",
+    "texto": "Subió por la expectativa de estabilidad en la región tras el ataque a Cuba",
     "chg": 0.1
    },
    {
-    "id": "spy",
-    "texto": "S&P 500 cayó 0,36 % por la cautela en Wall Street",
-    "chg": -0.36
+    "id": "eurusd",
+    "texto": "Cayó por la presión del dólar frente a la debilidad del euro",
+    "chg": -0.44
    },
    {
-    "id": "mchi",
-    "texto": "China (MCHI) cayó 0,63 % por tensiones comerciales con EE.UU.",
-    "chg": -0.63
+    "id": "brent",
+    "texto": "Cayó por la incertidumbre en el mercado energético global",
+    "chg": -1.27
    },
    {
     "id": "btc",
-    "texto": "Bitcoin cayó 2,17 % por incertidumbre global",
-    "chg": -2.17
-   },
-   {
-    "id": "dgs10",
-    "texto": "Tesoro EE.UU. 10 años subió 3 pb por expectativas de inflación",
-    "chg": 3.0
+    "texto": "Cayó por la volatilidad en el mercado de criptomonedas",
+    "chg": -2.0
    }
   ],
   "fuentes": [
    {
-    "n": 43,
-    "medio": "Bloomberg Línea",
-    "titulo": "Wall Street opera con pocos cambios tras ataque a Cuba y tensiones comerciales con China",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2R3ZjF1eG9LWDBaSnRCWlNUaDhDQWhLcUVuWlFuNFFkNzQ1ekxRdTc5cXNBMEtkSjZ3bjVZWDM1RVppLVlUQlY0b3ZLY3JoajQyNlpQNlJiT3ZMcm9CSVViM194UUhTSlowM0ZDX09YeWlHZXZMeU4tNnZNWE5xc3NFel9HYThzbHZLQk1ZOXJXWUtENk1xeXdpNm1FTWg4NTN1MG1ScGFKUXJvVUhNZl9SeWFIWEtCTmdwbVlfYm5Td19wdzYtZ9IB3AFBVV95cUxPWnJjNHcyWjdUNXgwaWlrZjB5N3dJXzlOd3hlcW9PQ1NqWFFzX194UVZqZ3lVUHRaR0ZHZWdUeVVLenEtbEpfSGJjeXAxckI5UjVXQzNWekdzbWc5ekluekc2WXU3VHdqNG00UUxQWWlDbHhPcXQxVG1zU0VxNENxTWYwa2xUck1oY3lOUXg2bGRBLW5tWG5LRmdBRE8tQ2lqdDB4U3ZtZ0NxYWdQVDNoOTBFSDVxTFVlRXZzX3BsYkY1YzQwcC1sRFZNb2ZCa3liYXp3SFhDOWhfZ3pi?oc=5",
-    "hora": "29/12 09:44"
+    "n": 78,
+    "medio": "TradingView",
+    "titulo": "Las bolsas europeas suben ante la ausencia de represalias de Cuba tras ataques de EEUU",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZWkYtSnN6amxWUk1GbTZmX2sxTVF0aTJsTFdHRUZfUnJrM1dBWlRXZlRfTDNIV0ZwbEZFZmVoWXMxdkVYZ0NtUlRCU0lhU0d5UjZTMnlXTnFsVmJwNDdhZWlzWWZpc3h5UFhlaWpTb2doMWRLdk1SaQ?oc=5",
+    "hora": "29/12 03:31"
    },
    {
-    "n": 87,
-    "medio": "وكالة سبأ",
-    "titulo": "Las bolsas europeas suben tras la decisión de Cuba de no tomar represalias contra los ataques estadounidenses",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWko3MWhsOEpxanBoUlhiS2dWYi1zbXdaYVJ5cmZVU0NaWjNyRXJSU25yazZIai10bWJzWEFaT2NoMVV4ZWZEQTgwUTJNbFU?oc=5",
-    "hora": "29/12 09:22"
+    "n": 86,
+    "medio": "MarketScreener España",
+    "titulo": "Las bolsas europeas cierran mayoritariamente al alza el martes; Italia pide a Stellantis que revise sus planes",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNVJCUXVHdUxuS0ZocEwtS1FObm5ueEJ2SW1lOGhjZ2RJOGJBOC1VNV9kaDFQVUl0Zl9sUmctUkEwRXlTWXU3aVJxWXFfdmozcjU0TGVIWTVwUkV5YkNycVltcV9HRHNXa2VOVWstWjl2RFVpX2FiRlZOY3VTcjg5T2N2N2ZrenlCY1pqV1Y4amxBNVNpbXJodGp3eVhqcDl2UVp4dGpHdzBybkZKZDR0aGcxVjlucVlhX0IxRGwwZjgwakY5MG9UbWppVkVueTVkUFo4ZVdCd29qeWhQNm92aHB4M0xWNWh6bmc?oc=5",
+    "hora": "29/12 12:04"
    },
    {
-    "n": 50,
+    "n": 52,
     "medio": "Yahoo",
     "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
@@ -377,7 +359,7 @@
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "ezu",
@@ -404,16 +386,17 @@
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "−1,19 %",
+    "c": "−1,27 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Euro Stoxx 50 +0,10 % · Euro/dólar −0,44 % · Libra/dólar −0,34 % · Brent −1,19 %",
+  "cifras_txt": "Euro Stoxx 50 +0,10 % · Euro/dólar −0,44 % · Libra/dólar −0,34 % · Brent −1,27 %",
   "parrafos": [
-   "Decisión de Cuba: Cuba decidió no tomar represalias contra los ataques estadounidenses.",
-   "Sherritt: La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba."
+   "Ataque a Cuba: Las bolsas europeas subieron tras la falta de represalias de Cuba tras el ataque de EE.UU., según TradingView. El euro se hundió a mínimos de 21 meses frente al dólar, según Cinco Días.",
+   "Sherritt: La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, según Yahoo.",
+   "Euro Stoxx 50: El Euro Stoxx 50 cerró en 6.296,88, con un incremento del 0,10% en el día."
   ],
-  "resumen": "Cuba decidió no tomar represalias contra los ataques estadounidenses.",
+  "resumen": "Las bolsas europeas subieron tras la falta de represalias de Cuba tras el ataque de EE.UU., según TradingView. El euro se hundió a mínimos de 21 meses frente al dólar, según Cinco Días.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Fin de año (Bolsa de Fráncfort cerrada)",
@@ -421,12 +404,12 @@
    "Mié 30 dic, 3:00 a. m. · España · Inflación (anual), preliminar (esperado 3.9%)",
    "Lun 4 ene, 3:15 a. m. · España · PMI manufacturero"
   ],
-  "locucion": "Esto es El mercado hoy en la zona euro. Cuba decidió no tomar represalias contra los ataques estadounidenses. Además, la minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba. En las cifras, en Europa: el Euro Stoxx 50 sube 0,1 %. Atentos a lo que viene: el jueves 31 cierra Fráncfort por Fin de año; el viernes 1 cierra Fráncfort por Año Nuevo; mañana, inflación anual preliminar en España y el lunes 4, PMI manufacturero en España.",
+  "locucion": "Esto es El mercado hoy en la zona euro. Las bolsas europeas subieron tras la falta de represalias de Cuba tras el ataque de EE.UU., según TradingView. El euro se hundió a mínimos de 21 meses frente al dólar, según Cinco Días. Además, la minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, según Yahoo. También, el Euro Stoxx 50 cerró en 6.296,88, con un incremento del 0,10% en el día. En las cifras, en Europa: el Euro Stoxx 50 sube 0,1 %. Atentos a lo que viene: el jueves 31 cierra Fráncfort por Fin de año; el viernes 1 cierra Fráncfort por Año Nuevo; mañana, inflación anual preliminar en España y el lunes 4, PMI manufacturero en España.",
   "ref": {
    "id": "ezu",
    "chg": 0.099
   },
-  "generado": "2026-12-29T20:49:30Z",
+  "generado": "2026-12-29T21:55:56Z",
   "fuentes_rss": [
    "Ambito",
    "BitFinanzas",
@@ -435,12 +418,14 @@
    "Bloomberg.com",
    "CNBC",
    "Cinco Días",
+   "CoinDesk",
    "DiarioBitcoin",
    "ECB Publishing, Inc.",
    "EFE - Agencia de noticias",
-   "EL CEO",
+   "El Blog Salmón",
    "El Boletín",
    "Euronews.com",
+   "Euronext Markets: Real-time Stock Market Data | live",
    "Facebook",
    "Finect",
    "Finimize",
@@ -451,83 +436,84 @@
    "MarketScreener España",
    "Moomoo",
    "Quantisnow",
-   "Reuters",
    "Rosario Finanzas",
    "The Economist",
+   "The Lufkin Daily News",
    "TradingView",
    "VanEck",
    "XTB.com",
    "Yahoo",
    "Yahoo Finanzas",
    "investingLive",
-   "سانا",
-   "وكالة سبأ"
+   "سانا"
   ],
-  "seg_audio": 31.3,
-  "seg": 333.9
+  "seg_audio": 47.8,
+  "seg": 578.2
  },
  "cn": {
-  "titular": "El ataque a Cuba generó reacciones en mercados globales, aunque su impacto financiero directo es limitado según analistas",
+  "titular": "Ataques en Ormuz impulsan petróleo; Wall Street opera con cautela por tensiones con China y ataque a Cuba",
   "puntos": [
    {
-    "tema": "Ataque a Cuba",
-    "texto": "El ataque a Cuba generó reacciones en mercados globales, aunque su impacto financiero directo es limitado según analistas. El riesgo principal radica en una escalada militar en el Caribe.",
-    "fuente": 45
-   },
-   {
-    "tema": "Acciones chinas",
-    "texto": "El índice de acciones chinas (MCHI) bajó 0,61% hoy.",
-    "fuente": 47
-   },
-   {
-    "tema": "Sherritt",
-    "texto": "La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, aunque su impacto en el mercado global es limitado.",
-    "fuente": 50
+    "tema": "Robbyant obtiene financiación",
+    "texto": "La empresa Robbyant, respaldada por Ant Group, obtuvo 6 mil millones de yuanes en una ronda de inversión Series A.",
+    "fuente": 99
    }
   ],
   "porque": [
    {
+    "id": "brent",
+    "texto": "Ataques en Ormuz impulsaron el petróleo Brent",
+    "chg": -1.32
+   },
+   {
     "id": "mchi",
-    "texto": "Baja por tensiones comerciales y política monetaria china",
-    "chg": -0.61
+    "texto": "Tensiones comerciales con China afectaron a acciones chinas",
+    "chg": -0.55
    },
    {
     "id": "spy",
-    "texto": "Baja por cautela ante tensiones globales y minutas Fed",
-    "chg": -0.36
+    "texto": "Cautela en Wall Street por ataque a Cuba y minutas de la Fed",
+    "chg": -0.37
    },
    {
     "id": "qqq",
-    "texto": "Baja por preocupación en tecnología y viajes",
-    "chg": -0.62
+    "texto": "Entrada de IonQ al S&P MidCap 400 impulsó su acción",
+    "chg": -0.65
    },
    {
     "id": "dji",
-    "texto": "Baja por ajuste en sectores industriales",
-    "chg": -0.03
+    "texto": "Movimiento ligero en el Dow Jones por contexto general",
+    "chg": -0.04
    }
   ],
   "fuentes": [
    {
-    "n": 47,
+    "n": 49,
     "medio": "Rosario Finanzas",
     "titulo": "Wall Street opera con cautela por tensiones comerciales con China y ataque a Cuba, a la espera de las minutas de la Fed",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnI0RUd0dnp3VG5NcnFGRkJwVEdGWUJBQ0hZUEpOczhIWjV5UVFjVUxTX3BQRmNPb0J0b1Q0ZHpOYnJRN1dDS3Q3ZDRCNmVHY2lpMHB1WGtVX2hQQXlmOE1iQUE3UEFvZi1ZSlpDcGpQa09POVRyekhhenJ0bHV4cHd6X2wxRzgtbU1hQVZpTld5Tlh5Smg4X083RkxHaEpGNDdBaWRfVjI2cEdNX0VOM2RWWmVGcXcxbm05LVZSYS1PUzV0RHZIX0V6ektfdTh4d280RHpwc2tmNnY1eHAyT2UxTVptaXlyUHc?oc=5",
     "hora": "29/12 09:44"
    },
    {
-    "n": 45,
-    "medio": "Facebook",
-    "titulo": "#MercadosEnPerspectiva | \"¿Y qué significa esto para los mercados? El impacto financiero directo es limitado. Cuba no es un productor relevante de petróleo ni tiene un peso importante en el comercio mundial. El verdadero riesgo está en una escalada militar que genere incertidumbre en el Caribe\"\n\n✒️ Lee la #opinión de Juan S. Musi Amione https://mile.io/4kBj7zU",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RIaTFtWjZxaVg5N3lTdkRCeG9tcnhYc2RtRnlYNkxHZXZjZlFFeEVMMDRvM0VCb0FoOGFSSnIwbnEtSlhuNE8xUmdqMHlrZEowS0pBUTEtWjF5QzdUb2ozcXpnVGFkUkVaNXZMWTNVU3NwSnV2LXJFcTlEd01vVlJSeXVncU15MC05OWR0Wm84cWFqZkhtV2hCX3p4WmFLNDRVLXR2ejcySDFLT3doTEdDTTRqbklJbjhJOFdzLTY3NnVOWFVsWlI5UjVwTTc3ZHVoNm4wVnA3bE1qcmlyTDVOTQ?oc=5",
-    "hora": "29/12 12:33"
+    "n": 52,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Futuros de Wall Street bajan levemente; el petróleo sube por ataques a dos petroleros en Ormuz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUtHVjRhNUQ1NnBpNmlEWDJ4d3dzSHBXWEpwbkhKMFdIU0ZBSG1oU29WSHAybWw3UnNpMTlISE1SZTZ4S0FxWFVMbG1PTWpqSGp1b0p3WWd5N2pvWUl2c3NDTF8wTTNxTXYzQWJvSDdFLUp5bFNiTTRMNDBqeXV3V0ZXc2tLTFdaZTl4V1J3cUNMM3RBV2xF?oc=5",
+    "hora": "29/12 06:30"
    },
    {
-    "n": 50,
-    "medio": "Yahoo",
-    "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
-    "hora": "29/12 14:31"
+    "n": 43,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Wall Street abre plana con el bono a 10 años sobre 5%; IonQ sube 13% por su entrada al S&P MidCap 400",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXJxS1M3MU1fWEFrVDJpd0FXalhkZDFRUFQ2UkgxbXl4dDBEQW9zUzI2UXR6RE9CZHJJbWJUU1B4c1gtQXRjRUJJNWlQbWVNVmxuX1cwU01RVjd5N3EwTXdtMEdGUmhNVVBOR3BZRkY3bXp0Q295UjVWSTB1a3hYVHZqb215eTFQWHNSZw?oc=5",
+    "hora": "29/12 09:52"
+   },
+   {
+    "n": 99,
+    "medio": "HedgeCo.Net",
+    "titulo": "Ant Group-Backed Robotics Firm Robbyant Raises 6 Billion Yuan in Series A From More Than 20 Investors",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWnhyWC14RldPdXdlVVNQQ3NnNkRZWkphWjhFVnNWT1hRWTNUSVp1TWtTRUJFNUpXWGtBd2FMOE9MZUNPczJMMUVyRmRKRGFmYVdac0NEMHFUSFd6dXAwWVd1M3pmUVh6RUVtYklDcXMtaXRhdWVDRnJLVkIyV1l0LW1lc1pUbl9nUjhheEtFU296ZHB3V3BtM2twRmZRdW1PcWl3WV9iX19ySDIwV1JzakRweng2aFJraURUUldiUnZJcDVUOUpKUmhCUTlBLV94ZFcxS0d3?oc=5",
+    "hora": "29/12 06:54"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -537,14 +523,14 @@
     "id": "mchi",
     "n": "China (MCHI)",
     "v": "",
-    "c": "−0,61 %",
+    "c": "−0,55 %",
     "t": ""
    },
    {
     "id": "usdcny",
     "n": "Dólar/yuan",
     "v": "",
-    "c": "−0,01 %",
+    "c": "−0,16 %",
     "t": ""
    },
    {
@@ -555,13 +541,11 @@
     "t": ""
    }
   ],
-  "cifras_txt": "China (MCHI) −0,61 % · Dólar/yuan −0,01 % · Cobre −0,32 %",
+  "cifras_txt": "China (MCHI) −0,55 % · Dólar/yuan −0,16 % · Cobre −0,32 %",
   "parrafos": [
-   "Ataque a Cuba: El ataque a Cuba generó reacciones en mercados globales, aunque su impacto financiero directo es limitado según analistas. El riesgo principal radica en una escalada militar en el Caribe.",
-   "Acciones chinas: El índice de acciones chinas (MCHI) bajó 0,61% hoy.",
-   "Sherritt: La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, aunque su impacto en el mercado global es limitado."
+   "Robbyant obtiene financiación: La empresa Robbyant, respaldada por Ant Group, obtuvo 6 mil millones de yuanes en una ronda de inversión Series A."
   ],
-  "resumen": "El ataque a Cuba generó reacciones en mercados globales, aunque su impacto financiero directo es limitado según analistas. El riesgo principal radica en una escalada militar en el Caribe.",
+  "resumen": "La empresa Robbyant, respaldada por Ant Group, obtuvo 6 mil millones de yuanes en una ronda de inversión Series A.",
   "implicaciones": [],
   "vigilar": [
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Shanghái cerrada)",
@@ -569,23 +553,23 @@
    "Mié 30 dic, 8:30 p. m. · PMI no manufacturero oficial (NBS) · China (esperado 49.7)",
    "Dom 3 ene, 8:45 p. m. · PMI manufacturero · China"
   ],
-  "locucion": "Esto es El mercado hoy en China. El ataque a Cuba generó reacciones en mercados globales, aunque su impacto financiero directo es limitado según analistas. El riesgo principal radica en una escalada militar en el Caribe. Además, el índice de acciones chinas (MCHI) bajó 0,61% hoy. También, la minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, aunque su impacto en el mercado global es limitado. En las cifras, al cierre en Asia: las acciones chinas bajan 0,6 %. Atentos a lo que viene: el viernes 1 cierra Shanghái por Año Nuevo; mañana, PMI manufacturero oficial en China; mañana, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
+  "locucion": "Esto es El mercado hoy en China. La empresa Robbyant, respaldada por Ant Group, obtuvo 6 mil millones de yuanes en una ronda de inversión Series A. En las cifras, al cierre en Asia: las acciones chinas bajan 0,6 %. Atentos a lo que viene: el viernes 1 cierra Shanghái por Año Nuevo; mañana, PMI manufacturero oficial en China; mañana, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
   "ref": {
    "id": "mchi",
-   "chg": -0.608
+   "chg": -0.554
   },
-  "generado": "2026-12-29T21:00:59Z",
+  "generado": "2026-12-29T21:49:25Z",
   "fuentes_rss": [
    "36Kr",
-   "Barron's",
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "Briefs Finance",
    "CNBC",
+   "Caixin Global",
    "Dealroom",
-   "EL CEO",
+   "DiarioBitcoin",
    "Facebook",
    "Global Times",
    "HedgeCo.Net",
@@ -596,117 +580,116 @@
    "VanEck",
    "Variety",
    "XTB.com",
-   "Yahoo",
    "Yahoo Finanzas",
    "Yahoo! Finance Canada",
+   "investingLive",
    "shattered.io",
    "Позірк"
   ],
-  "seg_audio": 45.1,
-  "seg": 1086.2
+  "seg_audio": 27.4,
+  "seg": 380.5
  },
  "em": {
-  "titular": "El dólar mexicano cerró en 19,89 por dólar, con un ligero aumento del 0,08 % en la sesión de hoy",
+  "titular": "El dólar/peso mexicano cerró a 19,90 tras la tensión entre Estados Unidos y Cuba, que debilitó al peso",
   "puntos": [
    {
-    "tema": "Dólar mexicano",
-    "texto": "El dólar mexicano cerró en 19,89 por dólar, con un ligero aumento del 0,08 % en la sesión de hoy. El peso se debilitó tras el ataque de Estados Unidos contra Cuba.",
-    "fuente": 112
+    "tema": "Peso Mexicano",
+    "texto": "El dólar/peso mexicano cerró a 19,90 tras la tensión entre Estados Unidos y Cuba, que debilitó al peso.",
+    "fuente": 116
    },
    {
-    "tema": "Sherritt",
-    "texto": "La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo.",
-    "fuente": 50
+    "tema": "Bolsas Emergentes",
+    "texto": "El ataque de Estados Unidos a Cuba hundió las bolsas de mercados emergentes, incluyendo el índice EMXC.",
+    "fuente": 116
+   },
+   {
+    "tema": "Oro",
+    "texto": "El precio del oro cerró en 3.555,10, con una caída del 1,33%.",
+    "fuente": 0
    }
   ],
   "porque": [
    {
     "id": "usdmxn",
-    "texto": "Por el impacto del ataque de Estados Unidos contra Cuba en el peso mexicano",
-    "chg": 0.08
-   },
-   {
-    "id": "spy",
-    "texto": "Por la reacción del S&P 500 ante el ataque a Cuba y tensiones comerciales",
-    "chg": -0.36
+    "texto": "Por la tensión entre Estados Unidos y Cuba",
+    "chg": 0.11
    },
    {
     "id": "emxc",
-    "texto": "Por el entorno global y la volatilidad en mercados emergentes",
-    "chg": -0.02
+    "texto": "Por el ataque de Estados Unidos a Cuba",
+    "chg": -0.08
    },
    {
-    "id": "usdcop",
-    "texto": "Por la estabilidad del dólar frente al peso colombiano",
-    "chg": -0.05
+    "id": "spy",
+    "texto": "Por restricciones a chips y rendimientos del Tesoro",
+    "chg": -0.37
    },
    {
-    "id": "ewt",
-    "texto": "Por la recuperación del índice de Taiwán tras ajustes regulatorios",
-    "chg": 0.9
+    "id": "gold",
+    "texto": "Por volatilidad en los mercados",
+    "chg": -1.33
+   },
+   {
+    "id": "brent",
+    "texto": "Por ataques a petroleros en Ormuz",
+    "chg": -1.32
    }
   ],
   "fuentes": [
    {
-    "n": 112,
-    "medio": "TradingView",
-    "titulo": "Peso mexicano retrocede tras ataques EEUU sobre Cuba, bolsa prolonga racha positiva",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BU19wd3E0MGtrZmNBbWRiSzJKOW90T1hWU0tJcEthWml3aUJERmE3TnhITVQ3dVIteFlYdUtpX3BiZ2Q4bXVaV21BaDRXSlMtaFg0WldRZGxNTVd3U19NSDByWnFkRGk4eF92V2dkR0JmSlhQZzJ0Zg?oc=5",
-    "hora": "28/12 16:11"
-   },
-   {
-    "n": 43,
-    "medio": "Bloomberg Línea",
-    "titulo": "Wall Street opera con pocos cambios tras ataque a Cuba y tensiones comerciales con China",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2R3ZjF1eG9LWDBaSnRCWlNUaDhDQWhLcUVuWlFuNFFkNzQ1ekxRdTc5cXNBMEtkSjZ3bjVZWDM1RVppLVlUQlY0b3ZLY3JoajQyNlpQNlJiT3ZMcm9CSVViM194UUhTSlowM0ZDX09YeWlHZXZMeU4tNnZNWE5xc3NFel9HYThzbHZLQk1ZOXJXWUtENk1xeXdpNm1FTWg4NTN1MG1ScGFKUXJvVUhNZl9SeWFIWEtCTmdwbVlfYm5Td19wdzYtZ9IB3AFBVV95cUxPWnJjNHcyWjdUNXgwaWlrZjB5N3dJXzlOd3hlcW9PQ1NqWFFzX194UVZqZ3lVUHRaR0ZHZWdUeVVLenEtbEpfSGJjeXAxckI5UjVXQzNWekdzbWc5ekluekc2WXU3VHdqNG00UUxQWWlDbHhPcXQxVG1zU0VxNENxTWYwa2xUck1oY3lOUXg2bGRBLW5tWG5LRmdBRE8tQ2lqdDB4U3ZtZ0NxYWdQVDNoOTBFSDVxTFVlRXZzX3BsYkY1YzQwcC1sRFZNb2ZCa3liYXp3SFhDOWhfZ3pi?oc=5",
+    "n": 49,
+    "medio": "Rosario Finanzas",
+    "titulo": "Wall Street opera con cautela por tensiones comerciales con China y ataque a Cuba, a la espera de las minutas de la Fed",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnI0RUd0dnp3VG5NcnFGRkJwVEdGWUJBQ0hZUEpOczhIWjV5UVFjVUxTX3BQRmNPb0J0b1Q0ZHpOYnJRN1dDS3Q3ZDRCNmVHY2lpMHB1WGtVX2hQQXlmOE1iQUE3UEFvZi1ZSlpDcGpQa09POVRyekhhenJ0bHV4cHd6X2wxRzgtbU1hQVZpTld5Tlh5Smg4X083RkxHaEpGNDdBaWRfVjI2cEdNX0VOM2RWWmVGcXcxbm05LVZSYS1PUzV0RHZIX0V6ektfdTh4d280RHpwc2tmNnY1eHAyT2UxTVptaXlyUHc?oc=5",
     "hora": "29/12 09:44"
    },
    {
-    "n": 50,
-    "medio": "Yahoo",
-    "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
-    "hora": "29/12 14:31"
+    "n": 116,
+    "medio": "Gestión",
+    "titulo": "Ataque a Cuba y restricciones a chips hunden bolsas de mercados emergentes",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYzJ5MnlEUnA0MmRUN1c2M21wcV9WVW9OU2dpdV9WR2ljTXY0UXI3Z0FKdUlnMlo3WGlaOHJ3aU5YbGk1aE93eW8yRjVKQVhzb2xVRHdUUXNzeHBZUTNndnpPTm1TdmJVZDJfVmFUeExnZWVIeGxjbmZFdzl2NjAyTkZMeUhhUzVaSHpsdmM3Z2taZnlHNjhIZUtOX0RxTWp4WllGdW1Ud1FMMW90N3c4R3JCOUVPb1NsMUxMTXNFVQ?oc=5",
+    "hora": "28/12 17:30"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "emxc",
     "n": "EM sin China",
     "v": "",
-    "c": "−0,02 %",
+    "c": "−0,08 %",
     "t": ""
    },
    {
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "−0,03 %",
+    "c": "−0,07 %",
     "t": ""
    },
    {
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,08 %",
+    "c": "+0,11 %",
     "t": ""
    },
    {
     "id": "usdbrl",
     "n": "Dólar/real",
     "v": "",
-    "c": "−0,02 %",
+    "c": "−0,08 %",
     "t": ""
    }
   ],
-  "cifras_txt": "EM sin China −0,02 % · Latam (ILF) −0,03 % · Dólar/peso mexicano +0,08 % · Dólar/real −0,02 %",
+  "cifras_txt": "EM sin China −0,08 % · Latam (ILF) −0,07 % · Dólar/peso mexicano +0,11 % · Dólar/real −0,08 %",
   "parrafos": [
-   "Dólar mexicano: El dólar mexicano cerró en 19,89 por dólar, con un ligero aumento del 0,08 % en la sesión de hoy. El peso se debilitó tras el ataque de Estados Unidos contra Cuba.",
-   "Sherritt: La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo."
+   "Peso Mexicano: El dólar/peso mexicano cerró a 19,90 tras la tensión entre Estados Unidos y Cuba, que debilitó al peso.",
+   "Bolsas Emergentes: El ataque de Estados Unidos a Cuba hundió las bolsas de mercados emergentes, incluyendo el índice EMXC.",
+   "Oro: El precio del oro cerró en 3.555,10, con una caída del 1,33%."
   ],
-  "resumen": "El dólar mexicano cerró en 19,89 por dólar, con un ligero aumento del 0,08 % en la sesión de hoy. El peso se debilitó tras el ataque de Estados Unidos contra Cuba.",
+  "resumen": "El dólar/peso mexicano cerró a 19,90 tras la tensión entre Estados Unidos y Cuba, que debilitó al peso.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Último día hábil del año (B3 de Brasil cerrada)",
@@ -714,12 +697,12 @@
    "Lun 4 ene, 2:00 a. m. · Turquía · Inflación (mensual y anual) (esperado 0.7%)",
    "Lun 4 ene, 2:00 a. m. · Turquía · Precios al productor (mensual y anual)"
   ],
-  "locucion": "Esto es El mercado hoy en los emergentes. El dólar mexicano cerró en 19,89 por dólar, con un ligero aumento del 0,08 % en la sesión de hoy. El peso se debilitó tras el ataque de Estados Unidos contra Cuba. Además, la minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo. En las cifras, a esta hora: los emergentes sin China se mantienen estables y las acciones latinoamericanas se mantienen estables. Atentos a lo que viene: el jueves 31 cierra Brasil por Último día hábil del año; el viernes 1 cierran Brasil y México por Año Nuevo; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
+  "locucion": "Esto es El mercado hoy en los emergentes. El dólar/peso mexicano cerró a 19,90 tras la tensión entre Estados Unidos y Cuba, que debilitó al peso. Además, el ataque de Estados Unidos a Cuba hundió las bolsas de mercados emergentes, incluyendo el índice EMXC. También, el precio del oro cerró en 3.555,10, con una caída del 1,33%. En las cifras, al cierre: los emergentes sin China bajan 0,1 % y las acciones latinoamericanas bajan 0,1 %. Atentos a lo que viene: el jueves 31 cierra Brasil por Último día hábil del año; el viernes 1 cierran Brasil y México por Año Nuevo; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
   "ref": {
    "id": "emxc",
-   "chg": -0.019
+   "chg": -0.085
   },
-  "generado": "2026-12-29T20:52:57Z",
+  "generado": "2026-12-29T21:47:14Z",
   "fuentes_rss": [
    "24/7 Wall St.",
    "Al Jazeera",
@@ -730,6 +713,7 @@
    "Bloomberg.com",
    "CNBC",
    "CTPost",
+   "DiarioBitcoin",
    "EL CEO",
    "El Buen Tono",
    "Facebook",
@@ -747,119 +731,108 @@
    "Rosario Finanzas",
    "The Coal Trader",
    "The Korea Herald",
-   "TradingView",
    "VanEck",
    "XTB.com",
-   "Yahoo",
    "Yahoo Finanzas",
+   "investingLive",
    "xeu.mx"
   ],
-  "seg_audio": 45.7,
-  "seg": 593.7
+  "seg_audio": 48.8,
+  "seg": 247.3
  },
  "latam": {
-  "titular": "El peso mexicano cotizó en 19.89 por dólar, con una depreciación de 0,08% en la sesión",
+  "titular": "El peso mexicano cerró en 19.90 por dólar tras una depreciación de tres días consecutivos",
   "puntos": [
    {
     "tema": "Peso mexicano",
-    "texto": "El peso mexicano cotizó en 19.89 por dólar, con una depreciación de 0,08% en la sesión. La tensión entre Estados Unidos y Cuba influyó en su desempeño.",
-    "fuente": 130
-   },
-   {
-    "tema": "Sherritt",
-    "texto": "La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, según reporte de Yahoo.",
-    "fuente": 50
-   },
-   {
-    "tema": "ILF",
-    "texto": "El índice ILF, que representa a los mercados emergentes latinoamericanos, cerró plano en 29.80.",
-    "fuente": 0
+    "texto": "El peso mexicano cerró en 19.90 por dólar tras una depreciación de tres días consecutivos por la tensión entre Estados Unidos y Cuba. El dólar/peso subió 0,12%.",
+    "fuente": 136
    }
   ],
   "porque": [
    {
-    "id": "spy",
-    "texto": "S&P 500 operó con pocos cambios tras ataque a Cuba",
-    "chg": -0.36
-   },
-   {
-    "id": "ilf",
-    "texto": "ILF cierra plano por estabilidad en mercados emergentes",
-    "chg": -0.0
-   },
-   {
-    "id": "usdcop",
-    "texto": "Dólar/peso colombiano se mantiene estable",
-    "chg": -0.05
+    "id": "usdmxn",
+    "texto": "Movimiento por tensión geopolítica entre EU y Cuba",
+    "chg": 0.12
    },
    {
     "id": "dgs10",
-    "texto": "Tasa de interés de EE.UU. subió 3 puntos básicos",
+    "texto": "Subió por expectativas de alza en tasas de interés",
     "chg": 3.0
+   },
+   {
+    "id": "ilf",
+    "texto": "Bajó por desempeño de mercados emergentes",
+    "chg": -0.07
    }
   ],
   "fuentes": [
    {
-    "n": 130,
-    "medio": "Super Channel 12",
-    "titulo": "Peso mexicano se deprecia frente al dólar tras ataque de EU a Cuba; cierra en 19.90",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1BKNnFTMWYxcDBQYllfUldrNGNxOE9oNEhTcUloSWJBc2RVdTR5d0ZwMkJPbHBGNktlVi1XMF9tUEE2N0w3VjlpRnJqREhlLUlJT0RpeG5iZWJ2cmRtWmlSeVBGUVNVSjVFSEI5QVdPTFN5U3g5czZ3ZDZQbHAyX0ljSHplOGw4eW1seFFMeFVXMWhUUklMcG1DbzJJM2UzcFZaeDQ2VFo5R25HZmU0LW1nYmY1enRKSzdvNFdaWQ?oc=5",
-    "hora": "29/12 00:53"
+    "n": 136,
+    "medio": "El Informador",
+    "titulo": "Peso mexicano retrocede con la tensión entre Cuba y EU de fondo; así cotiza el dólar el 28 de diciembre de 2026",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQREZySGNscWRkb1k1V1BZLVB6T3JNWWNRb1Z2aGM5RlplbW8wX2tiWl9ldkRCNVlIRGFlMEJRaXg2UjZsVnI2ODZGZ3NRUGpRU3ZUVzNIaURjc1QtVlVHd3F3LXF6R09Ub3ZWWXVrWUY3dWVPY1JaNzc2M2g0SmsxZ09Kb0s0VDBHRW53TXNJTnlTajQwSnhpdEhsQTBVeDVKZWE4dXQtTjZaZnRZQ2g2X19LajJSWVZhVzZ4eGxRSWdFcVVLQmwzRnhqbXJSS2cxZE1GWkF1X0REVUhLS3JvNVd2REtRc3B0LWVULXBqaDV3dWU5d0luT2g2V21zd1pHRldsbNIBigJBVV95cUxOTDFOX19kUUNkMmxyVEFtdTZ2SXdDZUhmUmVRcjFtak9iMzJMU2RRdTJGUEtVZFF5Z2NOQnB5SGFMUWVrQ3FyQ3NKQ3VNQjRUSFh0TTU0WWVRYzIzTV91VXVOWUR5MGtqRjBFeTlxcFowdDNYak95bTExaFpTTVdwdGxXWlI1WUswU1MwNFNOdERMSGUya1pRVlRNZU1IRGxYYmFTakV2Rl9veEpiMUJ1U0V3eU55bDNScThyWFl3R1phWkktZmUzd3ZiT3M4M0hpRV9QWkNRaGI1MElrX3ByLTZGZUhBM09UVDFMMkxNalkzYWF0cmVsN3VoYUozOU9zaEZ5QVo1cWRtQQ?oc=5",
+    "hora": "28/12 23:16"
    },
    {
-    "n": 43,
-    "medio": "Bloomberg Línea",
-    "titulo": "Wall Street opera con pocos cambios tras ataque a Cuba y tensiones comerciales con China",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2R3ZjF1eG9LWDBaSnRCWlNUaDhDQWhLcUVuWlFuNFFkNzQ1ekxRdTc5cXNBMEtkSjZ3bjVZWDM1RVppLVlUQlY0b3ZLY3JoajQyNlpQNlJiT3ZMcm9CSVViM194UUhTSlowM0ZDX09YeWlHZXZMeU4tNnZNWE5xc3NFel9HYThzbHZLQk1ZOXJXWUtENk1xeXdpNm1FTWg4NTN1MG1ScGFKUXJvVUhNZl9SeWFIWEtCTmdwbVlfYm5Td19wdzYtZ9IB3AFBVV95cUxPWnJjNHcyWjdUNXgwaWlrZjB5N3dJXzlOd3hlcW9PQ1NqWFFzX194UVZqZ3lVUHRaR0ZHZWdUeVVLenEtbEpfSGJjeXAxckI5UjVXQzNWekdzbWc5ekluekc2WXU3VHdqNG00UUxQWWlDbHhPcXQxVG1zU0VxNENxTWYwa2xUck1oY3lOUXg2bGRBLW5tWG5LRmdBRE8tQ2lqdDB4U3ZtZ0NxYWdQVDNoOTBFSDVxTFVlRXZzX3BsYkY1YzQwcC1sRFZNb2ZCa3liYXp3SFhDOWhfZ3pi?oc=5",
-    "hora": "29/12 09:44"
+    "n": 47,
+    "medio": "Facebook",
+    "titulo": "#MercadosEnPerspectiva | \"¿Y qué significa esto para los mercados? El impacto financiero directo es limitado. Cuba no es un productor relevante de petróleo ni tiene un peso importante en el comercio mundial. El verdadero riesgo está en una escalada militar que genere incertidumbre en el Caribe\"\n\n✒️ Lee la #opinión de Juan S. Musi Amione https://mile.io/4kBj7zU",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RIaTFtWjZxaVg5N3lTdkRCeG9tcnhYc2RtRnlYNkxHZXZjZlFFeEVMMDRvM0VCb0FoOGFSSnIwbnEtSlhuNE8xUmdqMHlrZEowS0pBUTEtWjF5QzdUb2ozcXpnVGFkUkVaNXZMWTNVU3NwSnV2LXJFcTlEd01vVlJSeXVncU15MC05OWR0Wm84cWFqZkhtV2hCX3p4WmFLNDRVLXR2ejcySDFLT3doTEdDTTRqbklJbjhJOFdzLTY3NnVOWFVsWlI5UjVwTTc3ZHVoNm4wVnA3bE1qcmlyTDVOTQ?oc=5",
+    "hora": "29/12 12:33"
    },
    {
-    "n": 50,
-    "medio": "Yahoo",
-    "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
-    "hora": "29/12 14:31"
+    "n": 52,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Futuros de Wall Street bajan levemente; el petróleo sube por ataques a dos petroleros en Ormuz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUtHVjRhNUQ1NnBpNmlEWDJ4d3dzSHBXWEpwbkhKMFdIU0ZBSG1oU29WSHAybWw3UnNpMTlISE1SZTZ4S0FxWFVMbG1PTWpqSGp1b0p3WWd5N2pvWUl2c3NDTF8wTTNxTXYzQWJvSDdFLUp5bFNiTTRMNDBqeXV3V0ZXc2tLTFdaZTl4V1J3cUNMM3RBV2xF?oc=5",
+    "hora": "29/12 06:30"
+   },
+   {
+    "n": 42,
+    "medio": "Bloomberg.com",
+    "titulo": "Futuros de Wall Street caen por restricciones a chips y rendimientos del Tesoro suben",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUpVOUpBUDF2b2VRVTdYT0t5ZWxxLXJKUWpHNnFVdE5kb3FydjJFS3hVbXZpaXo0bUFUejJ5TFJ5bEE2MEw3LV9VNE5RTENscnktUDhhVzR6akI2LVdwSG5pY1lCYnhQX01LUHlpeWlXMV8takJ3R3ZFOFZKWlc3TW1hU2toVzFHVEo3c2YwVjhkZFl5MWxYU0F1MG1LU20zUlpUaXdSWU9aWmhoQUtXNVBWeFVIWGxJeFd4UzRpNGNCQQ?oc=5",
+    "hora": "29/12 06:48"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "−0,00 %",
+    "c": "−0,07 %",
     "t": ""
    },
    {
     "id": "usdbrl",
     "n": "Dólar/real",
     "v": "",
-    "c": "−0,02 %",
+    "c": "−0,08 %",
     "t": ""
    },
    {
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,08 %",
+    "c": "+0,12 %",
     "t": ""
    },
    {
     "id": "copper",
     "n": "Cobre",
     "v": "",
-    "c": "−0,31 %",
+    "c": "−0,30 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Latam (ILF) −0,00 % · Dólar/real −0,02 % · Dólar/peso mexicano +0,08 % · Cobre −0,31 %",
+  "cifras_txt": "Latam (ILF) −0,07 % · Dólar/real −0,08 % · Dólar/peso mexicano +0,12 % · Cobre −0,30 %",
   "parrafos": [
-   "Peso mexicano: El peso mexicano cotizó en 19.89 por dólar, con una depreciación de 0,08% en la sesión. La tensión entre Estados Unidos y Cuba influyó en su desempeño.",
-   "Sherritt: La minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, según reporte de Yahoo.",
-   "ILF: El índice ILF, que representa a los mercados emergentes latinoamericanos, cerró plano en 29.80."
+   "Peso mexicano: El peso mexicano cerró en 19.90 por dólar tras una depreciación de tres días consecutivos por la tensión entre Estados Unidos y Cuba. El dólar/peso subió 0,12%."
   ],
-  "resumen": "El peso mexicano cotizó en 19.89 por dólar, con una depreciación de 0,08% en la sesión. La tensión entre Estados Unidos y Cuba influyó en su desempeño.",
+  "resumen": "El peso mexicano cerró en 19.90 por dólar tras una depreciación de tres días consecutivos por la tensión entre Estados Unidos y Cuba. El dólar/peso subió 0,12%.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -867,12 +840,12 @@
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Colombia, B3 de Brasil, Bolsa Mexicana cerradas)",
    "Vie 8 ene, 6:00 a. m. · Chile · Inflación (mensual)"
   ],
-  "locucion": "Esto es El mercado hoy en Latinoamérica. El peso mexicano cotizó en 19.89 por dólar, con una depreciación de 0,08% en la sesión. La tensión entre Estados Unidos y Cuba influyó en su desempeño. Además, la minera canadiense Sherritt subió un 90% en bolsa tras el ataque a Cuba, según reporte de Yahoo. También, el índice ILF, que representa a los mercados emergentes latinoamericanos, cerró plano en 29.80. En las cifras, a esta hora: las acciones latinoamericanas se mantienen estables. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Brasil por Último día hábil del año; el viernes 1 cierran Colombia, Brasil y México por Año Nuevo y el viernes 8, inflación mensual en Chile.",
+  "locucion": "Esto es El mercado hoy en Latinoamérica. El peso mexicano cerró en 19.90 por dólar tras una depreciación de tres días consecutivos por la tensión entre Estados Unidos y Cuba. El dólar/peso subió 0,12%. En las cifras, al cierre: las acciones latinoamericanas bajan 0,1 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el jueves 31 cierra Brasil por Último día hábil del año; el viernes 1 cierran Colombia, Brasil y México por Año Nuevo y el viernes 8, inflación mensual en Chile.",
   "ref": {
    "id": "ilf",
-   "chg": -0.0
+   "chg": -0.067
   },
-  "generado": "2026-12-29T20:50:31Z",
+  "generado": "2026-12-29T21:50:14Z",
   "fuentes_rss": [
    "AD HOC NEWS",
    "Bangladesh Sangbad Sangstha (BSS)",
@@ -882,130 +855,115 @@
    "Bloomberg.com",
    "Börsen-Zeitung",
    "CNBC",
+   "DiarioBitcoin",
    "EL CEO",
    "El Economista",
    "El Financiero",
    "El Informador",
    "Energía Estratégica",
-   "Expansión",
    "Expreso",
-   "FXStreet",
    "Facebook",
+   "Food News Latam",
    "Fortune Business Insights",
    "Infobae",
    "Investing.com",
    "La Jornada",
-   "Línea Directa Portal",
    "MILENIO",
+   "Notisistema",
    "Rosario Finanzas",
    "Super Channel 12",
    "Traders Union",
    "VanEck",
    "XTB.com",
-   "Yahoo",
-   "Yahoo Finanzas"
+   "Yahoo Finanzas",
+   "investingLive"
   ],
-  "seg_audio": 50.3,
-  "seg": 426.1
+  "seg_audio": 36.8,
+  "seg": 368.0
  },
  "asia": {
-  "titular": "La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo",
+  "titular": "TSMC reportó un alza de precios de hasta 10% en chips",
   "puntos": [
    {
-    "tema": "Minera canadiense Sherritt",
-    "texto": "La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo.",
-    "fuente": 50
+    "tema": "TSMC y tecnológicas",
+    "texto": "TSMC reportó un alza de precios de hasta 10% en chips, mientras sus fábricas operan al 97% de capacidad. Su acción subió 15% este año.",
+    "fuente": "152"
    },
    {
-    "tema": "Mercado de Taiwán",
-    "texto": "El índice Taiwán Weighted subió 2,43 % al cierre.",
-    "fuente": 143
-   },
-   {
-    "tema": "Inversores taiwaneses",
-    "texto": "Los inversores \"Chungu\" de Taiwán aportaron aproximadamente 3.800 millones de dólares cada caída del mercado, según BigGo Finance.",
-    "fuente": 146
+    "tema": "Cuba y riesgos geopolíticos",
+    "texto": "El ataque a Cuba generó incertidumbre en el Caribe, aunque su impacto financiero directo es limitado por su baja relevancia en el comercio mundial.",
+    "fuente": "47"
    }
   ],
   "porque": [
    {
     "id": "ewt",
-    "texto": "Taiwán subió 0,89 % por el repunte de acciones tecnológicas y el optimismo sobre la economía",
-    "chg": 0.89
+    "texto": "TSMC y tecnológicas subieron por alza de precios y demanda",
+    "chg": 0.94
    },
    {
     "id": "spy",
-    "texto": "El S&P 500 bajó 0,36 % por la cautela tras el ataque a Cuba y la espera de minutas de la Fed",
-    "chg": -0.36
+    "texto": "Wall Street bajó por restricciones a chips y subida de rendimientos",
+    "chg": -0.38
    },
    {
-    "id": "ewy",
-    "texto": "Corea subió 0,19 % por el repunte generalizado en Asia y la mejora en el sector tecnológico",
-    "chg": 0.19
-   },
-   {
-    "id": "inda",
-    "texto": "India bajó 0,45 % por la presión de la inflación y la desaceleración económica",
-    "chg": -0.45
-   },
-   {
-    "id": "ewj",
-    "texto": "Taiwán subió 0,89 % por el repunte de acciones tecnológicas y el optimismo sobre la economía",
-    "chg": 1.35
+    "id": "ewt",
+    "texto": "Taiwán subió por fortaleza del ecosistema AI y compras de inversores",
+    "chg": 0.94
    }
   ],
   "fuentes": [
    {
-    "n": 43,
-    "medio": "Bloomberg Línea",
-    "titulo": "Wall Street opera con pocos cambios tras ataque a Cuba y tensiones comerciales con China",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2R3ZjF1eG9LWDBaSnRCWlNUaDhDQWhLcUVuWlFuNFFkNzQ1ekxRdTc5cXNBMEtkSjZ3bjVZWDM1RVppLVlUQlY0b3ZLY3JoajQyNlpQNlJiT3ZMcm9CSVViM194UUhTSlowM0ZDX09YeWlHZXZMeU4tNnZNWE5xc3NFel9HYThzbHZLQk1ZOXJXWUtENk1xeXdpNm1FTWg4NTN1MG1ScGFKUXJvVUhNZl9SeWFIWEtCTmdwbVlfYm5Td19wdzYtZ9IB3AFBVV95cUxPWnJjNHcyWjdUNXgwaWlrZjB5N3dJXzlOd3hlcW9PQ1NqWFFzX194UVZqZ3lVUHRaR0ZHZWdUeVVLenEtbEpfSGJjeXAxckI5UjVXQzNWekdzbWc5ekluekc2WXU3VHdqNG00UUxQWWlDbHhPcXQxVG1zU0VxNENxTWYwa2xUck1oY3lOUXg2bGRBLW5tWG5LRmdBRE8tQ2lqdDB4U3ZtZ0NxYWdQVDNoOTBFSDVxTFVlRXZzX3BsYkY1YzQwcC1sRFZNb2ZCa3liYXp3SFhDOWhfZ3pi?oc=5",
+    "n": 49,
+    "medio": "Rosario Finanzas",
+    "titulo": "Wall Street opera con cautela por tensiones comerciales con China y ataque a Cuba, a la espera de las minutas de la Fed",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnI0RUd0dnp3VG5NcnFGRkJwVEdGWUJBQ0hZUEpOczhIWjV5UVFjVUxTX3BQRmNPb0J0b1Q0ZHpOYnJRN1dDS3Q3ZDRCNmVHY2lpMHB1WGtVX2hQQXlmOE1iQUE3UEFvZi1ZSlpDcGpQa09POVRyekhhenJ0bHV4cHd6X2wxRzgtbU1hQVZpTld5Tlh5Smg4X083RkxHaEpGNDdBaWRfVjI2cEdNX0VOM2RWWmVGcXcxbm05LVZSYS1PUzV0RHZIX0V6ektfdTh4d280RHpwc2tmNnY1eHAyT2UxTVptaXlyUHc?oc=5",
     "hora": "29/12 09:44"
    },
    {
-    "n": 50,
-    "medio": "Yahoo",
-    "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
-    "hora": "29/12 14:31"
+    "n": 47,
+    "medio": "Facebook",
+    "titulo": "#MercadosEnPerspectiva | \"¿Y qué significa esto para los mercados? El impacto financiero directo es limitado. Cuba no es un productor relevante de petróleo ni tiene un peso importante en el comercio mundial. El verdadero riesgo está en una escalada militar que genere incertidumbre en el Caribe\"\n\n✒️ Lee la #opinión de Juan S. Musi Amione https://mile.io/4kBj7zU",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV2RIaTFtWjZxaVg5N3lTdkRCeG9tcnhYc2RtRnlYNkxHZXZjZlFFeEVMMDRvM0VCb0FoOGFSSnIwbnEtSlhuNE8xUmdqMHlrZEowS0pBUTEtWjF5QzdUb2ozcXpnVGFkUkVaNXZMWTNVU3NwSnV2LXJFcTlEd01vVlJSeXVncU15MC05OWR0Wm84cWFqZkhtV2hCX3p4WmFLNDRVLXR2ejcySDFLT3doTEdDTTRqbklJbjhJOFdzLTY3NnVOWFVsWlI5UjVwTTc3ZHVoNm4wVnA3bE1qcmlyTDVOTQ?oc=5",
+    "hora": "29/12 12:33"
    },
    {
-    "n": 146,
-    "medio": "BigGo Finance",
-    "titulo": "Even Without TSMC, the Index Rises: Taiwan's \"Chun-gu\" Retail Investors Poured in approximately $3.8 Billion Each Downturn",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HN2J2SWFyZGlsb05XbklOX2d3QnZJNDZ1bldfRmZoaGtMU0tzQ3FSNXdtQ3BydHJNdERteXlOMWc4YVZVWXFIdmxnOE5WYm03dF9LWTBUNTNTUzA2bldlTU5XMlFvUE11WkZVb0RQcnJMdDNXT1E?oc=5",
-    "hora": "29/12 10:55"
+    "n": 52,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Futuros de Wall Street bajan levemente; el petróleo sube por ataques a dos petroleros en Ormuz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUtHVjRhNUQ1NnBpNmlEWDJ4d3dzSHBXWEpwbkhKMFdIU0ZBSG1oU29WSHAybWw3UnNpMTlISE1SZTZ4S0FxWFVMbG1PTWpqSGp1b0p3WWd5N2pvWUl2c3NDTF8wTTNxTXYzQWJvSDdFLUp5bFNiTTRMNDBqeXV3V0ZXc2tLTFdaZTl4V1J3cUNMM3RBV2xF?oc=5",
+    "hora": "29/12 06:30"
    },
    {
-    "n": 143,
-    "medio": "Investing.com",
-    "titulo": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.43%",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWU3OVdSQk9hTzhDZ3VKV3pxelNzTlUyX2hkNkZNN3Y1TUdDOEdrNVBjUHRuZ1dTVG43ckZYUjVIc0pUMVZRY0dDd2lQenFxT1YyM2hMLVNsZVFhLUZPZWZQQWtrMk9GUi00TUpEdThYRVpyWnhFMkt2UzIyM0tqLURkQVVUdGhlM19xV2xtWkxSR0NIdGN5N2dJVWd5ZURoVEdfWXVwSldsa0oyWGl5N1JlZm0tLVp5NVE?oc=5",
-    "hora": "29/12 01:05"
+    "n": 152,
+    "medio": "TradingView",
+    "titulo": "TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemFEZVk3N1hMeE5sQ0w2MF9ocDdfR0NZY2lPLUR6dWZJX0RIOGJsQ1ZuaE1KNC14Wkk2enZIN0I3SERVZ2F3WFU5QlJKY1VneVc4YnRXVzNnbExtaE83X1ZfQUFkZm1VVnJtMk44UllFam83S1NRZ1ExelJrUmlUN3R6M2tZVjVDWWFDQS1XcW9xWWt6TGswbElucUZRTTRadHQyS0pqT1BSVFkxanNxOUFoalBCd0Yzb3R0by1Faw?oc=5",
+    "hora": "29/12 15:47"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "ewt",
     "n": "Taiwán (EWT)",
     "v": "",
-    "c": "+0,89 %",
+    "c": "+0,94 %",
     "t": ""
    },
    {
     "id": "ewy",
     "n": "Corea (EWY)",
     "v": "",
-    "c": "+0,19 %",
+    "c": "+0,02 %",
     "t": ""
    },
    {
     "id": "inda",
     "n": "India (INDA)",
     "v": "",
-    "c": "−0,45 %",
+    "c": "−0,39 %",
     "t": ""
    },
    {
@@ -1016,137 +974,139 @@
     "t": ""
    }
   ],
-  "cifras_txt": "Taiwán (EWT) +0,89 % · Corea (EWY) +0,19 % · India (INDA) −0,45 % · Dólar/yen +0,04 %",
+  "cifras_txt": "Taiwán (EWT) +0,94 % · Corea (EWY) +0,02 % · India (INDA) −0,39 % · Dólar/yen +0,04 %",
   "parrafos": [
-   "Minera canadiense Sherritt: La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo.",
-   "Mercado de Taiwán: El índice Taiwán Weighted subió 2,43 % al cierre.",
-   "Inversores taiwaneses: Los inversores \"Chungu\" de Taiwán aportaron aproximadamente 3.800 millones de dólares cada caída del mercado, según BigGo Finance."
+   "TSMC y tecnológicas: TSMC reportó un alza de precios de hasta 10% en chips, mientras sus fábricas operan al 97% de capacidad. Su acción subió 15% este año.",
+   "Cuba y riesgos geopolíticos: El ataque a Cuba generó incertidumbre en el Caribe, aunque su impacto financiero directo es limitado por su baja relevancia en el comercio mundial."
   ],
-  "resumen": "La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo.",
+  "resumen": "TSMC reportó un alza de precios de hasta 10% en chips, mientras sus fábricas operan al 97% de capacidad. Su acción subió 15% este año.",
   "implicaciones": [],
   "vigilar": [
    "Mié 30 dic, 6:00 p. m. · Corea · Inflación (mensual y anual)",
    "Dom 3 ene, 11:00 p. m. · Indonesia · Inflación básica (anual)",
    "Mar 12 ene, 5:30 a. m. · India · Inflación (anual)"
   ],
-  "locucion": "Esto es El mercado hoy en Asia. La minera canadiense Sherritt subió un 90 % en bolsa tras el ataque a Cuba, según informe de Yahoo. Además, el índice Taiwán Weighted subió 2,43 % al cierre. También, los inversores \"Chungu\" de Taiwán aportaron aproximadamente 3.800 millones de dólares cada caída del mercado, según BigGo Finance. En las cifras, al cierre en Asia: Taiwán sube 0,9 %; Corea sube 0,2 % y India baja 0,5 %. Atentos a lo que viene: mañana, inflación mensual y anual en Corea; el domingo 3, inflación básica anual en Indonesia y el martes 12, inflación anual en India.",
+  "locucion": "Esto es El mercado hoy en Asia. TSMC reportó un alza de precios de hasta 10% en chips, mientras sus fábricas operan al 97% de capacidad. Su acción subió 15% este año. Además, el ataque a Cuba generó incertidumbre en el Caribe, aunque su impacto financiero directo es limitado por su baja relevancia en el comercio mundial. En las cifras, al cierre en Asia: Taiwán sube 0,9 %; Corea se mantiene estable y India baja 0,4 %. Atentos a lo que viene: mañana, inflación mensual y anual en Corea; el domingo 3, inflación básica anual en Indonesia y el martes 12, inflación anual en India.",
   "ref": {
    "id": "ewt",
-   "chg": 0.89
+   "chg": 0.936
   },
-  "generado": "2026-12-29T20:47:19Z",
+  "generado": "2026-12-29T21:50:27Z",
   "fuentes_rss": [
+   "24/7 Wall St.",
    "BigGo Finance",
    "BitFinanzas",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
+   "Business Insider",
    "CNBC",
-   "EL CEO",
+   "DiarioBitcoin",
    "Facebook",
    "Investing.com",
    "Rosario Finanzas",
+   "Seeking Alpha",
    "TradingView",
    "VanEck",
    "XTB.com",
-   "Yahoo",
    "Yahoo Finanzas",
+   "investingLive",
    "매일경제"
   ],
-  "seg_audio": 40.9,
-  "seg": 264.6
+  "seg_audio": 41.0,
+  "seg": 439.9
  },
  "colombia": {
-  "titular": "El dólar en Colombia abrió a la baja en $3.400",
+  "titular": "El dólar cerró en $3.419,60, alza de $12,69 frente a la TRM de $3.406,91",
   "puntos": [
    {
     "tema": "Dólar en Colombia",
-    "texto": "El dólar en Colombia abrió a la baja en $3.400, luego registró un incremento de $13 durante la jornada, cerrando en $3.411,24.",
-    "fuente": 159
+    "texto": "El dólar cerró en $3.419,60, alza de $12,69 frente a la TRM de $3.406,91. El peso colombiano cae a mínimos de tres días.",
+    "fuente": 172
    }
   ],
   "porque": [
    {
-    "id": "usdcop",
-    "texto": "Dólar/peso colombiano se movió por fluctuaciones del dólar y demanda interna",
-    "chg": -0.09
+    "id": "colo",
+    "texto": "Movimiento ligero en el índice COLCAP por presión cambiaria y ajustes sectoriales",
+    "chg": -0.05
    },
    {
-    "id": "colo",
-    "texto": "Colombia (COLO) subió 0,07 % por estabilidad en el mercado local",
-    "chg": 0.07
+    "id": "usdcop",
+    "texto": "Dólar/peso cierra en 3.414,48, sin cambios significativos en el día",
+    "chg": 0.0
    },
    {
     "id": "brent",
-    "texto": "Petróleo Brent bajó por tensiones en el estrecho de Ormuz",
-    "chg": -1.09
+    "texto": "Petróleo Brent baja por ajustes de precios tras la tensión en Ormuz",
+    "chg": -1.32
    },
    {
     "id": "spy",
-    "texto": "S&P 500 bajó 0,44 % por cautela tras el ataque a Cuba",
-    "chg": -0.44
+    "texto": "Futuro del S&P 500 baja un 0,38 % por volatilidad en Wall Street",
+    "chg": -0.38
    }
   ],
   "fuentes": [
    {
-    "n": 39,
+    "n": 44,
     "medio": "Bloomberg Línea",
     "titulo": "Wall Street opera con pocos cambios tras ataque a Cuba y tensiones comerciales con China",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2R3ZjF1eG9LWDBaSnRCWlNUaDhDQWhLcUVuWlFuNFFkNzQ1ekxRdTc5cXNBMEtkSjZ3bjVZWDM1RVppLVlUQlY0b3ZLY3JoajQyNlpQNlJiT3ZMcm9CSVViM194UUhTSlowM0ZDX09YeWlHZXZMeU4tNnZNWE5xc3NFel9HYThzbHZLQk1ZOXJXWUtENk1xeXdpNm1FTWg4NTN1MG1ScGFKUXJvVUhNZl9SeWFIWEtCTmdwbVlfYm5Td19wdzYtZ9IB3AFBVV95cUxPWnJjNHcyWjdUNXgwaWlrZjB5N3dJXzlOd3hlcW9PQ1NqWFFzX194UVZqZ3lVUHRaR0ZHZWdUeVVLenEtbEpfSGJjeXAxckI5UjVXQzNWekdzbWc5ekluekc2WXU3VHdqNG00UUxQWWlDbHhPcXQxVG1zU0VxNENxTWYwa2xUck1oY3lOUXg2bGRBLW5tWG5LRmdBRE8tQ2lqdDB4U3ZtZ0NxYWdQVDNoOTBFSDVxTFVlRXZzX3BsYkY1YzQwcC1sRFZNb2ZCa3liYXp3SFhDOWhfZ3pi?oc=5",
     "hora": "29/12 09:44"
    },
    {
-    "n": 159,
-    "medio": "Valora Analitik",
-    "titulo": "Dólar en Colombia abre a la baja en $3.400 mientras el petróleo repunta por tensión en Ormuz",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVVg0X2JsSlZrS0dRcFotSURITWlGRk1IRGU2cGNPVHRyNFhUTXJuck9fdUFEWmh2S1hnMElxMG5XdG1lX09kR19HM21qM3cya0FGdVFaZzhXaG9BNVY3eG1LZ2VwQ3VmY3gxY2VSNGVTQjZyZE41aUJvSXpKaEtENmdWMlA5V3d1dUM1cHdtejg0Tm12V3BuUVZ2R3V5RG9pMXktVlR3Z0Vkb2dUUUxxbGJ5eDBlVWcxUHlpTmdqWDfSAcYBQVVfeXFMUDV0WmJhbmJVblJ5S0tJOGVXSGRBeVBFa0tpUS1aLUFZQzFOLW1yenM4NlZXNV9Qc1BRYXlHalJNVEZGclVkdEhVZ0FqM3BwREhjTjg0ZEc0NVlhbWd6REtiejl6c2NLWUN3QWtoaW9iRmMtZEZDdnFsTkZxMGcwMUNaU1NoZE14bWNRazRSSEd2elNPWGEzd254Mm15YTFSbXVjOFVObElDb1F4eVBLWWt6Z1puc0lHWFBhSVl3YU1SMlJJYWJB?oc=5",
-    "hora": "29/12 08:40"
+    "n": 172,
+    "medio": "LaRepublica.co",
+    "titulo": "El dólar cerró $12,69 al alza en $3.419,60, frente a la TRM, $3.406,91, a dos días de terminar el año",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3o1OEI5eE1TdERRY0M4ME1LVGJyWE5LOHpKcDNqcEZ6cWVXak0teFBWbUxpYWpqYWw1em91Q3UyWVkydTI4VkxlY0NFcGZ4UThnakE1eHd6bVVLbm1ITllLUGx4d2QwWUtZaS1hamxEdmZUcFBhcHRBT2FSRHBHcGRCVmN0MVZjT2VUbE5QNDFpeERBQkHSAZYBQVVfeXFMUC00cWptazJqWE1lMkxGbHJqc1QyMFNZV0psUmM0VEFudTMwSFdaSHNpd184Qk5mTnJrVVE2dElVYVY5R0RRSU4xTWx6UTVZWXF3SE5mN2ZfWWUxRG5VMGRKUS1VbktjRjgzR2RoZllibm5FYk5mZWxnXzB0a2J4STJSLTY2VDBncmpEaWJJSncwRzV5Y0R3?oc=5",
+    "hora": "29/12 08:09"
    },
    {
-    "n": 45,
-    "medio": "Yahoo",
-    "titulo": "La minera canadiense Sherritt se dispara un 90 % en bolsa tras el ataque a Cuba",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemtveTk4UjBPMkUwOFZqT25wUFdUR3RBc0NJR2habEtvRjVWd3lHbkhIZFE5WVNoNm4wX1RLeW1lQlo5YS1YVTdSWS1iWnU3T1pselZ3Vlc5V09FWjEtbWNzbURlYmRBOXozdk9nZnBRVlV0dVJheERrOG05ejJyTkFEUkJMQW1RUWRJRk1B?oc=5",
-    "hora": "29/12 14:31"
+    "n": 52,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Futuros de Wall Street bajan levemente; el petróleo sube por ataques a dos petroleros en Ormuz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUtHVjRhNUQ1NnBpNmlEWDJ4d3dzSHBXWEpwbkhKMFdIU0ZBSG1oU29WSHAybWw3UnNpMTlISE1SZTZ4S0FxWFVMbG1PTWpqSGp1b0p3WWd5N2pvWUl2c3NDTF8wTTNxTXYzQWJvSDdFLUp5bFNiTTRMNDBqeXV3V0ZXc2tLTFdaZTl4V1J3cUNMM3RBV2xF?oc=5",
+    "hora": "29/12 06:30"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "sen",
-    "n": "TES 2040",
-    "v": "13,51 %",
-    "c": "++11 pb",
+    "n": "TES 2035",
+    "v": "13,22 %",
+    "c": "++2 pb",
     "t": "SEN"
    },
    {
     "id": "usdcop",
     "n": "Dólar/peso",
-    "v": "3.411,24",
-    "c": "−0,09 %",
+    "v": "3.414,48",
+    "c": "+0,00 %",
     "t": ""
    },
    {
     "id": "colo",
     "n": "Acciones Colombia (COLO)",
     "v": "",
-    "c": "+0,07 %",
+    "c": "−0,05 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "−1,09 %",
+    "c": "−1,32 %",
     "t": ""
    }
   ],
-  "cifras_txt": "TES 2040 13,51 % (++11 pb) · Dólar/peso 3.411,24 (−0,09 %) · Acciones Colombia (COLO) +0,07 % · Brent −1,09 %",
+  "cifras_txt": "TES 2035 13,22 % (++2 pb) · Dólar/peso 3.414,48 (+0,00 %) · Acciones Colombia (COLO) −0,05 % · Brent −1,32 %",
   "parrafos": [
-   "Dólar en Colombia: El dólar en Colombia abrió a la baja en $3.400, luego registró un incremento de $13 durante la jornada, cerrando en $3.411,24."
+   "Dólar en Colombia: El dólar cerró en $3.419,60, alza de $12,69 frente a la TRM de $3.406,91. El peso colombiano cae a mínimos de tres días."
   ],
-  "resumen": "El dólar en Colombia abrió a la baja en $3.400, luego registró un incremento de $13 durante la jornada, cerrando en $3.411,24.",
+  "resumen": "El dólar cerró en $3.419,60, alza de $12,69 frente a la TRM de $3.406,91. El peso colombiano cae a mínimos de tres días.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -1154,12 +1114,12 @@
    "Mié 30 dic, 2:00 p. m. · Minutas de la Fed · Estados Unidos",
    "Jue 31 dic, 10:00 a. m. · Tasa de desempleo · Colombia"
   ],
-  "locucion": "Esto es El mercado hoy en Colombia. El dólar en Colombia abrió a la baja en $3.400, luego registró un incremento de $13 durante la jornada, cerrando en $3.411,24. En las cifras, a esta hora: la tasa del TES 2040 está en 13,51 % y sube 11 puntos básicos; el dólar está en 3.411 pesos y baja 0,1 % y las acciones colombianas suben 0,1 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el viernes 1 cierran Nueva York y Colombia por Año Nuevo; mañana, minutas de la Fed en Estados Unidos y el jueves 31, tasa de desempleo en Colombia.",
+  "locucion": "Esto es El mercado hoy en Colombia. El dólar cerró en $3.419,60, alza de $12,69 frente a la TRM de $3.406,91. El peso colombiano cae a mínimos de tres días. En las cifras, al cierre: la tasa del TES 2035 está en 13,22 % y sube 2 puntos básicos; el dólar está en 3.414 pesos y las acciones colombianas bajan 0,1 %. Atentos a lo que viene: el jueves 31 cierra Colombia por Día no bursátil de fin de año; el viernes 1 cierran Nueva York y Colombia por Año Nuevo; mañana, minutas de la Fed en Estados Unidos y el jueves 31, tasa de desempleo en Colombia.",
   "ref": {
    "id": "colo",
-   "chg": 0.07
+   "chg": -0.047
   },
-  "generado": "2026-12-29T19:52:45Z",
+  "generado": "2026-12-29T21:52:07Z",
   "fuentes_rss": [
    "BitFinanzas",
    "Bloomberg",
@@ -1167,8 +1127,9 @@
    "Bloomberg.com",
    "CNBC",
    "Caracol Radio",
-   "EL CEO",
-   "El Comercio Perú",
+   "DiarioBitcoin",
+   "El Colombiano",
+   "El Espectador",
    "FXStreet",
    "Facebook",
    "HSB Noticias",
@@ -1182,15 +1143,15 @@
    "Rosario Finanzas",
    "Secretaría de Integración Social",
    "Valora Analitik",
-   "Yahoo",
+   "VanEck",
+   "XTB.com",
    "Yahoo Finanzas",
-   "https://fomoera.com/"
+   "investingLive"
   ],
-  "seg_audio": 44.0,
-  "seg": 596.6,
-  "viejo": true
+  "seg_audio": 44.6,
+  "seg": 552.3
  },
- "generado": "2026-12-29T21:00:59Z",
+ "generado": "2026-12-29T21:55:56Z",
  "fuentes_rss": [
   "24/7 Wall St.",
   "36Kr",
@@ -1198,38 +1159,43 @@
   "Al Jazeera",
   "Ambito",
   "Bangladesh Sangbad Sangstha (BSS)",
-  "Barron's",
   "BigGo Finance",
   "BitFinanzas",
   "Bloomberg",
   "Bloomberg Línea",
   "Bloomberg.com",
   "Briefs Finance",
+  "Business Insider",
   "Börsen-Zeitung",
   "CNBC",
   "CTPost",
+  "Caixin Global",
   "Caracol Radio",
   "Cinco Días",
+  "CoinDesk",
   "Dealroom",
   "DiarioBitcoin",
   "ECB Publishing, Inc.",
   "EFE - Agencia de noticias",
   "EL CEO",
+  "El Blog Salmón",
   "El Boletín",
   "El Buen Tono",
-  "El Comercio Perú",
+  "El Colombiano",
   "El Economista",
+  "El Espectador",
   "El Financiero",
   "El Informador",
   "Energía Estratégica",
   "Euronews.com",
-  "Expansión",
+  "Euronext Markets: Real-time Stock Market Data | live",
   "Expreso",
   "FXStreet",
   "Facebook",
   "Federal Reserve Bank of St. Louis",
   "Finect",
   "Finimize",
+  "Food News Latam",
   "Forex.com",
   "Fortune Business Insights",
   "Gestión",
@@ -1247,7 +1213,6 @@
   "La FM",
   "La Jornada",
   "LaRepublica.co",
-  "Línea Directa Portal",
   "MILENIO",
   "MarketScreener España",
   "Mi bolsillo",
@@ -1255,6 +1220,7 @@
   "N+",
   "Nasdaq",
   "Noticias Caracol",
+  "Notisistema",
   "Plaza de Armas | Querétaro",
   "Portafolio.co",
   "Pulzo",
@@ -1262,12 +1228,14 @@
   "Reuters",
   "Rosario Finanzas",
   "Secretaría de Integración Social",
+  "Seeking Alpha",
   "South China Morning Post",
   "Super Channel 12",
   "The Coal Trader",
   "The Defiant",
   "The Economist",
   "The Korea Herald",
+  "The Lufkin Daily News",
   "Traders Union",
   "TradingView",
   "Valora Analitik",
@@ -1278,47 +1246,45 @@
   "Yahoo",
   "Yahoo Finanzas",
   "Yahoo! Finance Canada",
-  "https://fomoera.com/",
   "investingLive",
   "shattered.io",
   "xeu.mx",
   "Позірк",
   "سانا",
-  "وكالة سبأ",
   "매일경제"
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/global.mp3",
-   "seg": 54.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/global.mp3",
+   "seg": 45.0
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/us.mp3",
-   "seg": 56.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/us.mp3",
+   "seg": 46.9
   },
   "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/eu.mp3",
-   "seg": 31.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/eu.mp3",
+   "seg": 47.8
   },
   "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/cn.mp3",
-   "seg": 45.1
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/cn.mp3",
+   "seg": 27.4
   },
   "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/em.mp3",
-   "seg": 45.7
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/em.mp3",
+   "seg": 48.8
   },
   "latam": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/latam.mp3",
-   "seg": 50.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/latam.mp3",
+   "seg": 36.8
   },
   "asia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/asia.mp3",
-   "seg": 40.9
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/asia.mp3",
+   "seg": 41.0
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/49995477936684ccec84c418e4336213982409db/colombia.mp3",
-   "seg": 44.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e90362d6e71f867a1a7e8f7d31a22e85b68ec809/colombia.mp3",
+   "seg": 44.6
   }
  }
 }
