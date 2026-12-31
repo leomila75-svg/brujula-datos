@@ -145,77 +145,71 @@
    "Yahoo"
   ],
   "seg_audio": 45.8,
-  "seg": 471.4
+  "seg": 471.4,
+  "viejo": true
  },
  "us": {
-  "titular": "Wall Street baja por petróleo y cobre; Fed tiene tres aumentos; Nasdaq cae 1,48%; Trump enfrenta demanda",
+  "titular": "Wall Street cierra 2026 con caídas por petróleo y cobre; Fed y Tesoro a 10 años suben; Nvidia y Microsoft caen",
   "puntos": [
    {
-    "tema": "Wall Street cierra a la baja",
-    "texto": "El Dow Jones cedió más de 200 puntos, el S&P 500 bajó 0,3% y el Nasdaq 0,5% por el salto del petróleo.",
-    "fuente": "38"
+    "tema": "Tesoro a 10 años",
+    "texto": "El rendimiento del Tesoro a 10 años subió a 5,21%, con un incremento de 15 puntos básicos.",
+    "fuente": 50
    },
    {
-    "tema": "Nvidia",
-    "texto": "Nvidia cae 1,7% y se espera que alcance $233 en 2027, según Wall Street.",
-    "fuente": "56"
+    "tema": "Incertidumbre sobre IA",
+    "texto": "Wall Street se encamina hacia sus menores ganancias anuales desde 2022, según TradingView.",
+    "fuente": 42
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "Baja por el aumento del petróleo y la subida de rendimientos del bono",
+    "texto": "Por la caída del S&P 500 un 1,21% por el salto del petróleo y cobre",
     "chg": -1.21
    },
    {
     "id": "qqq",
-    "texto": "Baja por el aumento del petróleo y la subida de rendimientos del bono",
-    "chg": -1.48
+    "texto": "Por la caída del Nasdaq 100 un 1,44% por el salto del petróleo y cobre",
+    "chg": -1.44
    },
    {
     "id": "dji",
-    "texto": "Baja por el aumento del petróleo y la subida de rendimientos del bono",
-    "chg": -1.15
+    "texto": "Por la caída del Dow Jones un 1,12% por el salto del petróleo y cobre",
+    "chg": -1.12
    },
    {
     "id": "dgs10",
-    "texto": "Subió 15 puntos básicos por el aumento del petróleo y la subida de rendimientos del bono",
+    "texto": "Por el aumento del Tesoro a 10 años a 5,21% por el salto del petróleo y cobre",
     "chg": 15.0
    },
    {
     "id": "broad",
-    "texto": "Subió por el aumento del petróleo y la subida de rendimientos del bono",
-    "chg": 0.41
+    "texto": "Por el aumento del dólar un 0,40% por el salto del petróleo y cobre",
+    "chg": 0.4
    }
   ],
   "fuentes": [
    {
-    "n": 38,
-    "medio": "El Tiempo Latino",
-    "titulo": "Wall Street abre a la baja su última sesión de 2026: Dow Jones cede más de 200 puntos, S&P 500 más de 0.3% y Nasdaq cerca de 0.5% por el salto del petróleo",
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbGtROEtQU2JueFRTTFBqZlduaWFGMHc0VERMdzhqSWJPSlo3WC1aWHZYTldpVDBOUlpGX2xzX05LNFo1LTBoUEN2SGNKbVBUZHJJeUdpb011ckEySVRDY2JTdEl6Z08wel9xN3R5VWVJVE1PWHF5c0ZNWEFkQlRfcWQwSGJxeFJLQVlFQzBRSlJLRjVWcVBuSHpOOHc0eHdINEc5Qlp2ak5Qd2hyZUowcmlxSlE5YlRlNlllTlJYRERGbUE4eld6aVBxUGVuanBvQnRNa2Qyd3lLOUEybFd3bllKSFZMXy1UaVF2Wk1LaXVDb0Q0clNmZ1ZXODYtN2dWeml4cnZUTHl0XzhMOW41bmRndmNNVDFOVDNVLTZFMzB6Mnp3ZHc?oc=5",
-    "hora": "31/12 10:20"
+    "n": 42,
+    "medio": "TradingView",
+    "titulo": "Wall Street se encamina hacia sus menores ganancias anuales desde 2022, lastrado por la incertidumbre sobre la IA y las subidas de tasas",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDQ1FFY0Fva3ZPTlNxbkNXWUc4b0hxRGJ1RVJ5di14R2YxRl9NVU5FYjEwTHFXR21IQk94RzR0WnZqYkNwZ3JBQWxqVklobXdiYW1HSFBldThNS21WaG4zSHpMc1J1c253TldjY191VXc3NWd5YzhHQg?oc=5",
+    "hora": "31/12 12:14"
    },
    {
-    "n": 56,
-    "medio": "Nasdaq",
-    "titulo": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0NmU203aFdjaWZ5a3BMbzhjcnpMb2RmdV9VYXNPWks0R1ZGb1F4QjRhb0VHSEt5NHkxYzRiNm1SQk9iU2RLTVJSNk1ScHJfY1RZYkw5N0o2U084MUtEMjdNU0Y2eWNJTjFlX2taLXpJcUlheThKTVFiMGJyblNXUkVudlI3cFRsQmlsajV1ek1iakROcndKc25teFNWaDJ0S0NTTktoSFg?oc=5",
-    "hora": "31/12 09:20"
+    "n": 50,
+    "medio": "CNBC",
+    "titulo": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
+    "hora": "31/12 03:51"
    },
    {
     "n": 53,
-    "medio": "Reuters",
-    "titulo": "Traders expect three Fed rate hikes by June as inflation risks rise",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-    "hora": "31/12 13:23"
-   },
-   {
-    "n": 59,
-    "medio": "Nasdaq",
-    "titulo": "Stocks Slump on Soaring Crude Prices and Bond Yields",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUhfdHIxYlRCRXZudk9PaVNsYmhpWDI1ZUVWNVhsempzV1M1TkJQYlNfalVnbWR4dVYyWE9IbXZPTm9TcFJFdzlLaEtkNFA4XzZrb0RmcE1fZGZzNEl0eHJuQ09SZFdXV2RkR2lPRG0wVnQ2QVp3c1pSRHRPZ2tNYkt2UHpJb1Nz?oc=5",
-    "hora": "31/12 12:45"
+    "medio": "WSJ",
+    "titulo": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+    "hora": "31/12 12:57"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -224,7 +218,7 @@
    {
     "id": "spy",
     "n": "S&P 500",
-    "v": "7.242,44",
+    "v": "7.242,78",
     "c": "−1,21 %",
     "t": ""
    },
@@ -232,14 +226,14 @@
     "id": "qqq",
     "n": "Nasdaq 100",
     "v": "",
-    "c": "−1,48 %",
+    "c": "−1,44 %",
     "t": ""
    },
    {
     "id": "dji",
     "n": "Dow Jones",
     "v": "",
-    "c": "−1,15 %",
+    "c": "−1,12 %",
     "t": ""
    },
    {
@@ -253,23 +247,23 @@
     "id": "broad",
     "n": "Dólar (DXY)",
     "v": "",
-    "c": "+0,41 %",
+    "c": "+0,40 %",
     "t": ""
    },
    {
     "id": "eurusd",
     "n": "Euro/dólar",
     "v": "",
-    "c": "−0,51 %",
+    "c": "−0,55 %",
     "t": ""
    }
   ],
-  "cifras_txt": "S&P 500 7.242,44 (−1,21 %) · Nasdaq 100 −1,48 % · Dow Jones −1,15 % · Tesoro 10 años 5,21 % (+15 pb) · Dólar (DXY) +0,41 % · Euro/dólar −0,51 %",
+  "cifras_txt": "S&P 500 7.242,78 (−1,21 %) · Nasdaq 100 −1,44 % · Dow Jones −1,12 % · Tesoro 10 años 5,21 % (+15 pb) · Dólar (DXY) +0,40 % · Euro/dólar −0,55 %",
   "parrafos": [
-   "Wall Street cierra a la baja: El Dow Jones cedió más de 200 puntos, el S&P 500 bajó 0,3% y el Nasdaq 0,5% por el salto del petróleo.",
-   "Nvidia: Nvidia cae 1,7% y se espera que alcance $233 en 2027, según Wall Street."
+   "Tesoro a 10 años: El rendimiento del Tesoro a 10 años subió a 5,21%, con un incremento de 15 puntos básicos.",
+   "Incertidumbre sobre IA: Wall Street se encamina hacia sus menores ganancias anuales desde 2022, según TradingView."
   ],
-  "resumen": "El Dow Jones cedió más de 200 puntos, el S&P 500 bajó 0,3% y el Nasdaq 0,5% por el salto del petróleo.",
+  "resumen": "El rendimiento del Tesoro a 10 años subió a 5,21%, con un incremento de 15 puntos básicos.",
   "implicaciones": [],
   "vigilar": [
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Nueva York cerrada)",
@@ -277,12 +271,12 @@
    "Mié 6 ene, 8:15 a. m. · Empleo privado ADP · Estados Unidos (esperado 45)",
    "Jue 7 ene, 10:00 a. m. · PMI de servicios ISM · Estados Unidos (esperado 55.3)"
   ],
-  "locucion": "Esto es El mercado hoy en Estados Unidos. El Dow Jones cedió más de 200 puntos, el S&P 500 bajó 0,3% y el Nasdaq 0,5% por el salto del petróleo. Además, Nvidia cae 1,7% y se espera que alcance $233 en 2027, según Wall Street. En las cifras, a esta hora: el S&P 500 baja 1,2 %; el Nasdaq 100 baja 1,5 % y la tasa del Tesoro a 10 años está en 5,21 % y sube 15 puntos básicos. Atentos a lo que viene: mañana cierra Nueva York por Año Nuevo; el martes 5, PMI manufacturero ISM en Estados Unidos; el miércoles 6, empleo privado ADP en Estados Unidos y el jueves 7, PMI de servicios ISM en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy en Estados Unidos. El rendimiento del Tesoro a 10 años subió a 5,21%, con un incremento de 15 puntos básicos. Además, Wall Street se encamina hacia sus menores ganancias anuales desde 2022, según TradingView. En las cifras, a esta hora: el S&P 500 baja 1,2 %; el Nasdaq 100 baja 1,4 % y la tasa del Tesoro a 10 años está en 5,21 % y sube 15 puntos básicos. Atentos a lo que viene: mañana cierra Nueva York por Año Nuevo; el martes 5, PMI manufacturero ISM en Estados Unidos; el miércoles 6, empleo privado ADP en Estados Unidos y el jueves 7, PMI de servicios ISM en Estados Unidos.",
   "ref": {
    "id": "spy",
-   "chg": -1.214
+   "chg": -1.209
   },
-  "generado": "2026-12-31T18:47:23Z",
+  "generado": "2026-12-31T19:53:57Z",
   "fuentes_rss": [
    "AFP.com",
    "Bloomberg",
@@ -292,71 +286,78 @@
    "DiarioBitcoin",
    "EL CEO",
    "El Tiempo Latino",
+   "Hartford Courant",
    "Investing.com",
    "Nasdaq",
-   "Reuters",
-   "Telemundo San Diego",
    "The Motley Fool",
    "TradingView",
-   "Yahoo",
-   "Yahoo Finanzas"
+   "WSJ",
+   "XTB.com",
+   "Yahoo"
   ],
-  "seg_audio": 48.5,
-  "seg": 262.5
+  "seg_audio": 44.6,
+  "seg": 647.9
  },
  "eu": {
-  "titular": "Las bolsas europeas cerraron 2026 con su cuarta subida anual consecutiva, aunque mostraron fluctuaciones en el último día",
+  "titular": "Las bolsas europeas cierran 2026 con su cuarta subida anual consecutiva, lideradas por minería y energía",
   "puntos": [
    {
-    "tema": "Bolsas Europeas",
-    "texto": "Las bolsas europeas cerraron 2026 con su cuarta subida anual consecutiva, aunque mostraron fluctuaciones en el último día.",
-    "fuente": 74
+    "tema": "Bolsas europeas suben",
+    "texto": "Las bolsas europeas cierran 2026 con su cuarta subida anual consecutiva, lideradas por minería y energía.",
+    "fuente": "73"
    }
   ],
   "porque": [
    {
+    "id": "brent",
+    "texto": "Subió por decisiones de la Casa Blanca",
+    "chg": 7.03
+   },
+   {
+    "id": "copper",
+    "texto": "Subió por decisiones de la Casa Blanca",
+    "chg": 10.16
+   },
+   {
     "id": "spy",
-    "texto": "S&P 500 cayó 1,22% por presión del petróleo y cobre",
-    "chg": -1.22
+    "texto": "Cayó por salto del petróleo y cobre",
+    "chg": -1.23
    },
    {
     "id": "qqq",
-    "texto": "Nasdaq 100 bajó 1,49% por subida del cobre y petróleo",
-    "chg": -1.49
+    "texto": "Cayó por salto del petróleo y cobre",
+    "chg": -1.47
    },
    {
     "id": "dji",
-    "texto": "Dow Jones perdió 1,15% tras el salto del petróleo",
-    "chg": -1.15
-   },
-   {
-    "id": "ezu",
-    "texto": "Euro Stoxx 50 subió 0,06% por estabilidad en el último día",
-    "chg": 0.06
-   },
-   {
-    "id": "ewy",
-    "texto": "Corea (EWY) cayó 0,63% por fluctuaciones en el mercado",
-    "chg": -0.63
+    "texto": "Cayó por salto del petróleo y cobre",
+    "chg": -1.13
    }
   ],
   "fuentes": [
    {
-    "n": 38,
+    "n": 37,
     "medio": "El Tiempo Latino",
     "titulo": "Wall Street abre a la baja su última sesión de 2026: Dow Jones cede más de 200 puntos, S&P 500 más de 0.3% y Nasdaq cerca de 0.5% por el salto del petróleo",
     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbGtROEtQU2JueFRTTFBqZlduaWFGMHc0VERMdzhqSWJPSlo3WC1aWHZYTldpVDBOUlpGX2xzX05LNFo1LTBoUEN2SGNKbVBUZHJJeUdpb011ckEySVRDY2JTdEl6Z08wel9xN3R5VWVJVE1PWHF5c0ZNWEFkQlRfcWQwSGJxeFJLQVlFQzBRSlJLRjVWcVBuSHpOOHc0eHdINEc5Qlp2ak5Qd2hyZUowcmlxSlE5YlRlNlllTlJYRERGbUE4eld6aVBxUGVuanBvQnRNa2Qyd3lLOUEybFd3bllKSFZMXy1UaVF2Wk1LaXVDb0Q0clNmZ1ZXODYtN2dWeml4cnZUTHl0XzhMOW41bmRndmNNVDFOVDNVLTZFMzB6Mnp3ZHc?oc=5",
     "hora": "31/12 10:20"
    },
    {
-    "n": 43,
-    "medio": "Telemundo San Diego",
-    "titulo": "Juez: Trump probablemente viola la Constitución al adelantar a Wall Street publicaciones de Truth Social",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYl9wVS1sSmEwb1FLVXR2cGlyUWRzemtYX0U2OFdyYmFyUXFVcG9oeGdMNTBhY0R6cG56d1hPMUFqWEtwRHptMi1ISkNSYnA4VkdPTVF6MHVFZ2lfUzBWeXJLeDVYR0lJM0kwOG1LNVRZMkwxQWFYVHh5RlRmQkRrRGN4bXBkczhfXzhXWTB0VHpMMEx6M1hVcS03R0xGVDVQVnNXakhnZE9HWWh2QWFMbnprSnBHSnhiYjl30gG7AUFVX3lxTFBiX3BVLWxKYTBvUUtVdHZwaXJRZHN6a1hfRTY4V3JiYXJRcVVwb2h4Z0w1MGFjRHpwbnp3WE8xQWpYS3BEem0yLUhKQ1JicDhWR09NUXowdUVnaV9TMFZ5ckt4NVhHSUkzSTA4bUs1VFkyTDFBYVhUeHlGVGZCRGtEY3htcGRzOF9fOFdZMHRUekwwTHozWFVxLTdHTEZUNVBWc1dqSGdkT0dZaHZBYUxuemtKcEdKeGJiOXc?oc=5",
-    "hora": "30/12 19:05"
+    "n": 46,
+    "medio": "XTB.com",
+    "titulo": "Resumen de mercado: Wall Street cierra 2026 con una racha de caídas 📉 El petróleo y el cobre se disparan tras las decisiones de la Casa Blanca 🛢️",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZU1TYnlWaVJ2bGRPa0tGYWJjV004Y0xQUVJnN1BHd0VMem16NC1oOU5BUDUzRnRnbXNydVhnRlYwWUhBd3Y1NXU5YWp3a0ZiQ0VERlp4aC1LbzZ2ZGU2X2wwQVRWMk42S0FhaDZHN0g1TzRMaHpJQ0dWNnJzbnZ6Wk9BRVVDbnppcEtfbVB0M2ZYOGtLMUU4LWQ4MmZOLVI5ckJEXzZnekJkT3JiRWRxN0w0WTJYdXdwMTVJWWg3MVZPcTRXSDdKQ2lPRE5DZEozTDRVUG55Z1JiWlhSSkVqSy1LM0VOUlM3SkNfOEJNdnA4Rnh6YlFWNDZoRmQxa1dwUmdUamt6OWZLSGRkWmVGOGJUeEIxOW9TWnJNS3RZMWF6VG9CUkV4R2Fn?oc=5",
+    "hora": "31/12 10:56"
    },
    {
-    "n": 74,
+    "n": 43,
+    "medio": "Hartford Courant",
+    "titulo": "Juez dice que Trump probablemente viola la Constitución al enviar sus posts primero a Wall Street",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMklLZFc4SnRHOWpXQkZfOWNEWkdvd09CWFdoNXBRQ29ocXRZVDBmM1ZfX280ZjcyekdteUFEV2NXX2JWblpQQktSUFNoRFhpSGY5UC01bDhKVDdDa0s0b2NMRm5GRXhCN3FZME91d3g4WjlLOERDZEJuXzhBSzRhUGpRa0VwZTBaYUV1clNiNlhPSUxjZ0ktdmstSTh2bTVUVzFkbUVoVXMyTUlITWtZSFRsYmdLSTA1WmhpNHBCUVNmbXFQdlhSNnM3WEE?oc=5",
+    "hora": "31/12 00:33"
+   },
+   {
+    "n": 73,
     "medio": "TradingView",
     "titulo": "Las bolsas europeas cierran 2026 con su cuarta subida anual consecutiva",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TWDBVNEh5azZyb3hUSDZjYlZlNjVxMm5aUWEwY09hYjlMRXp0c3RTUjVSbXUwbHlFSW5ZaExCTE1VYjhqdVlZMmRGdGY4RjA1QXNENV9xeFFOT0c5R2RxVTNjeU1qSHVRU3ZKZDJOdWJIX2VOaWVWaQ?oc=5",
@@ -377,7 +378,7 @@
     "id": "eurusd",
     "n": "Euro/dólar",
     "v": "",
-    "c": "−0,51 %",
+    "c": "−0,55 %",
     "t": ""
    },
    {
@@ -391,15 +392,15 @@
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "+6,13 %",
+    "c": "+7,03 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Euro Stoxx 50 +0,06 % · Euro/dólar −0,51 % · Libra/dólar −0,27 % · Brent +6,13 %",
+  "cifras_txt": "Euro Stoxx 50 +0,06 % · Euro/dólar −0,55 % · Libra/dólar −0,27 % · Brent +7,03 %",
   "parrafos": [
-   "Bolsas Europeas: Las bolsas europeas cerraron 2026 con su cuarta subida anual consecutiva, aunque mostraron fluctuaciones en el último día."
+   "Bolsas europeas suben: Las bolsas europeas cierran 2026 con su cuarta subida anual consecutiva, lideradas por minería y energía."
   ],
-  "resumen": "Las bolsas europeas cerraron 2026 con su cuarta subida anual consecutiva, aunque mostraron fluctuaciones en el último día.",
+  "resumen": "Las bolsas europeas cierran 2026 con su cuarta subida anual consecutiva, lideradas por minería y energía.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Fin de año (Bolsa de Fráncfort cerrada)",
@@ -407,16 +408,19 @@
    "Mar 5 ene, 8:00 a. m. · Alemania · Inflación (mensual y anual), preliminar (esperado 0.3%)",
    "Mié 6 ene, 5:00 a. m. · Inflación básica (mensual y anual), preliminar · la zona euro"
   ],
-  "locucion": "Esto es El mercado hoy en la zona euro. Las bolsas europeas cerraron 2026 con su cuarta subida anual consecutiva, aunque mostraron fluctuaciones en el último día. En las cifras, en Europa: el Euro Stoxx 50 sube 0,1 %. Atentos a lo que viene: hoy cierra Fráncfort por Fin de año; mañana cierra Fráncfort por Año Nuevo; el martes 5, inflación mensual y anual preliminar en Alemania y el miércoles 6, inflación básica mensual y anual preliminar en la zona euro.",
+  "locucion": "Esto es El mercado hoy en la zona euro. Las bolsas europeas cierran 2026 con su cuarta subida anual consecutiva, lideradas por minería y energía. En las cifras, en Europa: el Euro Stoxx 50 sube 0,1 %. Atentos a lo que viene: hoy cierra Fráncfort por Fin de año; mañana cierra Fráncfort por Año Nuevo; el martes 5, inflación mensual y anual preliminar en Alemania y el miércoles 6, inflación básica mensual y anual preliminar en la zona euro.",
   "ref": {
    "id": "ezu",
    "chg": 0.062
   },
-  "generado": "2026-12-31T18:47:08Z",
+  "generado": "2026-12-31T19:50:22Z",
   "fuentes_rss": [
    "ABC",
    "AFP.com",
+   "Ahora Tabasco Noticias",
+   "Anadolu Ajansı",
    "Bankinter",
+   "BigGo Finance",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
@@ -425,77 +429,97 @@
    "DiarioBitcoin",
    "ECB Publishing, Inc.",
    "EL CEO",
-   "Economies.com",
    "El Confidencial",
    "El Tiempo Latino",
    "Euronews.com",
    "Fana News -",
    "Finimize",
    "Forex.com",
+   "Hartford Courant",
    "Investing.com",
    "Investing.com España",
    "MarketScreener España",
    "Reuters",
-   "Telemundo San Diego",
    "The Guardian",
    "TradingView",
    "XTB.com",
    "Yahoo",
-   "Yahoo Finanzas",
    "whbl.com",
-   "سانا"
+   "سانا",
+   "وكالة سبأ"
   ],
-  "seg_audio": 30.8,
-  "seg": 241.1
+  "seg_audio": 29.9,
+  "seg": 431.3
  },
  "cn": {
-  "titular": "El gobierno de Trump anunció una tarifa del 15% sobre el cobre refinado a partir",
+  "titular": "El yuan logró una ganancia anual del 4,8%, su mejor desempeño en seis años",
   "puntos": [
    {
-    "tema": "Tarifa de Trump sobre cobre",
-    "texto": "El gobierno de Trump anunció una tarifa del 15% sobre el cobre refinado a partir del 1 de enero, con un incremento al 30% en 2028. La medida generó una subida del 10,04% en los precios del cobre.",
-    "fuente": 1
+    "tema": "Yuan",
+    "texto": "El yuan logró una ganancia anual del 4,8%, su mejor desempeño en seis años, impulsado por exportaciones y flujos de divisas.",
+    "fuente": "91"
    },
    {
-    "tema": "PMI manufacturero de China",
-    "texto": "El PMI manufacturero oficial de China (NBS) fue de 49,5, en línea con las expectativas, mientras que el PMI no manufacturero fue de 50, una sorpresa positiva leve.",
-    "fuente": 3
+    "tema": "China",
+    "texto": "China anunció que elevará el peso del euro en el cesto de referencia del yuan en 2027, superando al dólar estadounidense.",
+    "fuente": "85"
+   },
+   {
+    "tema": "Bono de China",
+    "texto": "El bono de China a 10 años subió 1 punto base, alcanzando un 1,56%, en línea con la demanda del mercado.",
+    "fuente": "96"
    }
   ],
   "porque": [
    {
-    "id": "copper",
-    "texto": "Subió 10,04% por la tarifa de Trump sobre cobre",
-    "chg": 10.04
-   },
-   {
     "id": "mchi",
-    "texto": "Subió 0,90% por el contexto macroeconómico regional",
-    "chg": 0.9
-   },
-   {
-    "id": "colo",
-    "texto": "Cayó 0,80% por presiones cambiarias y macroeconómicas",
-    "chg": -0.8
-   },
-   {
-    "id": "dgs10",
-    "texto": "Subió 15 pb por expectativas de políticas monetarias",
-    "chg": 15.0
+    "texto": "China (MCHI) subió 0,84% por el fortalecimiento del yuan y el contexto macroeconómico positivo.",
+    "chg": 0.84
    },
    {
     "id": "brent",
-    "texto": "Subió 6,13% por ajustes en el mercado energético",
-    "chg": 6.13
+    "texto": "Petróleo Brent subió 7,03% por el aumento en precios globales y expectativas de demanda.",
+    "chg": 7.03
+   },
+   {
+    "id": "copper",
+    "texto": "Cobre subió 10,16% por la demanda en mercados emergentes y políticas comerciales.",
+    "chg": 10.16
+   },
+   {
+    "id": "usdcny",
+    "texto": "Dólar/yuan subió 0,02% por la fortaleza del yuan en el contexto de la política monetaria china.",
+    "chg": 0.02
    }
   ],
   "fuentes": [
    {
-    "n": 1,
-    "medio": "CNBC",
-    "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
-    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-    "hora": "31/12 13:04"
+    "n": 37,
+    "medio": "El Tiempo Latino",
+    "titulo": "Wall Street abre a la baja su última sesión de 2026: Dow Jones cede más de 200 puntos, S&P 500 más de 0.3% y Nasdaq cerca de 0.5% por el salto del petróleo",
+    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbGtROEtQU2JueFRTTFBqZlduaWFGMHc0VERMdzhqSWJPSlo3WC1aWHZYTldpVDBOUlpGX2xzX05LNFo1LTBoUEN2SGNKbVBUZHJJeUdpb011ckEySVRDY2JTdEl6Z08wel9xN3R5VWVJVE1PWHF5c0ZNWEFkQlRfcWQwSGJxeFJLQVlFQzBRSlJLRjVWcVBuSHpOOHc0eHdINEc5Qlp2ak5Qd2hyZUowcmlxSlE5YlRlNlllTlJYRERGbUE4eld6aVBxUGVuanBvQnRNa2Qyd3lLOUEybFd3bllKSFZMXy1UaVF2Wk1LaXVDb0Q0clNmZ1ZXODYtN2dWeml4cnZUTHl0XzhMOW41bmRndmNNVDFOVDNVLTZFMzB6Mnp3ZHc?oc=5",
+    "hora": "31/12 10:20"
+   },
+   {
+    "n": 91,
+    "medio": "Dealroom",
+    "titulo": "China's Weiguang raises hundreds of millions of yuan for solid-state transformers",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzJuMHMyZ0ZESHhleTlzY0FvUHBMTnB5cTBLdzJJUHRLUk1fTm4xc3hmQUxheDR5U2p5VjRDbnNESElpSnpvYnlOMGRBWkp0dDB1RUpXVkRCLWVTTm1iNnRMUk1Ka2VIREt1UDl4dHEwUi01ODdvM3NfYVBzNEszNjhUV1ExbkI3aTBUT2gyV2dhcGp5Z0JBejl0Y0VfVTJZS2I4T2haY2RZZmViSUtMZFdkT2lfdw?oc=5",
+    "hora": "31/12 04:06"
+   },
+   {
+    "n": 85,
+    "medio": "Reuters",
+    "titulo": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3?oc=5",
+    "hora": "31/12 04:59"
+   },
+   {
+    "n": 96,
+    "medio": "China Labour Bulletin",
+    "titulo": "Offshore yuan overnight Hibor hits near two-year high on year-end demand",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0w5STlhaWRnaGxVdFl3c3VQT3lnZVZCaUNrak5iWC1jOGFkeTktdTNqU05vVXFib0xNbm8ydUtwVHhrajhJQWRwdDZiNjQwc2V1bGhOc0xiS1dwZzQ4T0JQTzctRHhwOXliSUpHRHZPZTg1MWhETy03MnpnaWdTZXA5dzhqX2oxODJhc1piYUlpSEYzaU5mS3BBbmVueG8?oc=5",
+    "hora": "31/12 05:21"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -505,30 +529,31 @@
     "id": "mchi",
     "n": "China (MCHI)",
     "v": "",
-    "c": "+0,90 %",
+    "c": "+0,84 %",
     "t": ""
    },
    {
     "id": "usdcny",
     "n": "Dólar/yuan",
     "v": "",
-    "c": "+0,01 %",
+    "c": "+0,02 %",
     "t": ""
    },
    {
     "id": "copper",
     "n": "Cobre",
     "v": "",
-    "c": "+10,04 %",
+    "c": "+10,16 %",
     "t": ""
    }
   ],
-  "cifras_txt": "China (MCHI) +0,90 % · Dólar/yuan +0,01 % · Cobre +10,04 %",
+  "cifras_txt": "China (MCHI) +0,84 % · Dólar/yuan +0,02 % · Cobre +10,16 %",
   "parrafos": [
-   "Tarifa de Trump sobre cobre: El gobierno de Trump anunció una tarifa del 15% sobre el cobre refinado a partir del 1 de enero, con un incremento al 30% en 2028. La medida generó una subida del 10,04% en los precios del cobre.",
-   "PMI manufacturero de China: El PMI manufacturero oficial de China (NBS) fue de 49,5, en línea con las expectativas, mientras que el PMI no manufacturero fue de 50, una sorpresa positiva leve."
+   "Yuan: El yuan logró una ganancia anual del 4,8%, su mejor desempeño en seis años, impulsado por exportaciones y flujos de divisas.",
+   "China: China anunció que elevará el peso del euro en el cesto de referencia del yuan en 2027, superando al dólar estadounidense.",
+   "Bono de China: El bono de China a 10 años subió 1 punto base, alcanzando un 1,56%, en línea con la demanda del mercado."
   ],
-  "resumen": "El gobierno de Trump anunció una tarifa del 15% sobre el cobre refinado a partir del 1 de enero, con un incremento al 30% en 2028. La medida generó una subida del 10,04% en los precios del cobre.",
+  "resumen": "El yuan logró una ganancia anual del 4,8%, su mejor desempeño en seis años, impulsado por exportaciones y flujos de divisas.",
   "implicaciones": [],
   "vigilar": [
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Shanghái cerrada)",
@@ -536,94 +561,101 @@
    "Mar 5 ene, 8:45 p. m. · PMI de servicios · China",
    "Mié 6 ene, 10:00 p. m. · Balanza comercial · China"
   ],
-  "locucion": "Esto es El mercado hoy en China. El gobierno de Trump anunció una tarifa del 15% sobre el cobre refinado a partir del 1 de enero, con un incremento al 30% en 2028. La medida generó una subida del 10,04% en los precios del cobre. Además, el PMI manufacturero oficial de China (NBS) fue de 49,5, en línea con las expectativas, mientras que el PMI no manufacturero fue de 50, una sorpresa positiva leve. En las cifras, al cierre en Asia: las acciones chinas suben 0,9 %. Atentos a lo que viene: mañana cierra Shanghái por Año Nuevo; el domingo 3, PMI manufacturero en China; el martes 5, PMI de servicios en China y el miércoles 6, balanza comercial en China.",
+  "locucion": "Esto es El mercado hoy en China. El yuan logró una ganancia anual del 4,8%, su mejor desempeño en seis años, impulsado por exportaciones y flujos de divisas. Además, China anunció que elevará el peso del euro en el cesto de referencia del yuan en 2027, superando al dólar estadounidense. También, el bono de China a 10 años subió 1 punto base, alcanzando un 1,56%, en línea con la demanda del mercado. En las cifras, al cierre en Asia: las acciones chinas suben 0,8 %. Atentos a lo que viene: mañana cierra Shanghái por Año Nuevo; el domingo 3, PMI manufacturero en China; el martes 5, PMI de servicios en China y el miércoles 6, balanza comercial en China.",
   "ref": {
    "id": "mchi",
-   "chg": 0.896
+   "chg": 0.843
   },
-  "generado": "2026-12-31T18:50:19Z",
+  "generado": "2026-12-31T19:51:07Z",
   "fuentes_rss": [
+   "AFP.com",
+   "BigGo Finance",
    "Bloomberg",
+   "Bloomberg Línea",
+   "Bloomberg.com",
+   "Business Insider Africa",
    "CNBC",
-   "Investing.com"
+   "China Labour Bulletin",
+   "Dealroom",
+   "DiarioBitcoin",
+   "EL CEO",
+   "El Tiempo Latino",
+   "Gasgoo",
+   "Hartford Courant",
+   "Investing.com",
+   "Kansas City Star",
+   "Quartz",
+   "Reuters",
+   "South China Morning Post",
+   "TradingView",
+   "XTB.com",
+   "Yahoo"
   ],
-  "seg_audio": 46.4,
-  "seg": 398.6
+  "seg_audio": 44.7,
+  "seg": 438.6
  },
  "em": {
-  "titular": "El peso mexicano cerró el año superando las 20 unidades por dólar",
+  "titular": "El peso mexicano cerró el año superando los 20 por dólar tras señales de la Reserva Federal",
   "puntos": [
    {
     "tema": "Peso mexicano",
-    "texto": "El peso mexicano cerró el año superando las 20 unidades por dólar, tras perder terreno en la penúltima jornada del año. La cotización final fue de 20,03 por dólar.",
-    "fuente": 112
-   },
-   {
-    "tema": "Bolsa Mexicana",
-    "texto": "La Bolsa Mexicana de Valores subió en su última sesión del año impulsada por acciones mineras, mientras el peso mexicano cerró por encima de 20 unidades por dólar.",
-    "fuente": 113
+    "texto": "El peso mexicano cerró el año superando los 20 por dólar tras señales de la Reserva Federal. La moneda también perdió terreno en la penúltima jornada del año.",
+    "fuente": "116"
    },
    {
     "tema": "Taiwán",
-    "texto": "Las acciones de Taiwán cayeron más de 500 puntos en la apertura de la última sesión del año debido a los riesgos geopolíticos en el estrecho de Taiwán, aunque las acciones de seguridad registraron ganancias.",
-    "fuente": 105
+    "texto": "Los mercados de Taiwán se hundieron más de 500 puntos en la primera sesión del año, aunque acciones de ciberseguridad resistieron la caída.",
+    "fuente": "102"
    }
   ],
   "porque": [
    {
     "id": "usdmxn",
-    "texto": "El peso mexicano se depreció frente al dólar por presiones cambiarias y expectativas de inflación",
-    "chg": 0.14
+    "texto": "El dólar/peso mexicano subió 0,13% tras la depreciación del peso",
+    "chg": 0.13
    },
    {
     "id": "spy",
-    "texto": "El S&P 500 cayó por el aumento del petróleo y el cobre, que presionaron a los mercados globales",
-    "chg": -1.24
+    "texto": "El S&P 500 cayó 1,23% por el salto del petróleo y el cobre",
+    "chg": -1.23
    },
    {
     "id": "ewt",
-    "texto": "El índice de Taiwán (EWT) bajó por riesgos geopolíticos en el estrecho de Taiwán",
-    "chg": -0.79
+    "texto": "El índice de Taiwán (EWT) bajó 0,84% por la caída de las acciones",
+    "chg": -0.84
    },
    {
     "id": "dji",
-    "texto": "El Dow Jones cayó por el impacto del salto del petróleo y el cobre en el mercado",
-    "chg": -1.17
+    "texto": "El Dow Jones cedió más de 200 puntos por el salto del petróleo",
+    "chg": -1.13
    },
    {
-    "id": "ilf",
-    "texto": "El índice de Latinoamérica (ILF) subió ligeramente por la fortaleza del peso mexicano y el peso brasileño",
-    "chg": 0.14
+    "id": "ewy",
+    "texto": "El índice de Corea (EWY) cayó 0,79% por la incertidumbre global",
+    "chg": -0.79
    }
   ],
   "fuentes": [
    {
-    "n": 112,
-    "medio": "Ríodoce",
-    "titulo": "Peso mexicano cierra el año con pérdidas y supera las 20 unidades por dólar",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWpSRVJiaFk4MEZ2b05ENW9JOFJlTlo2REVMSHR3dndIWmxCellPRkYwdE9fMVVyOEZOZVAtWm41MUNDbElPZElHaGtQUUgzVmRHdVZBamxOWl9LTnlINWtWOHpHWVNxR0ZhelpiU0JaUVhrTS0yYWhFbEhueTVUcnpSMllzTWlCZEdweXk4MXY3bndWckExY1l1bHpOZFdxRi1Ka09ibUxyUQ?oc=5",
-    "hora": "30/12 18:20"
+    "n": 42,
+    "medio": "TradingView",
+    "titulo": "Wall Street se encamina hacia sus menores ganancias anuales desde 2022, lastrado por la incertidumbre sobre la IA y las subidas de tasas",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDQ1FFY0Fva3ZPTlNxbkNXWUc4b0hxRGJ1RVJ5di14R2YxRl9NVU5FYjEwTHFXR21IQk94RzR0WnZqYkNwZ3JBQWxqVklobXdiYW1HSFBldThNS21WaG4zSHpMc1J1c253TldjY191VXc3NWd5YzhHQg?oc=5",
+    "hora": "31/12 12:14"
    },
    {
-    "n": 38,
-    "medio": "El Tiempo Latino",
-    "titulo": "Wall Street abre a la baja su última sesión de 2026: Dow Jones cede más de 200 puntos, S&P 500 más de 0.3% y Nasdaq cerca de 0.5% por el salto del petróleo",
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbGtROEtQU2JueFRTTFBqZlduaWFGMHc0VERMdzhqSWJPSlo3WC1aWHZYTldpVDBOUlpGX2xzX05LNFo1LTBoUEN2SGNKbVBUZHJJeUdpb011ckEySVRDY2JTdEl6Z08wel9xN3R5VWVJVE1PWHF5c0ZNWEFkQlRfcWQwSGJxeFJLQVlFQzBRSlJLRjVWcVBuSHpOOHc0eHdINEc5Qlp2ak5Qd2hyZUowcmlxSlE5YlRlNlllTlJYRERGbUE4eld6aVBxUGVuanBvQnRNa2Qyd3lLOUEybFd3bllKSFZMXy1UaVF2Wk1LaXVDb0Q0clNmZ1ZXODYtN2dWeml4cnZUTHl0XzhMOW41bmRndmNNVDFOVDNVLTZFMzB6Mnp3ZHc?oc=5",
-    "hora": "31/12 10:20"
+    "n": 116,
+    "medio": "Diario del Yaqui",
+    "titulo": "Peso mexicano supera los 20 por dólar tras señales de la Reserva Federal",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV04tdTBpb3cxSkJubGUzdFhJQmdWZEM4Z1BBdk83WUNHQjdfVjIzQnItanBwYVZUM3JIM0R4cFEtU0Z3M014TnE4bURKeWFjeHlEV2JDU3VpS2xwV1NFV2Z5MDhFaGh4RUJrd3JDSlNYd1M4SlFXOTItd3RYd1lmU1JOcDM3QjdWWTlYZ2xUWC1ENGt6SW9HMmg4Rl9PQVBFa1BGN1FlVmxCcU1LalpTRENQM3PSAboBQVVfeXFMUDkwSm5zR2JsZnQyUldYbTJyTVJVeTM1bnFGVDdKZ2gxUHczZmREU1hTeUdvdmQ2amx0Slo0Q2h3ZnNiQzhhMThpTVFkeGsyblpneURYSmgybndhWEdGa0lBWEtIaW9LM29CZnVqNlJnTVYwSkRLT0ozekFqcVlPUUpCZG1HOC1Ja2NZbUUxMFZtUC1jMTlIN3h3WkpUWnNzdkczVTRLYkxrZW9wU2hjTldZTnc5cTFQcnNB?oc=5",
+    "hora": "30/12 18:42"
    },
    {
-    "n": 105,
+    "n": 102,
     "medio": "BigGo Finance",
     "titulo": "Taiwan Stocks Plunge More Than 500 Points in Early Trading on Final Trading Day of 2026; Cybersecurity Shares Defy Selloff, CHT Security Hits Record High",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mbG95Z2JYVmYtcnNTRnJSNWdKYzJpTmQ5akpjYU51ZVphZnM2RDNGM1JVbDdrUWFhZDZKaEtRVzlGYmtGMjJoTkFhNmVwcEEtTmh1b3FXS2E0NEFGS3F3SWNybENjY0h4TkFuUkJtR1JNQ2dGS0E?oc=5",
     "hora": "31/12 04:27"
-   },
-   {
-    "n": 113,
-    "medio": "MILENIO",
-    "titulo": "Sube Bolsa Mexicana de Valores en última sesión del año impulsada por acciones mineras",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlVzUzRRd1V5TGw3UHBIVVoyQnNWdFhKZHlhVUNoSmZzR3RUejBhelVSTDB0QUxBNEVOYTNESHA5Tk9ReFNwMVlVOEZTY3lKdlc2UTVNal9zRmF4Z1QxUEowR0JlLWNLWDNFYWFtbExjY2p0R2hJY19lMHpZNm1xNEt5YWtlQ1haeWlqYk9jeHllQzjSAZMBQVVfeXFMTWpxd3lZRmZ1T0w2QWdlTEVuV05GX0k1ajhaVUtQUGFJMURwb0RKTnRZa1NYem82OG9HNGowaE1IXzA2cEgtR1ptYUpMMzBXeWhXTWVuTnRsXzNjSFpNVDVOLTJUOFF1TDE5MUUwTV90QlAwV1BjaWhaa2x1cnl0QlN1UzhQN0VlR0tEMnFGZlJ0Z0xB?oc=5",
-    "hora": "31/12 11:28"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -633,21 +665,21 @@
     "id": "emxc",
     "n": "EM sin China",
     "v": "",
-    "c": "−0,34 %",
+    "c": "−0,48 %",
     "t": ""
    },
    {
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "+0,14 %",
+    "c": "−0,07 %",
     "t": ""
    },
    {
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,14 %",
+    "c": "+0,13 %",
     "t": ""
    },
    {
@@ -658,13 +690,12 @@
     "t": ""
    }
   ],
-  "cifras_txt": "EM sin China −0,34 % · Latam (ILF) +0,14 % · Dólar/peso mexicano +0,14 % · Dólar/real +0,19 %",
+  "cifras_txt": "EM sin China −0,48 % · Latam (ILF) −0,07 % · Dólar/peso mexicano +0,13 % · Dólar/real +0,19 %",
   "parrafos": [
-   "Peso mexicano: El peso mexicano cerró el año superando las 20 unidades por dólar, tras perder terreno en la penúltima jornada del año. La cotización final fue de 20,03 por dólar.",
-   "Bolsa Mexicana: La Bolsa Mexicana de Valores subió en su última sesión del año impulsada por acciones mineras, mientras el peso mexicano cerró por encima de 20 unidades por dólar.",
-   "Taiwán: Las acciones de Taiwán cayeron más de 500 puntos en la apertura de la última sesión del año debido a los riesgos geopolíticos en el estrecho de Taiwán, aunque las acciones de seguridad registraron ganancias."
+   "Peso mexicano: El peso mexicano cerró el año superando los 20 por dólar tras señales de la Reserva Federal. La moneda también perdió terreno en la penúltima jornada del año.",
+   "Taiwán: Los mercados de Taiwán se hundieron más de 500 puntos en la primera sesión del año, aunque acciones de ciberseguridad resistieron la caída."
   ],
-  "resumen": "El peso mexicano cerró el año superando las 20 unidades por dólar, tras perder terreno en la penúltima jornada del año. La cotización final fue de 20,03 por dólar.",
+  "resumen": "El peso mexicano cerró el año superando los 20 por dólar tras señales de la Reserva Federal. La moneda también perdió terreno en la penúltima jornada del año.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Último día hábil del año (B3 de Brasil cerrada)",
@@ -672,12 +703,12 @@
    "Lun 4 ene, 2:00 a. m. · Turquía · Inflación (mensual y anual) (esperado 0.7%)",
    "Lun 4 ene, 2:00 a. m. · Turquía · Precios al productor (mensual y anual)"
   ],
-  "locucion": "Esto es El mercado hoy en los emergentes. El peso mexicano cerró el año superando las 20 unidades por dólar, tras perder terreno en la penúltima jornada del año. La cotización final fue de 20,03 por dólar. Además, la Bolsa Mexicana de Valores subió en su última sesión del año impulsada por acciones mineras, mientras el peso mexicano cerró por encima de 20 unidades por dólar. También, las acciones de Taiwán cayeron más de 500 puntos en la apertura de la última sesión del año debido a los riesgos geopolíticos en el estrecho de Taiwán, aunque las acciones de seguridad registraron ganancias. En las cifras, a esta hora: los emergentes sin China bajan 0,3 % y las acciones latinoamericanas suben 0,1 %. Atentos a lo que viene: hoy cierra Brasil por Último día hábil del año; mañana cierran Brasil y México por Año Nuevo; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
+  "locucion": "Esto es El mercado hoy en los emergentes. El peso mexicano cerró el año superando los 20 por dólar tras señales de la Reserva Federal. La moneda también perdió terreno en la penúltima jornada del año. Además, los mercados de Taiwán se hundieron más de 500 puntos en la primera sesión del año, aunque acciones de ciberseguridad resistieron la caída. En las cifras, a esta hora: los emergentes sin China bajan 0,5 % y las acciones latinoamericanas bajan 0,1 %. Atentos a lo que viene: hoy cierra Brasil por Último día hábil del año; mañana cierran Brasil y México por Año Nuevo; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
   "ref": {
    "id": "emxc",
-   "chg": -0.342
+   "chg": -0.477
   },
-  "generado": "2026-12-31T18:54:04Z",
+  "generado": "2026-12-31T19:51:37Z",
   "fuentes_rss": [
    "AFP.com",
    "BigGo Finance",
@@ -687,12 +718,12 @@
    "CNBC",
    "Diario El Día de La Plata",
    "Diario Neuquino",
+   "Diario del Yaqui",
    "DiarioBitcoin",
    "EL CEO",
    "El Tiempo Latino",
    "Finimize",
    "Focus Taiwan",
-   "Gestión",
    "Hartford Courant",
    "Investing.com",
    "Investing.com México - Finanzas, Bolsa y Forex",
@@ -711,59 +742,73 @@
    "Yahoo Finance UK",
    "marketscreener.com"
   ],
-  "seg_audio": 60.4,
-  "seg": 663.1
+  "seg_audio": 44.8,
+  "seg": 511.9
  },
  "latam": {
-  "titular": "El peso mexicano rompió la barrera de 20 por dólar tras las minutas de la Fed, cerrando en 20,03",
+  "titular": "El peso mexicano cerró 2026 con el dólar por encima de los 20 pesos",
   "puntos": [
    {
     "tema": "Peso mexicano",
-    "texto": "El peso mexicano rompió la barrera de 20 por dólar tras las minutas de la Fed, cerrando en 20,03. La cotización se encamina a cerrar su peor año desde 2024.",
-    "fuente": 124
+    "texto": "El peso mexicano cerró 2026 con el dólar por encima de los 20 pesos, registrando una caída anual de casi 11%.",
+    "fuente": 120
    }
   ],
   "porque": [
    {
     "id": "usdmxn",
-    "texto": "Por el impacto de las minutas de la Fed y la depreciación del peso mexicano",
-    "chg": 0.14
+    "texto": "El dólar subió frente al peso mexicano tras las minutas de la Fed",
+    "chg": 0.12
    },
    {
     "id": "spy",
-    "texto": "Por el salto del petróleo y el cobre que presionaron a los índices estadounidenses",
+    "texto": "El S&P 500 cayó 1,23% por el salto del petróleo y el cobre",
     "chg": -1.23
    },
    {
+    "id": "qqq",
+    "texto": "El Nasdaq 100 perdió 1,48% tras el aumento del cobre y el petróleo",
+    "chg": -1.48
+   },
+   {
+    "id": "dji",
+    "texto": "El Dow Jones bajó 1,13% por la incertidumbre sobre la IA y las tasas",
+    "chg": -1.13
+   },
+   {
     "id": "ilf",
-    "texto": "Por la caída del peso mexicano y la presión de los precios del petróleo y el cobre",
-    "chg": 0.14
-   },
-   {
-    "id": "ewy",
-    "texto": "Por el aumento del cobre y el petróleo que afectaron a los mercados asiáticos",
-    "chg": -0.63
-   },
-   {
-    "id": "dgs10",
-    "texto": "Por el aumento de las tasas de interés en Estados Unidos tras las minutas de la Fed",
-    "chg": 15.0
+    "texto": "El índice ILF de Latinoamérica cayó 0,07% por la depreciación del peso mexicano",
+    "chg": -0.07
    }
   ],
   "fuentes": [
    {
-    "n": 124,
-    "medio": "EL CEO",
-    "titulo": "Precio del dólar hoy 30 de diciembre de 2026: el peso mexicano pierde tras las minutas de la Fed",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGRfbllrX0U1UDlkSjdqRC1OTkVNbjJfckt3UjBfVDBYZm55TjI5c3VxZ3JueU9hMm1FemRjQjYwMlZfZmxobTVGSkYwNUxYdE9acTVXcjJwZ0NTOUlUbXZfejhFODJpcC1nZGd6LXdEazY0QlZiYXg1S1owZ1FXNW5QdnpUcDN1?oc=5",
-    "hora": "30/12 16:07"
+    "n": 126,
+    "medio": "Alcanzando el Conocimiento",
+    "titulo": "Inversionistas en alerta ante las señales de la Fed; Wall Street opera a la baja y el peso se deprecia frente al dólar",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM3RKQjhlakVidmItT1pKNl9rdzVXZmZ2bjZVRHhnUFBUR1BMV2w2VW5CVFpXdGtreXJ2MGlZUjRBVTlTTEVieWVlREJvVlNDTlFLM1RUS1k0Q1hBeXUxREpMQjZ0S0xjeUFiU2p1U04zZGlVek1NdWtIUzJoUmFxR2oxVHFUb1UwaFBlRmJlTGRRN1RMWktRcDZLS0lZQkhfS3huTnZrdjhzUUFfcDJvVmRMemxTbGluaFZ0SGwxTm03ZUtLb091Mm1uN3l1aHFfclpHNm91cG5ISzZMS1J4WUxUaGlCTmlIbDZuUnp6Y2tUZFR6dFo0?oc=5",
+    "hora": "31/12 10:23"
    },
    {
-    "n": 38,
+    "n": 120,
+    "medio": "El Economista",
+    "titulo": "Peso mexicano recupera terreno en la última jornada de 2026; perfila caída anual de casi 11%",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjZBekNnUHE5NXV2dElVU3hmR09JN2NMcnhXSVc4MmptNTVVTXNkWHpncjdLR21xSkVaaHRwWC1OcklrV2JaLWMzSnF0a1lMXzJ6NUdVaVlzdFRydHFmQXFZZWo4bmo4bEhBQVM5VjFjZzlxaDlMMUtjYUQyaWcwVXduUWw4VmM2MjNZWmlUUmNMZW5aTXpiNmZrVndqVUVtYWE1MjczNFc3Z0RxRHfSAbMBQVVfeXFMTmYwbUdEWS1YQnF2WlpCNmRqb2R0YzhDUTVLM2RJOU9kcEtIemVSZUFFTzB4N3psU1A1Z0N6LV9CdUgwVlc2cWlfNjJ6bnhhOUpDcDZhREhuRDF3WXlLdUpJb1E1UVY1VktGa19GRng1bGp4OXB3T2k0cnVYcUpRRHM5bTVpTW4weklnTnJoRFZYb0luYm5fSDBORDYyQ2lLcGU0c1k2cjdCMVJXZlRxSi1TaDA?oc=5",
+    "hora": "31/12 10:21"
+   },
+   {
+    "n": 37,
     "medio": "El Tiempo Latino",
     "titulo": "Wall Street abre a la baja su última sesión de 2026: Dow Jones cede más de 200 puntos, S&P 500 más de 0.3% y Nasdaq cerca de 0.5% por el salto del petróleo",
     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbGtROEtQU2JueFRTTFBqZlduaWFGMHc0VERMdzhqSWJPSlo3WC1aWHZYTldpVDBOUlpGX2xzX05LNFo1LTBoUEN2SGNKbVBUZHJJeUdpb011ckEySVRDY2JTdEl6Z08wel9xN3R5VWVJVE1PWHF5c0ZNWEFkQlRfcWQwSGJxeFJLQVlFQzBRSlJLRjVWcVBuSHpOOHc0eHdINEc5Qlp2ak5Qd2hyZUowcmlxSlE5YlRlNlllTlJYRERGbUE4eld6aVBxUGVuanBvQnRNa2Qyd3lLOUEybFd3bllKSFZMXy1UaVF2Wk1LaXVDb0Q0clNmZ1ZXODYtN2dWeml4cnZUTHl0XzhMOW41bmRndmNNVDFOVDNVLTZFMzB6Mnp3ZHc?oc=5",
     "hora": "31/12 10:20"
+   },
+   {
+    "n": 46,
+    "medio": "XTB.com",
+    "titulo": "Resumen de mercado: Wall Street cierra 2026 con una racha de caídas 📉 El petróleo y el cobre se disparan tras las decisiones de la Casa Blanca 🛢️",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZU1TYnlWaVJ2bGRPa0tGYWJjV004Y0xQUVJnN1BHd0VMem16NC1oOU5BUDUzRnRnbXNydVhnRlYwWUhBd3Y1NXU5YWp3a0ZiQ0VERlp4aC1LbzZ2ZGU2X2wwQVRWMk42S0FhaDZHN0g1TzRMaHpJQ0dWNnJzbnZ6Wk9BRVVDbnppcEtfbVB0M2ZYOGtLMUU4LWQ4MmZOLVI5ckJEXzZnekJkT3JiRWRxN0w0WTJYdXdwMTVJWWg3MVZPcTRXSDdKQ2lPRE5DZEozTDRVUG55Z1JiWlhSSkVqSy1LM0VOUlM3SkNfOEJNdnA4Rnh6YlFWNDZoRmQxa1dwUmdUamt6OWZLSGRkWmVGOGJUeEIxOW9TWnJNS3RZMWF6VG9CUkV4R2Fn?oc=5",
+    "hora": "31/12 10:56"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -773,7 +818,7 @@
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "+0,14 %",
+    "c": "−0,07 %",
     "t": ""
    },
    {
@@ -787,22 +832,22 @@
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,14 %",
+    "c": "+0,12 %",
     "t": ""
    },
    {
     "id": "copper",
     "n": "Cobre",
     "v": "",
-    "c": "+10,04 %",
+    "c": "+10,16 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Latam (ILF) +0,14 % · Dólar/real +0,19 % · Dólar/peso mexicano +0,14 % · Cobre +10,04 %",
+  "cifras_txt": "Latam (ILF) −0,07 % · Dólar/real +0,19 % · Dólar/peso mexicano +0,12 % · Cobre +10,16 %",
   "parrafos": [
-   "Peso mexicano: El peso mexicano rompió la barrera de 20 por dólar tras las minutas de la Fed, cerrando en 20,03. La cotización se encamina a cerrar su peor año desde 2024."
+   "Peso mexicano: El peso mexicano cerró 2026 con el dólar por encima de los 20 pesos, registrando una caída anual de casi 11%."
   ],
-  "resumen": "El peso mexicano rompió la barrera de 20 por dólar tras las minutas de la Fed, cerrando en 20,03. La cotización se encamina a cerrar su peor año desde 2024.",
+  "resumen": "El peso mexicano cerró 2026 con el dólar por encima de los 20 pesos, registrando una caída anual de casi 11%.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -810,28 +855,31 @@
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Colombia, B3 de Brasil, Bolsa Mexicana cerradas)",
    "Vie 8 ene, 6:00 a. m. · Chile · Inflación (mensual)"
   ],
-  "locucion": "Esto es El mercado hoy en Latinoamérica. El peso mexicano rompió la barrera de 20 por dólar tras las minutas de la Fed, cerrando en 20,03. La cotización se encamina a cerrar su peor año desde 2024. En las cifras, a esta hora: las acciones latinoamericanas suben 0,1 %. Atentos a lo que viene: hoy cierra Colombia por Día no bursátil de fin de año; hoy cierra Brasil por Último día hábil del año; mañana cierran Colombia, Brasil y México por Año Nuevo y el viernes 8, inflación mensual en Chile.",
+  "locucion": "Esto es El mercado hoy en Latinoamérica. El peso mexicano cerró 2026 con el dólar por encima de los 20 pesos, registrando una caída anual de casi 11%. En las cifras, a esta hora: las acciones latinoamericanas bajan 0,1 %. Atentos a lo que viene: hoy cierra Colombia por Día no bursátil de fin de año; hoy cierra Brasil por Último día hábil del año; mañana cierran Colombia, Brasil y México por Año Nuevo y el viernes 8, inflación mensual en Chile.",
   "ref": {
    "id": "ilf",
-   "chg": 0.135
+   "chg": -0.068
   },
-  "generado": "2026-12-31T18:50:20Z",
+  "generado": "2026-12-31T19:47:40Z",
   "fuentes_rss": [
    "AFP.com",
+   "Alcanzando el Conocimiento",
    "BigGo Finance",
    "Bloomberg",
    "Bloomberg Línea",
    "Bloomberg.com",
    "CNBC",
-   "CriptoNoticias",
+   "Diario del Yaqui",
    "DiarioBitcoin",
    "EL CEO",
    "El Economista",
-   "El Español",
    "El Informador",
    "El Tiempo Latino",
+   "Eurocarne",
    "Expreso",
    "FactMR",
+   "Food News Latam",
+   "Hartford Courant",
    "Investing.com",
    "Latin Times",
    "LatinAmerican Post",
@@ -839,77 +887,76 @@
    "MILENIO",
    "Market.us",
    "Nasdaq",
+   "Punto MX",
    "Tabasco HOY",
-   "Telemundo San Diego",
-   "The Defiant",
    "TradingView",
+   "XTB.com",
    "Yahoo",
-   "Yahoo Finance",
-   "Yahoo Finanzas"
+   "Yahoo Finance"
   ],
-  "seg_audio": 33.4,
-  "seg": 405.4
+  "seg_audio": 30.6,
+  "seg": 276.9
  },
  "asia": {
-  "titular": "La bolsa de Taiwán cerró el año con una caída de 240 puntos",
+  "titular": "El mercado taiwanés cerró a la baja en 240 puntos",
   "puntos": [
    {
     "tema": "Taiwán",
-    "texto": "La bolsa de Taiwán cerró el año con una caída de 240 puntos, pero el índice TAIEX subió 9,871 puntos anuales y TSMC subió casi 39%.",
-    "fuente": 148
+    "texto": "El mercado taiwanés cerró a la baja en 240 puntos, pero el índice TAIEX subió 9.871 puntos anuales y TSMC subió casi 39%.",
+    "fuente": 146
    }
   ],
   "porque": [
    {
     "id": "ewt",
-    "texto": "Acciones de Taiwán cayeron por el ajuste del año y la postura más hawkish de la Fed",
-    "chg": -0.79
-   },
-   {
-    "id": "spy",
-    "texto": "S&P 500 bajó por el aumento de precios del petróleo y el cobre",
-    "chg": -1.23
+    "texto": "El índice taiwanés (EWT) cayó 0,86% por la caída de TSMC y la incertidumbre sobre la cadena de suministro",
+    "chg": -0.86
    },
    {
     "id": "ewy",
-    "texto": "Corea cerró a la baja tras el ajuste del año y la caída del índice",
-    "chg": -0.61
+    "texto": "El índice de Corea (EWY) bajó 0,80% por la volatilidad en el mercado regional y el impacto de la Fed",
+    "chg": -0.8
    },
    {
     "id": "inda",
-    "texto": "India cerró con ligera subida tras datos de inflación superiores a lo esperado",
-    "chg": 0.05
+    "texto": "El índice de India (INDA) subió 0,03% por la mejora en el sector tecnológico y la demanda global",
+    "chg": 0.03
+   },
+   {
+    "id": "dji",
+    "texto": "El Dow Jones (DJI) cayó 1,13% por el aumento del petróleo y la incertidumbre sobre la IA",
+    "chg": -1.13
    },
    {
     "id": "brent",
-    "texto": "Petróleo Brent subió 6.13% por el aumento de precios en el mercado",
-    "chg": 6.13
+    "texto": "El petróleo Brent subió 7,03% por la menor oferta y la demanda inesperada en el invierno",
+    "chg": 7.03
    }
   ],
   "fuentes": [
    {
-    "n": 38,
+    "n": 37,
     "medio": "El Tiempo Latino",
     "titulo": "Wall Street abre a la baja su última sesión de 2026: Dow Jones cede más de 200 puntos, S&P 500 más de 0.3% y Nasdaq cerca de 0.5% por el salto del petróleo",
     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbGtROEtQU2JueFRTTFBqZlduaWFGMHc0VERMdzhqSWJPSlo3WC1aWHZYTldpVDBOUlpGX2xzX05LNFo1LTBoUEN2SGNKbVBUZHJJeUdpb011ckEySVRDY2JTdEl6Z08wel9xN3R5VWVJVE1PWHF5c0ZNWEFkQlRfcWQwSGJxeFJLQVlFQzBRSlJLRjVWcVBuSHpOOHc0eHdINEc5Qlp2ak5Qd2hyZUowcmlxSlE5YlRlNlllTlJYRERGbUE4eld6aVBxUGVuanBvQnRNa2Qyd3lLOUEybFd3bllKSFZMXy1UaVF2Wk1LaXVDb0Q0clNmZ1ZXODYtN2dWeml4cnZUTHl0XzhMOW41bmRndmNNVDFOVDNVLTZFMzB6Mnp3ZHc?oc=5",
     "hora": "31/12 10:20"
    },
    {
-    "n": 148,
+    "n": 146,
     "medio": "BigGo Finance",
     "titulo": "Taiwan Stock Market Closes Year Down 240 Points, but TAIEX Still Surges 9,871 Points for the Year; TSMC Rises Nearly 39%",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SX19ZY0tHSW1nTWVnLWZ3ZnFjTlhZSUdBaXFHVzV2OWVuMmlvYVRLd3hLVjE1bWRwV3p4OHphRHhUc3hnVTRUbTNIODBfMVp5ZjFPQ2h5Rkg2dGVaZWJNbzRvRjBFYXJ5ZUFnR0Q1S2QzZXhvM2c?oc=5",
     "hora": "31/12 01:25"
    },
    {
-    "n": 142,
+    "n": 140,
     "medio": "marketscreener.com",
     "titulo": "Foreign investors net sellers in Taiwan stocks for December",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY0hVQXQxeldJNWhHUU50NDhwQ0V2RmFSMm1memVTdllkUGM3YUxGYmZncDFBNUFKdXhldjhvV1R4NmRmdExXRFlSMXhTYUFidHlzZjF6SGVDQVZFWGM3VTJkSjlZU2ZnUU8yWmZQMXRfeGo4Nl9DZVBhN2xuSHBXNzRQb3hLaXJSZDdtaGlTb19NUEw0MXBCNEJsWldsMk00eUNneFQtd3paeWhYR21WWkRB?oc=5",
     "hora": "31/12 02:32"
    },
    {
-    "n": 146,
+    "n": 144,
     "medio": "BigGo Finance",
     "titulo": "Fed Turns Hawkish, U.S. Stocks All in the Red: Taiwan Stocks Plunge 585 Points Intraday on Final Trading Day of the Year, Losing 39,000 Level",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUTmRFVjlzSVZCUlVYeHEtTkFaSHVVRkVHSHBfZDA2QjdjQmNDcE96UmhTU214QW41dVhHMjJ2bFFuT2djMVZtZVdKS2pKemgta09JTnlRSUZJWVh0bGtEYVBKTlc2ZW9BNEtFY2prdFR2TUxrNkE?oc=5",
@@ -923,48 +970,48 @@
     "id": "ewt",
     "n": "Taiwán (EWT)",
     "v": "",
-    "c": "−0,79 %",
+    "c": "−0,86 %",
     "t": ""
    },
    {
     "id": "ewy",
     "n": "Corea (EWY)",
     "v": "",
-    "c": "−0,61 %",
+    "c": "−0,80 %",
     "t": ""
    },
    {
     "id": "inda",
     "n": "India (INDA)",
     "v": "",
-    "c": "+0,05 %",
+    "c": "+0,03 %",
     "t": ""
    },
    {
     "id": "usdjpy",
     "n": "Dólar/yen",
     "v": "",
-    "c": "+0,32 %",
+    "c": "+0,34 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Taiwán (EWT) −0,79 % · Corea (EWY) −0,61 % · India (INDA) +0,05 % · Dólar/yen +0,32 %",
+  "cifras_txt": "Taiwán (EWT) −0,86 % · Corea (EWY) −0,80 % · India (INDA) +0,03 % · Dólar/yen +0,34 %",
   "parrafos": [
-   "Taiwán: La bolsa de Taiwán cerró el año con una caída de 240 puntos, pero el índice TAIEX subió 9,871 puntos anuales y TSMC subió casi 39%."
+   "Taiwán: El mercado taiwanés cerró a la baja en 240 puntos, pero el índice TAIEX subió 9.871 puntos anuales y TSMC subió casi 39%."
   ],
-  "resumen": "La bolsa de Taiwán cerró el año con una caída de 240 puntos, pero el índice TAIEX subió 9,871 puntos anuales y TSMC subió casi 39%.",
+  "resumen": "El mercado taiwanés cerró a la baja en 240 puntos, pero el índice TAIEX subió 9.871 puntos anuales y TSMC subió casi 39%.",
   "implicaciones": [],
   "vigilar": [
    "Dom 3 ene, 11:00 p. m. · Indonesia · Inflación básica (anual)",
    "Mar 12 ene, 5:30 a. m. · India · Inflación (anual)",
    "Mié 13 ene, 8:00 p. m. · Decisión de tasas del Banco de Corea · emergentes"
   ],
-  "locucion": "Esto es El mercado hoy en Asia. La bolsa de Taiwán cerró el año con una caída de 240 puntos, pero el índice TAIEX subió 9,871 puntos anuales y TSMC subió casi 39%. En las cifras, al cierre en Asia: Taiwán baja 0,8 %; Corea baja 0,6 % y India sube 0,1 %. Atentos a lo que viene: el domingo 3, inflación básica anual en Indonesia; el martes 12, inflación anual en India y el miércoles 13, decisión de tasas del Banco de Corea en emergentes.",
+  "locucion": "Esto es El mercado hoy en Asia. El mercado taiwanés cerró a la baja en 240 puntos, pero el índice TAIEX subió 9.871 puntos anuales y TSMC subió casi 39%. En las cifras, al cierre en Asia: Taiwán baja 0,9 %; Corea baja 0,8 % y India se mantiene estable. Atentos a lo que viene: el domingo 3, inflación básica anual en Indonesia; el martes 12, inflación anual en India y el miércoles 13, decisión de tasas del Banco de Corea en emergentes.",
   "ref": {
    "id": "ewt",
-   "chg": -0.793
+   "chg": -0.859
   },
-  "generado": "2026-12-31T18:54:20Z",
+  "generado": "2026-12-31T19:54:20Z",
   "fuentes_rss": [
    "24/7 Wall St.",
    "AFP.com",
@@ -987,55 +1034,55 @@
    "Yahoo",
    "marketscreener.com"
   ],
-  "seg_audio": 34.0,
-  "seg": 666.8
+  "seg_audio": 32.7,
+  "seg": 681.9
  },
  "colombia": {
-  "titular": "El peso colombiano lideró las ganancias regionales en diciembre",
+  "titular": "El dólar cerró 2026 en $3.466,66, con una caída anual del 7,73 %",
   "puntos": [
    {
-    "tema": "Peso colombiano",
-    "texto": "El peso colombiano lideró las ganancias regionales en diciembre, cerrando el año con una apreciación frente al dólar, aunque el dólar se mantuvo estable en la última jornada del año.",
-    "fuente": "159"
+    "tema": "Dólar en Colombia",
+    "texto": "El dólar cerró 2026 en $3.466,66, con una caída anual del 7,73 %. La TRM finalizó el día por encima de los $3.400.",
+    "fuente": 159
+   },
+   {
+    "tema": "TES 2040",
+    "texto": "La TES 2040 subió 7 puntos básicos en el SEN del Banco de la República, alcanzando un rendimiento del 13,55 %.",
+    "fuente": 163
    }
   ],
   "porque": [
    {
-    "id": "colo",
-    "texto": "Colombia (COLO) bajó 0,80% por el alza del dólar y la volatilidad del peso",
-    "chg": -0.8
-   },
-   {
-    "id": "spy",
-    "texto": "S&P 500 (spy) cayó 1,23% por el salto del petróleo y del cobre",
-    "chg": -1.23
-   },
-   {
-    "id": "qqq",
-    "texto": "Nasdaq 100 (qqq) bajó 1,50% por el incremento del petróleo y del cobre",
-    "chg": -1.5
-   },
-   {
     "id": "usdcop",
-    "texto": "Dólar/peso (usdcop) bajó 0,03% por la estabilidad del peso y la alza del dólar",
-    "chg": -0.03
+    "texto": "El dólar/peso subió 0,03 % en la jornada, presionado por la estabilidad del peso y la caída anual del dólar.",
+    "chg": 0.03
+   },
+   {
+    "id": "colo",
+    "texto": "El índice COLCAP cerró en 39,26, con una caída del 0,90 %, afectado por la caída en Wall Street.",
+    "chg": -0.9
    },
    {
     "id": "brent",
-    "texto": "Petróleo Brent subió 6,13% por la demanda global y el ajuste de políticas energéticas",
-    "chg": 6.13
+    "texto": "El petróleo Brent subió 7,03 %, impulsado por las decisiones de la Casa Blanca que afectaron a los mercados globales.",
+    "chg": 7.03
+   },
+   {
+    "id": "copper",
+    "texto": "El cobre subió 10,16 %, como resultado de las decisiones de la Casa Blanca que impactaron en los precios de commodities.",
+    "chg": 10.16
    }
   ],
   "fuentes": [
    {
     "n": 159,
-    "medio": "FXStreet",
-    "titulo": "Precio del Dólar en Colombia hoy 31 de diciembre: El Peso colombiano se estabiliza en la última jornada del año",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNnpJVm9rd01KWXl2NVBpRG9vX0dkZEtkZWgxY1Vrd3lrRmg1cTc4Y0tUZlRTRXZlaU96aGVUY2pRSGVRNzhBSktwNl9xTXI3bHJvTnVpOXlobGQwZFVjbGkxUTdKcXNUSWo1UEdRQS1namxfQU9Qamw0X3VvZlkwVkVaY0w2RVRpaTFyaU4tSWdqN3pBdHFXWmRnYXY1NG53cjA5NVV6VHdnRDktTmwzM091elNtSjZTUC1zZGpDbzV6RFRQWXM0RFh6MFZFMUJUNDhPU3VpYWZfR3Z5cUZMNkZJMkEwN0E?oc=5",
-    "hora": "31/12 11:17"
+    "medio": "Howl.Link",
+    "titulo": "El dólar cierra 2026 en $3.466,66 en Colombia, con una caída anual del 7,73 % - gbialdía",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IVFRfNjlTQTJVSUZkMDF5NUlqekJUVEh1UFhYZWRvQ084QldCcVdpcWJzRU13aE9sMzVR?oc=5",
+    "hora": "31/12 14:15"
    },
    {
-    "n": 38,
+    "n": 37,
     "medio": "El Tiempo Latino",
     "titulo": "Wall Street abre a la baja su última sesión de 2026: Dow Jones cede más de 200 puntos, S&P 500 más de 0.3% y Nasdaq cerca de 0.5% por el salto del petróleo",
     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbGtROEtQU2JueFRTTFBqZlduaWFGMHc0VERMdzhqSWJPSlo3WC1aWHZYTldpVDBOUlpGX2xzX05LNFo1LTBoUEN2SGNKbVBUZHJJeUdpb011ckEySVRDY2JTdEl6Z08wel9xN3R5VWVJVE1PWHF5c0ZNWEFkQlRfcWQwSGJxeFJLQVlFQzBRSlJLRjVWcVBuSHpOOHc0eHdINEc5Qlp2ak5Qd2hyZUowcmlxSlE5YlRlNlllTlJYRERGbUE4eld6aVBxUGVuanBvQnRNa2Qyd3lLOUEybFd3bllKSFZMXy1UaVF2Wk1LaXVDb0Q0clNmZ1ZXODYtN2dWeml4cnZUTHl0XzhMOW41bmRndmNNVDFOVDNVLTZFMzB6Mnp3ZHc?oc=5",
@@ -1043,17 +1090,10 @@
    },
    {
     "n": 163,
-    "medio": "El Comercio Perú",
-    "titulo": "Precio del Dólar en Colombia hoy, jueves 31 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNlpSVm9BRGVYNFNzaHQ2aC1KcEhOb0hQc0ZDWjhfTElwUG5rZEVzRi11d0tGWUFaNENoQ1UwVzNIa2FjaEpGRFJTa3ozVWExa09SMFlESjVOWjk2SkFhZlJYM0F6cWR6ai1JSHBfOGNLR1ItVlZoaHVCcDN6U2pTYjNLT21DcjQ1a1kzMWxIMURzdWRabnI5WnRwdGlQZDVWakpwN21zTHVPeWlmQS1ZcTdQZFNYUGZNNjlHc2pGM3VvZlF4S0xxMVpkT2VzRG96UnhBZmhRT0ZBdFhJNEtjTHpuVmVMYVh5Sl9hOEhaNm1iZw?oc=5",
-    "hora": "31/12 05:15"
-   },
-   {
-    "n": 175,
-    "medio": "LaRepublica.co",
-    "titulo": "Dólar cierra 2026 con caída de 7,73% tras un año marcados por la geopolítica y la FED",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0luNzh3aWtjMHZMQ3RuVHVONGUxVWVnaVhWTHFRRkJnN1NNd2pTbEhZQ0RUaTNjV2g5NFdlLVZKbkNoeVUxRWRFNUVtV2Q4VGhlc0NLSlhuYmtoRVkzTDJZQU1MZUp4Wk15ZDdnTWlEQVgtWTAwZ3EzZXlVTnBBc21jS1QxYURKRHdDVUpTcFNxZm5qY05QZmUtT05CZ1N2dW9HamJVZDlvdktGMzJDam9TMk9DMTg4UnVCNWVWRnVxb1RHd2h30gHHAUFVX3lxTE9lSHJPdzVHbzFKZlRMaVdySjVpOVNwWnNaV1M5UGhWYVZhbEVNZFI1bEhKeUdQdkVNWDNPQV9jd1B5SWU1d0VnUTJhZXpyX3FxLURGZFZqY3R2aXpkWlRpTjNPQ2xWT0FrZXc1eUVWT1FRWF9oUFM0SkNEX2dTWGVqcHg5VFVxdklfbWFDWWdxZ0g4MVRySW1lNWVXVVBra0gwa1g5WmxUbXBGLXlwS29sQ1pvaUFvOGhGbmNPclN6OGVjdzItSWM?oc=5",
-    "hora": "31/12 12:12"
+    "medio": "Revista Semana",
+    "titulo": "Precio del dólar en casas de cambio de Bogotá hoy, 31 de diciembre de 2026: compra y venta",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMC10dE9KQ0Frb3NZWFVtZmxZYU9hb3ZjUk8xaFdRREYzbTFIWWY5el9iWXpESmRCamRuaVNSZDhEb2xpaVdZZTJ1TWwyXzk0WThrZl91c0NYUm1pVE1VRGVKdUlvNW1VNW15UFFqcUlreU0xdXp4ODR1VkVpSmJkNXNWdTUtenRfR0ZONl9GOEVxbjFPSnRRNXlvUXRhOUtOMjFoODZKa3JXMDJuWlh6UkFwMEhNYTF0cVRBNUFGbS1LcktEbjN5SVlKaE9sRUk5WHBNUVJjYkxmTVQ1dTdPT2ZzZXJwZ9IB6wFBVV95cUxONElBbUwydmdSb1M1VUF6NHNvU2J3Y1Jza21oZjlqeTUtNFVrd3FfRlVCZktOQ1BFckI3WC00cm1kOGVLR3FRUVlVZy1SbkR2SjZKYnN3LTlkY09HMjdXTFhfQWxhRzd0U2o4c3hZeTRXZ2MxckJTRHVsaWNxQi1qSEhXUXFWNFJ2V1lWWE5rWmlMQk9LRzhybkYwYm94YVBueTlkV2E3dHRBSjZ1UnRvRjEyZHptazNRZDJCcXFjcHJGVTFEU1pCd3FwS24tcTludEtONjIyT2xlZ09hV1FUVVdhdkFEbkVVckVV?oc=5",
+    "hora": "31/12 11:30"
    }
   ],
   "modelo": "Qwen3-8B",
@@ -1069,30 +1109,31 @@
    {
     "id": "usdcop",
     "n": "Dólar/peso",
-    "v": "3.466,33",
-    "c": "−0,03 %",
+    "v": "3.468,41",
+    "c": "+0,03 %",
     "t": ""
    },
    {
     "id": "colo",
     "n": "Acciones Colombia (COLO)",
     "v": "",
-    "c": "−0,80 %",
+    "c": "−0,90 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "+6,13 %",
+    "c": "+7,03 %",
     "t": ""
    }
   ],
-  "cifras_txt": "TES 2040 13,55 % (++7 pb) · Dólar/peso 3.466,33 (−0,03 %) · Acciones Colombia (COLO) −0,80 % · Brent +6,13 %",
+  "cifras_txt": "TES 2040 13,55 % (++7 pb) · Dólar/peso 3.468,41 (+0,03 %) · Acciones Colombia (COLO) −0,90 % · Brent +7,03 %",
   "parrafos": [
-   "Peso colombiano: El peso colombiano lideró las ganancias regionales en diciembre, cerrando el año con una apreciación frente al dólar, aunque el dólar se mantuvo estable en la última jornada del año."
+   "Dólar en Colombia: El dólar cerró 2026 en $3.466,66, con una caída anual del 7,73 %. La TRM finalizó el día por encima de los $3.400.",
+   "TES 2040: La TES 2040 subió 7 puntos básicos en el SEN del Banco de la República, alcanzando un rendimiento del 13,55 %."
   ],
-  "resumen": "El peso colombiano lideró las ganancias regionales en diciembre, cerrando el año con una apreciación frente al dólar, aunque el dólar se mantuvo estable en la última jornada del año.",
+  "resumen": "El dólar cerró 2026 en $3.466,66, con una caída anual del 7,73 %. La TRM finalizó el día por encima de los $3.400.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -1100,12 +1141,12 @@
    "Mar 5 ene, 10:00 a. m. · PMI manufacturero ISM · Estados Unidos (esperado 55.1)",
    "Mié 6 ene, 8:15 a. m. · Empleo privado ADP · Estados Unidos (esperado 45)"
   ],
-  "locucion": "Esto es El mercado hoy en Colombia. El peso colombiano lideró las ganancias regionales en diciembre, cerrando el año con una apreciación frente al dólar, aunque el dólar se mantuvo estable en la última jornada del año. En las cifras, a esta hora: la tasa del TES 2040 está en 13,55 % y sube 7 puntos básicos; el dólar está en 3.466 pesos y las acciones colombianas bajan 0,8 %. Atentos a lo que viene: hoy cierra Colombia por Día no bursátil de fin de año; mañana cierran Nueva York y Colombia por Año Nuevo; el martes 5, PMI manufacturero ISM en Estados Unidos y el miércoles 6, empleo privado ADP en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy en Colombia. El dólar cerró 2026 en $3.466,66, con una caída anual del 7,73 %. La TRM finalizó el día por encima de los $3.400. Además, la TES 2040 subió 7 puntos básicos en el SEN del Banco de la República, alcanzando un rendimiento del 13,55 %. En las cifras, a esta hora: la tasa del TES 2040 está en 13,55 % y sube 7 puntos básicos; el dólar está en 3.468 pesos y las acciones colombianas bajan 0,9 %. Atentos a lo que viene: hoy cierra Colombia por Día no bursátil de fin de año; mañana cierran Nueva York y Colombia por Año Nuevo; el martes 5, PMI manufacturero ISM en Estados Unidos y el miércoles 6, empleo privado ADP en Estados Unidos.",
   "ref": {
    "id": "colo",
-   "chg": -0.795
+   "chg": -0.896
   },
-  "generado": "2026-12-31T18:54:25Z",
+  "generado": "2026-12-31T19:51:02Z",
   "fuentes_rss": [
    "AFP.com",
    "Bloomberg",
@@ -1120,6 +1161,8 @@
    "El Tiempo",
    "El Tiempo Latino",
    "FXStreet",
+   "Hartford Courant",
+   "Howl.Link",
    "Infobae",
    "Investing.com",
    "LaRepublica.co",
@@ -1127,45 +1170,47 @@
    "Portafolio.co",
    "Revista Semana",
    "Secretaría de Integración Social",
-   "Telemundo San Diego",
    "TradingView",
-   "Valora Analitik",
-   "Yahoo",
-   "Yahoo Finanzas",
-   "abceconomia.co"
+   "XTB.com",
+   "Yahoo"
   ],
-  "seg_audio": 43.2,
-  "seg": 695.6
+  "seg_audio": 55.7,
+  "seg": 440.0
  },
- "generado": "2026-12-31T18:54:25Z",
+ "generado": "2026-12-31T19:54:20Z",
  "fuentes_rss": [
   "24/7 Wall St.",
   "ABC",
   "AFP.com",
+  "Ahora Tabasco Noticias",
+  "Alcanzando el Conocimiento",
+  "Anadolu Ajansı",
   "Bankinter",
   "BigGo Finance",
   "Bloomberg",
   "Bloomberg Línea",
   "Bloomberg.com",
   "Briefs Finance",
+  "Business Insider Africa",
   "CNBC",
   "Caracol Radio",
-  "CriptoNoticias",
+  "China Labour Bulletin",
   "Crisis Monitor",
+  "Dealroom",
   "Diario El Día de La Plata",
   "Diario Neuquino",
+  "Diario del Yaqui",
   "DiarioBitcoin",
   "ECB Publishing, Inc.",
   "EL CEO",
-  "Economies.com",
   "El Comercio Perú",
   "El Confidencial",
   "El Economista",
-  "El Español",
   "El Espectador",
   "El Informador",
   "El Tiempo",
   "El Tiempo Latino",
+  "Eurocarne",
   "Euronews.com",
   "Expreso",
   "FXStreet",
@@ -1173,13 +1218,16 @@
   "Fana News -",
   "Finimize",
   "Focus Taiwan",
+  "Food News Latam",
   "Forex.com",
-  "Gestión",
+  "Gasgoo",
   "Hartford Courant",
+  "Howl.Link",
   "Infobae",
   "Investing.com",
   "Investing.com España",
   "Investing.com México - Finanzas, Bolsa y Forex",
+  "Kansas City Star",
   "La Jornada",
   "LaRepublica.co",
   "Latin Times",
@@ -1193,62 +1241,62 @@
   "Noticias Caracol",
   "Portafolio.co",
   "Pulso Diario San Luis",
+  "Punto MX",
+  "Quartz",
   "Reuters",
   "Revista Semana",
   "Ríodoce",
   "Secretaría de Integración Social",
   "Seeking Alpha",
   "Simply Wall St",
+  "South China Morning Post",
   "Tabasco HOY",
-  "Telemundo San Diego",
-  "The Defiant",
   "The Guardian",
   "The Korea Herald",
   "The Motley Fool",
   "TradingView",
-  "Valora Analitik",
+  "WSJ",
   "XTB.com",
   "Yahoo",
   "Yahoo Finance",
   "Yahoo Finance UK",
-  "Yahoo Finanzas",
-  "abceconomia.co",
   "marketscreener.com",
   "whbl.com",
-  "سانا"
+  "سانا",
+  "وكالة سبأ"
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/global.mp3",
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/global.mp3",
    "seg": 45.8
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/us.mp3",
-   "seg": 48.5
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/us.mp3",
+   "seg": 44.6
   },
   "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/eu.mp3",
-   "seg": 30.8
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/eu.mp3",
+   "seg": 29.9
   },
   "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/cn.mp3",
-   "seg": 46.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/cn.mp3",
+   "seg": 44.7
   },
   "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/em.mp3",
-   "seg": 60.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/em.mp3",
+   "seg": 44.8
   },
   "latam": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/latam.mp3",
-   "seg": 33.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/latam.mp3",
+   "seg": 30.6
   },
   "asia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/asia.mp3",
-   "seg": 34.0
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/asia.mp3",
+   "seg": 32.7
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/368a6218910d662f778d928728bd8a99211ce4e0/colombia.mp3",
-   "seg": 43.2
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/05335db7ec956fa9431178b32c7ade2f715cf4d4/colombia.mp3",
+   "seg": 55.7
   }
  }
 }
