@@ -2,335 +2,373 @@
  "v": 2,
  "voz": "ef_dora",
  "global": {
-  "titular": "Wall Street cierra en rojo; minutas Fed y hackeo a Gemini; Okta sube 7,6%",
+  "titular": "Reserva Federal apoya más alzas; Wall Street cae; China cierra en rojo",
   "puntos": [
    {
-    "tema": "Okta",
-    "texto": "Okta subió 7,6% tras anunciar un aumento en la inversión en ciberseguridad.",
-    "fuente": "46"
+    "tema": "Minutas Fed",
+    "texto": "Todas las autoridades de la Reserva Federal apoyaron la subida de tasas en diciembre y casi todas consideraron necesarias más alzas en 2027. Titular 22.",
+    "fuente": 22
+   },
+   {
+    "tema": "Wall Street",
+    "texto": "El Dow Jones perdió 494 puntos y cayó por debajo de 50.000; el S&P 500 y el Nasdaq retrocedieron 0,84% y 0,83%, respectivamente. Titular 48.",
+    "fuente": 48
    }
   ],
   "porque": [
    {
-    "id": "spy",
-    "texto": "S&P 500 bajó 0.77% por la expectativa de decisiones de la Fed y caída de tecnológicas",
-    "chg": -0.77
-   },
-   {
-    "id": "qqq",
-    "texto": "Nasdaq 100 bajó 0.75% por la volatilidad en sectores tecnológicos y expectativas de la Fed",
-    "chg": -0.75
-   },
-   {
     "id": "dji",
-    "texto": "Dow Jones bajó 0.78% por la caída de empresas como Walmart y Apple",
-    "chg": -0.78
+    "texto": "Bajó 1,00% tras las minutas de la Fed",
+    "chg": -1.0
    },
    {
-    "id": "ewj",
-    "texto": "Euro Stoxx 50 subió 0.23% por mejoras en la zona euro y expectativas de políticas monetarias",
-    "chg": 0.5
+    "id": "spy",
+    "texto": "Perdió 0,91% por expectativas de más alzas de tasas",
+    "chg": -0.91
+   },
+   {
+    "id": "mchi",
+    "texto": "Cayó 1,45% por desempeño general de los mercados globales",
+    "chg": -1.45
+   },
+   {
+    "id": "ewy",
+    "texto": "Bajó 1,24% por desempeño general de los mercados globales",
+    "chg": -1.24
+   },
+   {
+    "id": "usdcop",
+    "texto": "Subió 1,73% por fortaleza del dólar frente al peso colombiano",
+    "chg": 1.73
    }
   ],
   "fuentes": [
    {
-    "n": 46,
+    "n": 48,
     "medio": "Yahoo Finanzas",
-    "titulo": "Wall Street abre plana antes de las minutas de la Fed; Okta sube 7.6% por el alza de la ciberseguridad",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUtfai1RdlhOR1o1MTFCNVpxeXQ2SXhlTmU4ZlA1MDROQ3JCSFA4ZVI0OFE0UWxxSHhsdzdHNkVqRjRSVEluMTRNelhMNHQtbVE2OEpHdlVjN0Rad1dhT09NWWF4NU5YVjZvTGszVXd4OE5NbkZObWRmMENPckt3Vk53cnlQODJlcDhPaExfY3c?oc=5",
-    "hora": "30/12 09:52"
+    "titulo": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTR3SWgzMDJYZlJQQXB4YTJBWXFjWXg4RUtCVGRaeXlrWDVTSWdJc05qWG5yMnJPMU9PR3RadzI2bXgySFFSbE85eWUyOFVpdkJkZEN5aF9zT0tDLXNYOVUwb1RvN3VUcmNrQVlzUmdXWXhqTVVPcGR1T1gxMjFiQzVNUWwtc3NzZHc?oc=5",
+    "hora": "30/12 16:30"
    },
    {
-    "n": 40,
-    "medio": "El Minnesota de Hoy",
-    "titulo": "WALL STREET CIERRA EN ROJO TRAS BAJAR LAS TECNOLÓGICAS Y SUBIR EL RENDIMIENTO DE LOS BONOS",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3ZKblFwUDIzTHI2Q0xzV0hWelNmXzVkeHpMaDJMaGdKUllDX0RLNm1vZjBmcXpaZUszZWJlTlhGTHd1c1d0STVPRTNJRmtCMjBlaVZGVFM1ZTdZZnlmQTV5Vi1NYjZ2WE94RkNySnMzV3MtRmVTTGdncGs1ejdmT0dlTmk1LWNzSVozbzhsLVpuUzZFWUJBZUNfSVp2SHVZS09QeE9waHdhNjRaQkNoUnNuUnRhU1dYZk1tUElHbUpPUQ?oc=5",
-    "hora": "30/12 09:43"
+    "n": 22,
+    "medio": "Bloomberg",
+    "titulo": "Fed Minutes Show All Officials Supported December Rate Hike",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+    "hora": "30/12 15:42"
    }
   ],
   "modelo": "Qwen3-8B",
-  "incoherente": true,
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "spy",
     "n": "S&P 500",
-    "v": "7.336,45",
-    "c": "−0,77 %",
-    "t": ""
+    "v": "7.387,50",
+    "c": "−0,91 %",
+    "t": "futuro"
    },
    {
     "id": "qqq",
     "n": "Nasdaq 100",
     "v": "",
-    "c": "−0,75 %",
-    "t": ""
+    "c": "−0,76 %",
+    "t": "futuro"
    },
    {
     "id": "dgs10",
     "n": "Tesoro 10 años",
     "v": "5,06 %",
-    "c": "+0 pb",
+    "c": "−1 pb",
     "t": ""
    },
    {
     "id": "broad",
     "n": "Dólar (DXY)",
     "v": "",
-    "c": "+0,12 %",
+    "c": "−0,02 %",
     "t": ""
    },
    {
     "id": "usdcop",
     "n": "Dólar/peso",
-    "v": "3.464,00",
-    "c": "+1,63 %",
+    "v": "3.467,49",
+    "c": "+1,73 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "−2,57 %",
+    "c": "−1,97 %",
     "t": ""
    }
   ],
-  "cifras_txt": "S&P 500 7.336,45 (−0,77 %) · Nasdaq 100 −0,75 % · Tesoro 10 años 5,06 % (+0 pb) · Dólar (DXY) +0,12 % · Dólar/peso 3.464,00 (+1,63 %) · Brent −2,57 %",
+  "cifras_txt": "S&P 500 7.387,50 (−0,91 %) · Nasdaq 100 −0,76 % · Tesoro 10 años 5,06 % (−1 pb) · Dólar (DXY) −0,02 % · Dólar/peso 3.467,49 (+1,73 %) · Brent −1,97 %",
   "parrafos": [
-   "Okta: Okta subió 7,6% tras anunciar un aumento en la inversión en ciberseguridad."
+   "Minutas Fed: Todas las autoridades de la Reserva Federal apoyaron la subida de tasas en diciembre y casi todas consideraron necesarias más alzas en 2027. Titular 22.",
+   "Wall Street: El Dow Jones perdió 494 puntos y cayó por debajo de 50.000; el S&P 500 y el Nasdaq retrocedieron 0,84% y 0,83%, respectivamente. Titular 48."
   ],
-  "resumen": "Okta subió 7,6% tras anunciar un aumento en la inversión en ciberseguridad.",
+  "resumen": "Todas las autoridades de la Reserva Federal apoyaron la subida de tasas en diciembre y casi todas consideraron necesarias más alzas en 2027. Titular 22.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
    "Jue 31 dic · Festivo: Fin de año (Bolsa de Fráncfort cerrada)",
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Nueva York, Bolsa de Colombia, Bolsa de Fráncfort cerradas)",
-   "Mié 30 dic, 2:00 p. m. · Minutas de la Fed · Estados Unidos"
+   "Mié 30 dic, 8:30 p. m. · PMI manufacturero oficial (NBS) · China (esperado 49.5)"
   ],
-  "locucion": "Esto es El mercado hoy. Okta subió 7,6% tras anunciar un aumento en la inversión en ciberseguridad. En las cifras, a esta hora: el S&P 500 baja 0,8 %; la tasa del Tesoro a 10 años está en 5,06 % y el dólar está en 3.464 pesos y sube 1,6 %. Atentos a lo que viene: mañana cierra Colombia por Día no bursátil de fin de año; mañana cierra Fráncfort por Fin de año; el viernes 1 cierran Nueva York, Colombia y Fráncfort por Año Nuevo y hoy, minutas de la Fed en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy. Todas las autoridades de la Reserva Federal apoyaron la subida de tasas en diciembre y casi todas consideraron necesarias más alzas en 2027. Titular 22. Además, el Dow Jones perdió 494 puntos y cayó por debajo de 50.000; el S&P 500 y el Nasdaq retrocedieron 0,84% y 0,83%, respectivamente. Titular 48. En las cifras, al cierre: el S&P 500 baja 0,9 %; la tasa del Tesoro a 10 años está en 5,06 % y baja 1 punto básico y el dólar está en 3.467 pesos y sube 1,7 %. Atentos a lo que viene: mañana cierra Colombia por Día no bursátil de fin de año; mañana cierra Fráncfort por Fin de año; el viernes 1 cierran Nueva York, Colombia y Fráncfort por Año Nuevo y hoy, PMI manufacturero oficial en China.",
   "ref": {
    "id": "spy",
-   "chg": -0.77
+   "chg": -0.905
   },
-  "generado": "2026-12-30T18:12:44Z",
+  "generado": "2026-12-31T00:08:58Z",
   "fuentes_rss": [
-   "AP News",
    "Bloomberg",
    "Bloomberg Línea",
-   "Bloomberg.com",
    "CNBC",
+   "EL PAÍS",
    "El Minnesota de Hoy",
    "El Tiempo Latino",
+   "Forbes Centroamérica",
    "Investing.com",
    "Yahoo",
-   "Yahoo Finanzas",
-   "investingLive"
+   "Yahoo Finanzas"
   ],
-  "seg_audio": 35.2,
-  "seg": 719.1
+  "seg_audio": 57.8,
+  "seg": 516.1
  },
  "us": {
-  "titular": "Wall Street espera minutas Fed; Okta sube 7,6% por ciberseguridad; dólar sube; oro baja",
+  "titular": "Fed señala más alzas de tasas; Wall Street cae; Nvidia baja 2,5%; dólar gana terreno",
   "puntos": [
    {
-    "tema": "Okta",
-    "texto": "Okta subió 7,6% tras anunciar un alza en su segmento de ciberseguridad.",
-    "fuente": 39
+    "tema": "Wall Street",
+    "texto": "Wall Street cae por tercer día consecutivo, con el Dow Jones perdiendo 494 puntos y Nvidia bajando 2,5%.",
+    "fuente": 49
    },
    {
-    "tema": "Oro",
-    "texto": "El oro cerró en 3.529,50, con una caída del 0,97% en el día.",
-    "fuente": 0
+    "tema": "Empresas tecnológicas",
+    "texto": "Las acciones de empresas tecnológicas como Meta y Alphabet caen entre un 1,3% y 2,4%.",
+    "fuente": 51
    }
   ],
   "porque": [
    {
     "id": "spy",
-    "texto": "S&P 500 cerró en rojo, con una caída del 0,76%.",
-    "chg": -0.76
+    "texto": "Baja por las minutas Fed y expectativas de más alzas de tasas",
+    "chg": -0.91
    },
    {
     "id": "qqq",
-    "texto": "Nasdaq 100 cerró con una caída del 0,74%.",
-    "chg": -0.74
+    "texto": "Pérdidas por debilidad en tecnológicas y expectativas de Fed",
+    "chg": -0.76
    },
    {
     "id": "dji",
-    "texto": "Dow Jones cerró con una caída del 0,79%.",
-    "chg": -0.79
+    "texto": "Caída por el impacto de las minutas Fed y caídas en tecnología",
+    "chg": -1.0
+   },
+   {
+    "id": "broad",
+    "texto": "Gana terreno por expectativas de más alzas de tasas",
+    "chg": -0.02
    },
    {
     "id": "usdcop",
-    "texto": "El dólar/peso subió 1,63% en el día.",
-    "chg": 1.63
-   },
-   {
-    "id": "gold",
-    "texto": "El oro cerró con una caída del 0,97%.",
-    "chg": -0.97
+    "texto": "Sube por fortaleza del dólar frente a la moneda colombiana",
+    "chg": 1.73
    }
   ],
   "fuentes": [
    {
-    "n": 39,
+    "n": 49,
     "medio": "Yahoo Finanzas",
-    "titulo": "Wall Street abre plana antes de las minutas de la Fed; Okta sube 7.6% por el alza de la ciberseguridad",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUtfai1RdlhOR1o1MTFCNVpxeXQ2SXhlTmU4ZlA1MDROQ3JCSFA4ZVI0OFE0UWxxSHhsdzdHNkVqRjRSVEluMTRNelhMNHQtbVE2OEpHdlVjN0Rad1dhT09NWWF4NU5YVjZvTGszVXd4OE5NbkZObWRmMENPckt3Vk53cnlQODJlcDhPaExfY3c?oc=5",
-    "hora": "30/12 09:52"
+    "titulo": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTR3SWgzMDJYZlJQQXB4YTJBWXFjWXg4RUtCVGRaeXlrWDVTSWdJc05qWG5yMnJPMU9PR3RadzI2bXgySFFSbE85eWUyOFVpdkJkZEN5aF9zT0tDLXNYOVUwb1RvN3VUcmNrQVlzUmdXWXhqTVVPcGR1T1gxMjFiQzVNUWwtc3NzZHc?oc=5",
+    "hora": "30/12 16:30"
+   },
+   {
+    "n": 47,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Minutas de la Fed: casi todos sus funcionarios ven probables más alzas de tasas; Wall Street cae 1%",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZaQkhha0twV0RCUWNvTjI5aGFJaV8xRFRiY215b0ZTQlhneFVNTDZPTzl2UWlEMjd6TWNqMWhqYjJlajdjYk9iU2ZEcHlKWWxodlJzbnNsdzV1VEw1YmpvVzNuRm1vYW5FN3ppQThab3NaMHJMOEhuOWM5aXAzWFhqTWQza0c0V0VwSm5vUllTMVFESGwxS3EzTQ?oc=5",
+    "hora": "30/12 15:07"
+   },
+   {
+    "n": 51,
+    "medio": "Reuters",
+    "titulo": "World shares stay down after hawkish Fed minutes, oil drops",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+    "hora": "30/12 17:04"
+   },
+   {
+    "n": 60,
+    "medio": "Reuters",
+    "titulo": "Dollar holds gains after Fed meeting minutes",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+    "hora": "30/12 15:02"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "spy",
     "n": "S&P 500",
-    "v": "7.336,95",
-    "c": "−0,76 %",
-    "t": ""
+    "v": "7.387,50",
+    "c": "−0,91 %",
+    "t": "futuro"
    },
    {
     "id": "qqq",
     "n": "Nasdaq 100",
     "v": "",
-    "c": "−0,74 %",
-    "t": ""
+    "c": "−0,76 %",
+    "t": "futuro"
    },
    {
     "id": "dji",
     "n": "Dow Jones",
     "v": "",
-    "c": "−0,79 %",
-    "t": ""
+    "c": "−1,00 %",
+    "t": "futuro"
    },
    {
     "id": "dgs10",
     "n": "Tesoro 10 años",
     "v": "5,06 %",
-    "c": "+0 pb",
+    "c": "−1 pb",
     "t": ""
    },
    {
     "id": "broad",
     "n": "Dólar (DXY)",
     "v": "",
-    "c": "+0,12 %",
+    "c": "−0,02 %",
     "t": ""
    },
    {
     "id": "eurusd",
     "n": "Euro/dólar",
     "v": "",
-    "c": "−0,21 %",
+    "c": "−0,28 %",
     "t": ""
    }
   ],
-  "cifras_txt": "S&P 500 7.336,95 (−0,76 %) · Nasdaq 100 −0,74 % · Dow Jones −0,79 % · Tesoro 10 años 5,06 % (+0 pb) · Dólar (DXY) +0,12 % · Euro/dólar −0,21 %",
+  "cifras_txt": "S&P 500 7.387,50 (−0,91 %) · Nasdaq 100 −0,76 % · Dow Jones −1,00 % · Tesoro 10 años 5,06 % (−1 pb) · Dólar (DXY) −0,02 % · Euro/dólar −0,28 %",
   "parrafos": [
-   "Okta: Okta subió 7,6% tras anunciar un alza en su segmento de ciberseguridad.",
-   "Oro: El oro cerró en 3.529,50, con una caída del 0,97% en el día."
+   "Wall Street: Wall Street cae por tercer día consecutivo, con el Dow Jones perdiendo 494 puntos y Nvidia bajando 2,5%.",
+   "Empresas tecnológicas: Las acciones de empresas tecnológicas como Meta y Alphabet caen entre un 1,3% y 2,4%."
   ],
-  "resumen": "Okta subió 7,6% tras anunciar un alza en su segmento de ciberseguridad.",
+  "resumen": "Wall Street cae por tercer día consecutivo, con el Dow Jones perdiendo 494 puntos y Nvidia bajando 2,5%.",
   "implicaciones": [],
   "vigilar": [
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Nueva York cerrada)",
-   "Mié 30 dic, 2:00 p. m. · Minutas de la Fed · Estados Unidos",
-   "Mar 5 ene, 10:00 a. m. · PMI manufacturero ISM · Estados Unidos",
-   "Mié 6 ene, 8:15 a. m. · Empleo privado ADP · Estados Unidos"
+   "Jue 31 dic, 8:30 a. m. · Solicitudes iniciales de subsidio por desempleo · Estados Unidos (esperado 185)",
+   "Mar 5 ene, 10:00 a. m. · PMI manufacturero ISM · Estados Unidos (esperado 55.1)",
+   "Mié 6 ene, 8:15 a. m. · Empleo privado ADP · Estados Unidos (esperado 45)"
   ],
-  "locucion": "Esto es El mercado hoy en Estados Unidos. Okta subió 7,6% tras anunciar un alza en su segmento de ciberseguridad. Además, el oro cerró en 3.529,50, con una caída del 0,97% en el día. En las cifras, a esta hora: el S&P 500 baja 0,8 %; el Nasdaq 100 baja 0,7 % y la tasa del Tesoro a 10 años está en 5,06 %. Atentos a lo que viene: el viernes 1 cierra Nueva York por Año Nuevo; hoy, minutas de la Fed en Estados Unidos; el martes 5, PMI manufacturero ISM en Estados Unidos y el miércoles 6, empleo privado ADP en Estados Unidos.",
+  "locucion": "Esto es El mercado hoy en Estados Unidos. Wall Street cae por tercer día consecutivo, con el Dow Jones perdiendo 494 puntos y Nvidia bajando 2,5%. Además, las acciones de empresas tecnológicas como Meta y Alphabet caen entre un 1,3% y 2,4%. En las cifras, al cierre: el S&P 500 baja 0,9 %; el Nasdaq 100 baja 0,8 % y la tasa del Tesoro a 10 años está en 5,06 % y baja 1 punto básico. Atentos a lo que viene: el viernes 1 cierra Nueva York por Año Nuevo; mañana, solicitudes iniciales de subsidio por desempleo en Estados Unidos; el martes 5, PMI manufacturero ISM en Estados Unidos y el miércoles 6, empleo privado ADP en Estados Unidos.",
   "ref": {
    "id": "spy",
-   "chg": -0.764
+   "chg": -0.905
   },
-  "generado": "2026-12-30T18:04:49Z",
+  "generado": "2026-12-31T00:11:19Z",
   "fuentes_rss": [
-   "AP News",
+   "Barron's",
    "Bloomberg",
-   "Bloomberg.com",
+   "Bloomberg Línea",
    "CNBC",
    "Consumer Finance Monitor",
+   "EL PAÍS",
    "El Minnesota de Hoy",
    "El Tiempo Latino",
-   "HolaNews",
+   "FedScoop",
+   "Forbes Centroamérica",
    "Investing.com",
+   "LatinUS",
    "Nasdaq",
    "Reuters",
-   "TradingView",
    "WSJ",
    "Yahoo",
-   "Yahoo Finanzas",
-   "investingLive"
+   "Yahoo Finanzas"
   ],
-  "seg_audio": 41.3,
-  "seg": 252.8
+  "seg_audio": 48.9,
+  "seg": 565.8
  },
  "eu": {
-  "titular": "Las bolsas europeas cierran en verde, con el Euro Stoxx 50 superando los 6.300 puntos",
+  "titular": "España reportó una inflación anual preliminar de 3,4%; Sap subió hoy 1,2%",
   "puntos": [
    {
-    "tema": "Bolsas europeas",
-    "texto": "Las bolsas europeas cierran en verde, con el Euro Stoxx 50 superando los 6.300 puntos. El DAX se acerca a máximos históricos.",
-    "fuente": "45"
+    "tema": "España",
+    "texto": "España reportó una inflación anual preliminar de 3,4%, lo que fue una sorpresa positiva fuerte.",
+    "fuente": 58
    },
    {
-    "tema": "Okta",
-    "texto": "Okta sube 7,6% tras anunciar un aumento en la inversión en ciberseguridad.",
-    "fuente": "38"
+    "tema": "Sap",
+    "texto": "Sap subió hoy 1,2%.",
+    "fuente": 72
    }
   ],
   "porque": [
    {
+    "id": "dji",
+    "texto": "Dow Jones cayó 1,00% por la debilidad de las tecnológicas y la expectativa de más alzas de tasas.",
+    "chg": -1.0
+   },
+   {
     "id": "ezu",
-    "texto": "Subió por el rally de fin de año y expectativas sobre la Fed",
+    "texto": "Euro Stoxx 50 subió 0,23% por el rally de fin de año y la expectativa de alzas de tasas en EE.UU.",
     "chg": 0.23
    },
    {
-    "id": "spy",
-    "texto": "Cayó por el alza en los bonos y caída de las tecnológicas",
-    "chg": -0.8
-   },
-   {
-    "id": "qqq",
-    "texto": "Cayó por el alza en los bonos y caída de las tecnológicas",
-    "chg": -0.78
-   },
-   {
-    "id": "dji",
-    "texto": "Cayó por el alza en los bonos y caída de las tecnológicas",
-    "chg": -0.82
+    "id": "ewy",
+    "texto": "Corea (EWY) cayó 1,24% por la expectativa de más subidas de tasas en EE.UU. y la debilidad del Euro.",
+    "chg": -1.24
    },
    {
     "id": "usdcop",
-    "texto": "Subió por la fortaleza del dólar frente al peso colombiano",
-    "chg": 1.63
+    "texto": "Dólar/peso colombiano subió 1,73% por la debilidad del Euro y la expectativa de más alzas de tasas en EE.UU.",
+    "chg": 1.73
+   },
+   {
+    "id": "brent",
+    "texto": "Petróleo Brent cayó 1,97% por la caída de la demanda y la debilidad del dólar.",
+    "chg": -1.97
    }
   ],
   "fuentes": [
    {
-    "n": 38,
+    "n": 48,
     "medio": "Yahoo Finanzas",
-    "titulo": "Wall Street abre plana antes de las minutas de la Fed; Okta sube 7.6% por el alza de la ciberseguridad",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUtfai1RdlhOR1o1MTFCNVpxeXQ2SXhlTmU4ZlA1MDROQ3JCSFA4ZVI0OFE0UWxxSHhsdzdHNkVqRjRSVEluMTRNelhMNHQtbVE2OEpHdlVjN0Rad1dhT09NWWF4NU5YVjZvTGszVXd4OE5NbkZObWRmMENPckt3Vk53cnlQODJlcDhPaExfY3c?oc=5",
-    "hora": "30/12 09:52"
+    "titulo": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTR3SWgzMDJYZlJQQXB4YTJBWXFjWXg4RUtCVGRaeXlrWDVTSWdJc05qWG5yMnJPMU9PR3RadzI2bXgySFFSbE85eWUyOFVpdkJkZEN5aF9zT0tDLXNYOVUwb1RvN3VUcmNrQVlzUmdXWXhqTVVPcGR1T1gxMjFiQzVNUWwtc3NzZHc?oc=5",
+    "hora": "30/12 16:30"
    },
    {
-    "n": 45,
+    "n": 72,
+    "medio": "Diario Estrategia",
+    "titulo": "Bolsas Europeas: Alemania (Dax) lideró las alzas",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2tBMXItSi10Y1NUVThPNGgtZ3BISUViNGVQcmxpMFVyWGxmNlkwbDRoS3hXUS1ENEFvQzd2M2JkblFCOUduUUZxVkxyZDE0dzA1Q2lCRktmenlMN1ByRmQ3dGZIbmN2cThSWkRaN3FmaVNINE02SmpfeEZRYUx6ajB6aXBmazZXc0hBcjFHZklDdThDNTh6YVhMQkJiYzB6eUtIVg?oc=5",
+    "hora": "30/12 15:59"
+   },
+   {
+    "n": 41,
     "medio": "Bloomberg Línea",
-    "titulo": "¿Abre Wall Street el 31 de diciembre y el 1 de enero? Estos son los horarios del S&P 500, Nasdaq y Dow Jones",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNTRWQUVJTnFaeDlISGgzcE4tMnZIQjI0MjBzQ3JrUGRaRnV6czBTVzhLM2V0WHVtT1JoSWI4aDJGbkU4U2F2UUVKZ3F2Z3gtVzBzSkJPdThHekc0SFEyQXJJTEhrVzZabEtCNE1vem9HMzVuaE9fNjh0Y3FXZk1MdktlajRETlJMZGYzREJBb2JnZ3JsX2wzbjg4WDVrOWhlUlRkbXdsdEJGVzNSQi13WXBQQnIzeUJaRlV3bHhGd1paNVlfNTFJempWLXZOZnhETUgyYjFHY19QTFBvN1HSAfIBQVVfeXFMT1RxemUtTFRHQ2ZqZ0dyNmZCUmlpMXAzMEcxcVlWcUpxOHZJOWY0b2lDNUx2M1lUeVk5bEc1b3FwbGdpSmRFVHNha19rN1JDbmpFTkxJZHV1Tm9ZNk1nelZEM3lGUXdzQXpzbk1pNXBKMlpnc2xfMXRCUHc3aXhTb3M2YmtMZGFNbk1JcU9uT1JlcUpMU0lKN1dFUWhkTjlvOGdIcFBZWVFXeVlyZWxKVUw5NGtKRWgxd280aXJwWkV1dzI3QmJrbFRZcTFqajVIcG9Vb0k4Q3hvMVRtNFBZeFNtdEFKb2FBcGNuTndreUp3VHc?oc=5",
-    "hora": "30/12 08:56"
+    "titulo": "Minutas de la Fed revelan consenso sobre posibles nuevas alzas de tasas ante riesgos de inflación",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU3RZSXJFTktpRHppUE40eVExRDhsSWZKUGV6UklFVF9OVGstUjRFaWNjV1V4OWpNSjVtY2kxWXF3VUx1OU9iaEZGVHI1aXhDRnAyN0pBWHpDU3Z1SEJqTTNvOWdETm9RclNaMUxidzJDQ0NIbjhNMnhWTlRRZVR3aXNCb0ZEMzFETmp2TVFUM2JiRkdPOTBzUEVwMUVFY0tOQXp2UFN4dGp6c2xvcGtVSDBJcFRpVVhPQW9UaTlnbmdpRVhCSHVjdjRmWWhDNVJPVVByaWpGa2lLeUpOdlNyQ0J5Rm7SAfgBQVVfeXFMTUpVa0hjOW5sdlp6ZTRURjJKT1ZOWUxvSWdubTQwd0xNd193UTI2b1dMcWtpbktHVml0Q3pPUGxoUUU0bXR4MHUzYWszM294Wl9jQm9QcDFjODhHT3o2elM2UE5IeGZBQnA1RlJBQ24zYmM1NTV2X1RlZXlPWEZqeVpvdUdTdEF5M3ZqVkgyTVpUYXB1MUZsYW9ra0wwT0R0OVJldF9XYVZPNnJrRjA3c2gzVU51RlI2dU9PcEk0b1RGcXc5UHU5b19paXo1Snd6bkp4akhmNER1b0l6YXVqcGdTRXYzVVE2QzFVbWFpLVFzV1Y5Mnk5Sm4?oc=5",
+    "hora": "30/12 14:22"
    },
    {
-    "n": 69,
+    "n": 58,
     "medio": "The Irish Times",
     "titulo": "European stocks extend gains for ninth day in year-end rally",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGF2dGk0aUlTZWh6QjkyUHhpaVR0NkpIM2I2YmhOWGE2cjN4ckh3Tk1NU2NNS19yYjV4dXdmRTBWQjRYaWJEX0dYcXByVk9oeFVmTTlnTEozNHhXVXVLU0F1aDRvVjVGTGt3cVkydnhvc3phTHM3Z0J1ZVhoV2dsYk9BLUhTMWVJTXJ0NlVXcGx0eFMwclJ4QlJBZENmY25Mb1RuckhlejBoWDNz?oc=5",
-    "hora": "30/12 12:49"
+    "hora": "30/12 12:50"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "ezu",
@@ -343,30 +381,30 @@
     "id": "eurusd",
     "n": "Euro/dólar",
     "v": "",
-    "c": "−0,21 %",
+    "c": "−0,28 %",
     "t": ""
    },
    {
     "id": "gbpusd",
     "n": "Libra/dólar",
     "v": "",
-    "c": "−0,17 %",
+    "c": "−0,26 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "−2,57 %",
+    "c": "−1,97 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Euro Stoxx 50 +0,23 % · Euro/dólar −0,21 % · Libra/dólar −0,17 % · Brent −2,57 %",
+  "cifras_txt": "Euro Stoxx 50 +0,23 % · Euro/dólar −0,28 % · Libra/dólar −0,26 % · Brent −1,97 %",
   "parrafos": [
-   "Bolsas europeas: Las bolsas europeas cierran en verde, con el Euro Stoxx 50 superando los 6.300 puntos. El DAX se acerca a máximos históricos.",
-   "Okta: Okta sube 7,6% tras anunciar un aumento en la inversión en ciberseguridad."
+   "España: España reportó una inflación anual preliminar de 3,4%, lo que fue una sorpresa positiva fuerte.",
+   "Sap: Sap subió hoy 1,2%."
   ],
-  "resumen": "Las bolsas europeas cierran en verde, con el Euro Stoxx 50 superando los 6.300 puntos. El DAX se acerca a máximos históricos.",
+  "resumen": "España reportó una inflación anual preliminar de 3,4%, lo que fue una sorpresa positiva fuerte.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Fin de año (Bolsa de Fráncfort cerrada)",
@@ -374,34 +412,36 @@
    "Mar 5 ene, 8:00 a. m. · Alemania · Inflación (mensual y anual), preliminar",
    "Mié 6 ene, 5:00 a. m. · Inflación básica (mensual y anual), preliminar · la zona euro"
   ],
-  "locucion": "Esto es El mercado hoy en la zona euro. Las bolsas europeas cierran en verde, con el Euro Stoxx 50 superando los 6.300 puntos. El DAX se acerca a máximos históricos. Además, Okta sube 7,6% tras anunciar un aumento en la inversión en ciberseguridad. En las cifras, en Europa: el Euro Stoxx 50 sube 0,2 %. Atentos a lo que viene: mañana cierra Fráncfort por Fin de año; el viernes 1 cierra Fráncfort por Año Nuevo; el martes 5, inflación mensual y anual preliminar en Alemania y el miércoles 6, inflación básica mensual y anual preliminar en la zona euro.",
+  "locucion": "Esto es El mercado hoy en la zona euro. España reportó una inflación anual preliminar de 3,4%, lo que fue una sorpresa positiva fuerte. Además, Sap subió hoy 1,2%. En las cifras, en Europa: el Euro Stoxx 50 sube 0,2 %. Atentos a lo que viene: mañana cierra Fráncfort por Fin de año; el viernes 1 cierra Fráncfort por Año Nuevo; el martes 5, inflación mensual y anual preliminar en Alemania y el miércoles 6, inflación básica mensual y anual preliminar en la zona euro.",
   "ref": {
    "id": "ezu",
    "chg": 0.229
   },
-  "generado": "2026-12-30T18:04:48Z",
+  "generado": "2026-12-31T00:08:15Z",
   "fuentes_rss": [
-   "AP News",
+   "ABC",
    "Benzinga España",
    "Blogthinkbig.com",
    "Bloomberg",
    "Bloomberg Línea",
-   "Bloomberg.com",
    "Briefs Finance",
    "CNBC",
    "Diario AS",
+   "Diario Estrategia",
    "ECB Publishing, Inc.",
+   "EL PAÍS",
    "El Boletín",
    "El Minnesota de Hoy",
    "El Tiempo Latino",
    "European Central Bank",
    "FXStreet",
+   "Fana News -",
    "Finimize",
+   "Forbes Centroamérica",
    "Forex.com",
-   "HolaNews",
    "Investing.com",
-   "MarketScreener España",
    "Morningstar",
+   "Seeking Alpha",
    "The Brussels Times",
    "The Irish Times",
    "TradingView",
@@ -411,104 +451,106 @@
    "investingLive",
    "سانا"
   ],
-  "seg_audio": 38.3,
-  "seg": 260.8
+  "seg_audio": 32.8,
+  "seg": 446.6
  },
  "cn": {
-  "titular": "China anunció subsidios de 40.000 millones de yuanes para promover ventas antes de las festividades",
+  "titular": "La empresa espera superar los 1 trillón de yuanes en ingresos en 2026",
   "puntos": [
    {
-    "tema": "China",
-    "texto": "China anunció subsidios de 40.000 millones de yuanes para promover ventas antes de las festividades. Las acciones chinas (MCHI) subieron 0,78%.",
-    "fuente": "94"
+    "tema": "Huawei",
+    "texto": "La empresa espera superar los 1 trillón de yuanes en ingresos en 2026 y advierte sobre riesgos de suministro de chips.",
+    "fuente": 93
    },
    {
-    "tema": "Tesla China",
-    "texto": "Tesla China extendió sus promociones hasta el 31 de enero, con descuentos de hasta 10.000 yuanes en ciertos modelos.",
-    "fuente": "91"
+    "tema": "China",
+    "texto": "El índice MCHI cerró con una caída del 1,45% debido a la debilidad económica y el desempeño de las acciones tecnológicas.",
+    "fuente": 94
    }
   ],
   "porque": [
    {
+    "id": "dji",
+    "texto": "Cayó 1% por las minutas de la Fed que apoyan más alzas de tasas",
+    "chg": -1.0
+   },
+   {
     "id": "mchi",
-    "texto": "Acciones chinas subieron por los subsidios anunciados por el gobierno.",
-    "chg": 0.78
+    "texto": "Perdió 1.45% por la debilidad económica y caídas en acciones tecnológicas",
+    "chg": -1.45
    },
    {
-    "id": "spy",
-    "texto": "S&P 500 cayó 0,80% por la caída de las tecnológicas y el aumento de los rendimientos de los bonos.",
-    "chg": -0.8
+    "id": "gold",
+    "texto": "Perdió 0.83% por las expectativas de más alzas de tasas en EE.UU.",
+    "chg": -0.83
    },
    {
-    "id": "usdcop",
-    "texto": "Dólar/peso subió 1,63% por la presión del dólar estadounidense y la demanda de divisas.",
-    "chg": 1.63
-   },
-   {
-    "id": "ewt",
-    "texto": "Índice de Taiwán (EWT) cayó 1,31% por la caída de las acciones locales y la incertidumbre global.",
-    "chg": -1.31
-   },
-   {
-    "id": "eem",
-    "texto": "Emergentes (EEM) cayeron 0,52% por la caída de China y otros mercados emergentes.",
-    "chg": -0.52
+    "id": "brent",
+    "texto": "Cayó 1.97% por la caída en el precio del petróleo global",
+    "chg": -1.97
    }
   ],
   "fuentes": [
    {
-    "n": 40,
-    "medio": "El Minnesota de Hoy",
-    "titulo": "WALL STREET CIERRA EN ROJO TRAS BAJAR LAS TECNOLÓGICAS Y SUBIR EL RENDIMIENTO DE LOS BONOS",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3ZKblFwUDIzTHI2Q0xzV0hWelNmXzVkeHpMaDJMaGdKUllDX0RLNm1vZjBmcXpaZUszZWJlTlhGTHd1c1d0STVPRTNJRmtCMjBlaVZGVFM1ZTdZZnlmQTV5Vi1NYjZ2WE94RkNySnMzV3MtRmVTTGdncGs1ejdmT0dlTmk1LWNzSVozbzhsLVpuUzZFWUJBZUNfSVp2SHVZS09QeE9waHdhNjRaQkNoUnNuUnRhU1dYZk1tUElHbUpPUQ?oc=5",
-    "hora": "30/12 09:43"
+    "n": 49,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTR3SWgzMDJYZlJQQXB4YTJBWXFjWXg4RUtCVGRaeXlrWDVTSWdJc05qWG5yMnJPMU9PR3RadzI2bXgySFFSbE85eWUyOFVpdkJkZEN5aF9zT0tDLXNYOVUwb1RvN3VUcmNrQVlzUmdXWXhqTVVPcGR1T1gxMjFiQzVNUWwtc3NzZHc?oc=5",
+    "hora": "30/12 16:30"
+   },
+   {
+    "n": 22,
+    "medio": "Bloomberg",
+    "titulo": "Fed Minutes Show All Officials Supported December Rate Hike",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+    "hora": "30/12 15:42"
+   },
+   {
+    "n": 93,
+    "medio": "China Labour Bulletin",
+    "titulo": "Huawei expects 2026 revenue to exceed 1 trillion yuan, warns of chip supply risks",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2RmRG5nUUdsLUtBZU5YX2pnVk9fbmFES1E0Q1pBaW44NWtYTFJrUS15Qmk1cTd1VjlPaTZ2ek9UUmFrSWc5c1NoanNzNjJWaEpPSVZRcHFkYnNkbVlwN1VRNENYOXVINklBdDRTUGZWVjA5SXUtRjdfTHFWeFlOTm5RZ0gyMFlmc2tiRzh5LTdWQlBCam1EV28tazRyQQ?oc=5",
+    "hora": "30/12 15:24"
    },
    {
     "n": 94,
-    "medio": "Global Times",
-    "titulo": "China rolls out 40b yuan in trade-in subsidies ahead of holidays",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2TUQweFVsTGdXUWxXNk00aWFBRWxQQURwV25tOG9oejJiR2J0YmZ0R0hRc2VTdkRjUXFTaXdpTkhGN1VYczNlNHk0ZzV2YWZBS2xBMG1kVlhGOXZ6WkprQ09R?oc=5",
-    "hora": "30/12 08:52"
-   },
-   {
-    "n": 91,
-    "medio": "shattered.io",
-    "titulo": "Tesla China Extends Perks to Jan. 31, Up to 10,000 Yuan Off",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY1NuYy04WGk4YjFyV25FQ2djcnVEWnVhd1pFQ2EwRFhtNExCQklFWFU5SjdxRUMyOFBRLWtFdFlVUTUwQzlwazdyRXplV2NVbktsV0E4UVV6WHlaN1RYNWtxMWpJTlNKMGZYLThHN2hTUzR1NGV0X00zcUs1TzFvR3l4YjlnZDFxZ2ZkRDRxQms5Zm44TzhSazItdw?oc=5",
-    "hora": "30/12 03:00"
+    "medio": "CGTN",
+    "titulo": "China economy 2026 in numbers",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGl1SHBuVklSSnpxYWp5RFpud1htWmRiTVlEbm5UbURHNWhOcERmZ0UwZHhFSW1wbDhUTGVrQzViR1g0Y3dhS3VxSFNCM0F4OF8wc2Ztb0dJWUJWbElLSWEyaGpSZG9pMGVKLWZwQ194eENTbXJ6X05pSnNVSGs2ZFFwSUxheGVsYzVXNFNyUQ?oc=5",
+    "hora": "30/12 08:09"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "mchi",
     "n": "China (MCHI)",
     "v": "",
-    "c": "+0,78 %",
+    "c": "−1,45 %",
     "t": ""
    },
    {
     "id": "usdcny",
     "n": "Dólar/yuan",
     "v": "",
-    "c": "−0,13 %",
+    "c": "−0,12 %",
     "t": ""
    },
    {
     "id": "copper",
     "n": "Cobre",
     "v": "",
-    "c": "+0,74 %",
+    "c": "+1,35 %",
     "t": ""
    }
   ],
-  "cifras_txt": "China (MCHI) +0,78 % · Dólar/yuan −0,13 % · Cobre +0,74 %",
+  "cifras_txt": "China (MCHI) −1,45 % · Dólar/yuan −0,12 % · Cobre +1,35 %",
   "parrafos": [
-   "China: China anunció subsidios de 40.000 millones de yuanes para promover ventas antes de las festividades. Las acciones chinas (MCHI) subieron 0,78%.",
-   "Tesla China: Tesla China extendió sus promociones hasta el 31 de enero, con descuentos de hasta 10.000 yuanes en ciertos modelos."
+   "Huawei: La empresa espera superar los 1 trillón de yuanes en ingresos en 2026 y advierte sobre riesgos de suministro de chips.",
+   "China: El índice MCHI cerró con una caída del 1,45% debido a la debilidad económica y el desempeño de las acciones tecnológicas."
   ],
-  "resumen": "China anunció subsidios de 40.000 millones de yuanes para promover ventas antes de las festividades. Las acciones chinas (MCHI) subieron 0,78%.",
+  "resumen": "La empresa espera superar los 1 trillón de yuanes en ingresos en 2026 y advierte sobre riesgos de suministro de chips.",
   "implicaciones": [],
   "vigilar": [
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Shanghái cerrada)",
@@ -516,134 +558,146 @@
    "Mié 30 dic, 8:30 p. m. · PMI no manufacturero oficial (NBS) · China (esperado 49.7)",
    "Dom 3 ene, 8:45 p. m. · PMI manufacturero · China"
   ],
-  "locucion": "Esto es El mercado hoy en China. China anunció subsidios de 40.000 millones de yuanes para promover ventas antes de las festividades. Las acciones chinas (MCHI) subieron 0,78%. Además, Tesla China extendió sus promociones hasta el 31 de enero, con descuentos de hasta 10.000 yuanes en ciertos modelos. En las cifras, al cierre en Asia: las acciones chinas suben 0,8 %. Atentos a lo que viene: el viernes 1 cierra Shanghái por Año Nuevo; hoy, PMI manufacturero oficial en China; hoy, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
+  "locucion": "Esto es El mercado hoy en China. La empresa espera superar los 1 trillón de yuanes en ingresos en 2026 y advierte sobre riesgos de suministro de chips. Además, el índice MCHI cerró con una caída del 1,45% debido a la debilidad económica y el desempeño de las acciones tecnológicas. En las cifras, al cierre en Asia: las acciones chinas bajan 1,4 %. Atentos a lo que viene: el viernes 1 cierra Shanghái por Año Nuevo; hoy, PMI manufacturero oficial en China; hoy, PMI no manufacturero oficial en China y el domingo 3, PMI manufacturero en China.",
   "ref": {
    "id": "mchi",
-   "chg": 0.783
+   "chg": -1.455
   },
-  "generado": "2026-12-30T18:16:19Z",
+  "generado": "2026-12-31T00:11:58Z",
   "fuentes_rss": [
-   "AP News",
    "BeInCrypto",
    "Bloomberg",
    "Bloomberg Línea",
-   "Bloomberg.com",
+   "Briefs Finance",
    "CGTN",
    "CNBC",
-   "Dealroom",
+   "China Labour Bulletin",
+   "China's State Council Information Office",
+   "EL PAÍS",
    "El Minnesota de Hoy",
    "El Tiempo Latino",
-   "Forex.com",
+   "Forbes Centroamérica",
    "Gasgoo",
-   "Global Times",
-   "HolaNews",
    "Investing.com",
+   "LatinUS",
    "Quartz",
    "Taipei Times",
-   "TradingView",
    "Yahoo",
    "Yahoo Finanzas",
-   "investingLive",
-   "shattered.io"
+   "shattered.io",
+   "Позірк"
   ],
-  "seg_audio": 39.1,
-  "seg": 956.3
+  "seg_audio": 37.4,
+  "seg": 589.6
  },
  "em": {
-  "titular": "El índice EMXC bajó 0,92 %, su peor desempeño del día, tras reportar un desempeño mixto en el mercado emergente",
+  "titular": "El peso mexicano cerró por encima de 20 unidades por dólar en la penúltima jornada",
   "puntos": [
    {
-    "tema": "Emergentes sin China",
-    "texto": "El índice EMXC bajó 0,92 %, su peor desempeño del día, tras reportar un desempeño mixto en el mercado emergente.",
-    "fuente": 102
+    "tema": "Peso mexicano",
+    "texto": "El peso mexicano cerró por encima de 20 unidades por dólar en la penúltima jornada del año, tras una caída del 0,55% en el dólar/peso.",
+    "fuente": 89
    },
    {
-    "tema": "Taiwán",
-    "texto": "Los futuros de Taiwán subieron 0,79 % al cierre, impulsados por la recuperación de TSMC y el crecimiento de la demanda de chips de inteligencia artificial.",
-    "fuente": 101
+    "tema": "Corea y Taiwán",
+    "texto": "Corea registró una inflación mensual de -0,3% y una inflación anual de 2,7%, mientras que Taiwán cerró con un ajuste positivo tras recuperar pérdidas de TSMC.",
+    "fuente": 81
    },
    {
-    "tema": "India",
-    "texto": "Sagar Defence Engineering fue valorado en $2.300 millones tras su debut en el mercado indio, según Reuters.",
-    "fuente": 105
+    "tema": "EMXC",
+    "texto": "El índice de emergentes sin China (EMXC) cayó un 0,96% al cerrar en 81,82, presionado por el peso mexicano y la caída de Corea y Taiwán.",
+    "fuente": 0
    }
   ],
   "porque": [
    {
+    "id": "usdmxn",
+    "texto": "Dólar/peso mexicano subió 0,55% por presión del dólar global.",
+    "chg": 0.55
+   },
+   {
     "id": "emxc",
-    "texto": "Baja por desempeño mixto en el mercado emergente",
-    "chg": -0.92
+    "texto": "EMXC cayó por el peso mexicano y la caída de Corea y Taiwán.",
+    "chg": -0.96
+   },
+   {
+    "id": "ewy",
+    "texto": "Corea (EWY) bajó 1,24% tras datos de inflación y ventas externas.",
+    "chg": -1.24
+   },
+   {
+    "id": "ewt",
+    "texto": "Taiwán (EWT) bajó 1,23% tras recuperar pérdidas de TSMC.",
+    "chg": -1.23
+   },
+   {
+    "id": "usdcop",
+    "texto": "Dólar/peso colombiano subió 1,73% por fortaleza del dólar global.",
+    "chg": 1.73
    }
   ],
   "fuentes": [
    {
-    "n": 102,
-    "medio": "CNBC",
-    "titulo": "Japan, South Korea defense stocks poised to gain from Taiwan risks: Langenberg",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGRGdG9YTHZzdU8yc0ZBS0haZHZHWHZIaHJJT0lnaUx5OUhTa3l5Y2UzR3dRbWhzelhQWEJydXg2eEZLMXY4SWRZWnJQRUZINmpfSlo5WkJsN0tBS0tQeVhWaWxrbDJ4TnhtVlg0U0xsX3hiZWNrUUlhZG9WUjBGVG96OXU4MlFQRG9nX0JBV05mcFVxRXlyRGFBeU1FTGlPTThN?oc=5",
-    "hora": "29/12 20:33"
+    "n": 89,
+    "medio": "La Jornada",
+    "titulo": "Cierra peso por encima de 20 unidades por dólar en la penúltima jornada del año",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFZDWG1yd2dsd0VmSGc1aW5KZVB4cXRISHRCZ0FmUlgycDYtek9HVWVzUnJTSVROVHE0M3ZwdTZ0dTQ1QTEwSHZ1QVZmVWRoeG9ldU5DRW9ldUhFeE9WYUszRXQ5ZHQyb2V0T2s1R1BETmVVekllT0FYNnZ2Tzlpem56VXRiTTVfV0JETXRYbmU3bTA1U0djWW9uZUtUMEdGV25SQ0JBTWdFN0hCTUVEZVo2OHBYMC1LTlVIZVhydmM2U0s5Ri15MzV3VFVMTVFh?oc=5",
+    "hora": "30/12 17:36"
    },
    {
-    "n": 101,
-    "medio": "Investing.com",
-    "titulo": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUFFrc0ZNZmpOSElJeGFmamZCT3MwZkwzTndKS2N5WGN1YmpaVHI4NUg2d1FkTVNWSldEQWllZEtwbGx3U0tOcHF2OHlxT2ZVTC1oMngwVkd3dnM5M3UwOXQycFBZbzduWEUzNXpNT0RVMGMzc1JjT2dFVEFwZGZNUi1KWmFBd3pOcnlENE1KLVo5cmJwSnFhYTZKTUNDSkR5cVVhV0lQUU5sYUFxNzBmOXg4c1FEVnByRGc?oc=5",
-    "hora": "30/12 06:42"
+    "n": 22,
+    "medio": "Bloomberg",
+    "titulo": "Fed Minutes Show All Officials Supported December Rate Hike",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+    "hora": "30/12 15:42"
    },
    {
-    "n": 100,
-    "medio": "BigGo Finance",
-    "titulo": "Taiwan Stocks: Two More Shares Placed Under Disposition — Changing Information Technology Soars Over 3x in 60 Sessions, Tailyn Volume Surges 17x; 2-Minute Matching from Tomorrow Through Jan. 7",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1R3NlUTdjbDZTVXVPYmk4WXh5S2phR3JReUpKRkhrT1dNeXd4bWpMQUZrT1h4MkZfNFJldEFnZlBJQU9RTV9ZYXJodGI5V3A2ZHNmTkZRNVZGNW16aDJENUVBaTlSekRHQ1c5bmRaNzVZeFE1Z1E?oc=5",
-    "hora": "30/12 12:05"
-   },
-   {
-    "n": 105,
-    "medio": "Reuters",
-    "titulo": "Sagar Defence Engineering valued at $2.3 billion after India market debut",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnJjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5",
-    "hora": "30/12 00:11"
+    "n": 81,
+    "medio": "Focus Taiwan",
+    "titulo": "Taiwan shares end up as TSMC recoups losses but turnover thin",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PVGJIblBZaTYtVjFJMmdQcEkyZTU3bTFxZW1FRW9OaUstdTNKcTBIVndNN1B6Nmd1Z25rRTRHRmJ4Mk5WWnlSczlRTC1lRGQwWE1lTzBUZw?oc=5",
+    "hora": "30/12 04:07"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "emxc",
     "n": "EM sin China",
     "v": "",
-    "c": "−0,92 %",
+    "c": "−0,96 %",
     "t": ""
    },
    {
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "−0,71 %",
+    "c": "−0,87 %",
     "t": ""
    },
    {
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,51 %",
+    "c": "+0,55 %",
     "t": ""
    },
    {
     "id": "usdbrl",
     "n": "Dólar/real",
     "v": "",
-    "c": "+0,75 %",
+    "c": "+0,56 %",
     "t": ""
    }
   ],
-  "cifras_txt": "EM sin China −0,92 % · Latam (ILF) −0,71 % · Dólar/peso mexicano +0,51 % · Dólar/real +0,75 %",
+  "cifras_txt": "EM sin China −0,96 % · Latam (ILF) −0,87 % · Dólar/peso mexicano +0,55 % · Dólar/real +0,56 %",
   "parrafos": [
-   "Emergentes sin China: El índice EMXC bajó 0,92 %, su peor desempeño del día, tras reportar un desempeño mixto en el mercado emergente.",
-   "Taiwán: Los futuros de Taiwán subieron 0,79 % al cierre, impulsados por la recuperación de TSMC y el crecimiento de la demanda de chips de inteligencia artificial.",
-   "India: Sagar Defence Engineering fue valorado en $2.300 millones tras su debut en el mercado indio, según Reuters."
+   "Peso mexicano: El peso mexicano cerró por encima de 20 unidades por dólar en la penúltima jornada del año, tras una caída del 0,55% en el dólar/peso.",
+   "Corea y Taiwán: Corea registró una inflación mensual de -0,3% y una inflación anual de 2,7%, mientras que Taiwán cerró con un ajuste positivo tras recuperar pérdidas de TSMC.",
+   "EMXC: El índice de emergentes sin China (EMXC) cayó un 0,96% al cerrar en 81,82, presionado por el peso mexicano y la caída de Corea y Taiwán."
   ],
-  "resumen": "El índice EMXC bajó 0,92 %, su peor desempeño del día, tras reportar un desempeño mixto en el mercado emergente.",
+  "resumen": "El peso mexicano cerró por encima de 20 unidades por dólar en la penúltima jornada del año, tras una caída del 0,55% en el dólar/peso.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Último día hábil del año (B3 de Brasil cerrada)",
@@ -651,129 +705,129 @@
    "Lun 4 ene, 2:00 a. m. · Turquía · Inflación (mensual y anual) (esperado 0.7%)",
    "Lun 4 ene, 2:00 a. m. · Turquía · Precios al productor (mensual y anual)"
   ],
-  "locucion": "Esto es El mercado hoy en los emergentes. El índice EMXC bajó 0,92 %, su peor desempeño del día, tras reportar un desempeño mixto en el mercado emergente. Además, los futuros de Taiwán subieron 0,79 % al cierre, impulsados por la recuperación de TSMC y el crecimiento de la demanda de chips de inteligencia artificial. También, Sagar Defence Engineering fue valorado en $2.300 millones tras su debut en el mercado indio, según Reuters. En las cifras, a esta hora: los emergentes sin China bajan 0,9 % y las acciones latinoamericanas bajan 0,7 %. Atentos a lo que viene: mañana cierra Brasil por Último día hábil del año; el viernes 1 cierran Brasil y México por Año Nuevo; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
+  "locucion": "Esto es El mercado hoy en los emergentes. El peso mexicano cerró por encima de 20 unidades por dólar en la penúltima jornada del año, tras una caída del 0,55% en el dólar/peso. Además, Corea registró una inflación mensual de -0,3% y una inflación anual de 2,7%, mientras que Taiwán cerró con un ajuste positivo tras recuperar pérdidas de TSMC. También, el índice de emergentes sin China (EMXC) cayó un 0,96% al cerrar en 81,82, presionado por el peso mexicano y la caída de Corea y Taiwán. En las cifras, al cierre: los emergentes sin China bajan 1,0 % y las acciones latinoamericanas bajan 0,9 %. Atentos a lo que viene: mañana cierra Brasil por Último día hábil del año; el viernes 1 cierran Brasil y México por Año Nuevo; el lunes 4, inflación mensual y anual en Turquía y el lunes 4, precios al productor mensual y anual en Turquía.",
   "ref": {
    "id": "emxc",
-   "chg": -0.922
+   "chg": -0.959
   },
-  "generado": "2026-12-30T18:12:00Z",
+  "generado": "2026-12-31T00:07:37Z",
   "fuentes_rss": [
-   "AP News",
    "Barron's",
    "BigGo Finance",
    "Bloomberg",
-   "Bloomberg Línea",
-   "Bloomberg.com",
    "Business Insider",
    "CNBC",
    "China Labour Bulletin",
-   "El Minnesota de Hoy",
-   "El Tiempo Latino",
    "Focus Taiwan",
-   "HolaNews",
+   "Fortuna y Poder",
+   "Gestión",
    "Investing.com",
-   "Kurdistan TV",
+   "Investing.com México - Finanzas, Bolsa y Forex",
+   "La Jornada",
+   "La Jornada Maya",
+   "MVS Noticias",
    "Reuters",
+   "Ríodoce",
    "Seeking Alpha",
    "TradingView",
-   "Yahoo",
-   "Yahoo Finanzas",
-   "investingLive",
-   "marketscreener.com"
+   "파이낸셜뉴스"
   ],
-  "seg_audio": 53.2,
-  "seg": 701.8
+  "seg_audio": 58.4,
+  "seg": 422.8
  },
  "latam": {
-  "titular": "El peso mexicano se acerca a los 20 por dólar tras una caída de 0,52",
+  "titular": "El peso mexicano cayó a 20.01 por dólar tras las minutas de la Fed",
   "puntos": [
    {
-    "tema": "Peso Mexicano",
-    "texto": "El peso mexicano se acerca a los 20 por dólar tras una caída de 0,52 %, en espera de las minutas de la Reserva Federal. El dólar se ubica en 20,01 pesos.",
-    "fuente": "84"
-   },
-   {
-    "tema": "ILF",
-    "texto": "El índice ILF, que representa a Latinoamérica, baja 0,66 %, presionado por el desempeño del peso mexicano y el contexto global.",
-    "fuente": "0"
+    "tema": "Peso mexicano",
+    "texto": "El peso mexicano cayó a 20.01 por dólar tras las minutas de la Fed.",
+    "fuente": "97"
    }
   ],
   "porque": [
    {
-    "id": "ilf",
-    "texto": "Baja por presión del peso mexicano y contexto global",
-    "chg": -0.65
-   },
-   {
-    "id": "usdmxn",
-    "texto": "Sube por expectativas sobre la política monetaria de EE.UU.",
-    "chg": 0.52
+    "id": "dji",
+    "texto": "Dow Jones bajó por minutas de la Fed",
+    "chg": -1.0
    },
    {
     "id": "gold",
-    "texto": "Cae por volatilidad en los mercados y expectativas de ajustes en la Fed",
-    "chg": -0.97
+    "texto": "Oro perdió por minutas de la Fed",
+    "chg": -0.83
    },
    {
-    "id": "btc",
-    "texto": "Sube por demanda en el mercado de criptomonedas",
-    "chg": 0.73
+    "id": "spy",
+    "texto": "S&P 500 bajó por minutas de la Fed",
+    "chg": -0.91
    }
   ],
   "fuentes": [
    {
-    "n": 84,
-    "medio": "La Jornada",
-    "titulo": "Resiste peso mexicano fortaleza del dólar en medio de incertidumbre por ataque de EU contra Cuba",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSUs5bi1XMjRFOW1sRGFoekl2WGhFYTJLNkhLdnc0X0pvRWlQTUJheFpPN2ZQMERfRWNnby13ZGNtOVd5TDZuOXFPcVBEU3RCZ1FCd0FZQ0ZsMzdoMWF0VnMxYjhEV3lFdWpnS0Q0M1lidWFHcERhc1ZVOWhRcVBHQ21PYlFhZ09Pd3FfV2J0czJRQTMzTjZlNEo3NmtwZ1JOUEJlUVZzcm9ELVNmMVRjODRDVVFBX2wta1Y4RGg5amU1dXNURFVjbHN3cUFiNERBRDlLUDJ3MEdfNzZIb2dHeG8taHhIZw?oc=5",
-    "hora": "29/12 18:09"
+    "n": 97,
+    "medio": "EL CEO",
+    "titulo": "Precio del dólar hoy 30 de diciembre de 2026: el peso mexicano pierde tras las minutas de la Fed",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGRfbllrX0U1UDlkSjdqRC1OTkVNbjJfckt3UjBfVDBYZm55TjI5c3VxZ3JueU9hMm1FemRjQjYwMlZfZmxobTVGSkYwNUxYdE9acTVXcjJwZ0NTOUlUbXZfejhFODJpcC1nZGd6LXdEazY0QlZiYXg1S1owZ1FXNW5QdnpUcDN1?oc=5",
+    "hora": "30/12 16:07"
    },
    {
-    "n": 5,
-    "medio": "CNBC",
-    "titulo": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-    "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-    "hora": "30/12 08:48"
+    "n": 48,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTR3SWgzMDJYZlJQQXB4YTJBWXFjWXg4RUtCVGRaeXlrWDVTSWdJc05qWG5yMnJPMU9PR3RadzI2bXgySFFSbE85eWUyOFVpdkJkZEN5aF9zT0tDLXNYOVUwb1RvN3VUcmNrQVlzUmdXWXhqTVVPcGR1T1gxMjFiQzVNUWwtc3NzZHc?oc=5",
+    "hora": "30/12 16:30"
+   },
+   {
+    "n": 22,
+    "medio": "Bloomberg",
+    "titulo": "Fed Minutes Show All Officials Supported December Rate Hike",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+    "hora": "30/12 15:42"
+   },
+   {
+    "n": 25,
+    "medio": "Bloomberg",
+    "titulo": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+    "hora": "29/12 18:32"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "ilf",
     "n": "Latam (ILF)",
     "v": "",
-    "c": "−0,65 %",
+    "c": "−0,87 %",
     "t": ""
    },
    {
     "id": "usdbrl",
     "n": "Dólar/real",
     "v": "",
-    "c": "+0,79 %",
+    "c": "+0,56 %",
     "t": ""
    },
    {
     "id": "usdmxn",
     "n": "Dólar/peso mexicano",
     "v": "",
-    "c": "+0,52 %",
+    "c": "+0,54 %",
     "t": ""
    },
    {
     "id": "copper",
     "n": "Cobre",
     "v": "",
-    "c": "+0,74 %",
+    "c": "+1,35 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Latam (ILF) −0,65 % · Dólar/real +0,79 % · Dólar/peso mexicano +0,52 % · Cobre +0,74 %",
+  "cifras_txt": "Latam (ILF) −0,87 % · Dólar/real +0,56 % · Dólar/peso mexicano +0,54 % · Cobre +1,35 %",
   "parrafos": [
-   "Peso Mexicano: El peso mexicano se acerca a los 20 por dólar tras una caída de 0,52 %, en espera de las minutas de la Reserva Federal. El dólar se ubica en 20,01 pesos.",
-   "ILF: El índice ILF, que representa a Latinoamérica, baja 0,66 %, presionado por el desempeño del peso mexicano y el contexto global."
+   "Peso mexicano: El peso mexicano cayó a 20.01 por dólar tras las minutas de la Fed."
   ],
-  "resumen": "El peso mexicano se acerca a los 20 por dólar tras una caída de 0,52 %, en espera de las minutas de la Reserva Federal. El dólar se ubica en 20,01 pesos.",
+  "resumen": "El peso mexicano cayó a 20.01 por dólar tras las minutas de la Fed.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
@@ -781,312 +835,277 @@
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Colombia, B3 de Brasil, Bolsa Mexicana cerradas)",
    "Vie 8 ene, 6:00 a. m. · Chile · Inflación (mensual)"
   ],
-  "locucion": "Esto es El mercado hoy en Latinoamérica. El peso mexicano se acerca a los 20 por dólar tras una caída de 0,52 %, en espera de las minutas de la Reserva Federal. El dólar se ubica en 20,01 pesos. Además, el índice ILF, que representa a Latinoamérica, baja 0,66 %, presionado por el desempeño del peso mexicano y el contexto global. En las cifras, a esta hora: las acciones latinoamericanas bajan 0,7 %. Atentos a lo que viene: mañana cierra Colombia por Día no bursátil de fin de año; mañana cierra Brasil por Último día hábil del año; el viernes 1 cierran Colombia, Brasil y México por Año Nuevo y el viernes 8, inflación mensual en Chile.",
+  "locucion": "Esto es El mercado hoy en Latinoamérica. El peso mexicano cayó a 20.01 por dólar tras las minutas de la Fed. En las cifras, al cierre: las acciones latinoamericanas bajan 0,9 %. Atentos a lo que viene: mañana cierra Colombia por Día no bursátil de fin de año; mañana cierra Brasil por Último día hábil del año; el viernes 1 cierran Colombia, Brasil y México por Año Nuevo y el viernes 8, inflación mensual en Chile.",
   "ref": {
    "id": "ilf",
-   "chg": -0.655
+   "chg": -0.873
   },
-  "generado": "2026-12-30T18:18:26Z",
+  "generado": "2026-12-31T00:07:58Z",
   "fuentes_rss": [
    "Bloomberg",
-   "Bloomberg.com",
+   "Bloomberg Línea",
    "CNBC",
    "EL CEO",
+   "EL PAÍS",
    "El Economista",
    "El Heraldo de San Luis Potosí.",
+   "El Minnesota de Hoy",
+   "El Tiempo Latino",
    "Expansión",
-   "Expreso México",
    "Facebook",
-   "Fortuna y Poder",
-   "IndexBox",
+   "Focus2Move",
+   "Forbes Centroamérica",
    "Investing.com",
    "Kalkine India",
-   "La Jornada",
    "LatinAmerican Post",
    "Misión Política",
-   "SNS Insider",
+   "Periódico Expreso",
+   "Revista Espejo",
    "Tabasco HOY",
    "The Defiant",
    "The Globe and Mail",
    "TradingView",
-   "WEEX",
-   "Xpectro"
+   "Xpectro",
+   "Yahoo",
+   "Yahoo Finanzas"
   ],
-  "seg_audio": 44.2,
-  "seg": 1090.2
+  "seg_audio": 27.8,
+  "seg": 417.6
  },
  "asia": {
-  "titular": "TSMC subió 1,6 % tras reportar ganancias y por el alza de Okta en Wall Street",
+  "titular": "El oro cayó 0,83%",
   "puntos": [
    {
-    "tema": "TSMC",
-    "texto": "TSMC subió 1,6 % tras reportar ganancias y por el alza de Okta en Wall Street. El presidente de EE.UU. mencionó que casi todos los chips se fabrican en Taiwán.",
-    "fuente": 132
-   },
-   {
-    "tema": "Taiwán",
-    "texto": "Taiwán cerró por debajo de la línea de 39.000, con una caída de más de 400 puntos antes del cierre del año. El volumen de transacciones fue el segundo más bajo del año.",
-    "fuente": 139
+    "tema": "Oro",
+    "texto": "El oro cayó 0,83%.",
+    "fuente": 25
    }
   ],
   "porque": [
    {
     "id": "ewt",
-    "texto": "Taiwán se desplomó por inquietudes sobre comercio de inteligencia artificial y riesgos geopolíticos",
-    "chg": -1.33
-   },
-   {
-    "id": "spy",
-    "texto": "S&P 500 cayó 0,80 % por la falta de impulso del rally de Santa Claus y expectativas sobre la Fed",
-    "chg": -0.8
+    "texto": "Taiwán (EWT) cayó por presiones de la inflación y expectativas de tasas más altas",
+    "chg": -1.23
    },
    {
     "id": "ewy",
-    "texto": "Corea cayó 0,62 % por el impacto de la caída de Taiwán y el desempeño general de los mercados",
-    "chg": -0.62
+    "texto": "Corea (EWY) bajó por presiones de la inflación y expectativas de tasas más altas",
+    "chg": -1.24
    },
    {
     "id": "inda",
-    "texto": "India cayó 0,82 % por el impacto de la caída de Taiwán y el desempeño general de los mercados",
-    "chg": -0.82
-   },
-   {
-    "id": "ewt",
-    "texto": "Taiwán se desplomó por inquietudes sobre comercio de inteligencia artificial y riesgos geopolíticos",
-    "chg": -1.33
+    "texto": "India (INDA) cayó por presiones de la inflación y expectativas de tasas más altas",
+    "chg": -0.27
    }
   ],
   "fuentes": [
    {
-    "n": 40,
-    "medio": "El Minnesota de Hoy",
-    "titulo": "WALL STREET CIERRA EN ROJO TRAS BAJAR LAS TECNOLÓGICAS Y SUBIR EL RENDIMIENTO DE LOS BONOS",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3ZKblFwUDIzTHI2Q0xzV0hWelNmXzVkeHpMaDJMaGdKUllDX0RLNm1vZjBmcXpaZUszZWJlTlhGTHd1c1d0STVPRTNJRmtCMjBlaVZGVFM1ZTdZZnlmQTV5Vi1NYjZ2WE94RkNySnMzV3MtRmVTTGdncGs1ejdmT0dlTmk1LWNzSVozbzhsLVpuUzZFWUJBZUNfSVp2SHVZS09QeE9waHdhNjRaQkNoUnNuUnRhU1dYZk1tUElHbUpPUQ?oc=5",
-    "hora": "30/12 09:43"
+    "n": 22,
+    "medio": "Bloomberg",
+    "titulo": "Fed Minutes Show All Officials Supported December Rate Hike",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+    "hora": "30/12 15:42"
    },
    {
-    "n": 132,
-    "medio": "24/7 Wall St.",
-    "titulo": "'Almost All Chips Are Made in China (Taiwan!),' Says Donald Trump. TSMC Is Up 14% This Year as He Lets a China Chip Bill Move Forward",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdmRrZ0lDRkNST3hzOVhja0tDV0U2TlYyc0tERXowd0UwclV4RGV6aWh1N0FEVDI5cW1qT3Q4VzJ2Q29wQnJBdjQzS0htOXdWUngybFp2cnNUU0pFOUJqRjQweGlXOE5fQUloTm9VTGQwNlpZalBtd0xCVXRYOVNLMGVrVDRJRU5JaFJEeDZBMkZGU0pqUmw0aHRHMjFDUjlodVBPM1c0NmluTk9GWklxS3VPV0wya3ZJUXhNblJZcGloSl81cUltcnVuYXhlYjktd0hBU2hIekJ1dG55Q1VneVhqcm55NGJ3UDRFMWJoVHpvNXVIWFVTNjc0d2xJQQ?oc=5",
-    "hora": "30/12 12:55"
+    "n": 25,
+    "medio": "Bloomberg",
+    "titulo": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+    "hora": "29/12 18:32"
    },
    {
-    "n": 139,
-    "medio": "BigGo Finance",
-    "titulo": "Taiwan Stocks Plunge More Than 400 Points Before Year-End Close, 38,000 Line Under Threat",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3V2VXZmw3TjF4dWJvaFJtMDhmdFNBNnBLcHpUa0llN1JnQ25XSlZ3WUpYb2ZyS1dSMktITU5QbzZFYmNpOEJmbkFxcGYtel9ScXFQanVWWWYzUDhSSWRmM0hPc0tIXzVNeWVXR2t3Vi1XTXJWOGc?oc=5",
-    "hora": "29/12 21:25"
+    "n": 20,
+    "medio": "Bloomberg",
+    "titulo": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+    "hora": "29/12 17:20"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "ewt",
     "n": "Taiwán (EWT)",
     "v": "",
-    "c": "−1,33 %",
+    "c": "−1,23 %",
     "t": ""
    },
    {
     "id": "ewy",
     "n": "Corea (EWY)",
     "v": "",
-    "c": "−0,62 %",
+    "c": "−1,24 %",
     "t": ""
    },
    {
     "id": "inda",
     "n": "India (INDA)",
     "v": "",
-    "c": "−0,82 %",
+    "c": "−0,27 %",
     "t": ""
    },
    {
     "id": "usdjpy",
     "n": "Dólar/yen",
     "v": "",
-    "c": "−0,18 %",
+    "c": "−0,17 %",
     "t": ""
    }
   ],
-  "cifras_txt": "Taiwán (EWT) −1,33 % · Corea (EWY) −0,62 % · India (INDA) −0,82 % · Dólar/yen −0,18 %",
+  "cifras_txt": "Taiwán (EWT) −1,23 % · Corea (EWY) −1,24 % · India (INDA) −0,27 % · Dólar/yen −0,17 %",
   "parrafos": [
-   "TSMC: TSMC subió 1,6 % tras reportar ganancias y por el alza de Okta en Wall Street. El presidente de EE.UU. mencionó que casi todos los chips se fabrican en Taiwán.",
-   "Taiwán: Taiwán cerró por debajo de la línea de 39.000, con una caída de más de 400 puntos antes del cierre del año. El volumen de transacciones fue el segundo más bajo del año."
+   "Oro: El oro cayó 0,83%."
   ],
-  "resumen": "TSMC subió 1,6 % tras reportar ganancias y por el alza de Okta en Wall Street. El presidente de EE.UU. mencionó que casi todos los chips se fabrican en Taiwán.",
+  "resumen": "El oro cayó 0,83%.",
   "implicaciones": [],
   "vigilar": [
-   "Mié 30 dic, 6:00 p. m. · Corea · Inflación (mensual y anual)",
    "Dom 3 ene, 11:00 p. m. · Indonesia · Inflación básica (anual)",
    "Mar 12 ene, 5:30 a. m. · India · Inflación (anual)"
   ],
-  "locucion": "Esto es El mercado hoy en Asia. TSMC subió 1,6 % tras reportar ganancias y por el alza de Okta en Wall Street. El presidente de EE.UU. mencionó que casi todos los chips se fabrican en Taiwán. Además, Taiwán cerró por debajo de la línea de 39.000, con una caída de más de 400 puntos antes del cierre del año. El volumen de transacciones fue el segundo más bajo del año. En las cifras, al cierre en Asia: Taiwán baja 1,3 %; Corea baja 0,6 % y India baja 0,8 %. Atentos a lo que viene: hoy, inflación mensual y anual en Corea; el domingo 3, inflación básica anual en Indonesia y el martes 12, inflación anual en India.",
+  "locucion": "Esto es El mercado hoy en Asia. El oro cayó 0,83%. En las cifras, al cierre en Asia: Taiwán baja 1,2 %; Corea baja 1,2 % y India baja 0,3 %. Atentos a lo que viene: el domingo 3, inflación básica anual en Indonesia y el martes 12, inflación anual en India.",
   "ref": {
    "id": "ewt",
-   "chg": -1.332
+   "chg": -1.227
   },
-  "generado": "2026-12-30T18:05:16Z",
+  "generado": "2026-12-31T00:06:54Z",
   "fuentes_rss": [
-   "24/7 Wall St.",
-   "AP News",
-   "BigGo Finance",
    "Bloomberg",
-   "Bloomberg.com",
    "CNBC",
-   "El Minnesota de Hoy",
-   "El Tiempo Latino",
-   "HolaNews",
-   "Investing.com",
-   "Kalkine",
-   "TradingView",
-   "Yahoo",
-   "Yahoo Finanzas",
-   "investingLive"
+   "Investing.com"
   ],
-  "seg_audio": 44.4,
-  "seg": 295.0
+  "seg_audio": 20.5,
+  "seg": 364.2
  },
  "colombia": {
-  "titular": "El dólar subió 2,34% a $3.488,21",
+  "titular": "El dólar cerró en 3.467,49, con un alza del 1,73% en el día, pese a una caída anual del 8,98%",
   "puntos": [
    {
-    "tema": "Dólar colombiano",
-    "texto": "El dólar subió 2,34% a $3.488,21.",
-    "fuente": 156
-   },
-   {
-    "tema": "Inflación en Colombia",
-    "texto": "La inflación habría acentuado su tendencia alcista en diciembre, desacelerándose lentamente en 2027.",
-    "fuente": 159
+    "tema": "Dólar Colombia",
+    "texto": "El dólar cerró en 3.467,49, con un alza del 1,73% en el día, pese a una caída anual del 8,98%.",
+    "fuente": 148
    }
   ],
   "porque": [
    {
     "id": "usdcop",
-    "texto": "Subió por la firmeza del dólar global y la expectativa de minutas Fed",
-    "chg": 2.34
+    "texto": "Dólar/peso subió por firmeza global del DXY",
+    "chg": 1.73
    },
    {
     "id": "colo",
-    "texto": "Cayó 1,14% por la presión del dólar y el desempeño negativo de Wall Street",
-    "chg": -1.14
+    "texto": "Colombia (COLO) cayó 0,60% por presión del dólar",
+    "chg": -0.6
+   },
+   {
+    "id": "dji",
+    "texto": "Dow Jones bajó 1,00% tras minutas Fed",
+    "chg": -1.0
+   },
+   {
+    "id": "ewy",
+    "texto": "Corea (EWY) cayó 1,24% por inflación positiva",
+    "chg": -1.24
    }
   ],
   "fuentes": [
    {
-    "n": 161,
-    "medio": "FXStreet",
-    "titulo": "Precio del Dólar en Colombia hoy 30 de diciembre: El Peso colombiano cae a mínimos de una semana antes de las Minutas de la Fed",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWHVjQUlKYk5HYkNmcEh1bHZFLUlEc09sWS03Y0pXb3IyWlp2aEdQMkFqVlB2RERISnNaeFhZdUJjbDFjcUI2eU9aSmlOYWo1bGpLQ2JCaFpucXBPNGFTeXBUbWRzZkVsdDRXRHZpQ3pzLTh0c1dTa0RZRTdHdWJmSjdUcDNTTG5iT1dIX2xqQ21BNHlHVDMyVUhjbnVvQXN0SC1Ubzl3di1BYVVja3hTQUVyZDhsakxjWko2YUExRjV4cFVtOWc3T1JrZzFBNHR5THhvMDVqYndqTGZMU21rVjVQVUtObVd5eV9wUVRLOEgxYUZYSWlubXNTODk?oc=5",
-    "hora": "30/12 10:15"
+    "n": 148,
+    "medio": "Diario del Norte",
+    "titulo": "Dólar cierra 2026 al alza en Colombia, pese a caída anual del 8,98%",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXRrLW9Bd1MxZWJpa2oxY21MVkw3ck53YTg4blBva1ZiUS1PeUJWNVFuUmZWbGNMaGZidjFQaVVYdEZhSDB6MFU3eWdSa05RNXJaWlBzczFoRHdZQ2hTTGdTb1hKV2FIbGlQNlFQSlMxX0dlWjdIaGhMQmZmSHgwcE9ObVpocVlRcTI1Ykk2Y25fTklOaE52ajlwWjJzcnNQ?oc=5",
+    "hora": "30/12 15:08"
    },
    {
-    "n": 156,
-    "medio": "Portafolio.co",
-    "titulo": "El dólar en Colombia abre su jornada con una ligera tendencia al alza",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMWZ3MGpETkxQQ1ZhSVYzX0pVaktkUlR5MGJsV0N1cVhYaEJWSXRhM09rX0ZfOG5Md2F1alJCX0YxbjloWlF0bVo5N2t2MWZqdDhGclA2RG5jeHVuZkw4Sk1ERjREcC1sdnhsNVllM0lMQ1Y5cVp6N0RwcmZBcmN5ZWlSeGNJRmd1dXhvWGk1RzB5WXBnMWp1TDZyYU1KQTRYa05PVko2b25zREo1d1JzQlpUQVBWTldfREZYTTA0a1dHdFnSAcgBQVVfeXFMTWhmbFZ1UEZVR0sxbzFFdDR6d2JnWnpYekhOd1ZHQnFmdWpJWnJYSWdvSC1zQ0VNaVdKNUhYWk1lbmxwWGpMTHBFZU04ZU1mbFcxTXczZlNCT1VPTVhmeXlDdy1WZEFHUUhVbk5hTFRicFVkRFRFZmc4UlhNOXBZN2F5QXRrcnNZV2FTRHEtQW1UUU9OdERNS2QtRTl4Mk50ZE1XWXFvOGxZeTFkS2MySjNYOV9yTmcwcXBwV1p4b1FuQVVBWEFDNjE?oc=5",
-    "hora": "30/12 08:18"
-   },
-   {
-    "n": 159,
-    "medio": "TradingView",
-    "titulo": "Inflación en Colombia habría acentuado tendencia alcista en diciembre, desaceleraría lentamente en 2027",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LbmN6OFRlYnJYNjJRZ1NDbEJ3c2ZqNkstOTZ1cm5kQmdXWWxjT3hTSUhLczdueS1TRTl1LVd4Rld1YjRfUnpLMVNrMF9la01IcHg0d2J6cnctMGR2aFF0Mnc0WjVNMXBxbHpvZWwxcEhacWRfbk9j?oc=5",
-    "hora": "30/12 09:01"
-   },
-   {
-    "n": 37,
-    "medio": "El Minnesota de Hoy",
-    "titulo": "WALL STREET CIERRA EN ROJO TRAS BAJAR LAS TECNOLÓGICAS Y SUBIR EL RENDIMIENTO DE LOS BONOS",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3ZKblFwUDIzTHI2Q0xzV0hWelNmXzVkeHpMaDJMaGdKUllDX0RLNm1vZjBmcXpaZUszZWJlTlhGTHd1c1d0STVPRTNJRmtCMjBlaVZGVFM1ZTdZZnlmQTV5Vi1NYjZ2WE94RkNySnMzV3MtRmVTTGdncGs1ejdmT0dlTmk1LWNzSVozbzhsLVpuUzZFWUJBZUNfSVp2SHVZS09QeE9waHdhNjRaQkNoUnNuUnRhU1dYZk1tUElHbUpPUQ?oc=5",
-    "hora": "30/12 09:43"
+    "n": 47,
+    "medio": "Yahoo Finanzas",
+    "titulo": "Minutas de la Fed: casi todos sus funcionarios ven probables más alzas de tasas; Wall Street cae 1%",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZaQkhha0twV0RCUWNvTjI5aGFJaV8xRFRiY215b0ZTQlhneFVNTDZPTzl2UWlEMjd6TWNqMWhqYjJlajdjYk9iU2ZEcHlKWWxodlJzbnNsdzV1VEw1YmpvVzNuRm1vYW5FN3ppQThab3NaMHJMOEhuOWM5aXAzWFhqTWQza0c0V0VwSm5vUllTMVFESGwxS3EzTQ?oc=5",
+    "hora": "30/12 15:07"
    }
   ],
   "modelo": "Qwen3-8B",
-  "momento": "sesión",
+  "momento": "cierre",
   "cifras": [
    {
     "id": "sen",
-    "n": "TES 2035",
-    "v": "13,22 %",
-    "c": "++2 pb",
+    "n": "TES 2040",
+    "v": "13,55 %",
+    "c": "++7 pb",
     "t": "SEN"
    },
    {
     "id": "usdcop",
     "n": "Dólar/peso",
-    "v": "3.488,21",
-    "c": "+2,34 %",
+    "v": "3.467,49",
+    "c": "+1,73 %",
     "t": ""
    },
    {
     "id": "colo",
     "n": "Acciones Colombia (COLO)",
     "v": "",
-    "c": "−1,14 %",
+    "c": "−0,60 %",
     "t": ""
    },
    {
     "id": "brent",
     "n": "Brent",
     "v": "",
-    "c": "−2,52 %",
+    "c": "−1,97 %",
     "t": ""
    }
   ],
-  "cifras_txt": "TES 2035 13,22 % (++2 pb) · Dólar/peso 3.488,21 (+2,34 %) · Acciones Colombia (COLO) −1,14 % · Brent −2,52 %",
+  "cifras_txt": "TES 2040 13,55 % (++7 pb) · Dólar/peso 3.467,49 (+1,73 %) · Acciones Colombia (COLO) −0,60 % · Brent −1,97 %",
   "parrafos": [
-   "Dólar colombiano: El dólar subió 2,34% a $3.488,21.",
-   "Inflación en Colombia: La inflación habría acentuado su tendencia alcista en diciembre, desacelerándose lentamente en 2027."
+   "Dólar Colombia: El dólar cerró en 3.467,49, con un alza del 1,73% en el día, pese a una caída anual del 8,98%."
   ],
-  "resumen": "El dólar subió 2,34% a $3.488,21.",
+  "resumen": "El dólar cerró en 3.467,49, con un alza del 1,73% en el día, pese a una caída anual del 8,98%.",
   "implicaciones": [],
   "vigilar": [
    "Jue 31 dic · Festivo: Día no bursátil de fin de año (Bolsa de Colombia cerrada)",
    "Vie 1 ene · Festivo: Año Nuevo (Bolsa de Nueva York, Bolsa de Colombia cerradas)",
-   "Mié 30 dic, 2:00 p. m. · Minutas de la Fed · Estados Unidos",
-   "Jue 31 dic, 10:00 a. m. · Tasa de desempleo · Colombia"
+   "Jue 31 dic, 10:00 a. m. · Tasa de desempleo · Colombia",
+   "Mar 5 ene, 10:00 a. m. · PMI manufacturero ISM · Estados Unidos (esperado 55.1)"
   ],
-  "locucion": "Esto es El mercado hoy en Colombia. El dólar subió 2,34% a $3.488,21. Además, la inflación habría acentuado su tendencia alcista en diciembre, desacelerándose lentamente en 2027. En las cifras, a esta hora: la tasa del TES 2035 está en 13,22 % y sube 2 puntos básicos; el dólar está en 3.488 pesos y sube 2,3 % y las acciones colombianas bajan 1,1 %. Atentos a lo que viene: mañana cierra Colombia por Día no bursátil de fin de año; el viernes 1 cierran Nueva York y Colombia por Año Nuevo; hoy, minutas de la Fed en Estados Unidos y mañana, tasa de desempleo en Colombia.",
+  "locucion": "Esto es El mercado hoy en Colombia. El dólar cerró en 3.467,49, con un alza del 1,73% en el día, pese a una caída anual del 8,98%. En las cifras, al cierre: la tasa del TES 2040 está en 13,55 % y sube 7 puntos básicos; el dólar está en 3.467 pesos y sube 1,7 % y las acciones colombianas bajan 0,6 %. Atentos a lo que viene: mañana cierra Colombia por Día no bursátil de fin de año; el viernes 1 cierran Nueva York y Colombia por Año Nuevo; mañana, tasa de desempleo en Colombia y el martes 5, PMI manufacturero ISM en Estados Unidos.",
   "ref": {
    "id": "colo",
-   "chg": -1.136
+   "chg": -0.597
   },
-  "generado": "2026-12-30T18:51:07Z",
+  "generado": "2026-12-31T00:04:25Z",
   "fuentes_rss": [
-   "AP News",
    "Bloomberg",
    "Bloomberg Línea",
-   "Bloomberg.com",
    "CNBC",
    "Caracol Radio",
+   "Diario del Norte",
+   "EL PAÍS",
+   "El Comercio Perú",
    "El Espectador",
    "El Minnesota de Hoy",
-   "El Nuevo Siglo",
    "El Tiempo Latino",
-   "FXStreet",
+   "Forbes Centroamérica",
    "Infobae",
    "Investing.com",
    "LaRepublica.co",
+   "LatinUS",
    "Noticias Caracol",
    "Noticias RCN",
    "Portafolio.co",
+   "Pulzo",
    "Revista Semana",
-   "TradingView",
+   "Secretaría de Integración Social",
    "Valora Analitik",
    "Yahoo",
    "Yahoo Finanzas"
   ],
-  "seg_audio": 44.6,
-  "seg": 427.4
+  "seg_audio": 43.6,
+  "seg": 237.8
  },
- "generado": "2026-12-30T18:51:07Z",
+ "generado": "2026-12-31T00:11:58Z",
  "fuentes_rss": [
-  "24/7 Wall St.",
-  "AP News",
+  "ABC",
   "Barron's",
   "BeInCrypto",
   "Benzinga España",
@@ -1094,57 +1113,65 @@
   "Blogthinkbig.com",
   "Bloomberg",
   "Bloomberg Línea",
-  "Bloomberg.com",
   "Briefs Finance",
   "Business Insider",
   "CGTN",
   "CNBC",
   "Caracol Radio",
   "China Labour Bulletin",
+  "China's State Council Information Office",
   "Consumer Finance Monitor",
-  "Dealroom",
   "Diario AS",
+  "Diario Estrategia",
+  "Diario del Norte",
   "ECB Publishing, Inc.",
   "EL CEO",
+  "EL PAÍS",
   "El Boletín",
+  "El Comercio Perú",
   "El Economista",
   "El Espectador",
   "El Heraldo de San Luis Potosí.",
   "El Minnesota de Hoy",
-  "El Nuevo Siglo",
   "El Tiempo Latino",
   "European Central Bank",
   "Expansión",
-  "Expreso México",
   "FXStreet",
   "Facebook",
+  "Fana News -",
+  "FedScoop",
   "Finimize",
   "Focus Taiwan",
+  "Focus2Move",
+  "Forbes Centroamérica",
   "Forex.com",
   "Fortuna y Poder",
   "Gasgoo",
-  "Global Times",
-  "HolaNews",
-  "IndexBox",
+  "Gestión",
   "Infobae",
   "Investing.com",
-  "Kalkine",
+  "Investing.com México - Finanzas, Bolsa y Forex",
   "Kalkine India",
-  "Kurdistan TV",
   "La Jornada",
+  "La Jornada Maya",
   "LaRepublica.co",
   "LatinAmerican Post",
-  "MarketScreener España",
+  "LatinUS",
+  "MVS Noticias",
   "Misión Política",
   "Morningstar",
   "Nasdaq",
   "Noticias Caracol",
   "Noticias RCN",
+  "Periódico Expreso",
   "Portafolio.co",
+  "Pulzo",
   "Quartz",
   "Reuters",
+  "Revista Espejo",
   "Revista Semana",
-  "SNS Insider",
+  "Ríodoce",
+  "Secretaría de Integración Social",
   "Seeking Alpha",
   "Tabasco HOY",
   "Taipei Times",
@@ -1154,49 +1181,49 @@
   "The Irish Times",
   "TradingView",
   "Valora Analitik",
-  "WEEX",
   "WSJ",
   "Xpectro",
   "Yahoo",
   "Yahoo Finanzas",
   "eLeVe",
   "investingLive",
-  "marketscreener.com",
   "shattered.io",
-  "سانا"
+  "Позірк",
+  "سانا",
+  "파이낸셜뉴스"
  ],
  "audio": {
   "global": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/global.mp3",
-   "seg": 35.2
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/global.mp3",
+   "seg": 57.8
   },
   "us": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/us.mp3",
-   "seg": 41.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/us.mp3",
+   "seg": 48.9
   },
   "eu": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/eu.mp3",
-   "seg": 38.3
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/eu.mp3",
+   "seg": 32.8
   },
   "cn": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/cn.mp3",
-   "seg": 39.1
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/cn.mp3",
+   "seg": 37.4
   },
   "em": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/em.mp3",
-   "seg": 53.2
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/em.mp3",
+   "seg": 58.4
   },
   "latam": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/latam.mp3",
-   "seg": 44.2
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/latam.mp3",
+   "seg": 27.8
   },
   "asia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/asia.mp3",
-   "seg": 44.4
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/asia.mp3",
+   "seg": 20.5
   },
   "colombia": {
-   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/e190d10d46124fb2d7357ef2039a79dfb7058e15/colombia.mp3",
-   "seg": 44.6
+   "url": "https://raw.githubusercontent.com/leomila75-svg/brujula-datos/404c4d1b42ece3d6aa763c455441503ef8cc28aa/colombia.mp3",
+   "seg": 43.6
   }
  }
 }
