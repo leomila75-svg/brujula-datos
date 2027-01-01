@@ -1,4 +1,4 @@
-asia: movimientos 31 · agenda 18 · titulares 159 · empresas 4
+asia: movimientos 31 · agenda 18 · titulares 158 · empresas 4
    [spy] S&P 500 (índice): 7.265,61; cierre anterior −0,90 %, 5 días −1,5 %, 1 mes −1,9 %
    [qqq] Nasdaq 100 (índice): 27.264,36; cierre anterior −1,06 %, 5 días −2,2 %, 1 mes −0,9 %
    [dji] Dow Jones (índice): 49.520,78; cierre anterior −0,88 %, 5 días −1,2 %, 1 mes −2,8 %
@@ -25,7 +25,7 @@ asia: movimientos 31 · agenda 18 · titulares 159 · empresas 4
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.095,27; hoy −0,46 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.854,27; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
@@ -34,10 +34,10 @@ asia: movimientos 31 · agenda 18 · titulares 159 · empresas 4
    [empresa] SK Hynix: cierre anterior −2,9 %
    [empresa] Samsung: cierre anterior −2,8 %; titulares 97
    [empresa] State Bank Of India: hoy −1,2 %
-   [empresa] Tsmc: cierre anterior −1,1 %; titulares 92, 127
-asia punto de otra región o contradictorio, descartado: Wall Street cerró 2026 con cuatro días consecutivos en rojo, mientras el S&P 500 registró su peor año desde 2022. El índice S&P 500 cerró con un retroceso del 0,90%.
-asia punto que solo lista desempeños, descartado: El oro subió 1,56% en el día, mientras que el cobre subió 9,97%.
-asia · Qwen3-8B · El índice de Taiwán subió 32,3% en el año
+   [empresa] Tsmc: cierre anterior −1,1 %; titulares 92, 128
+asia punto de otra región o contradictorio, descartado: Wall Street cerró 2026 con pérdidas, el S&P 500 tuvo su peor año desde 2022. El índice subió 6,1% en el año, pero cerró en rojo en los últimos cuatro días.
+asia punto de otra región o contradictorio, descartado: El oro tuvo un año difícil en 2026, pero Wall Street espera que su desempeño mejore en 2027, con expectativas de mayor demanda y estabilidad en los mercados.
+asia · Qwen3-8B · El presidente de Taiwán rechazó las declaraciones de Trump vinculando la industria semiconductora con China
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
@@ -71,22 +71,21 @@ cn: movimientos 31 · agenda 18 · titulares 160 · empresas 1
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.095,27; hoy −0,46 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.854,86; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
    [bono] Bono de China 10 años (dato del 2026-12-31): 1,56 %; día +1 pb, 5 días +3 pb → la tasa sube: los bonos se desvalorizan
    [contexto] acciones chinas (MCHI) (hasta el cierre anterior): segunda sesión seguida al alza; a 26,3 % de su máximo de 12 meses; en diciembre −0,9 %
    [empresa] Abc: cierre anterior +1,1 %
-cn punto genérico descartado: China incorporó el yuan digital como moneda legal, obligando a todos a aceptarlo a partir de abril. La medida fue anunciada por el gobierno chino.
-cn punto de otra región o contradictorio, descartado: Wall Street cerró 2026 con pérdidas, mientras el S&P 500 registró su peor año desde 2022. El índice cayó un 6,1% en el año.
-cn · Qwen3-8B · El índice MCHI subió 1,75% al cierre, alcanzando 47,70, tras 5 días de subida del 0,9%
+cn punto de otra región o contradictorio, descartado: Analistas de Wall Street establecieron un objetivo de precio para la acción de Anthropic en diciembre de 2027, según TradingView.
+cn · Qwen3-8B · China incluyó el yuan digital en la ley de títulos legales
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 colombia: movimientos 30 · agenda 18 · titulares 160 · empresas 2
    [spy] S&P 500 (índice): 7.265,61; cierre anterior −0,90 %, 5 días −1,5 %, 1 mes −1,9 %
    [qqq] Nasdaq 100 (índice): 27.264,36; cierre anterior −1,06 %, 5 días −2,2 %, 1 mes −0,9 %
@@ -114,22 +113,34 @@ colombia: movimientos 30 · agenda 18 · titulares 160 · empresas 2
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.095,28; hoy −0,46 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.854,86; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
    [contexto] acciones colombianas (COLO) (hasta el cierre anterior): cuarta sesión seguida a la baja; a 23,4 % de su máximo de 12 meses; en diciembre −7,7 %
    [empresa] Grupo Sura: cierre anterior +5,6 %
    [empresa] Grupo Energía Bogotá: cierre anterior −1,5 %
-colombia opinión, dato interno o fuera de Colombia, descartado: El S&P 500 registró su peor año desde 2022, con pérdidas acumuladas. Wall Street cerró 2026 en positivo, pero con cuatro días en rojo.
-colombia · Qwen3-8B · El dólar/peso colombiano cerró en 3.473,33, con una caída del 0,3% en el día
+colombia opinión, dato interno o fuera de Colombia, descartado: El S&P 500 registró su peor año desde 2022, con pérdidas acumuladas. Wall Street cerró 2026 con cuatro días en rojo.
+colombia · Qwen3-8B · El dólar inició 2027 con una cotización estable, manteniendo un tipo de cambio de 3.473,33
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-em: movimientos 31 · agenda 18 · titulares 160 · empresas 4
+rss Google Noticias https://news.google.com/rss/search?q=mercados%20OR%20bolsa%2 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=mercados%20OR%20bolsa%20OR%20Fed%20OR%20%22Wall%20Street%22+when:1d&hl=es-419&gl=US&ceid=US:es-419
+rss Google Noticias https://news.google.com/rss/search?q="S%26P%20500"%20OR%20Na 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22S%26P%20500%22%20OR%20Nasdaq%20OR%20%22Wall%20Street%22%20OR%20Fed%20OR%20Treasury+when:1d&hl=en-US&gl=US&ceid=US:en
+rss Google Noticias https://news.google.com/rss/search?q="Euro%20Stoxx"%20OR%20" 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Euro%20Stoxx%22%20OR%20%22European%20stocks%22%20OR%20ECB%20OR%20%22euro%20zone%22%20OR%20Bund+when:1d&hl=en-US&gl=US&ceid=US:en
+rss Google Noticias https://news.google.com/rss/search?q=BCE%20OR%20"zona%20euro 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=BCE%20OR%20%22zona%20euro%22%20OR%20%22bolsas%20europeas%22+when:1d&hl=es-419&gl=US&ceid=US:es-419
+rss Google Noticias https://news.google.com/rss/search?q="China%20stocks"%20OR%2 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22China%20stocks%22%20OR%20yuan%20OR%20PBOC%20OR%20%22Hang%20Seng%22%20OR%20%22China%20economy%22+when:1d&hl=en-US&gl=US&ceid=US:en
+rss Google Noticias https://news.google.com/rss/search?q="emerging%20markets"%20 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22emerging%20markets%22%20OR%20Brazil%20OR%20India%20OR%20Korea%20OR%20Taiwan%20stocks+when:1d&hl=en-US&gl=US&ceid=US:en
+rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20"peso%20 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bovespa%20OR%20%22peso%20mexicano%22%20OR%20%22mercados%20emergentes%22%20OR%20Latinoam%C3%A9rica%20bolsas+when:1d&hl=es-419&gl=US&ceid=US:es-419
+rss Google Noticias https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bovespa%20OR%20Ibovespa%20OR%20%22peso%20mexicano%22%20OR%20Banxico%20OR%20%22Banco%20Central%20de%20Chile%22%20OR%20%22Copom%22%20OR%20Latinoam%C3%A9rica%20mercados+when:1d&hl=es-419&gl=US&ceid=US:es-419
+rss Google Noticias https://news.google.com/rss/search?q=Brazil%20stocks%20OR%20 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Brazil%20stocks%20OR%20Mexico%20peso%20OR%20Banxico%20OR%20Copom%20OR%20%22Latin%20America%22%20markets+when:1d&hl=en-US&gl=US&ceid=US:en
+rss Google Noticias https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Taiwan%20stocks%20OR%20TSMC%20OR%20Kospi%20OR%20%22Korean%20won%22%20OR%20Sensex%20OR%20Nifty%20OR%20RBI%20OR%20%22Bank%20of%20Korea%22+when:1d&hl=en-US&gl=US&ceid=US:en
+rss Google Noticias https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+C 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=(d%C3%B3lar+OR+TES+OR+Colcap+OR+%22Banco+de+la+Rep%C3%BAblica%22+OR+inflaci%C3%B3n)+Colombia+when:1d&hl=es-419&gl=CO&ceid=CO:es-419
+rss Google Noticias https://news.google.com/rss/search?q=site:larepublica.co+OR+ 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:larepublica.co+OR+site:valoraanalitik.com+OR+site:portafolio.co+when:1d&hl=es-419&gl=CO&ceid=CO:es-419
+em: movimientos 31 · agenda 18 · titulares 31 · empresas 4
    [spy] S&P 500 (índice): 7.265,61; cierre anterior −0,90 %, 5 días −1,5 %, 1 mes −1,9 %
    [qqq] Nasdaq 100 (índice): 27.264,36; cierre anterior −1,06 %, 5 días −2,2 %, 1 mes −0,9 %
    [dji] Dow Jones (índice): 49.520,78; cierre anterior −0,88 %, 5 días −1,2 %, 1 mes −2,8 %
@@ -156,25 +167,24 @@ em: movimientos 31 · agenda 18 · titulares 160 · empresas 4
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.074,51; hoy −0,50 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.852,91; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
    [bono] Bonos 10 años EM sin China (promedio ponderado) (dato del 2027-01-01): 6,03 %; día +0 pb, 5 días +4 pb
    [contexto] emergentes sin China (EMXC) (hasta el cierre anterior): cuarta sesión seguida a la baja; a 23,3 % de su máximo de 12 meses; en diciembre −7,3 %
    [empresa] SK Hynix: cierre anterior −2,9 %
-   [empresa] Samsung: cierre anterior −2,8 %; titulares 97
+   [empresa] Samsung: cierre anterior −2,8 %
    [empresa] State Bank Of India: hoy −1,2 %
-   [empresa] Tsmc: cierre anterior −1,1 %; titulares 92, 126
-em punto de otra región o contradictorio, descartado: Wall Street cerró 2026 con pérdidas y el S&P 500 registró su peor año desde 2022, con una ganancia del 6,1% en el año.
-em · Qwen3-8B · La bolsa mexicana cerró 2026 con una ganancia del 9,72%, superando a Wall Street
+   [empresa] Tsmc: cierre anterior −1,1 %
+em · Qwen3-8B · Cobre sube 9,97% por tarifa de Trump; petróleo sube 7,04% por posibles ataques a Irán; EMXC cae 0,15% y EWT cae 0,53%
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-eu: movimientos 31 · agenda 18 · titulares 159 · empresas 1
+eu: movimientos 31 · agenda 18 · titulares 158 · empresas 1
    [spy] S&P 500 (índice): 7.265,61; cierre anterior −0,90 %, 5 días −1,5 %, 1 mes −1,9 %
    [qqq] Nasdaq 100 (índice): 27.264,36; cierre anterior −1,06 %, 5 días −2,2 %, 1 mes −0,9 %
    [dji] Dow Jones (índice): 49.520,78; cierre anterior −0,88 %, 5 días −1,2 %, 1 mes −2,8 %
@@ -201,15 +211,15 @@ eu: movimientos 31 · agenda 18 · titulares 159 · empresas 1
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.095,27; hoy −0,46 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.854,86; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
    [bono] Bund alemán 10 años (dato del 2026-12-30): 3,30 %; día −2 pb, 5 días +10 pb → la tasa baja: los bonos se valorizan
    [contexto] Euro Stoxx 50 (hasta el cierre anterior): a 3,8 % de su máximo de 12 meses; en diciembre +3,4 %; en 2026 +8,7 %
    [empresa] Sap: cierre anterior +1,2 %
-eu punto de otra región o contradictorio, descartado: Analistas de Wall Street establecieron un objetivo de precio para las acciones de Anthropic en diciembre de 2027, mientras se anticipan riesgos como la crisis de deuda.
-eu punto de otra región o contradictorio, descartado: El oro subió 1,56% hoy, tras un año difícil en 2026, con Wall Street especulando sobre su comportamiento en 2027.
+eu punto de otra región o contradictorio, descartado: El oro tuvo un año difícil en 2026, pero Wall Street espera una evolución positiva en 2027.
+eu punto genérico descartado: Los mercados estadounidenses subieron tras una rally de inteligencia artificial, impulsando a las acciones.
 eu · Qwen3-8B · Las bolsas europeas cerraron 2026 con su cuarto año al alza
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
@@ -244,16 +254,17 @@ global: movimientos 30 · agenda 18 · titulares 160 · empresas 4
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.076,03; hoy −0,50 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.854,87; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
    [contexto] S&P 500 (hasta el cierre anterior): cuarta sesión seguida a la baja; a 7,1 % de su máximo de 12 meses; en diciembre −1,1 %
    [empresa] Visa: cierre anterior −2,0 %
    [empresa] Broadcom: cierre anterior −1,7 %
-   [empresa] Nvidia: cierre anterior −1,6 %; titulares 30, 48
+   [empresa] Nvidia: cierre anterior −1,6 %; titulares 30, 49
    [empresa] Microsoft: cierre anterior −1,2 %
-global frase descartada (cifra sin respaldo, movimiento trivial u opinión): Trump elevó las tarifas a Canadá al 35% y anunció una tarifa del 15% al cobre.
+global punto de otra región o contradictorio, descartado: Wall Street cerró 2026 con cuatro días en rojo, mientras el S&P 500 ganó 6,1% en el año, su menor alza desde 2022.
+global punto genérico descartado: Los mercados subieron tras una alza en la inteligencia artificial, con acciones como Nvidia y Cisco destacando como las mejores del año.
 global · Qwen3-8B · Wall Street cierra 2026 con pérdidas; AI y guerra impulsan bolsas; Trump eleva tarifas
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
@@ -261,7 +272,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-latam: movimientos 31 · agenda 18 · titulares 159 · empresas 2
+latam: movimientos 31 · agenda 18 · titulares 158 · empresas 2
    [spy] S&P 500 (índice): 7.265,61; cierre anterior −0,90 %, 5 días −1,5 %, 1 mes −1,9 %
    [qqq] Nasdaq 100 (índice): 27.264,36; cierre anterior −1,06 %, 5 días −2,2 %, 1 mes −0,9 %
    [dji] Dow Jones (índice): 49.520,78; cierre anterior −0,88 %, 5 días −1,2 %, 1 mes −2,8 %
@@ -288,7 +299,7 @@ latam: movimientos 31 · agenda 18 · titulares 159 · empresas 2
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.076,30; hoy −0,50 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.854,86; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
@@ -296,7 +307,8 @@ latam: movimientos 31 · agenda 18 · titulares 159 · empresas 2
    [contexto] Latinoamérica (ILF) (hasta el cierre anterior): cuarta sesión seguida a la baja; a 22,8 % de su máximo de 12 meses; en diciembre −7,1 %
    [empresa] Vale: cierre anterior −1,4 %
    [empresa] Banorte: cierre anterior −1,0 %
-latam punto de otra región o contradictorio, descartado: Wall Street cerró 2026 con pérdidas, mientras el S&P 500 registró su peor año desde 2022, con una ganancia del 6,1% anual.
+latam punto de otra región o contradictorio, descartado: Wall Street cerró 2026 con pérdidas y el S&P 500 registró su peor año desde 2022, con una ganancia del 6,1% anual.
+latam punto de otra región o contradictorio, descartado: El oro tuvo un año difícil en 2026, con una caída significativa, y Wall Street espera una evolución en 2027.
 latam · Qwen3-8B · El peso mexicano cerró 2026 con una depreciación del 11,31% frente al dólar, su peor año desde 2024
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
@@ -331,19 +343,17 @@ us: movimientos 30 · agenda 18 · titulares 160 · empresas 4
    [brent] Petróleo Brent: 90,26; hoy +7,04 %, 5 días −0,4 %, 1 mes −4,8 %
    [gold] Oro: 3.588,90; hoy +1,56 %, 5 días −0,8 %, 1 mes −1,1 %
    [copper] Cobre: 6,03; hoy +9,97 %, 5 días +11,4 %, 1 mes +9,5 %
-   [btc] Bitcoin: 49.078,10; hoy −0,50 %, 5 días −0,3 %, 1 mes −17,7 %
+   [btc] Bitcoin: 48.854,86; hoy −0,95 %, 5 días −0,8 %, 1 mes −18,1 %
    [tes10] TES 10 años (BanRep, dato del 2026-12-23, NO de hoy: el movimiento de hoy lo da [sen]): 13,29 %; día +17 pb, 5 días −6 pb, 1 mes +13 pb → la tasa sube: los TES se desvalorizan
    [tescurva] Curva TES cero cupón (BanRep, 2026-12-23): 1 año 12,67 %, 5 años 13,00 %, 10 años 13,29 %; pendiente 10 menos 1 año 62 pb (+11 pb en 1 mes); inflación implícita (pesos menos UVR) 5 años 6,22 %, 10 años 6,42 %
    [sen] TES más negociados en el SEN del Banco de la República (2026-12-31 frente a 2026-12-30): TES 2040 13,55 % (0 pb); TES 2058 13,68 % (0 pb); TES 2027 10,95 % (0 pb)
    [contexto] S&P 500 (hasta el cierre anterior): cuarta sesión seguida a la baja; a 7,1 % de su máximo de 12 meses; en diciembre −1,1 %
    [empresa] Visa: cierre anterior −2,0 %
    [empresa] Broadcom: cierre anterior −1,7 %
-   [empresa] Nvidia: cierre anterior −1,6 %; titulares 30, 48
+   [empresa] Nvidia: cierre anterior −1,6 %; titulares 30, 49
    [empresa] Microsoft: cierre anterior −1,2 %
-us titular en sentido contrario al mercado: Wall Street entra a 2027 con riesgos de burbuja; AI y guerra marcan año 2026; S&P 500 cierra con alza anual mínima; oro tuvo año negativo (spy -0.90 %); se pide de nuevo
-us opinión, dato interno o fuera de Colombia, descartado: Wall Street entra a 2027 con un posible colapso de una burbuja de $1.5 billones, no relacionada con la inteligencia artificial, según el titular de Nasdaq.
-us desempeños de sobra, descartados: El precio del oro subió 1,56% en el día, alcanzando $3.588,90, tras un año 2026 con pérdidas significativas.
-us · Qwen3-8B · S&P 500 baja 0,90%; Wall Street anticipa burbuja de $1.5 trillón; Macy's cae 16,2%; oro sube 1,56%
+us punto de otra región o contradictorio, descartado: Bloomberg señala que los riesgos más relevantes para 2027 incluyen caos en AI y crisis de deuda.
+us · Qwen3-8B · Wall Street entra a 2027 con riesgos de burbuja de $1.5 trillones; AI y deuda marcan el año
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
